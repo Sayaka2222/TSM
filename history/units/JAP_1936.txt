@@ -1,4 +1,4 @@
-﻿﻿division_template = {
+﻿division_template = {
 	name = "Suppression"
 	regiments = {
 		cavalry = { x = 0 y = 0 }
@@ -103,20 +103,20 @@ division_template = {
 	name = "Rikusentai"
 	division_names_group = JAP_MAR_01
 	regiments = {
-		marine = { x = 0 y = 0 }
-		marine = { x = 0 y = 1 }
-		marine = { x = 0 y = 2 }
-		marine = { x = 0 y = 3 }
-		marine = { x = 0 y = 4 }
-		marine = { x = 1 y = 0 }
-		marine = { x = 1 y = 1 }
-		marine = { x = 1 y = 2 }
-		marine = { x = 1 y = 3 }
-		marine = { x = 1 y = 4 }
-		marine = { x = 2 y = 0 }
-		marine = { x = 2 y = 1 }
-		marine = { x = 2 y = 2 }
-		marine = { x = 2 y = 3 }
+		imperial_guards = { x = 0 y = 0 }
+		imperial_guards = { x = 0 y = 1 }
+		imperial_guards = { x = 0 y = 2 }
+		imperial_guards = { x = 0 y = 3 }
+		imperial_guards = { x = 0 y = 4 }
+		imperial_guards = { x = 1 y = 0 }
+		imperial_guards = { x = 1 y = 1 }
+		imperial_guards = { x = 1 y = 2 }
+		imperial_guards = { x = 1 y = 3 }
+		imperial_guards = { x = 1 y = 4 }
+		imperial_guards = { x = 2 y = 0 }
+		imperial_guards = { x = 2 y = 1 }
+		imperial_guards = { x = 2 y = 2 }
+		imperial_guards = { x = 2 y = 3 }
 		artillery_brigade = { x = 3 y = 0 }
 		artillery_brigade = { x = 3 y = 1 }
 		artillery_brigade = { x = 3 y = 2 }

@@ -74,27 +74,9 @@ generic_mobile_tank_organization = {
 	equipment_type = { armor }
 	research_categories = { armor }
 
-	tree_header_text = {
-		text = mio_header_engine_and_suspension
-		x = 1
-	}
-
-	tree_header_text = {
-		text = mio_header_armor_and_armaments
-		x = 7
-	}
-
 	initial_trait = {
 		name = generic_mio_initial_trait_fast_tanks_designer
-		
-		equipment_bonus = {
-			armor_value = -0.05
-			reliability = -0.05
-			maximum_speed = 0.1
-		}
 	}
-
-	
 }
 
 
@@ -110,12 +92,6 @@ generic_medium_tank_organization = {
 	research_categories = { mio_cat_tech_medium_armor_and_modules }
 	initial_trait = {
 		name = generic_mio_initial_trait_medium_tank_designer
-		
-		equipment_bonus = {
-			armor_value = -0.05
-			reliability = -0.05
-			maximum_speed = 0.1
-		}
 	}
 }
 
@@ -132,12 +108,6 @@ generic_heavy_tank_organization = {
 	research_categories = { mio_cat_tech_heavy_armor_and_modules }
 	initial_trait = {
 		name = generic_mio_initial_trait_heavy_tank_designer
-		
-		equipment_bonus = {
-			armor_value = -0.05
-			reliability = -0.05
-			maximum_speed = 0.1
-		}
 	}
 	
 }

@@ -303,14 +303,8 @@ focus_tree = {
 			add_tech_bonus = {
 				name = SPA_expand_the_special_forces
 				bonus = 1.0
-				uses = 1
-				category = marine_tech
-			}
-			add_tech_bonus = {
-				name = SPA_expand_the_special_forces
-				bonus = 1.0
-				uses = 1
-				category = mountaineers_tech
+				uses = 2
+				category = infantry_tech
 			}
 			add_tech_bonus = {
 				name = SPA_expand_the_special_forces

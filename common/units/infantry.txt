@@ -87,11 +87,77 @@ sub_units = {
 
 	}
 
-	paratrooper = {
+	ranger_battalion = {
 		sprite = infantry
-		abbreviation = "PAR"
+		abbreviation = "RNG"
 		map_icon_category = infantry
 		special_forces = yes
+		rangers = yes
+
+		ai_priority = 2
+		priority = 400
+		active = no
+
+		type = {
+			infantry
+		}
+
+		group = infantry
+
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_rangers
+		}
+
+		combat_width = 2
+
+		#Size Definitions
+		max_strength = 22.5
+		max_organisation = 70
+		default_morale = 0.4
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 150
+		suppression = 1
+		weight = 0.5
+		initiative = 0.01
+		supply_consumption = 0.08
+		supply_consumption_factor = -0.01
+		breakthrough = 0.2
+		need = {
+			infantry_equipment = 100
+			support_equipment = 14
+		}
+
+		river = {
+			attack = 0.3
+		}
+		jungle = {
+			attack = 0.10
+		}
+		fort = {
+			attack = 0.10
+			movement = 0.1
+		}
+		forest = {
+			attack = 0.1
+		}
+		desert = {
+			movement = 0.15
+		}
+	}
+
+	paratrooper = {
+		sprite = infantry
+		abbreviation = "RNG"
+		map_icon_category = infantry
+		special_forces = yes
+		rangers = yes
 
 		ai_priority = 2
 		priority = 400
@@ -111,6 +177,7 @@ sub_units = {
 			category_army
 			category_special_forces
 			category_paratroopers
+			category_rangers
 		}
 
 		combat_width = 2
@@ -129,7 +196,6 @@ sub_units = {
 		supply_consumption = 0.08
 		supply_consumption_factor=-0.01
 		breakthrough = 0.2
-		can_be_parachuted = yes
 		need = {
 			infantry_equipment = 100
 			support_equipment = 14
@@ -150,8 +216,1426 @@ sub_units = {
 		forest = {
 			attack = 0.1
 		}
+		desert = {
+			movement = 0.15
+		}
 	}
 
+	guards_infantry = {
+		sprite = infantry
+		abbreviation = "GRD"
+		map_icon_category = infantry
+		special_forces = yes
+		rangers = yes
+
+		ai_priority = 2
+		priority = 400
+		active = no
+
+		type = {
+			infantry
+		}
+
+		group = infantry
+
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_rangers
+		}
+
+		combat_width = 2
+
+		#Size Definitions
+		max_strength = 22.5
+		max_organisation = 70
+		default_morale = 0.4
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 150
+		suppression = 1
+		weight = 0.5
+		initiative = 0.01
+		supply_consumption = 0.08
+		supply_consumption_factor = -0.01
+		breakthrough = 0.2
+		need = {
+			infantry_equipment = 100
+			support_equipment = 14
+		}
+
+		river = {
+			attack = 0.3
+		}
+		jungle = {
+			attack = 0.10
+		}
+		fort = {
+			attack = 0.10
+			movement = 0.1
+		}
+		forest = {
+			attack = 0.1
+		}
+		desert = {
+			movement = 0.15
+		}
+	}
+
+	waffen_ss = {
+		sprite = infantry
+		abbreviation = "WSS"
+		map_icon_category = infantry
+		special_forces = yes
+		rangers = yes
+
+		ai_priority = 2
+		priority = 400
+		active = no
+
+		type = {
+			infantry
+		}
+
+		group = infantry
+
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_rangers
+		}
+
+		combat_width = 2
+
+		#Size Definitions
+		max_strength = 22.5
+		max_organisation = 70
+		default_morale = 0.4
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 150
+		suppression = 1
+		weight = 0.5
+		initiative = 0.01
+		supply_consumption = 0.08
+		supply_consumption_factor = -0.01
+		breakthrough = 0.2
+		need = {
+			infantry_equipment = 100
+			support_equipment = 14
+		}
+
+		river = {
+			attack = 0.3
+		}
+		jungle = {
+			attack = 0.10
+		}
+		fort = {
+			attack = 0.10
+			movement = 0.1
+		}
+		forest = {
+			attack = 0.1
+		}
+		desert = {
+			movement = 0.15
+		}
+	}
+
+	sas_infantry = {
+		sprite = infantry
+		abbreviation = "SAS"
+		map_icon_category = infantry
+		special_forces = yes
+		rangers = yes
+
+		ai_priority = 2
+		priority = 400
+		active = no
+
+		type = {
+			infantry
+		}
+
+		group = infantry
+
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_rangers
+		}
+
+		combat_width = 2
+
+		#Size Definitions
+		max_strength = 22.5
+		max_organisation = 70
+		default_morale = 0.4
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 150
+		suppression = 1
+		weight = 0.5
+		initiative = 0.01
+		supply_consumption = 0.08
+		supply_consumption_factor = -0.01
+		breakthrough = 0.2
+		need = {
+			infantry_equipment = 100
+			support_equipment = 14
+		}
+
+		river = {
+			attack = 0.3
+		}
+		jungle = {
+			attack = 0.10
+		}
+		fort = {
+			attack = 0.10
+			movement = 0.1
+		}
+		forest = {
+			attack = 0.1
+		}
+		desert = {
+			movement = 0.15
+		}
+	}
+
+	us_rangers = {
+		sprite = infantry
+		abbreviation = "USMC"
+		map_icon_category = infantry
+		special_forces = yes
+		rangers = yes
+
+		ai_priority = 2
+		priority = 400
+		active = no
+
+		type = {
+			infantry
+		}
+
+		group = infantry
+
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_rangers
+		}
+
+		combat_width = 2
+
+		#Size Definitions
+		max_strength = 22.5
+		max_organisation = 70
+		default_morale = 0.4
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 150
+		suppression = 1
+		weight = 0.5
+		initiative = 0.01
+		supply_consumption = 0.08
+		supply_consumption_factor = -0.01
+		breakthrough = 0.2
+		need = {
+			infantry_equipment = 100
+			support_equipment = 14
+		}
+
+		river = {
+			attack = 0.3
+		}
+		jungle = {
+			attack = 0.10
+		}
+		fort = {
+			attack = 0.10
+			movement = 0.1
+		}
+		forest = {
+			attack = 0.1
+		}
+		desert = {
+			movement = 0.15
+		}
+	}
+
+	foreign_legion = {
+		sprite = infantry
+		abbreviation = "FRL"
+		map_icon_category = infantry
+		special_forces = yes
+		rangers = yes
+
+		ai_priority = 2
+		priority = 400
+		active = no
+
+		type = {
+			infantry
+		}
+
+		group = infantry
+
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_rangers
+		}
+
+		combat_width = 2
+
+		#Size Definitions
+		max_strength = 22.5
+		max_organisation = 70
+		default_morale = 0.4
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 150
+		suppression = 1
+		weight = 0.5
+		initiative = 0.01
+		supply_consumption = 0.08
+		supply_consumption_factor = -0.01
+		breakthrough = 0.2
+		need = {
+			infantry_equipment = 100
+			support_equipment = 14
+		}
+
+		river = {
+			attack = 0.3
+		}
+		jungle = {
+			attack = 0.10
+		}
+		fort = {
+			attack = 0.10
+			movement = 0.1
+		}
+		forest = {
+			attack = 0.1
+		}
+		desert = {
+			movement = 0.15
+		}
+	}
+
+	bersaglieri_infantry = {
+		sprite = infantry
+		abbreviation = "BRS"
+		map_icon_category = infantry
+		special_forces = yes
+		rangers = yes
+
+		ai_priority = 2
+		priority = 400
+		active = no
+
+		type = {
+			infantry
+		}
+
+		group = infantry
+
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_rangers
+		}
+
+		combat_width = 2
+
+		#Size Definitions
+		max_strength = 22.5
+		max_organisation = 70
+		default_morale = 0.4
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 150
+		suppression = 1
+		weight = 0.5
+		initiative = 0.01
+		supply_consumption = 0.08
+		supply_consumption_factor = -0.01
+		breakthrough = 0.2
+		need = {
+			infantry_equipment = 100
+			support_equipment = 14
+		}
+
+		river = {
+			attack = 0.3
+		}
+		jungle = {
+			attack = 0.10
+		}
+		fort = {
+			attack = 0.10
+			movement = 0.1
+		}
+		forest = {
+			attack = 0.1
+		}
+		desert = {
+			movement = 0.15
+		}
+	}
+
+	imperial_guards = {
+		sprite = infantry
+		abbreviation = "SNLF"
+		map_icon_category = infantry
+		special_forces = yes
+		rangers = yes
+
+		ai_priority = 2
+		priority = 400
+		active = no
+
+		type = {
+			infantry
+		}
+
+		group = infantry
+
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_rangers
+		}
+
+		combat_width = 2
+
+		#Size Definitions
+		max_strength = 22.5
+		max_organisation = 70
+		default_morale = 0.4
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 150
+		suppression = 1
+		weight = 0.5
+		initiative = 0.01
+		supply_consumption = 0.08
+		supply_consumption_factor = -0.01
+		breakthrough = 0.2
+		need = {
+			infantry_equipment = 100
+			support_equipment = 14
+		}
+
+		river = {
+			attack = 0.3
+		}
+		jungle = {
+			attack = 0.10
+		}
+		fort = {
+			attack = 0.10
+			movement = 0.1
+		}
+		forest = {
+			attack = 0.1
+		}
+		desert = {
+			movement = 0.15
+		}
+	}
+
+	can_commandos = {
+		sprite = infantry
+		abbreviation = "DVB"
+		map_icon_category = infantry
+		special_forces = yes
+		rangers = yes
+
+		ai_priority = 2
+		priority = 400
+		active = no
+
+		type = {
+			infantry
+		}
+
+		group = infantry
+
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_rangers
+		}
+
+		combat_width = 2
+
+		#Size Definitions
+		max_strength = 22.5
+		max_organisation = 70
+		default_morale = 0.4
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 150
+		suppression = 1
+		weight = 0.5
+		initiative = 0.01
+		supply_consumption = 0.08
+		supply_consumption_factor = -0.01
+		breakthrough = 0.2
+		need = {
+			infantry_equipment = 100
+			support_equipment = 14
+		}
+
+		river = {
+			attack = 0.3
+		}
+		jungle = {
+			attack = 0.10
+		}
+		fort = {
+			attack = 0.10
+			movement = 0.1
+		}
+		forest = {
+			attack = 0.1
+		}
+		desert = {
+			movement = 0.15
+		}
+	}
+	ast_commandos = {
+		sprite = infantry
+		abbreviation = "ANZ"
+		map_icon_category = infantry
+		special_forces = yes
+		rangers = yes
+
+		ai_priority = 2
+		priority = 400
+		active = no
+
+		type = {
+			infantry
+		}
+
+		group = infantry
+
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_rangers
+		}
+
+		combat_width = 2
+
+		#Size Definitions
+		max_strength = 22.5
+		max_organisation = 70
+		default_morale = 0.4
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 150
+		suppression = 1
+		weight = 0.5
+		initiative = 0.01
+		supply_consumption = 0.08
+		supply_consumption_factor = -0.01
+		breakthrough = 0.2
+		need = {
+			infantry_equipment = 100
+			support_equipment = 14
+		}
+
+		river = {
+			attack = 0.3
+		}
+		jungle = {
+			attack = 0.10
+		}
+		fort = {
+			attack = 0.10
+			movement = 0.1
+		}
+		forest = {
+			attack = 0.1
+		}
+		desert = {
+			movement = 0.15
+		}
+	}
+	nzl_commandos = {
+		sprite = infantry
+		abbreviation = "MAO"
+		map_icon_category = infantry
+		special_forces = yes
+		rangers = yes
+
+		ai_priority = 2
+		priority = 400
+		active = no
+
+		type = {
+			infantry
+		}
+
+		group = infantry
+
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_rangers
+		}
+
+		combat_width = 2
+
+		#Size Definitions
+		max_strength = 22.5
+		max_organisation = 70
+		default_morale = 0.4
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 150
+		suppression = 1
+		weight = 0.5
+		initiative = 0.01
+		supply_consumption = 0.08
+		supply_consumption_factor = -0.01
+		breakthrough = 0.2
+		need = {
+			infantry_equipment = 100
+			support_equipment = 14
+		}
+
+		river = {
+			attack = 0.3
+		}
+		jungle = {
+			attack = 0.10
+		}
+		fort = {
+			attack = 0.10
+			movement = 0.1
+		}
+		forest = {
+			attack = 0.1
+		}
+		desert = {
+			movement = 0.15
+		}
+	}
+	saf_commandos = {
+		sprite = infantry
+		abbreviation = "SPB"
+		map_icon_category = infantry
+		special_forces = yes
+		rangers = yes
+
+		ai_priority = 2
+		priority = 400
+		active = no
+
+		type = {
+			infantry
+		}
+
+		group = infantry
+
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_rangers
+		}
+
+		combat_width = 2
+
+		#Size Definitions
+		max_strength = 22.5
+		max_organisation = 70
+		default_morale = 0.4
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 150
+		suppression = 1
+		weight = 0.5
+		initiative = 0.01
+		supply_consumption = 0.08
+		supply_consumption_factor = -0.01
+		breakthrough = 0.2
+		need = {
+			infantry_equipment = 100
+			support_equipment = 14
+		}
+
+		river = {
+			attack = 0.3
+		}
+		jungle = {
+			attack = 0.10
+		}
+		fort = {
+			attack = 0.10
+			movement = 0.1
+		}
+		forest = {
+			attack = 0.1
+		}
+		desert = {
+			movement = 0.15
+		}
+	}
+	raj_gurkha_rifles = {
+		sprite = infantry
+		abbreviation = "GRK"
+		map_icon_category = infantry
+		special_forces = yes
+		rangers = yes
+
+		ai_priority = 2
+		priority = 400
+		active = no
+
+		type = {
+			infantry
+		}
+
+		group = infantry
+
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_rangers
+		}
+
+		combat_width = 2
+
+		#Size Definitions
+		max_strength = 22.5
+		max_organisation = 70
+		default_morale = 0.4
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 150
+		suppression = 1
+		weight = 0.5
+		initiative = 0.01
+		supply_consumption = 0.08
+		supply_consumption_factor = -0.01
+		breakthrough = 0.2
+		need = {
+			infantry_equipment = 100
+			support_equipment = 14
+		}
+
+		river = {
+			attack = 0.3
+		}
+		jungle = {
+			attack = 0.10
+		}
+		fort = {
+			attack = 0.10
+			movement = 0.1
+		}
+		forest = {
+			attack = 0.1
+		}
+		desert = {
+			movement = 0.15
+		}
+	}
+	mex_rurales = {
+		sprite = infantry
+		abbreviation = "RUR"
+		map_icon_category = infantry
+		special_forces = yes
+		rangers = yes
+
+		ai_priority = 2
+		priority = 400
+		active = no
+
+		type = {
+			infantry
+		}
+
+		group = infantry
+
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_rangers
+		}
+
+		combat_width = 2
+
+		#Size Definitions
+		max_strength = 22.5
+		max_organisation = 70
+		default_morale = 0.4
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 150
+		suppression = 1
+		weight = 0.5
+		initiative = 0.01
+		supply_consumption = 0.08
+		supply_consumption_factor = -0.01
+		breakthrough = 0.2
+		need = {
+			infantry_equipment = 100
+			support_equipment = 14
+		}
+
+		river = {
+			attack = 0.3
+		}
+		jungle = {
+			attack = 0.10
+		}
+		fort = {
+			attack = 0.10
+			movement = 0.1
+		}
+		forest = {
+			attack = 0.1
+		}
+		desert = {
+			movement = 0.15
+		}
+	}
+	hun_honved = {
+		sprite = infantry
+		abbreviation = "HNV"
+		map_icon_category = infantry
+		special_forces = yes
+		rangers = yes
+
+		ai_priority = 2
+		priority = 400
+		active = no
+
+		type = {
+			infantry
+		}
+
+		group = infantry
+
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_rangers
+		}
+
+		combat_width = 2
+
+		#Size Definitions
+		max_strength = 22.5
+		max_organisation = 70
+		default_morale = 0.4
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 150
+		suppression = 1
+		weight = 0.5
+		initiative = 0.01
+		supply_consumption = 0.08
+		supply_consumption_factor = -0.01
+		breakthrough = 0.2
+		need = {
+			infantry_equipment = 100
+			support_equipment = 14
+		}
+
+		river = {
+			attack = 0.3
+		}
+		jungle = {
+			attack = 0.10
+		}
+		fort = {
+			attack = 0.10
+			movement = 0.1
+		}
+		forest = {
+			attack = 0.1
+		}
+		desert = {
+			movement = 0.15
+		}
+	}
+	rom_vanatori = {
+		sprite = infantry
+		abbreviation = "VAN"
+		map_icon_category = infantry
+		special_forces = yes
+		rangers = yes
+
+		ai_priority = 2
+		priority = 400
+		active = no
+
+		type = {
+			infantry
+		}
+
+		group = infantry
+
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_rangers
+		}
+
+		combat_width = 2
+
+		#Size Definitions
+		max_strength = 22.5
+		max_organisation = 70
+		default_morale = 0.4
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 150
+		suppression = 1
+		weight = 0.5
+		initiative = 0.01
+		supply_consumption = 0.08
+		supply_consumption_factor = -0.01
+		breakthrough = 0.2
+		need = {
+			infantry_equipment = 100
+			support_equipment = 14
+		}
+
+		river = {
+			attack = 0.3
+		}
+		jungle = {
+			attack = 0.10
+		}
+		fort = {
+			attack = 0.10
+			movement = 0.1
+		}
+		forest = {
+			attack = 0.1
+		}
+		desert = {
+			movement = 0.15
+		}
+	}
+	bul_commandos = {
+		sprite = infantry
+		abbreviation = "BKJ"
+		map_icon_category = infantry
+		special_forces = yes
+		rangers = yes
+
+		ai_priority = 2
+		priority = 400
+		active = no
+
+		type = {
+			infantry
+		}
+
+		group = infantry
+
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_rangers
+		}
+
+		combat_width = 2
+
+		#Size Definitions
+		max_strength = 22.5
+		max_organisation = 70
+		default_morale = 0.4
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 150
+		suppression = 1
+		weight = 0.5
+		initiative = 0.01
+		supply_consumption = 0.08
+		supply_consumption_factor = -0.01
+		breakthrough = 0.2
+		need = {
+			infantry_equipment = 100
+			support_equipment = 14
+		}
+
+		river = {
+			attack = 0.3
+		}
+		jungle = {
+			attack = 0.10
+		}
+		fort = {
+			attack = 0.10
+			movement = 0.1
+		}
+		forest = {
+			attack = 0.1
+		}
+		desert = {
+			movement = 0.15
+		}
+	}
+	fin_jaegers = {
+		sprite = infantry
+		abbreviation = "JGR"
+		map_icon_category = infantry
+		special_forces = yes
+		rangers = yes
+
+		ai_priority = 2
+		priority = 400
+		active = no
+
+		type = {
+			infantry
+		}
+
+		group = infantry
+
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_rangers
+		}
+
+		combat_width = 2
+
+		#Size Definitions
+		max_strength = 22.5
+		max_organisation = 70
+		default_morale = 0.4
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 150
+		suppression = 1
+		weight = 0.5
+		initiative = 0.01
+		supply_consumption = 0.08
+		supply_consumption_factor = -0.01
+		breakthrough = 0.2
+		need = {
+			infantry_equipment = 100
+			support_equipment = 14
+		}
+
+		river = {
+			attack = 0.3
+		}
+		jungle = {
+			attack = 0.10
+		}
+		fort = {
+			attack = 0.10
+			movement = 0.1
+		}
+		forest = {
+			attack = 0.1
+		}
+		desert = {
+			movement = 0.15
+		}
+	}
+	sia_rangers = {
+		sprite = infantry
+		abbreviation = "SJR"
+		map_icon_category = infantry
+		special_forces = yes
+		rangers = yes
+
+		ai_priority = 2
+		priority = 400
+		active = no
+
+		type = {
+			infantry
+		}
+
+		group = infantry
+
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_rangers
+		}
+
+		combat_width = 2
+
+		#Size Definitions
+		max_strength = 22.5
+		max_organisation = 70
+		default_morale = 0.4
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 150
+		suppression = 1
+		weight = 0.5
+		initiative = 0.01
+		supply_consumption = 0.08
+		supply_consumption_factor = -0.01
+		breakthrough = 0.2
+		need = {
+			infantry_equipment = 100
+			support_equipment = 14
+		}
+
+		river = {
+			attack = 0.3
+		}
+		jungle = {
+			attack = 0.10
+		}
+		fort = {
+			attack = 0.10
+			movement = 0.1
+		}
+		forest = {
+			attack = 0.1
+		}
+		desert = {
+			movement = 0.15
+		}
+	}
+	man_bannermen = {
+		sprite = infantry
+		abbreviation = "BNR"
+		map_icon_category = infantry
+		special_forces = yes
+		rangers = yes
+
+		ai_priority = 2
+		priority = 400
+		active = no
+
+		type = {
+			infantry
+		}
+
+		group = infantry
+
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_rangers
+		}
+
+		combat_width = 2
+
+		#Size Definitions
+		max_strength = 22.5
+		max_organisation = 70
+		default_morale = 0.4
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 150
+		suppression = 1
+		weight = 0.5
+		initiative = 0.01
+		supply_consumption = 0.08
+		supply_consumption_factor = -0.01
+		breakthrough = 0.2
+		need = {
+			infantry_equipment = 100
+			support_equipment = 14
+		}
+
+		river = {
+			attack = 0.3
+		}
+		jungle = {
+			attack = 0.10
+		}
+		fort = {
+			attack = 0.10
+			movement = 0.1
+		}
+		forest = {
+			attack = 0.1
+		}
+		desert = {
+			movement = 0.15
+		}
+	}
+	spr_legion = {
+		sprite = infantry
+		abbreviation = "SPL"
+		map_icon_category = infantry
+		special_forces = yes
+		rangers = yes
+
+		ai_priority = 2
+		priority = 400
+		active = no
+
+		type = {
+			infantry
+		}
+
+		group = infantry
+
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_rangers
+		}
+
+		combat_width = 2
+
+		#Size Definitions
+		max_strength = 22.5
+		max_organisation = 70
+		default_morale = 0.4
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 150
+		suppression = 1
+		weight = 0.5
+		initiative = 0.01
+		supply_consumption = 0.08
+		supply_consumption_factor = -0.01
+		breakthrough = 0.2
+		need = {
+			infantry_equipment = 100
+			support_equipment = 14
+		}
+
+		river = {
+			attack = 0.3
+		}
+		jungle = {
+			attack = 0.10
+		}
+		fort = {
+			attack = 0.10
+			movement = 0.1
+		}
+		forest = {
+			attack = 0.1
+		}
+		desert = {
+			movement = 0.15
+		}
+	}
+	pol_cichociemni = {
+		sprite = infantry
+		abbreviation = "CCH"
+		map_icon_category = infantry
+		special_forces = yes
+		rangers = yes
+
+		ai_priority = 2
+		priority = 400
+		active = no
+
+		type = {
+			infantry
+		}
+
+		group = infantry
+
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_rangers
+		}
+
+		combat_width = 2
+
+		#Size Definitions
+		max_strength = 22.5
+		max_organisation = 70
+		default_morale = 0.4
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 150
+		suppression = 1
+		weight = 0.5
+		initiative = 0.01
+		supply_consumption = 0.08
+		supply_consumption_factor = -0.01
+		breakthrough = 0.2
+		need = {
+			infantry_equipment = 100
+			support_equipment = 14
+		}
+
+		river = {
+			attack = 0.3
+		}
+		jungle = {
+			attack = 0.10
+		}
+		fort = {
+			attack = 0.10
+			movement = 0.1
+		}
+		forest = {
+			attack = 0.1
+		}
+		desert = {
+			movement = 0.15
+		}
+	}
+	chi_dare_to_die = {
+		sprite = infantry
+		abbreviation = "DTD"
+		map_icon_category = infantry
+		special_forces = yes
+		rangers = yes
+
+		ai_priority = 2
+		priority = 400
+		active = no
+
+		type = {
+			infantry
+		}
+
+		group = infantry
+
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+			category_special_forces
+			category_rangers
+		}
+
+		combat_width = 2
+
+		#Size Definitions
+		max_strength = 22.5
+		max_organisation = 70
+		default_morale = 0.4
+		manpower = 1000
+
+		#Misc Abilities
+		training_time = 150
+		suppression = 1
+		weight = 0.5
+		initiative = 0.01
+		supply_consumption = 0.08
+		supply_consumption_factor = -0.01
+		breakthrough = 0.2
+		need = {
+			infantry_equipment = 100
+			support_equipment = 14
+		}
+
+		river = {
+			attack = 0.3
+		}
+		jungle = {
+			attack = 0.10
+		}
+		fort = {
+			attack = 0.10
+			movement = 0.1
+		}
+		forest = {
+			attack = 0.1
+		}
+		desert = {
+			movement = 0.15
+		}
+	}
 	jungletroop = {
 		sprite = infantry
 		map_icon_category = infantry

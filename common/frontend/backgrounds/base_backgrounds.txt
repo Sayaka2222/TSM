@@ -1,0 +1,2 @@
+# HFU Vibe edition main menu background
+load_hfu_vibe = {}

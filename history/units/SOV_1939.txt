@@ -1,4 +1,4 @@
-﻿﻿
+﻿
 division_template = {
 	name = "Strelkovaya Diviziya"
 	division_names_group = SOV_INF_01
@@ -18,18 +18,18 @@ division_template = {
 	name = "Gornostrelkovaya Diviziya"
 	division_names_group = SOV_MNT_01
 	regiments = {
-		mountaineers = { x = 0 y = 0 }
-		mountaineers = { x = 0 y = 1 }
-		mountaineers = { x = 0 y = 2 }
-		mountaineers = { x = 1 y = 0 }
-		mountaineers = { x = 1 y = 1 }
-		mountaineers = { x = 1 y = 2 }
-		mountaineers = { x = 2 y = 0 }
-		mountaineers = { x = 2 y = 1 }
-		mountaineers = { x = 2 y = 2 }
-		mountaineers = { x = 3 y = 0 }
-		mountaineers = { x = 3 y = 1 }
-		mountaineers = { x = 3 y = 2 }
+		guards_infantry = { x = 0 y = 0 }
+		guards_infantry = { x = 0 y = 1 }
+		guards_infantry = { x = 0 y = 2 }
+		guards_infantry = { x = 1 y = 0 }
+		guards_infantry = { x = 1 y = 1 }
+		guards_infantry = { x = 1 y = 2 }
+		guards_infantry = { x = 2 y = 0 }
+		guards_infantry = { x = 2 y = 1 }
+		guards_infantry = { x = 2 y = 2 }
+		guards_infantry = { x = 3 y = 0 }
+		guards_infantry = { x = 3 y = 1 }
+		guards_infantry = { x = 3 y = 2 }
 	}
 	support = {
 		engineer = { x = 0 y = 0 }
@@ -85,12 +85,12 @@ division_template = {
 	name = "Vozdushno-Desantnaya"
 	division_names_group = SOV_PAR_01
 	regiments = {
-		paratrooper = { x = 0 y = 0 }
-		paratrooper = { x = 0 y = 1 }
-		paratrooper = { x = 0 y = 2 }
-		paratrooper = { x = 1 y = 0 }
-		paratrooper = { x = 1 y = 1 }
-		paratrooper = { x = 1 y = 2 }
+		guards_infantry = { x = 0 y = 0 }
+		guards_infantry = { x = 0 y = 1 }
+		guards_infantry = { x = 0 y = 2 }
+		guards_infantry = { x = 1 y = 0 }
+		guards_infantry = { x = 1 y = 1 }
+		guards_infantry = { x = 1 y = 2 }
 	}
 }
 division_template = {

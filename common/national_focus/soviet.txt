@@ -670,18 +670,18 @@ focus = {
 			division_template = {
 				name = "Red Guards"
 				regiments = {
-					paratrooper = { x = 0 y = 0 }
-					paratrooper = { x = 0 y = 1 }
-					paratrooper = { x = 0 y = 2 }
-					paratrooper = { x = 0 y = 3 }
-					paratrooper = { x = 1 y = 0 }
-					paratrooper = { x = 1 y = 1 }
-					paratrooper = { x = 1 y = 2 }
-					paratrooper = { x = 1 y = 3 }
-					paratrooper = { x = 2 y = 0 }
-					paratrooper = { x = 2 y = 1 }
-					paratrooper = { x = 2 y = 2 }
-					paratrooper = { x = 2 y = 3 }
+					guards_infantry = { x = 0 y = 0 }
+					guards_infantry = { x = 0 y = 1 }
+					guards_infantry = { x = 0 y = 2 }
+					guards_infantry = { x = 0 y = 3 }
+					guards_infantry = { x = 1 y = 0 }
+					guards_infantry = { x = 1 y = 1 }
+					guards_infantry = { x = 1 y = 2 }
+					guards_infantry = { x = 1 y = 3 }
+					guards_infantry = { x = 2 y = 0 }
+					guards_infantry = { x = 2 y = 1 }
+					guards_infantry = { x = 2 y = 2 }
+					guards_infantry = { x = 2 y = 3 }
 					anti_tank_brigade = { x = 3 y = 0 }
 					anti_tank_brigade = { x = 3 y = 1 }
 					anti_tank_brigade = { x = 3 y = 2 }

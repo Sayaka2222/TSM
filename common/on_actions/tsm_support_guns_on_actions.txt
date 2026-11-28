@@ -4,6 +4,15 @@ on_actions = {
 			every_country = {
 				if = {
 					limit = {
+						NOT = { has_tech = support_weapons }
+					}
+					set_technology = {
+						support_weapons = 1
+						popup = no
+					}
+				}
+				if = {
+					limit = {
 						NOT = { has_tech = infantry_support_guns_1 }
 					}
 					set_technology = {
@@ -17,6 +26,282 @@ on_actions = {
 					}
 					set_technology = {
 						heavy_mortars_1 = 1
+						popup = no
+					}
+				}
+				if = {
+					limit = {
+						original_tag = SOV
+					}
+					if = {
+						limit = { NOT = { has_tech = start_guards_infantry_tech } }
+						set_technology = {
+							start_guards_infantry_tech = 1
+							popup = no
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						original_tag = GER
+					}
+					if = {
+						limit = { NOT = { has_tech = start_waffen_ss_tech } }
+						set_technology = {
+							start_waffen_ss_tech = 1
+							popup = no
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						original_tag = ENG
+					}
+					if = {
+						limit = { NOT = { has_tech = start_sas_infantry_tech } }
+						set_technology = {
+							start_sas_infantry_tech = 1
+							popup = no
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						original_tag = USA
+					}
+					if = {
+						limit = { NOT = { has_tech = start_us_rangers_tech } }
+						set_technology = {
+							start_us_rangers_tech = 1
+							popup = no
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						original_tag = FRA
+					}
+					if = {
+						limit = { NOT = { has_tech = start_foreign_legion_tech } }
+						set_technology = {
+							start_foreign_legion_tech = 1
+							popup = no
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						original_tag = ITA
+					}
+					if = {
+						limit = { NOT = { has_tech = start_bersaglieri_infantry_tech } }
+						set_technology = {
+							start_bersaglieri_infantry_tech = 1
+							popup = no
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						original_tag = JAP
+					}
+					if = {
+						limit = { NOT = { has_tech = start_imperial_guards_tech } }
+						set_technology = {
+							start_imperial_guards_tech = 1
+							popup = no
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						original_tag = CAN
+					}
+					if = {
+						limit = { NOT = { has_tech = start_can_commandos_tech } }
+						set_technology = {
+							start_can_commandos_tech = 1
+							popup = no
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						original_tag = AST
+					}
+					if = {
+						limit = { NOT = { has_tech = start_ast_commandos_tech } }
+						set_technology = {
+							start_ast_commandos_tech = 1
+							popup = no
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						original_tag = NZL
+					}
+					if = {
+						limit = { NOT = { has_tech = start_nzl_commandos_tech } }
+						set_technology = {
+							start_nzl_commandos_tech = 1
+							popup = no
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						original_tag = SAF
+					}
+					if = {
+						limit = { NOT = { has_tech = start_saf_commandos_tech } }
+						set_technology = {
+							start_saf_commandos_tech = 1
+							popup = no
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						original_tag = RAJ
+					}
+					if = {
+						limit = { NOT = { has_tech = start_raj_gurkha_rifles_tech } }
+						set_technology = {
+							start_raj_gurkha_rifles_tech = 1
+							popup = no
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						original_tag = MEX
+					}
+					if = {
+						limit = { NOT = { has_tech = start_mex_rurales_tech } }
+						set_technology = {
+							start_mex_rurales_tech = 1
+							popup = no
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						original_tag = HUN
+					}
+					if = {
+						limit = { NOT = { has_tech = start_hun_honved_tech } }
+						set_technology = {
+							start_hun_honved_tech = 1
+							popup = no
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						original_tag = ROM
+					}
+					if = {
+						limit = { NOT = { has_tech = start_rom_vanatori_tech } }
+						set_technology = {
+							start_rom_vanatori_tech = 1
+							popup = no
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						original_tag = BUL
+					}
+					if = {
+						limit = { NOT = { has_tech = start_bul_commandos_tech } }
+						set_technology = {
+							start_bul_commandos_tech = 1
+							popup = no
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						original_tag = FIN
+					}
+					if = {
+						limit = { NOT = { has_tech = start_fin_jaegers_tech } }
+						set_technology = {
+							start_fin_jaegers_tech = 1
+							popup = no
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						original_tag = SIA
+					}
+					if = {
+						limit = { NOT = { has_tech = start_sia_rangers_tech } }
+						set_technology = {
+							start_sia_rangers_tech = 1
+							popup = no
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						original_tag = MAN
+					}
+					if = {
+						limit = { NOT = { has_tech = start_man_bannermen_tech } }
+						set_technology = {
+							start_man_bannermen_tech = 1
+							popup = no
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						OR = {
+							original_tag = SPR
+							original_tag = SPN
+						}
+					}
+					if = {
+						limit = { NOT = { has_tech = start_spr_legion_tech } }
+						set_technology = {
+							start_spr_legion_tech = 1
+							popup = no
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						original_tag = POL
+					}
+					if = {
+						limit = { NOT = { has_tech = start_pol_cichociemni_tech } }
+						set_technology = {
+							start_pol_cichociemni_tech = 1
+							popup = no
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						original_tag = CHI
+					}
+					if = {
+						limit = { NOT = { has_tech = start_chi_dare_to_die_tech } }
+						set_technology = {
+							start_chi_dare_to_die_tech = 1
+							popup = no
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						NOT = { has_tech = rangers_tech }
+					}
+					set_technology = {
+						rangers_tech = 1
 						popup = no
 					}
 				}

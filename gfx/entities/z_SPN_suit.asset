@@ -1,0 +1,142 @@
+# Custom 3D beer bottle prop (replaces cigarette during drinking idle)
+entity = {
+	name = "SPN_beer_bottle_entity"
+	pdxmesh = "SPN_beer_bottle_mesh"
+}
+
+# Base SPN suit entities (no smoke particle, beer bottle drinking on long_idle03)
+entity = {
+	name = "SPN_infantry_entity"
+	pdxmesh = "SPN_suit_rifle_mesh"
+
+	default_state = "idle"
+	state = { name = "attack"			animation = "charge_rifle"			animation_blend_time = 0.0 animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle2 = "idle" } }
+	state = { name = "attack"			animation = "charge_rifle_shoot"	animation_blend_time = 0.0 animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+	state = { name = "defend"			animation = "attack"				animation_blend_time = 0.3 animation_speed = 1.0 }
+	state = { name = "support_attack"	animation = "support_attack"		animation_blend_time = 0.3 animation_speed = 1.0 }
+	state = { name = "move"				animation = "move"					animation_blend_time = 1.0 animation_speed = 1.0 chance = 1
+		event = { sound = { soundeffect = "infantry_move_animation" } }
+	}
+	state = { name = "move"				animation = "march_move"			animation_blend_time = 1.0 animation_speed = 1.0 chance = 1
+		event = { sound = { soundeffect = "infantry_move_animation" } }
+	}
+	state = { name = "retreat"			animation = "retreat"				animation_blend_time = 0.3 animation_speed = 1.0 }
+	state = { name = "death"			animation = "death"					animation_blend_time = 0.3 animation_speed = 1.0 }
+	state = { name = "idle"				animation = "idle"					animation_blend_time = 0.3 animation_speed = 1.0 chance = 10 looping = no }
+	state = { name = "idle"				animation = "long_idle02"			animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+	state = { name = "idle"				animation = "long_idle03"			animation_blend_time = 0.3 animation_speed = 1.0 chance = 4 looping = no }
+	state = { name = "idle"				animation = "long_idle04"			animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+	state = { name = "idle"				animation = "long_idle05"			animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+	state = { name = "training"			animation = "training"				animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+	state = { name = "training"			animation = "jumping_jacks"			animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+	state = { name = "training"			animation = "pushup"				animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+	state = { name = "training"			animation = "guard_rifle"			animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+	state = { name = "training"			animation = "aim_exercise"			animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+	attach = { name = "rifle1"     Right_Hand_node   = "GER_infantry_weapon_rifle_right_entity" }
+	attach = { name = "rifle2"     Left_Hand_node    = "GER_infantry_weapon_rifle_left_entity" }
+	attach = { name = "rifle3"     mid_back_node     = "GER_infantry_weapon_rifle_long_idle_entity" }
+	attach = { name = "rifle4"     Root_node_2       = "GER_infantry_weapon_rifle_right_entity" }
+	attach = { name = "cigarette1" Right_Hand_node_2 = "SPN_beer_bottle_entity" }
+	attach = { name = "cigarette2" Root_node_1       = "SPN_beer_bottle_entity" }
+
+	scale = 0.96
+}
+
+entity = {
+	name = "SPN_infantry_2_entity"
+	pdxmesh = "SPN_suit_mg_mesh"
+
+	default_state = "idle"
+	state = { name = "attack"			animation = "charge_mg"				animation_blend_time = 0.0 animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+	state = { name = "attack"			animation = "charge_mg_shoot"		animation_blend_time = 0.0 animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+	state = { name = "defend"			animation = "attack"				animation_blend_time = 0.3 animation_speed = 1.0 }
+	state = { name = "support_attack"	animation = "support_attack"		animation_blend_time = 0.3 animation_speed = 1.0 }
+	state = { name = "move"				animation = "move"					animation_blend_time = 1.0 animation_speed = 1.0 chance = 1
+		event = { sound = { soundeffect = "infantry_move_animation" } }
+	}
+	state = { name = "move"				animation = "march_move"			animation_blend_time = 1.0 animation_speed = 1.0 chance = 1
+		event = { sound = { soundeffect = "infantry_move_animation" } }
+	}
+	state = { name = "retreat"			animation = "retreat"				animation_blend_time = 0.3 animation_speed = 1.0 }
+	state = { name = "death"			animation = "death"					animation_blend_time = 0.3 animation_speed = 1.0 }
+	state = { name = "idle"				animation = "idle"					animation_blend_time = 0.3 animation_speed = 1.0 chance = 10 looping = no }
+	state = { name = "idle"				animation = "long_idle02"			animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+	state = { name = "idle"				animation = "long_idle03"			animation_blend_time = 0.3 animation_speed = 1.0 chance = 4 looping = no }
+	state = { name = "idle"				animation = "long_idle04"			animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+	state = { name = "idle"				animation = "long_idle05"			animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+	state = { name = "training"			animation = "training"				animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+	state = { name = "training"			animation = "jumping_jacks"			animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+	state = { name = "training"			animation = "pushup"				animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+	state = { name = "training"			animation = "guard_rifle"			animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+	state = { name = "training"			animation = "aim_exercise"			animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+	attach = { name = "rifle1"     Right_Hand_node   = "GER_infantry_weapon_mg_right_entity" }
+	attach = { name = "rifle2"     Left_Hand_node    = "GER_infantry_weapon_mg_left_entity" }
+	attach = { name = "rifle3"     mid_back_node     = "GER_infantry_weapon_mg_long_idle_entity" }
+	attach = { name = "rifle4"     Root_node_2       = "GER_infantry_weapon_rifle_right_entity" }
+	attach = { name = "cigarette1" Right_Hand_node_2 = "SPN_beer_bottle_entity" }
+	attach = { name = "cigarette2" Root_node_1       = "SPN_beer_bottle_entity" }
+
+	scale = 0.96
+}
+
+entity = {
+	clone = "SPN_infantry_2_entity"
+	name = "SPN_infantry_3_entity"
+
+	attach = { name = "rifle1" Right_Hand_node = "GER_infantry_weapon_mg_2_right_entity" }
+	attach = { name = "rifle2" Left_Hand_node  = "GER_infantry_weapon_mg_2_left_entity" }
+	attach = { name = "rifle3" mid_back_node   = "GER_infantry_weapon_mg_2_long_idle_entity" }
+	attach = { name = "rifle4" Root_node_2     = "GER_infantry_weapon_rifle_right_entity" }
+}
+
+# Graphical culture fallback (SPN_suit_gfx)
+entity = { clone = "SPN_infantry_entity"   name = "SPN_suit_gfx_infantry_entity" }
+entity = { clone = "SPN_infantry_2_entity" name = "SPN_suit_gfx_infantry_2_entity" }
+entity = { clone = "SPN_infantry_3_entity" name = "SPN_suit_gfx_infantry_3_entity" }
+entity = { clone = "SPN_infantry_entity"   name = "SPN_suit_gfx_infantry_entity_snow" }
+entity = { clone = "SPN_infantry_2_entity" name = "SPN_suit_gfx_infantry_2_entity_snow" }
+entity = { clone = "SPN_infantry_3_entity" name = "SPN_suit_gfx_infantry_3_entity_snow" }
+entity = { clone = "SPN_infantry_entity"   name = "SPN_suit_gfx_infantry_entity_desert" }
+entity = { clone = "SPN_infantry_2_entity" name = "SPN_suit_gfx_infantry_2_entity_desert" }
+entity = { clone = "SPN_infantry_3_entity" name = "SPN_suit_gfx_infantry_3_entity_desert" }
+
+# Climates for SPN infantry
+entity = { clone = "SPN_infantry_entity"   name = "SPN_infantry_entity_snow" }
+entity = { clone = "SPN_infantry_2_entity" name = "SPN_infantry_2_entity_snow" }
+entity = { clone = "SPN_infantry_3_entity" name = "SPN_infantry_3_entity_snow" }
+entity = { clone = "SPN_infantry_entity"   name = "SPN_infantry_entity_desert" }
+entity = { clone = "SPN_infantry_2_entity" name = "SPN_infantry_2_entity_desert" }
+entity = { clone = "SPN_infantry_3_entity" name = "SPN_infantry_3_entity_desert" }
+
+# Special forces (Rangers/Paratroopers, Marines, Mountaineers)
+entity = { clone = "SPN_infantry_entity"   name = "SPN_paratrooper_entity" }
+entity = { clone = "SPN_infantry_2_entity" name = "SPN_paratrooper_2_entity" }
+entity = { clone = "SPN_infantry_3_entity" name = "SPN_paratrooper_3_entity" }
+entity = { clone = "SPN_infantry_entity"   name = "SPN_marine_entity" }
+entity = { clone = "SPN_infantry_2_entity" name = "SPN_marine_2_entity" }
+entity = { clone = "SPN_infantry_3_entity" name = "SPN_marine_3_entity" }
+entity = { clone = "SPN_infantry_entity"   name = "SPN_mountaineers_entity" }
+entity = { clone = "SPN_infantry_2_entity" name = "SPN_mountaineers_2_entity" }
+entity = { clone = "SPN_infantry_3_entity" name = "SPN_mountaineers_3_entity" }
+
+# Cavalry, Motorized, Mechanized, Artillery, Armor — all use the suit model
+entity = { clone = "SPN_infantry_entity"   name = "SPN_cavalry_entity" }
+entity = { clone = "SPN_infantry_entity"   name = "SPN_motorized_entity" }
+entity = { clone = "SPN_infantry_entity"   name = "SPN_mechanized_entity" }
+entity = { clone = "SPN_infantry_entity"   name = "SPN_artillery_entity" }
+entity = { clone = "SPN_infantry_entity"   name = "SPN_light_armor_entity" }
+entity = { clone = "SPN_infantry_entity"   name = "SPN_medium_armor_entity" }
+entity = { clone = "SPN_infantry_entity"   name = "SPN_heavy_armor_entity" }
+entity = { clone = "SPN_infantry_entity"   name = "SPN_modern_armor_entity" }
+entity = { clone = "SPN_infantry_entity"   name = "SPN_super_heavy_armor_entity" }
+entity = { clone = "SPN_infantry_entity"   name = "SPN_suit_gfx_cavalry_entity" }
+entity = { clone = "SPN_infantry_entity"   name = "SPN_suit_gfx_motorized_entity" }
+entity = { clone = "SPN_infantry_entity"   name = "SPN_suit_gfx_mechanized_entity" }
+entity = { clone = "SPN_infantry_entity"   name = "SPN_suit_gfx_artillery_entity" }
+entity = { clone = "SPN_infantry_entity"   name = "SPN_suit_gfx_light_armor_entity" }
+entity = { clone = "SPN_infantry_entity"   name = "SPN_suit_gfx_medium_armor_entity" }
+entity = { clone = "SPN_infantry_entity"   name = "SPN_suit_gfx_heavy_armor_entity" }
+entity = { clone = "SPN_infantry_entity"   name = "SPN_suit_gfx_modern_armor_entity" }
+entity = { clone = "SPN_infantry_entity"   name = "SPN_suit_gfx_super_heavy_armor_entity" }

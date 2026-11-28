@@ -115,7 +115,7 @@ technologies = {
 		}
 		
 		special_forces_min = 180
-		paratrooper = {
+		category_rangers = {
 			forest = {
 				attack = 0.1
 			}
@@ -577,174 +577,32 @@ technologies = {
 		}
 	}
 	marines = {
+		allow_branch = {
+			always = no
+		}
 		enable_subunits = {
 			marine
 		}
-		path = {
-			leads_to_tech = marines2
-			research_cost_coeff = 1
-		}
 		research_cost = 1.5
 		start_year = 1936
 		categories = {
-			year_1936
-		}
-		folder = {
-			name = infantry_folder
-			position = { x = 3 y = @1936 }
-		}
-		categories = {
 			marine_tech
 			cat_special_forces_generic
-		}
-		ai_will_do = {
-			factor = 0.7
-			modifier = {
-				factor = 3
-				tag = USA
-			}
-			modifier = {
-				factor = 3
-				tag = JAP
-			}
-		}
-	}
-	marines2 = {
-		marine = {
-			max_organisation = 5
-			soft_attack = 0.05
-		}
-		path = {
-			leads_to_tech = marines3
-			research_cost_coeff = 1
-		}
-		research_cost = 1.5
-		start_year = 1939
-		categories = {
-			year_1939
-		}
-		folder = {
-			name = infantry_folder
-			position = { x = 3 y = @1939 }
-		}
-		categories = {
-			marine_tech
-			cat_special_forces_generic
-		}
-		ai_will_do = {
-			factor = 0.7
-			modifier = {
-				factor = 3
-				tag = USA
-			}
-			modifier = {
-				factor = 3
-				tag = JAP
-			}
-		}
-	}
-	marines3 = {
-		marine = {
-			max_organisation = 5
-		}
-		research_cost = 1
-		start_year = 1943
-		categories = {
-			year_1943
-		}
-		folder = {
-			name = infantry_folder
-			position = { x = 3 y = @1943 }
-		}
-		categories = {
-			marine_tech
-			cat_special_forces_generic
-		}
-		ai_will_do = {
-			factor = 0.7
-			modifier = {
-				factor = 3
-				tag = USA
-			}
-			modifier = {
-				factor = 3
-				tag = JAP
-			}
 		}
 	}
 	tech_mountaineers = {
+		allow_branch = {
+			always = no
+		}
 		enable_subunits = {
 			mountaineers
-		}
-		path = {
-			leads_to_tech = tech_mountaineers2
-			research_cost_coeff = 1
 		}
 		research_cost = 1.5
 		start_year = 1936
 		categories = {
-			year_1936
-		}
-		folder = {
-			name = infantry_folder
-			position = { x = 3 y = @1936 }
-		}
-		categories = {
 			infantry_tech
 			mountaineers_tech
 			cat_special_forces_generic
-		}
-		ai_will_do = {
-			factor = 0.7
-		}
-	}
-	tech_mountaineers2 = {
-		mountaineers = {
-			max_organisation = 5
-			soft_attack = 0.05
-		}
-		path = {
-			leads_to_tech = tech_mountaineers3
-			research_cost_coeff = 1
-		}
-		research_cost = 1.5
-		start_year = 1939
-		categories = {
-			year_1939
-		}
-		folder = {
-			name = infantry_folder
-			position = { x = 3 y = @1939 }
-		}
-		categories = {
-			infantry_tech
-			mountaineers_tech
-			cat_special_forces_generic
-		}
-		ai_will_do = {
-			factor = 0.7
-		}
-	}
-	tech_mountaineers3 = {
-		mountaineers = {
-			max_organisation = 5
-		}
-		research_cost = 1
-		start_year = 1943
-		categories = {
-			year_1943
-		}
-		folder = {
-			name = infantry_folder
-			position = { x = 3 y = @1943 }
-		}
-		categories = {
-			infantry_tech
-			mountaineers_tech
-			cat_special_forces_generic
-		}
-		ai_will_do = {
-			factor = 0.7
 		}
 	}
 	# #tech_special_forces = {
@@ -973,6 +831,9 @@ technologies = {
 		}
 	}
 	paratroopers = {
+		allow_branch = {
+			always = no
+		}
 		enable_subunits = {
 			paratrooper
 		}
@@ -980,70 +841,25 @@ technologies = {
 			limit = { has_dlc = "Thunder at Our Gates" }
 			hq_paratrooper
 		}
-		path = {
-			leads_to_tech = paratroopers2
-			research_cost_coeff = 1
+		research_cost = 1.5
+		start_year = 1936
+		categories = {
+			paratrooper_tech
+			para_tech
+			infantry_tech
+			cat_special_forces_generic
+		}
+	}
+	rangers_tech = {
+		allow_branch = {
+			always = no
+		}
+		enable_subunits = {
+			ranger_battalion
 		}
 		research_cost = 1.5
 		start_year = 1936
 		categories = {
-			year_1936
-		}
-		folder = {
-			name = infantry_folder
-			position = { x = 3 y = @1936 }
-		}
-		categories = {
-			paratrooper_tech
-			para_tech
-			infantry_tech
-			cat_special_forces_generic
-		}
-		ai_will_do = {
-			factor = 0
-		}
-	}
-	paratroopers2 = {
-		paratrooper = {
-			max_organisation = 5
-			soft_attack = 0.05
-		}
-		path = {
-			leads_to_tech = paratroopers3
-			research_cost_coeff = 1
-		}
-		research_cost = 1.5
-		start_year = 1939
-		categories = {
-			year_1939
-		}
-		folder = {
-			name = infantry_folder
-			position = { x = 3 y = @1939 }
-		}
-		categories = {
-			paratrooper_tech
-			para_tech
-			infantry_tech
-			cat_special_forces_generic
-		}
-	}
-	paratroopers3 = {
-		paratrooper = {
-			max_organisation = 5
-		}
-		research_cost = 1
-		start_year = 1943
-		categories = {
-			year_1943
-		}
-		folder = {
-			name = infantry_folder
-			position = { x = 3 y = @1943 }
-		}
-		categories = {
-			paratrooper_tech
-			para_tech
 			infantry_tech
 			cat_special_forces_generic
 		}

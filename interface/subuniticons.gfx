@@ -95,6 +95,28 @@ spriteTypes = {
 	spriteType = { name = "GFX_unit_recon_icon_medium"										textureFile = "gfx/interface/counters/divisions_large/unit_recon_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_engineer_icon_medium"									textureFile = "gfx/interface/counters/divisions_large/unit_engineer_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_paratrooper_icon_medium"								textureFile = "gfx/interface/counters/divisions_large/unit_jaeger_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_guards_infantry_icon_medium"							textureFile = "gfx/interface/counters/divisions_large/unit_guards_infantry_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_waffen_ss_icon_medium"									textureFile = "gfx/interface/counters/divisions_large/unit_waffen_ss_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_sas_infantry_icon_medium"								textureFile = "gfx/interface/counters/divisions_large/unit_sas_infantry_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_us_rangers_icon_medium"									textureFile = "gfx/interface/counters/divisions_large/unit_us_rangers_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_foreign_legion_icon_medium"								textureFile = "gfx/interface/counters/divisions_large/unit_foreign_legion_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_bersaglieri_infantry_icon_medium"						textureFile = "gfx/interface/counters/divisions_large/unit_bersaglieri_infantry_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_imperial_guards_icon_medium"							textureFile = "gfx/interface/counters/divisions_large/unit_imperial_guards_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_can_commandos_icon_medium"								textureFile = "gfx/interface/counters/divisions_large/unit_can_commandos_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_ast_commandos_icon_medium"								textureFile = "gfx/interface/counters/divisions_large/unit_ast_commandos_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_nzl_commandos_icon_medium"								textureFile = "gfx/interface/counters/divisions_large/unit_nzl_commandos_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_saf_commandos_icon_medium"								textureFile = "gfx/interface/counters/divisions_large/unit_saf_commandos_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_raj_gurkha_rifles_icon_medium"							textureFile = "gfx/interface/counters/divisions_large/unit_raj_gurkha_rifles_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mex_rurales_icon_medium"								textureFile = "gfx/interface/counters/divisions_large/unit_mex_rurales_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_hun_honved_icon_medium"									textureFile = "gfx/interface/counters/divisions_large/unit_hun_honved_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_rom_vanatori_icon_medium"								textureFile = "gfx/interface/counters/divisions_large/unit_rom_vanatori_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_bul_commandos_icon_medium"								textureFile = "gfx/interface/counters/divisions_large/unit_bul_commandos_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_fin_jaegers_icon_medium"								textureFile = "gfx/interface/counters/divisions_large/unit_fin_jaegers_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_sia_rangers_icon_medium"								textureFile = "gfx/interface/counters/divisions_large/unit_sia_rangers_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_man_bannermen_icon_medium"								textureFile = "gfx/interface/counters/divisions_large/unit_man_bannermen_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_spr_legion_icon_medium"									textureFile = "gfx/interface/counters/divisions_large/unit_spr_legion_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_pol_cichociemni_icon_medium"							textureFile = "gfx/interface/counters/divisions_large/unit_pol_cichociemni_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_chi_dare_to_die_icon_medium"							textureFile = "gfx/interface/counters/divisions_large/unit_chi_dare_to_die_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_motorized_rocket_brigade_icon_medium"					textureFile = "gfx/interface/counters/divisions_large/unit_motorized_rocket_brigade_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_ranger_battalion_icon_medium"							textureFile = "gfx/interface/counters/divisions_large/unit_ranger_battalion_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_field_hospital_icon_medium"								textureFile = "gfx/interface/counters/divisions_large/support_unit_field_hospital_icon.dds" noOfFrames = 2 }	
@@ -195,7 +217,29 @@ spriteTypes = {
 	spriteType = { name = "GFX_unit_mot_anti_tank_brigade_icon_medium_white"				textureFile = "gfx/interface/counters/divisions_small/onmap_unit_mot_at_icon.dds" noOfFrames = 2}
 	spriteType = { name = "GFX_unit_recon_icon_medium_white"								textureFile = "gfx/interface/counters/divisions_small/onmap_unit_recon_icon.dds" noOfFrames = 2}
 	spriteType = { name = "GFX_unit_engineer_icon_medium_white"								textureFile = "gfx/interface/counters/divisions_small/onmap_unit_engineer_icon.dds" noOfFrames = 2}
-	spriteType = { name = "GFX_unit_paratrooper_icon_medium_white"							textureFile = "gfx/interface/counters/divisions_small/onmap_unit_paratroop_icon.dds" noOfFrames = 2}
+	spriteType = { name = "GFX_unit_paratrooper_icon_medium_white"							textureFile = "gfx/interface/counters/divisions_small/onmap_unit_paratroop_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_guards_infantry_icon_medium_white"						textureFile = "gfx/interface/counters/divisions_small/onmap_unit_guards_infantry_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_waffen_ss_icon_medium_white"							textureFile = "gfx/interface/counters/divisions_small/onmap_unit_waffen_ss_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_sas_infantry_icon_medium_white"							textureFile = "gfx/interface/counters/divisions_small/onmap_unit_sas_infantry_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_us_rangers_icon_medium_white"							textureFile = "gfx/interface/counters/divisions_small/onmap_unit_us_rangers_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_foreign_legion_icon_medium_white"						textureFile = "gfx/interface/counters/divisions_small/onmap_unit_foreign_legion_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_bersaglieri_infantry_icon_medium_white"					textureFile = "gfx/interface/counters/divisions_small/onmap_unit_bersaglieri_infantry_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_imperial_guards_icon_medium_white"						textureFile = "gfx/interface/counters/divisions_small/onmap_unit_imperial_guards_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_can_commandos_icon_medium_white"						textureFile = "gfx/interface/counters/divisions_small/onmap_unit_can_commandos_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_ast_commandos_icon_medium_white"						textureFile = "gfx/interface/counters/divisions_small/onmap_unit_ast_commandos_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_nzl_commandos_icon_medium_white"						textureFile = "gfx/interface/counters/divisions_small/onmap_unit_nzl_commandos_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_saf_commandos_icon_medium_white"						textureFile = "gfx/interface/counters/divisions_small/onmap_unit_saf_commandos_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_raj_gurkha_rifles_icon_medium_white"					textureFile = "gfx/interface/counters/divisions_small/onmap_unit_raj_gurkha_rifles_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_mex_rurales_icon_medium_white"							textureFile = "gfx/interface/counters/divisions_small/onmap_unit_mex_rurales_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_hun_honved_icon_medium_white"							textureFile = "gfx/interface/counters/divisions_small/onmap_unit_hun_honved_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_rom_vanatori_icon_medium_white"							textureFile = "gfx/interface/counters/divisions_small/onmap_unit_rom_vanatori_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_bul_commandos_icon_medium_white"						textureFile = "gfx/interface/counters/divisions_small/onmap_unit_bul_commandos_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_fin_jaegers_icon_medium_white"							textureFile = "gfx/interface/counters/divisions_small/onmap_unit_fin_jaegers_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_sia_rangers_icon_medium_white"							textureFile = "gfx/interface/counters/divisions_small/onmap_unit_sia_rangers_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_man_bannermen_icon_medium_white"						textureFile = "gfx/interface/counters/divisions_small/onmap_unit_man_bannermen_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_spr_legion_icon_medium_white"							textureFile = "gfx/interface/counters/divisions_small/onmap_unit_spr_legion_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_pol_cichociemni_icon_medium_white"						textureFile = "gfx/interface/counters/divisions_small/onmap_unit_pol_cichociemni_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_chi_dare_to_die_icon_medium_white"						textureFile = "gfx/interface/counters/divisions_small/onmap_unit_chi_dare_to_die_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_ranger_battalion_icon_medium_white"						textureFile = "gfx/interface/counters/divisions_small/onmap_unit_ranger_battalion_icon.dds" noOfFrames = 2}
 	spriteType = { name = "GFX_unit_motorized_rocket_brigade_icon_medium_white"				textureFile = "gfx/interface/counters/divisions_small/onmap_unit_motorized_rocket_brigade_icon.dds" noOfFrames = 2}	
 	spriteType = { name = "GFX_unit_no_intel_icon_medium_white"								textureFile = "gfx/interface/counters/divisions_small/onmap_no_intel_icon.dds" noOfFrames = 2}

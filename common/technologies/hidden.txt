@@ -16,21 +16,7 @@ technologies = {
 			hills = { attack = 0.025 }
 			forest = { attack = 0.025 }
 		}
-		marine = {
-			urban = { attack = 0.025 }
-			jungle = { attack = 0.025 }
-			mountain = { attack = 0.025 }
-			hills = { attack = 0.025 }
-			forest = { attack = 0.025 }
-		}
-		mountaineers = {
-			urban = { attack = 0.025 }
-			jungle = { attack = 0.025 }
-			mountain = { attack = 0.025 }
-			hills = { attack = 0.025 }
-			forest = { attack = 0.025 }
-		}
-		paratrooper = {
+		category_rangers = {
 			urban = { attack = 0.025 }
 			jungle = { attack = 0.025 }
 			mountain = { attack = 0.025 }
@@ -165,6 +151,138 @@ technologies = {
 	gbp_inf_heavy_tank_detachment_tech = {
 		enable_subunits = {
 			heavy_tank_detachment_inf
+		}
+	}
+
+	start_guards_infantry_tech = {
+		enable_subunits = {
+			guards_infantry
+		}
+	}
+
+	start_waffen_ss_tech = {
+		enable_subunits = {
+			waffen_ss
+		}
+	}
+
+	start_sas_infantry_tech = {
+		enable_subunits = {
+			sas_infantry
+		}
+	}
+
+	start_us_rangers_tech = {
+		enable_subunits = {
+			us_rangers
+		}
+	}
+
+	start_foreign_legion_tech = {
+		enable_subunits = {
+			foreign_legion
+		}
+	}
+
+	start_bersaglieri_infantry_tech = {
+		enable_subunits = {
+			bersaglieri_infantry
+		}
+	}
+
+	start_imperial_guards_tech = {
+		enable_subunits = {
+			imperial_guards
+		}
+	}
+
+	start_can_commandos_tech = {
+		enable_subunits = {
+			can_commandos
+		}
+	}
+
+	start_ast_commandos_tech = {
+		enable_subunits = {
+			ast_commandos
+		}
+	}
+
+	start_nzl_commandos_tech = {
+		enable_subunits = {
+			nzl_commandos
+		}
+	}
+
+	start_saf_commandos_tech = {
+		enable_subunits = {
+			saf_commandos
+		}
+	}
+
+	start_raj_gurkha_rifles_tech = {
+		enable_subunits = {
+			raj_gurkha_rifles
+		}
+	}
+
+	start_mex_rurales_tech = {
+		enable_subunits = {
+			mex_rurales
+		}
+	}
+
+	start_hun_honved_tech = {
+		enable_subunits = {
+			hun_honved
+		}
+	}
+
+	start_rom_vanatori_tech = {
+		enable_subunits = {
+			rom_vanatori
+		}
+	}
+
+	start_bul_commandos_tech = {
+		enable_subunits = {
+			bul_commandos
+		}
+	}
+
+	start_fin_jaegers_tech = {
+		enable_subunits = {
+			fin_jaegers
+		}
+	}
+
+	start_sia_rangers_tech = {
+		enable_subunits = {
+			sia_rangers
+		}
+	}
+
+	start_man_bannermen_tech = {
+		enable_subunits = {
+			man_bannermen
+		}
+	}
+
+	start_spr_legion_tech = {
+		enable_subunits = {
+			spr_legion
+		}
+	}
+
+	start_pol_cichociemni_tech = {
+		enable_subunits = {
+			pol_cichociemni
+		}
+	}
+
+	start_chi_dare_to_die_tech = {
+		enable_subunits = {
+			chi_dare_to_die
 		}
 	}
 }

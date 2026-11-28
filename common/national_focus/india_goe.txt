@@ -2864,7 +2864,7 @@ focus = {
             add_tech_bonus = {
                 bonus = 0.3
                 uses = 1
-                category = marine_tech
+                category = infantry_tech
             }
         }
     }

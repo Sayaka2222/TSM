@@ -1552,7 +1552,7 @@ focus = {
 				name = USA_expand_the_USMC
 				bonus = 1.0
 				uses = 2
-				category = marine_tech
+				category = infantry_tech
 			}
 			add_tech_bonus = {
 				name = USA_expand_the_USMC
@@ -2152,20 +2152,20 @@ focus = {
 			division_template = {
 				name = "US-Mountaineers"
 				regiments = {
-					mountaineers = { x = 0 y = 0 }
-					mountaineers = { x = 0 y = 1 }
-					mountaineers = { x = 0 y = 2 }
-					mountaineers = { x = 0 y = 3 }
-					mountaineers = { x = 1 y = 0 }
-					mountaineers = { x = 1 y = 1 }
-					mountaineers = { x = 1 y = 2 }
-					mountaineers = { x = 1 y = 3 }
-					mountaineers = { x = 2 y = 0 }
-					mountaineers = { x = 2 y = 1 }
-					mountaineers = { x = 2 y = 2 }
-					mountaineers = { x = 2 y = 3 }
-					mountaineers = { x = 3 y = 0 }
-					mountaineers = { x = 3 y = 1 }
+					us_rangers = { x = 0 y = 0 }
+					us_rangers = { x = 0 y = 1 }
+					us_rangers = { x = 0 y = 2 }
+					us_rangers = { x = 0 y = 3 }
+					us_rangers = { x = 1 y = 0 }
+					us_rangers = { x = 1 y = 1 }
+					us_rangers = { x = 1 y = 2 }
+					us_rangers = { x = 1 y = 3 }
+					us_rangers = { x = 2 y = 0 }
+					us_rangers = { x = 2 y = 1 }
+					us_rangers = { x = 2 y = 2 }
+					us_rangers = { x = 2 y = 3 }
+					us_rangers = { x = 3 y = 0 }
+					us_rangers = { x = 3 y = 1 }
 					artillery_brigade = { x = 4 y = 0 }
 					artillery_brigade = { x = 4 y = 1 }
 					artillery_brigade = { x = 4 y = 2 }
@@ -2394,20 +2394,20 @@ focus = {
 			division_template = {
 				name = "US-Marines"
 				regiments = {
-					marine = { x = 0 y = 0 }
-					marine = { x = 0 y = 1 }
-					marine = { x = 0 y = 2 }
-					marine = { x = 0 y = 3 }
-					marine = { x = 1 y = 0 }
-					marine = { x = 1 y = 1 }
-					marine = { x = 1 y = 2 }
-					marine = { x = 1 y = 3 }
-					marine = { x = 2 y = 0 }
-					marine = { x = 2 y = 1 }
-					marine = { x = 2 y = 2 }
-					marine = { x = 2 y = 3 }
-					marine = { x = 3 y = 0 }
-					marine = { x = 3 y = 1 }
+					us_rangers = { x = 0 y = 0 }
+					us_rangers = { x = 0 y = 1 }
+					us_rangers = { x = 0 y = 2 }
+					us_rangers = { x = 0 y = 3 }
+					us_rangers = { x = 1 y = 0 }
+					us_rangers = { x = 1 y = 1 }
+					us_rangers = { x = 1 y = 2 }
+					us_rangers = { x = 1 y = 3 }
+					us_rangers = { x = 2 y = 0 }
+					us_rangers = { x = 2 y = 1 }
+					us_rangers = { x = 2 y = 2 }
+					us_rangers = { x = 2 y = 3 }
+					us_rangers = { x = 3 y = 0 }
+					us_rangers = { x = 3 y = 1 }
 					artillery_brigade = { x = 4 y = 0 }
 					artillery_brigade = { x = 4 y = 1 }
 					artillery_brigade = { x = 4 y = 2 }

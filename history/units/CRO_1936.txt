@@ -1,4 +1,4 @@
-﻿
+
 division_template = {
 	name = "Pesadijska Divizija"
 	division_names_group = CRO_INF_01
@@ -21,9 +21,9 @@ division_template = {
 	name = "Alpine Odred"
 	division_names_group = CRO_MTN_01
 	regiments = {
-		mountaineers = { x = 0 y = 0 }
-		mountaineers = { x = 0 y = 1 }
-		mountaineers = { x = 0 y = 2 }
+		ranger_battalion = { x = 0 y = 0 }
+		ranger_battalion = { x = 0 y = 1 }
+		ranger_battalion = { x = 0 y = 2 }
 	}
 }
 division_template = {

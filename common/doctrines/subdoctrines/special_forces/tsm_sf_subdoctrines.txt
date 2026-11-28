@@ -3,7 +3,7 @@
 # ==============================================================================
 
 tsm_long_range_commandos = {
-    track = { special_forces_first special_forces_second }
+    track = { special_forces_first special_forces_second special_forces_third special_forces_fourth }
     name = SUBDOCTRINE_TSM_LONG_RANGE_COMMANDOS
     description = SUBDOCTRINE_TSM_LONG_RANGE_COMMANDOS_DESC
     icon = GFX_doctrine_special_forces_1_medium
@@ -74,7 +74,7 @@ tsm_long_range_commandos = {
 }
 
 tsm_urban_storm_pioneers = {
-    track = { special_forces_first special_forces_second }
+    track = { special_forces_first special_forces_second special_forces_third special_forces_fourth }
     name = SUBDOCTRINE_TSM_URBAN_STORM_PIONEERS
     description = SUBDOCTRINE_TSM_URBAN_STORM_PIONEERS_DESC
     icon = GFX_doctrine_special_forces_2_medium

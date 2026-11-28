@@ -1,0 +1,43 @@
+spriteTypes = {
+	# Override default Paratroopers tech icons with Ranger tech icons
+	spriteType = {
+		name = "GFX_paratroopers_medium"
+		texturefile = "gfx/interface/technologies/rangers_tech1.dds"
+	}
+	spriteType = {
+		name = "GFX_paratroopers2_medium"
+		texturefile = "gfx/interface/technologies/rangers_tech2.dds"
+	}
+	spriteType = {
+		name = "GFX_paratroopers3_medium"
+		texturefile = "gfx/interface/technologies/rangers_tech3.dds"
+	}
+
+	# Soviet Guards Infantry tech icons
+	spriteType = {
+		name = "GFX_sov_guards_infantry_1_medium"
+		texturefile = "gfx/interface/technologies/SOV_guards_infantry.dds"
+	}
+	spriteType = {
+		name = "GFX_sov_guards_infantry_2_medium"
+		texturefile = "gfx/interface/technologies/SOV_guards_infantry.dds"
+	}
+	spriteType = {
+		name = "GFX_sov_guards_infantry_3_medium"
+		texturefile = "gfx/interface/technologies/SOV_guards_infantry.dds"
+	}
+
+	# German Waffen-SS tech icons
+	spriteType = {
+		name = "GFX_ger_waffen_ss_1_medium"
+		texturefile = "gfx/interface/technologies/GER_waffen_ss.dds"
+	}
+	spriteType = {
+		name = "GFX_ger_waffen_ss_2_medium"
+		texturefile = "gfx/interface/technologies/GER_waffen_ss.dds"
+	}
+	spriteType = {
+		name = "GFX_ger_waffen_ss_3_medium"
+		texturefile = "gfx/interface/technologies/GER_waffen_ss.dds"
+	}
+}

@@ -428,7 +428,29 @@ on_actions = {
 
 			set_temp_variable = { var = bats value = 0 }
 			add_to_temp_variable = { var = bats value = num_battalions_with_type@marine }
-			add_to_temp_variable = { var = bats value = num_battalions_with_type@paratrooper }
+			add_to_temp_variable = { var = bats value = num_battalions_with_type@ranger_battalion }
+			add_to_temp_variable = { var = bats value = num_battalions_with_type@guards_infantry }
+			add_to_temp_variable = { var = bats value = num_battalions_with_type@waffen_ss }
+			add_to_temp_variable = { var = bats value = num_battalions_with_type@sas_infantry }
+			add_to_temp_variable = { var = bats value = num_battalions_with_type@us_rangers }
+			add_to_temp_variable = { var = bats value = num_battalions_with_type@foreign_legion }
+			add_to_temp_variable = { var = bats value = num_battalions_with_type@bersaglieri_infantry }
+			add_to_temp_variable = { var = bats value = num_battalions_with_type@imperial_guards }
+			add_to_temp_variable = { var = bats value = num_battalions_with_type@can_commandos }
+			add_to_temp_variable = { var = bats value = num_battalions_with_type@ast_commandos }
+			add_to_temp_variable = { var = bats value = num_battalions_with_type@nzl_commandos }
+			add_to_temp_variable = { var = bats value = num_battalions_with_type@saf_commandos }
+			add_to_temp_variable = { var = bats value = num_battalions_with_type@raj_gurkha_rifles }
+			add_to_temp_variable = { var = bats value = num_battalions_with_type@mex_rurales }
+			add_to_temp_variable = { var = bats value = num_battalions_with_type@hun_honved }
+			add_to_temp_variable = { var = bats value = num_battalions_with_type@rom_vanatori }
+			add_to_temp_variable = { var = bats value = num_battalions_with_type@bul_commandos }
+			add_to_temp_variable = { var = bats value = num_battalions_with_type@fin_jaegers }
+			add_to_temp_variable = { var = bats value = num_battalions_with_type@sia_rangers }
+			add_to_temp_variable = { var = bats value = num_battalions_with_type@man_bannermen }
+			add_to_temp_variable = { var = bats value = num_battalions_with_type@spr_legion }
+			add_to_temp_variable = { var = bats value = num_battalions_with_type@pol_cichociemni }
+			add_to_temp_variable = { var = bats value = num_battalions_with_type@chi_dare_to_die }
 			add_to_temp_variable = { var = bats value = num_battalions_with_type@mountaineers }
 
 			if = {

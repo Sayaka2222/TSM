@@ -1848,24 +1848,24 @@ focus_tree = {
  					name = "Rikusentai"
  					division_names_group = JAP_MAR_01
  					regiments = {
- 						marine = { x = 0 y = 0 }
- 						marine = { x = 0 y = 1 }
- 						marine = { x = 0 y = 2 }
- 						marine = { x = 0 y = 3 }
+ 						imperial_guards = { x = 0 y = 0 }
+ 						imperial_guards = { x = 0 y = 1 }
+ 						imperial_guards = { x = 0 y = 2 }
+ 						imperial_guards = { x = 0 y = 3 }
  						artillery_brigade = { x = 0 y = 4 }
- 						marine = { x = 1 y = 0 }
- 						marine = { x = 1 y = 1 }
- 						marine = { x = 1 y = 2 }
- 						marine = { x = 1 y = 3 }
+ 						imperial_guards = { x = 1 y = 0 }
+ 						imperial_guards = { x = 1 y = 1 }
+ 						imperial_guards = { x = 1 y = 2 }
+ 						imperial_guards = { x = 1 y = 3 }
  						artillery_brigade = { x = 1 y = 4 }
- 						marine = { x = 2 y = 0 }
- 						marine = { x = 2 y = 1 }
- 						marine = { x = 2 y = 2 }
+ 						imperial_guards = { x = 2 y = 0 }
+ 						imperial_guards = { x = 2 y = 1 }
+ 						imperial_guards = { x = 2 y = 2 }
  						artillery_brigade = { x = 2 y = 3 }
  						artillery_brigade = { x = 2 y = 4 }
- 						marine = { x = 3 y = 0 }
- 						marine = { x = 3 y = 1 }
- 						marine = { x = 3 y = 2 }
+ 						imperial_guards = { x = 3 y = 0 }
+ 						imperial_guards = { x = 3 y = 1 }
+ 						imperial_guards = { x = 3 y = 2 }
  						artillery_brigade = { x = 3 y = 3 }
  						artillery_brigade = { x = 3 y = 4 }
  					}
@@ -2016,7 +2016,7 @@ focus_tree = {
  		search_filters = { FOCUS_FILTER_RESEARCH }
  		completion_reward = {
  			create_equipment_variant = {
- 				name = "Yamatō Class"
+ 				name = "YamatÅ Class"
  				type = ship_hull_super_heavy_1
  				name_group = JAP_BB_HISTORICAL
  				parent_version = 0
@@ -2050,7 +2050,7 @@ focus_tree = {
  					equipment = {
  						type = ship_hull_super_heavy_1
  						creator = "JAP"
- 						version_name = "Yamatō Class"
+ 						version_name = "YamatÅ Class"
  					}
  					name = "Yamato"
  					requested_factories = 1
@@ -2061,7 +2061,7 @@ focus_tree = {
  					equipment = {
  						type = ship_hull_super_heavy_1
  						creator = "JAP"
- 						version_name = "Yamatō Class"
+ 						version_name = "YamatÅ Class"
  					}
  					name = "Musashi"
  					requested_factories = 1

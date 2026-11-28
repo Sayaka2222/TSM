@@ -72,6 +72,14 @@ on_actions = {
 					amount = 1.5
 					track = special_forces_second
 				}
+				add_mastery = {
+					amount = 1.5
+					track = special_forces_third
+				}
+				add_mastery = {
+					amount = 1.5
+					track = special_forces_fourth
+				}
 			}
 			if = {
 				limit = {
