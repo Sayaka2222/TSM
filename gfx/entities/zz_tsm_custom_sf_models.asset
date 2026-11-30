@@ -1,0 +1,349 @@
+# ==============================================================================
+# TSM CUSTOM SPECIAL FORCES 3D CAMOUFLAGE MODELS
+# ==============================================================================
+
+# --- ranger_battalion (woodland camo) ---
+entity = { clone = "PHI_ranger_battalion_entity" name = "ranger_battalion_entity" pdxmesh = "tsm_ranger_battalion_rifle_mesh" }
+entity = { clone = "PHI_ranger_battalion_2_entity" name = "ranger_battalion_2_entity" pdxmesh = "tsm_ranger_battalion_mg_mesh" }
+entity = { clone = "PHI_ranger_battalion_3_entity" name = "ranger_battalion_3_entity" pdxmesh = "tsm_ranger_battalion_mg_mesh" }
+
+# --- guards_infantry (ShISBr SN-42 armor + ochre amoeba camo + drum-mag weapon) ---
+entity = { clone = "SOV_infantry_2_entity" name = "SOV_guards_infantry_entity" pdxmesh = "tsm_guards_infantry_mg_mesh" }
+entity = { clone = "SOV_infantry_2_entity" name = "SOV_ranger_battalion_entity" pdxmesh = "tsm_guards_infantry_mg_mesh" }
+entity = { clone = "SOV_infantry_2_entity" name = "SOV_guards_infantry_2_entity" pdxmesh = "tsm_guards_infantry_mg_mesh" }
+entity = { clone = "SOV_infantry_2_entity" name = "SOV_ranger_battalion_2_entity" pdxmesh = "tsm_guards_infantry_mg_mesh" }
+entity = { clone = "SOV_infantry_3_entity" name = "SOV_guards_infantry_3_entity" pdxmesh = "tsm_guards_infantry_mg_mesh" }
+entity = { clone = "SOV_infantry_3_entity" name = "SOV_ranger_battalion_3_entity" pdxmesh = "tsm_guards_infantry_mg_mesh" }
+entity = { clone = "SOV_infantry_2_entity" name = "guards_infantry_entity" pdxmesh = "tsm_guards_infantry_mg_mesh" }
+entity = { clone = "SOV_infantry_2_entity" name = "guards_infantry_2_entity" pdxmesh = "tsm_guards_infantry_mg_mesh" }
+entity = { clone = "SOV_infantry_3_entity" name = "guards_infantry_3_entity" pdxmesh = "tsm_guards_infantry_mg_mesh" }
+
+# --- waffen_ss (Oakleaf camo smock & Stahlhelm cover + Feldgrau trousers + Kar98k/MP40/StG44) ---
+entity = { clone = "GER_infantry_entity" name = "GER_waffen_ss_entity" pdxmesh = "tsm_waffen_ss_rifle_mesh" }
+entity = { clone = "GER_infantry_entity" name = "GER_ranger_battalion_entity" pdxmesh = "tsm_waffen_ss_rifle_mesh" }
+entity = { clone = "GER_infantry_2_entity" name = "GER_waffen_ss_2_entity" pdxmesh = "tsm_waffen_ss_mg_mesh" }
+entity = { clone = "GER_infantry_2_entity" name = "GER_ranger_battalion_2_entity" pdxmesh = "tsm_waffen_ss_mg_mesh" }
+entity = { clone = "GER_infantry_3_entity" name = "GER_waffen_ss_3_entity" pdxmesh = "tsm_waffen_ss_mg_mesh" }
+entity = { clone = "GER_infantry_3_entity" name = "GER_ranger_battalion_3_entity" pdxmesh = "tsm_waffen_ss_mg_mesh" }
+entity = { clone = "GER_infantry_entity" name = "waffen_ss_entity" pdxmesh = "tsm_waffen_ss_rifle_mesh" }
+entity = { clone = "GER_infantry_2_entity" name = "waffen_ss_2_entity" pdxmesh = "tsm_waffen_ss_mg_mesh" }
+entity = { clone = "GER_infantry_3_entity" name = "waffen_ss_3_entity" pdxmesh = "tsm_waffen_ss_mg_mesh" }
+
+# --- sas_infantry (Standalone full entity matching ENG_paratrooper_2_entity + Desert variant + commonwealth_gfx) ---
+entity = {
+	name = "ENG_sas_infantry_entity"
+	pdxmesh = "tsm_sas_infantry_mg_mesh"
+
+	default_state = "idle"
+	state = { name = "attack"			animation = "charge_mg" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+	state = { name = "attack"			animation = "charge_mg_shoot" 		animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+	state = { name = "defend"			animation = "attack" 				animation_blend_time = 0.3  animation_speed = 1.0 }
+	state = { name = "support_attack"	animation = "support_attack" 		animation_blend_time = 0.3 animation_speed = 1.0 }
+	state = { name = "move"				animation = "move" 		 			animation_blend_time = 1.0 animation_speed = 1.0 chance = 1
+		event = { sound = { soundeffect = "infantry_move_animation" } }
+	}
+	state = { name = "move"				animation = "march_move" 		 	animation_blend_time = 1.0 animation_speed = 1.0 chance = 1
+		event = { sound = { soundeffect = "infantry_move_animation" } }
+	}
+	state = { name = "retreat"			animation = "retreat" 				animation_blend_time = 0.3 animation_speed = 1.0 }
+	state = { name = "death"			animation = "death" 				animation_blend_time = 0.3 animation_speed = 1.0 }
+	state = { name = "idle"				animation = "idle"        			animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+	state = { name = "idle"				animation = "long_idle02" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+	state = { name = "idle"				animation = "long_idle03" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no propagate_state = { lighter = "smoke"}
+		event = { time = 0 node="head" particle = "cigarette_smoke_particle"  keep_particle = yes }
+	}
+	state = { name = "idle"				animation = "long_idle04" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+	state = { name = "idle"				animation = "long_idle05" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+	state = { name = "training"			animation = "training" 				animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+	state = { name = "training"			animation = "jumping_jacks" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+	state = { name = "training"			animation = "pushup" 				animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+	state = { name = "training"			animation = "guard_rifle" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+	state = { name = "training"			animation = "aim_exercise" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+	attach = { name = "rifle1"             Right_Hand_node   = "ENG_infantry_weapon_mg_right_entity" }
+	attach = { name = "rifle2"             Left_Hand_node    = "ENG_infantry_weapon_mg_left_entity" }
+	attach = { name = "rifle3"             mid_back_node     = "ENG_infantry_weapon_mg_long_idle_entity" }
+	attach = { name = "rifle4"             Root_node_2       = "ENG_infantry_weapon_rifle_right_entity" }
+	attach = { name = "lighter"            Right_Hand_node_4 = "lighter_entity" }
+	attach = { name = "cigarette1"         Right_Hand_node_2 = "cigarette_entity" }
+	attach = { name = "cigarette_package1" Right_Hand_node_3 = "cigarette_package_entity" }
+	attach = { name = "cigarette_package2" Left_Hand_node_2  = "cigarette_package_entity" }
+	attach = { name = "cigarette2"         Root_node_1       = "cigarette_entity" }
+
+	scale = 0.8
+}
+entity = { clone = "ENG_sas_infantry_entity" name = "ENG_sas_infantry_2_entity" }
+entity = { clone = "ENG_sas_infantry_entity" name = "ENG_sas_infantry_3_entity" }
+entity = { clone = "ENG_sas_infantry_entity" name = "ENG_ranger_battalion_entity" }
+entity = { clone = "ENG_sas_infantry_entity" name = "ENG_ranger_battalion_2_entity" }
+entity = { clone = "ENG_sas_infantry_entity" name = "ENG_ranger_battalion_3_entity" }
+entity = { clone = "ENG_sas_infantry_entity" name = "commonwealth_gfx_sas_infantry_entity" }
+entity = { clone = "ENG_sas_infantry_entity" name = "commonwealth_gfx_sas_infantry_2_entity" }
+entity = { clone = "ENG_sas_infantry_entity" name = "commonwealth_gfx_sas_infantry_3_entity" }
+entity = { clone = "ENG_sas_infantry_entity" name = "commonwealth_gfx_ranger_battalion_entity" }
+entity = { clone = "ENG_sas_infantry_entity" name = "commonwealth_gfx_ranger_battalion_2_entity" }
+entity = { clone = "ENG_sas_infantry_entity" name = "commonwealth_gfx_ranger_battalion_3_entity" }
+entity = { clone = "ENG_sas_infantry_entity" name = "sas_infantry_entity" }
+entity = { clone = "ENG_sas_infantry_entity" name = "sas_infantry_2_entity" }
+entity = { clone = "ENG_sas_infantry_entity" name = "sas_infantry_3_entity" }
+
+entity = {
+	clone = "ENG_sas_infantry_entity"
+	name = "ENG_sas_infantry_entity_desert"
+	pdxmesh = "tsm_sas_infantry_desert_mg_mesh"
+}
+entity = { clone = "ENG_sas_infantry_entity_desert" name = "ENG_sas_infantry_2_entity_desert" }
+entity = { clone = "ENG_sas_infantry_entity_desert" name = "ENG_sas_infantry_3_entity_desert" }
+entity = { clone = "ENG_sas_infantry_entity_desert" name = "ENG_ranger_battalion_entity_desert" }
+entity = { clone = "ENG_sas_infantry_entity_desert" name = "ENG_ranger_battalion_2_entity_desert" }
+entity = { clone = "ENG_sas_infantry_entity_desert" name = "ENG_ranger_battalion_3_entity_desert" }
+entity = { clone = "ENG_sas_infantry_entity_desert" name = "commonwealth_gfx_sas_infantry_entity_desert" }
+entity = { clone = "ENG_sas_infantry_entity_desert" name = "commonwealth_gfx_sas_infantry_2_entity_desert" }
+entity = { clone = "ENG_sas_infantry_entity_desert" name = "commonwealth_gfx_sas_infantry_3_entity_desert" }
+entity = { clone = "ENG_sas_infantry_entity_desert" name = "commonwealth_gfx_ranger_battalion_entity_desert" }
+entity = { clone = "ENG_sas_infantry_entity_desert" name = "commonwealth_gfx_ranger_battalion_2_entity_desert" }
+entity = { clone = "ENG_sas_infantry_entity_desert" name = "commonwealth_gfx_ranger_battalion_3_entity_desert" }
+entity = { clone = "ENG_sas_infantry_entity_desert" name = "sas_infantry_entity_desert" }
+entity = { clone = "ENG_sas_infantry_entity_desert" name = "sas_infantry_2_entity_desert" }
+entity = { clone = "ENG_sas_infantry_entity_desert" name = "sas_infantry_3_entity_desert" }
+entity = { clone = "ENG_sas_infantry_entity_desert" name = "ENG_sas_infantry_alt_0_entity" }
+entity = { clone = "ENG_sas_infantry_entity_desert" name = "ENG_sas_infantry_2_alt_0_entity" }
+entity = { clone = "ENG_sas_infantry_entity_desert" name = "ENG_sas_infantry_3_alt_0_entity" }
+entity = { clone = "ENG_sas_infantry_entity_desert" name = "ENG_ranger_battalion_alt_0_entity" }
+entity = { clone = "ENG_sas_infantry_entity_desert" name = "ENG_ranger_battalion_2_alt_0_entity" }
+entity = { clone = "ENG_sas_infantry_entity_desert" name = "ENG_ranger_battalion_3_alt_0_entity" }
+
+# --- us_rangers (frogskin camo) ---
+entity = { clone = "USA_marine_entity" name = "USA_us_rangers_entity" pdxmesh = "tsm_us_rangers_rifle_mesh" }
+entity = { clone = "USA_marine_entity" name = "USA_ranger_battalion_entity" pdxmesh = "tsm_us_rangers_rifle_mesh" }
+entity = { clone = "USA_marine_2_entity" name = "USA_us_rangers_2_entity" pdxmesh = "tsm_us_rangers_mg_mesh" }
+entity = { clone = "USA_marine_2_entity" name = "USA_ranger_battalion_2_entity" pdxmesh = "tsm_us_rangers_mg_mesh" }
+entity = { clone = "USA_marine_3_entity" name = "USA_us_rangers_3_entity" pdxmesh = "tsm_us_rangers_mg_mesh" }
+entity = { clone = "USA_marine_3_entity" name = "USA_ranger_battalion_3_entity" pdxmesh = "tsm_us_rangers_mg_mesh" }
+entity = { clone = "USA_marine_entity" name = "us_rangers_entity" pdxmesh = "tsm_us_rangers_rifle_mesh" }
+entity = { clone = "USA_marine_2_entity" name = "us_rangers_2_entity" pdxmesh = "tsm_us_rangers_mg_mesh" }
+entity = { clone = "USA_marine_3_entity" name = "us_rangers_3_entity" pdxmesh = "tsm_us_rangers_mg_mesh" }
+
+# --- foreign_legion (lizard camo) ---
+entity = { clone = "FRA_infantry_entity" name = "FRA_foreign_legion_entity" pdxmesh = "tsm_foreign_legion_rifle_mesh" }
+entity = { clone = "FRA_infantry_entity" name = "FRA_ranger_battalion_entity" pdxmesh = "tsm_foreign_legion_rifle_mesh" }
+entity = { clone = "FRA_infantry_2_entity" name = "FRA_foreign_legion_2_entity" pdxmesh = "tsm_foreign_legion_mg_mesh" }
+entity = { clone = "FRA_infantry_2_entity" name = "FRA_ranger_battalion_2_entity" pdxmesh = "tsm_foreign_legion_mg_mesh" }
+entity = { clone = "FRA_infantry_3_entity" name = "FRA_foreign_legion_3_entity" pdxmesh = "tsm_foreign_legion_mg_mesh" }
+entity = { clone = "FRA_infantry_3_entity" name = "FRA_ranger_battalion_3_entity" pdxmesh = "tsm_foreign_legion_mg_mesh" }
+entity = { clone = "FRA_infantry_entity" name = "foreign_legion_entity" pdxmesh = "tsm_foreign_legion_rifle_mesh" }
+entity = { clone = "FRA_infantry_2_entity" name = "foreign_legion_2_entity" pdxmesh = "tsm_foreign_legion_mg_mesh" }
+entity = { clone = "FRA_infantry_3_entity" name = "foreign_legion_3_entity" pdxmesh = "tsm_foreign_legion_mg_mesh" }
+
+# --- bersaglieri_infantry (woodland camo) ---
+entity = { clone = "ITA_mountaineers_entity" name = "ITA_bersaglieri_infantry_entity" pdxmesh = "tsm_bersaglieri_infantry_rifle_mesh" }
+entity = { clone = "ITA_mountaineers_entity" name = "ITA_ranger_battalion_entity" pdxmesh = "tsm_bersaglieri_infantry_rifle_mesh" }
+entity = { clone = "ITA_mountaineers_2_entity" name = "ITA_bersaglieri_infantry_2_entity" pdxmesh = "tsm_bersaglieri_infantry_mg_mesh" }
+entity = { clone = "ITA_mountaineers_2_entity" name = "ITA_ranger_battalion_2_entity" pdxmesh = "tsm_bersaglieri_infantry_mg_mesh" }
+entity = { clone = "ITA_mountaineers_3_entity" name = "ITA_bersaglieri_infantry_3_entity" pdxmesh = "tsm_bersaglieri_infantry_mg_mesh" }
+entity = { clone = "ITA_mountaineers_3_entity" name = "ITA_ranger_battalion_3_entity" pdxmesh = "tsm_bersaglieri_infantry_mg_mesh" }
+entity = { clone = "ITA_mountaineers_entity" name = "bersaglieri_infantry_entity" pdxmesh = "tsm_bersaglieri_infantry_rifle_mesh" }
+entity = { clone = "ITA_mountaineers_2_entity" name = "bersaglieri_infantry_2_entity" pdxmesh = "tsm_bersaglieri_infantry_mg_mesh" }
+entity = { clone = "ITA_mountaineers_3_entity" name = "bersaglieri_infantry_3_entity" pdxmesh = "tsm_bersaglieri_infantry_mg_mesh" }
+
+# --- imperial_guards (frogskin camo) ---
+entity = { clone = "JAP_marine_entity" name = "JAP_imperial_guards_entity" pdxmesh = "tsm_imperial_guards_rifle_mesh" }
+entity = { clone = "JAP_marine_entity" name = "JAP_ranger_battalion_entity" pdxmesh = "tsm_imperial_guards_rifle_mesh" }
+entity = { clone = "JAP_marine_2_entity" name = "JAP_imperial_guards_2_entity" pdxmesh = "tsm_imperial_guards_mg_mesh" }
+entity = { clone = "JAP_marine_2_entity" name = "JAP_ranger_battalion_2_entity" pdxmesh = "tsm_imperial_guards_mg_mesh" }
+entity = { clone = "JAP_marine_3_entity" name = "JAP_imperial_guards_3_entity" pdxmesh = "tsm_imperial_guards_mg_mesh" }
+entity = { clone = "JAP_marine_3_entity" name = "JAP_ranger_battalion_3_entity" pdxmesh = "tsm_imperial_guards_mg_mesh" }
+entity = { clone = "JAP_marine_entity" name = "imperial_guards_entity" pdxmesh = "tsm_imperial_guards_rifle_mesh" }
+entity = { clone = "JAP_marine_2_entity" name = "imperial_guards_2_entity" pdxmesh = "tsm_imperial_guards_mg_mesh" }
+entity = { clone = "JAP_marine_3_entity" name = "imperial_guards_3_entity" pdxmesh = "tsm_imperial_guards_mg_mesh" }
+
+# --- can_commandos (woodland camo) ---
+entity = { clone = "USA_mountaineers_entity" name = "CAN_can_commandos_entity" pdxmesh = "tsm_can_commandos_rifle_mesh" }
+entity = { clone = "USA_mountaineers_entity" name = "CAN_ranger_battalion_entity" pdxmesh = "tsm_can_commandos_rifle_mesh" }
+entity = { clone = "USA_mountaineers_2_entity" name = "CAN_can_commandos_2_entity" pdxmesh = "tsm_can_commandos_mg_mesh" }
+entity = { clone = "USA_mountaineers_2_entity" name = "CAN_ranger_battalion_2_entity" pdxmesh = "tsm_can_commandos_mg_mesh" }
+entity = { clone = "USA_mountaineers_3_entity" name = "CAN_can_commandos_3_entity" pdxmesh = "tsm_can_commandos_mg_mesh" }
+entity = { clone = "USA_mountaineers_3_entity" name = "CAN_ranger_battalion_3_entity" pdxmesh = "tsm_can_commandos_mg_mesh" }
+entity = { clone = "USA_mountaineers_entity" name = "can_commandos_entity" pdxmesh = "tsm_can_commandos_rifle_mesh" }
+entity = { clone = "USA_mountaineers_2_entity" name = "can_commandos_2_entity" pdxmesh = "tsm_can_commandos_mg_mesh" }
+entity = { clone = "USA_mountaineers_3_entity" name = "can_commandos_3_entity" pdxmesh = "tsm_can_commandos_mg_mesh" }
+
+# --- ast_commandos (ANZAC Commandos - jungle frogskin camo, clones standalone ENG_sas_infantry_entity) ---
+entity = { clone = "ENG_sas_infantry_entity" name = "AST_ast_commandos_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "AST_ast_commandos_2_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "AST_ast_commandos_3_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "AST_ranger_battalion_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "AST_ranger_battalion_2_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "AST_ranger_battalion_3_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "ast_commandos_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "ast_commandos_2_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "ast_commandos_3_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
+
+
+# --- nzl_commandos (Maori Battalion - denison camo, clones standalone ENG_sas_infantry_entity) ---
+entity = { clone = "ENG_sas_infantry_entity" name = "NZL_nzl_commandos_entity" pdxmesh = "tsm_nzl_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "NZL_nzl_commandos_2_entity" pdxmesh = "tsm_nzl_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "NZL_nzl_commandos_3_entity" pdxmesh = "tsm_nzl_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "NZL_ranger_battalion_entity" pdxmesh = "tsm_nzl_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "NZL_ranger_battalion_2_entity" pdxmesh = "tsm_nzl_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "NZL_ranger_battalion_3_entity" pdxmesh = "tsm_nzl_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "nzl_commandos_entity" pdxmesh = "tsm_nzl_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "nzl_commandos_2_entity" pdxmesh = "tsm_nzl_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "nzl_commandos_3_entity" pdxmesh = "tsm_nzl_commandos_mg_mesh" }
+
+
+# --- saf_commandos (Springbok Commandos - desert/bush khaki camo, clones standalone ENG_sas_infantry_entity) ---
+entity = { clone = "ENG_sas_infantry_entity" name = "SAF_saf_commandos_entity" pdxmesh = "tsm_saf_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "SAF_saf_commandos_2_entity" pdxmesh = "tsm_saf_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "SAF_saf_commandos_3_entity" pdxmesh = "tsm_saf_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "SAF_ranger_battalion_entity" pdxmesh = "tsm_saf_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "SAF_ranger_battalion_2_entity" pdxmesh = "tsm_saf_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "SAF_ranger_battalion_3_entity" pdxmesh = "tsm_saf_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "saf_commandos_entity" pdxmesh = "tsm_saf_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "saf_commandos_2_entity" pdxmesh = "tsm_saf_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "saf_commandos_3_entity" pdxmesh = "tsm_saf_commandos_mg_mesh" }
+
+
+# --- raj_gurkha_rifles (self-contained Indian/Gurkha model + Burma jungle camo) ---
+entity = {
+	clone = "infantry_rifle_entity"
+	name = "RAJ_raj_gurkha_rifles_entity"
+	pdxmesh = "tsm_raj_gurkha_rifles_rifle_mesh"
+	attach = { name = "rifle1" Right_Hand_node = "ENG_infantry_weapon_rifle_right_entity" }
+	attach = { name = "rifle2" Left_Hand_node  = "ENG_infantry_weapon_rifle_left_entity" }
+	attach = { name = "rifle3" mid_back_node   = "ENG_infantry_weapon_rifle_long_idle_entity" }
+	attach = { name = "rifle4" Root_node_2     = "ENG_infantry_weapon_rifle_right_entity" }
+}
+entity = {
+	clone = "infantry_2_entity"
+	name = "RAJ_raj_gurkha_rifles_2_entity"
+	pdxmesh = "tsm_raj_gurkha_rifles_mg_mesh"
+	attach = { name = "rifle1" Right_Hand_node = "ENG_infantry_weapon_mg_right_entity" }
+	attach = { name = "rifle2" Left_Hand_node  = "ENG_infantry_weapon_mg_left_entity" }
+	attach = { name = "rifle3" mid_back_node   = "ENG_infantry_weapon_mg_long_idle_entity" }
+	attach = { name = "rifle4" Root_node_2     = "ENG_infantry_weapon_rifle_right_entity" }
+}
+entity = { clone = "RAJ_raj_gurkha_rifles_2_entity" name = "RAJ_raj_gurkha_rifles_3_entity" }
+entity = { clone = "RAJ_raj_gurkha_rifles_entity"   name = "RAJ_ranger_battalion_entity" }
+entity = { clone = "RAJ_raj_gurkha_rifles_2_entity" name = "RAJ_ranger_battalion_2_entity" }
+entity = { clone = "RAJ_raj_gurkha_rifles_2_entity" name = "RAJ_ranger_battalion_3_entity" }
+entity = { clone = "RAJ_raj_gurkha_rifles_entity"   name = "raj_gurkha_rifles_entity" }
+entity = { clone = "RAJ_raj_gurkha_rifles_2_entity" name = "raj_gurkha_rifles_2_entity" }
+entity = { clone = "RAJ_raj_gurkha_rifles_2_entity" name = "raj_gurkha_rifles_3_entity" }
+
+
+# --- mex_rurales (woodland camo) ---
+entity = { clone = "MEX_infantry_entity" name = "MEX_mex_rurales_entity" pdxmesh = "tsm_mex_rurales_rifle_mesh" }
+entity = { clone = "MEX_infantry_entity" name = "MEX_ranger_battalion_entity" pdxmesh = "tsm_mex_rurales_rifle_mesh" }
+entity = { clone = "MEX_infantry_2_entity" name = "MEX_mex_rurales_2_entity" pdxmesh = "tsm_mex_rurales_mg_mesh" }
+entity = { clone = "MEX_infantry_2_entity" name = "MEX_ranger_battalion_2_entity" pdxmesh = "tsm_mex_rurales_mg_mesh" }
+entity = { clone = "MEX_infantry_3_entity" name = "MEX_mex_rurales_3_entity" pdxmesh = "tsm_mex_rurales_mg_mesh" }
+entity = { clone = "MEX_infantry_3_entity" name = "MEX_ranger_battalion_3_entity" pdxmesh = "tsm_mex_rurales_mg_mesh" }
+entity = { clone = "MEX_infantry_entity" name = "mex_rurales_entity" pdxmesh = "tsm_mex_rurales_rifle_mesh" }
+entity = { clone = "MEX_infantry_2_entity" name = "mex_rurales_2_entity" pdxmesh = "tsm_mex_rurales_mg_mesh" }
+entity = { clone = "MEX_infantry_3_entity" name = "mex_rurales_3_entity" pdxmesh = "tsm_mex_rurales_mg_mesh" }
+
+# --- hun_honved (splinter camo) ---
+entity = { clone = "HUN_paratrooper_entity" name = "HUN_hun_honved_entity" pdxmesh = "tsm_hun_honved_rifle_mesh" }
+entity = { clone = "HUN_paratrooper_entity" name = "HUN_ranger_battalion_entity" pdxmesh = "tsm_hun_honved_rifle_mesh" }
+entity = { clone = "HUN_paratrooper_2_entity" name = "HUN_hun_honved_2_entity" pdxmesh = "tsm_hun_honved_mg_mesh" }
+entity = { clone = "HUN_paratrooper_2_entity" name = "HUN_ranger_battalion_2_entity" pdxmesh = "tsm_hun_honved_mg_mesh" }
+entity = { clone = "HUN_paratrooper_3_entity" name = "HUN_hun_honved_3_entity" pdxmesh = "tsm_hun_honved_mg_mesh" }
+entity = { clone = "HUN_paratrooper_3_entity" name = "HUN_ranger_battalion_3_entity" pdxmesh = "tsm_hun_honved_mg_mesh" }
+entity = { clone = "HUN_paratrooper_entity" name = "hun_honved_entity" pdxmesh = "tsm_hun_honved_rifle_mesh" }
+entity = { clone = "HUN_paratrooper_2_entity" name = "hun_honved_2_entity" pdxmesh = "tsm_hun_honved_mg_mesh" }
+entity = { clone = "HUN_paratrooper_3_entity" name = "hun_honved_3_entity" pdxmesh = "tsm_hun_honved_mg_mesh" }
+
+# --- rom_vanatori (splinter camo) ---
+entity = { clone = "AUS_mountaineers_entity" name = "ROM_rom_vanatori_entity" pdxmesh = "tsm_rom_vanatori_rifle_mesh" }
+entity = { clone = "AUS_mountaineers_entity" name = "ROM_ranger_battalion_entity" pdxmesh = "tsm_rom_vanatori_rifle_mesh" }
+entity = { clone = "AUS_mountaineers_2_entity" name = "ROM_rom_vanatori_2_entity" pdxmesh = "tsm_rom_vanatori_mg_mesh" }
+entity = { clone = "AUS_mountaineers_2_entity" name = "ROM_ranger_battalion_2_entity" pdxmesh = "tsm_rom_vanatori_mg_mesh" }
+entity = { clone = "AUS_mountaineers_3_entity" name = "ROM_rom_vanatori_3_entity" pdxmesh = "tsm_rom_vanatori_mg_mesh" }
+entity = { clone = "AUS_mountaineers_3_entity" name = "ROM_ranger_battalion_3_entity" pdxmesh = "tsm_rom_vanatori_mg_mesh" }
+entity = { clone = "AUS_mountaineers_entity" name = "rom_vanatori_entity" pdxmesh = "tsm_rom_vanatori_rifle_mesh" }
+entity = { clone = "AUS_mountaineers_2_entity" name = "rom_vanatori_2_entity" pdxmesh = "tsm_rom_vanatori_mg_mesh" }
+entity = { clone = "AUS_mountaineers_3_entity" name = "rom_vanatori_3_entity" pdxmesh = "tsm_rom_vanatori_mg_mesh" }
+
+# --- bul_commandos (splinter camo) ---
+entity = { clone = "BUL_zveno_bulgaria_infantry_entity" name = "BUL_bul_commandos_entity" pdxmesh = "tsm_bul_commandos_rifle_mesh" }
+entity = { clone = "BUL_zveno_bulgaria_infantry_entity" name = "BUL_ranger_battalion_entity" pdxmesh = "tsm_bul_commandos_rifle_mesh" }
+entity = { clone = "BUL_zveno_bulgaria_infantry_2_entity" name = "BUL_bul_commandos_2_entity" pdxmesh = "tsm_bul_commandos_mg_mesh" }
+entity = { clone = "BUL_zveno_bulgaria_infantry_2_entity" name = "BUL_ranger_battalion_2_entity" pdxmesh = "tsm_bul_commandos_mg_mesh" }
+entity = { clone = "BUL_zveno_bulgaria_infantry_3_entity" name = "BUL_bul_commandos_3_entity" pdxmesh = "tsm_bul_commandos_mg_mesh" }
+entity = { clone = "BUL_zveno_bulgaria_infantry_3_entity" name = "BUL_ranger_battalion_3_entity" pdxmesh = "tsm_bul_commandos_mg_mesh" }
+entity = { clone = "BUL_zveno_bulgaria_infantry_entity" name = "bul_commandos_entity" pdxmesh = "tsm_bul_commandos_rifle_mesh" }
+entity = { clone = "BUL_zveno_bulgaria_infantry_2_entity" name = "bul_commandos_2_entity" pdxmesh = "tsm_bul_commandos_mg_mesh" }
+entity = { clone = "BUL_zveno_bulgaria_infantry_3_entity" name = "bul_commandos_3_entity" pdxmesh = "tsm_bul_commandos_mg_mesh" }
+
+# --- fin_jaegers (splinter camo) ---
+entity = { clone = "FIN_infantry_alt_0_entity" name = "FIN_fin_jaegers_entity" pdxmesh = "tsm_fin_jaegers_rifle_mesh" }
+entity = { clone = "FIN_infantry_alt_0_entity" name = "FIN_ranger_battalion_entity" pdxmesh = "tsm_fin_jaegers_rifle_mesh" }
+entity = { clone = "FIN_infantry_2_alt_0_entity" name = "FIN_fin_jaegers_2_entity" pdxmesh = "tsm_fin_jaegers_mg_mesh" }
+entity = { clone = "FIN_infantry_2_alt_0_entity" name = "FIN_ranger_battalion_2_entity" pdxmesh = "tsm_fin_jaegers_mg_mesh" }
+entity = { clone = "FIN_infantry_3_alt_0_entity" name = "FIN_fin_jaegers_3_entity" pdxmesh = "tsm_fin_jaegers_mg_mesh" }
+entity = { clone = "FIN_infantry_3_alt_0_entity" name = "FIN_ranger_battalion_3_entity" pdxmesh = "tsm_fin_jaegers_mg_mesh" }
+entity = { clone = "FIN_infantry_alt_0_entity" name = "fin_jaegers_entity" pdxmesh = "tsm_fin_jaegers_rifle_mesh" }
+entity = { clone = "FIN_infantry_2_alt_0_entity" name = "fin_jaegers_2_entity" pdxmesh = "tsm_fin_jaegers_mg_mesh" }
+entity = { clone = "FIN_infantry_3_alt_0_entity" name = "fin_jaegers_3_entity" pdxmesh = "tsm_fin_jaegers_mg_mesh" }
+
+# --- sia_rangers (frogskin camo) ---
+entity = { clone = "PHI_ranger_battalion_entity" name = "SIA_sia_rangers_entity" pdxmesh = "tsm_sia_rangers_rifle_mesh" }
+entity = { clone = "PHI_ranger_battalion_entity" name = "SIA_ranger_battalion_entity" pdxmesh = "tsm_sia_rangers_rifle_mesh" }
+entity = { clone = "PHI_ranger_battalion_2_entity" name = "SIA_sia_rangers_2_entity" pdxmesh = "tsm_sia_rangers_mg_mesh" }
+entity = { clone = "PHI_ranger_battalion_2_entity" name = "SIA_ranger_battalion_2_entity" pdxmesh = "tsm_sia_rangers_mg_mesh" }
+entity = { clone = "PHI_ranger_battalion_3_entity" name = "SIA_sia_rangers_3_entity" pdxmesh = "tsm_sia_rangers_mg_mesh" }
+entity = { clone = "PHI_ranger_battalion_3_entity" name = "SIA_ranger_battalion_3_entity" pdxmesh = "tsm_sia_rangers_mg_mesh" }
+entity = { clone = "PHI_ranger_battalion_entity" name = "sia_rangers_entity" pdxmesh = "tsm_sia_rangers_rifle_mesh" }
+entity = { clone = "PHI_ranger_battalion_2_entity" name = "sia_rangers_2_entity" pdxmesh = "tsm_sia_rangers_mg_mesh" }
+entity = { clone = "PHI_ranger_battalion_3_entity" name = "sia_rangers_3_entity" pdxmesh = "tsm_sia_rangers_mg_mesh" }
+
+# --- man_bannermen (Manchukuo Imperial Guard - Khaki-Mustard + White Gloves + Mahogany Leather + Arisaka) ---
+entity = { clone = "JAP_infantry_entity"   name = "MAN_man_bannermen_entity" pdxmesh = "tsm_man_bannermen_rifle_mesh" }
+entity = { clone = "JAP_infantry_2_entity" name = "MAN_man_bannermen_2_entity" pdxmesh = "tsm_man_bannermen_mg_mesh" }
+entity = { clone = "JAP_infantry_3_entity" name = "MAN_man_bannermen_3_entity" pdxmesh = "tsm_man_bannermen_mg_mesh" }
+entity = { clone = "JAP_infantry_entity"   name = "MAN_ranger_battalion_entity" pdxmesh = "tsm_man_bannermen_rifle_mesh" }
+entity = { clone = "JAP_infantry_2_entity" name = "MAN_ranger_battalion_2_entity" pdxmesh = "tsm_man_bannermen_mg_mesh" }
+entity = { clone = "JAP_infantry_3_entity" name = "MAN_ranger_battalion_3_entity" pdxmesh = "tsm_man_bannermen_mg_mesh" }
+entity = { clone = "JAP_infantry_entity"   name = "man_bannermen_entity" pdxmesh = "tsm_man_bannermen_rifle_mesh" }
+entity = { clone = "JAP_infantry_2_entity" name = "man_bannermen_2_entity" pdxmesh = "tsm_man_bannermen_mg_mesh" }
+entity = { clone = "JAP_infantry_3_entity" name = "man_bannermen_3_entity" pdxmesh = "tsm_man_bannermen_mg_mesh" }
+
+
+# --- spr_legion (lizard camo) ---
+entity = { clone = "SPA_spanish_empire_infantry_entity" name = "SPR_spr_legion_entity" pdxmesh = "tsm_spr_legion_rifle_mesh" }
+entity = { clone = "SPA_spanish_empire_infantry_entity" name = "SPR_ranger_battalion_entity" pdxmesh = "tsm_spr_legion_rifle_mesh" }
+entity = { clone = "SPA_spanish_empire_infantry_2_entity" name = "SPR_spr_legion_2_entity" pdxmesh = "tsm_spr_legion_mg_mesh" }
+entity = { clone = "SPA_spanish_empire_infantry_2_entity" name = "SPR_ranger_battalion_2_entity" pdxmesh = "tsm_spr_legion_mg_mesh" }
+entity = { clone = "SPA_spanish_empire_infantry_2_entity" name = "SPR_spr_legion_3_entity" pdxmesh = "tsm_spr_legion_mg_mesh" }
+entity = { clone = "SPA_spanish_empire_infantry_2_entity" name = "SPR_ranger_battalion_3_entity" pdxmesh = "tsm_spr_legion_mg_mesh" }
+entity = { clone = "SPN_infantry_entity"   name = "SPN_spr_legion_entity" }
+entity = { clone = "SPN_infantry_2_entity" name = "SPN_spr_legion_2_entity" }
+entity = { clone = "SPN_infantry_2_entity" name = "SPN_ranger_battalion_2_entity" }
+entity = { clone = "SPN_infantry_3_entity" name = "SPN_spr_legion_3_entity" }
+entity = { clone = "SPN_infantry_3_entity" name = "SPN_ranger_battalion_3_entity" }
+entity = { clone = "SPA_spanish_empire_infantry_entity" name = "spr_legion_entity" pdxmesh = "tsm_spr_legion_rifle_mesh" }
+entity = { clone = "SPA_spanish_empire_infantry_2_entity" name = "spr_legion_2_entity" pdxmesh = "tsm_spr_legion_mg_mesh" }
+entity = { clone = "SPA_spanish_empire_infantry_2_entity" name = "spr_legion_3_entity" pdxmesh = "tsm_spr_legion_mg_mesh" }
+
+# --- pol_cichociemni (denison camo) ---
+entity = { clone = "BEL_paratrooper_entity" name = "POL_pol_cichociemni_entity" pdxmesh = "tsm_pol_cichociemni_rifle_mesh" }
+entity = { clone = "BEL_paratrooper_entity" name = "POL_ranger_battalion_entity" pdxmesh = "tsm_pol_cichociemni_rifle_mesh" }
+entity = { clone = "BEL_paratrooper_2_entity" name = "POL_pol_cichociemni_2_entity" pdxmesh = "tsm_pol_cichociemni_mg_mesh" }
+entity = { clone = "BEL_paratrooper_2_entity" name = "POL_ranger_battalion_2_entity" pdxmesh = "tsm_pol_cichociemni_mg_mesh" }
+entity = { clone = "BEL_paratrooper_3_entity" name = "POL_pol_cichociemni_3_entity" pdxmesh = "tsm_pol_cichociemni_mg_mesh" }
+entity = { clone = "BEL_paratrooper_3_entity" name = "POL_ranger_battalion_3_entity" pdxmesh = "tsm_pol_cichociemni_mg_mesh" }
+entity = { clone = "BEL_paratrooper_entity" name = "pol_cichociemni_entity" pdxmesh = "tsm_pol_cichociemni_rifle_mesh" }
+entity = { clone = "BEL_paratrooper_2_entity" name = "pol_cichociemni_2_entity" pdxmesh = "tsm_pol_cichociemni_mg_mesh" }
+entity = { clone = "BEL_paratrooper_3_entity" name = "pol_cichociemni_3_entity" pdxmesh = "tsm_pol_cichociemni_mg_mesh" }
+
+# --- chi_dare_to_die (woodland camo) ---
+entity = { clone = "CHI_ranger_battalion_entity" name = "CHI_chi_dare_to_die_entity" pdxmesh = "tsm_chi_dare_to_die_rifle_mesh" }
+entity = { clone = "CHI_ranger_battalion_entity" name = "CHI_ranger_battalion_entity" pdxmesh = "tsm_chi_dare_to_die_rifle_mesh" }
+entity = { clone = "CHI_ranger_battalion_2_entity" name = "CHI_chi_dare_to_die_2_entity" pdxmesh = "tsm_chi_dare_to_die_mg_mesh" }
+entity = { clone = "CHI_ranger_battalion_2_entity" name = "CHI_ranger_battalion_2_entity" pdxmesh = "tsm_chi_dare_to_die_mg_mesh" }
+entity = { clone = "CHI_ranger_battalion_3_entity" name = "CHI_chi_dare_to_die_3_entity" pdxmesh = "tsm_chi_dare_to_die_mg_mesh" }
+entity = { clone = "CHI_ranger_battalion_3_entity" name = "CHI_ranger_battalion_3_entity" pdxmesh = "tsm_chi_dare_to_die_mg_mesh" }
+entity = { clone = "CHI_ranger_battalion_entity" name = "chi_dare_to_die_entity" pdxmesh = "tsm_chi_dare_to_die_rifle_mesh" }
+entity = { clone = "CHI_ranger_battalion_2_entity" name = "chi_dare_to_die_2_entity" pdxmesh = "tsm_chi_dare_to_die_mg_mesh" }
+entity = { clone = "CHI_ranger_battalion_3_entity" name = "chi_dare_to_die_3_entity" pdxmesh = "tsm_chi_dare_to_die_mg_mesh" }

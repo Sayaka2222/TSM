@@ -1,4 +1,4 @@
-﻿﻿division_template = {
+﻿division_template = {
 	name = "Suppression"
 	regiments = {
 		cavalry = { x = 0 y = 0 }
@@ -82,7 +82,6 @@ division_template = {
 division_template = {
 	name = "Brandenburgers"
 	division_names_group = GER_Inf_01
-	is_locked = yes
 	regiments = {
 		waffen_ss = { x = 0 y = 0 }
 		waffen_ss = { x = 0 y = 1 }
@@ -121,49 +120,49 @@ units = {
 		name = "1. Infanterie-Division"
 		location =6026
 		division_template = "Brandenburgers"
-		start_experience_factor = 1
+		start_experience_factor = 0.3
 	}
 	division= {
 		name = "2. Infanterie-Division"
 		location =6026
 		division_template = "Brandenburgers"
-		start_experience_factor = 1
+		start_experience_factor = 0.3
 	}
 	division= {
 		name = "6. Infanterie-Division"
 		location =6026
 		division_template = "Brandenburgers"
-		start_experience_factor = 1
+		start_experience_factor = 0.3
 	}
 	division= {
 		name = "10. Infanterie-Division"
 		location =6026
 		division_template = "Brandenburgers"
-		start_experience_factor = 1
+		start_experience_factor = 0.3
 	}
 	division= {
 		name = "18. Infanterie-Division"
 		location =6026
 		division_template = "Brandenburgers"
-		start_experience_factor = 1
+		start_experience_factor = 0.3
 	}
 	division= {
 		name = "20. Infanterie-Division"
 		location =6026
 		division_template = "Brandenburgers"
-		start_experience_factor = 1
+		start_experience_factor = 0.3
 	}
 	division= {
 		name = "30. Infanterie-Division"
 		location =6026
 		division_template = "Brandenburgers"
-		start_experience_factor = 1
+		start_experience_factor = 0.3
 	}
 	division= {
 		name = "44. Infanterie-Division Hoch- und Deutschmeister"
 		location =6026
 		division_template = "Brandenburgers"
-		start_experience_factor = 1
+		start_experience_factor = 0.3
 	}
 	division= {
 		name = "1. SS-Panzerdivision Leibstandarte SS Adolf Hitler"

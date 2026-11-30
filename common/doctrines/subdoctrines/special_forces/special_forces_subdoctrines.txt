@@ -1,5 +1,5 @@
 mountaineers_1 = {
-    track = { special_forces_first special_forces_second special_forces_third special_forces_fourth }
+    track = { special_forces_first special_forces_second special_forces_third special_forces_fourth special_forces_fifth }
     name = SUBDOCTRINE_MOUNTAINEERS_1
     description = SUBDOCTRINE_MOUNTAINEERS_1_DESC
     icon = GFX_ski_troops_medium
@@ -7,8 +7,6 @@ mountaineers_1 = {
     xp_cost = 60
     xp_type = army
 
-    xor = { mountaineers_2 }
-
     mastery = {
         multiplier = 6
         categories = {
@@ -16,107 +14,71 @@ mountaineers_1 = {
         }
     }
 
-    available = {
-        always = yes
-    }
-
-    visible = {
-        always = yes
-    }
+    available = { always = yes }
+    visible = { always = yes }
 
     ai_will_do = {
         base = 1
         modifier = {
             factor = 25
-            OR = {
-                original_tag = SWE
-                original_tag = FIN
-                original_tag = NOR
-            }
+            OR = { original_tag = SWE original_tag = FIN original_tag = NOR }
         }
     }
 
-    # EFFECTS
+    # EFFECTS Ã¢â‚¬â€ Cold Weather & Snow (Maxed Vanilla Ski Troops: Snow +15/15/15%, Cold Acclim +35%)
+    acclimatization_cold_climate_gain_factor = 0.10
     effect = {
         unlock_subunit = rangers_support
-    }
-    rangers_special_forces_contribution_factor = -0.25
-    rangers_support = {
-        acclimatization_cold_climate_gain_factor = 0.25
-        snow = {
-            attack = 0.15
-            defence = 0.15
-            movement = 0.15
-        }
-    }
-    category_rangers = {
-        acclimatization_cold_climate_gain_factor = 0.25
-        hills = {
-            attack = 0.20
-            defence = 0.10
-            movement = 0.05
-        }
-        mountain = {
-            attack = 0.20
-            movement = 0.10
-        }
+        custom_effect_tooltip = TSM_SF_SNOW_BASE_TT
+        hidden_effect = { set_technology = { tsm_sf_snow_0 = 1 popup = no } }
     }
 
     rewards = {
         reward_1 = {
             mastery = 60
-            special_forces_out_of_supply_factor = -0.1
-            acclimatization_cold_climate_gain_factor = 0.1
-            category_rangers = {
-                initiative = 0.01
-                maximum_speed = 0.10
+            acclimatization_cold_climate_gain_factor = 0.05
+            effect = {
+                custom_effect_tooltip = TSM_SF_SNOW_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_snow_1 = 1 popup = no } }
             }
         }
         reward_2 = {
             mastery = 60
-            special_forces_training_time_factor = -0.1
-            rangers_special_forces_contribution_factor = -0.25
-            category_special_forces = {
-                max_organisation = 5
-                soft_attack = 0.05
-            }
-            category_rangers = {
-                max_organisation = 5
-                soft_attack = 0.05
+            acclimatization_cold_climate_gain_factor = 0.05
+            effect = {
+                custom_effect_tooltip = TSM_SF_SNOW_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_snow_2 = 1 popup = no } }
             }
         }
         reward_3 = {
             mastery = 60
-            category_rangers = {
-                defense = 0.10
+            acclimatization_cold_climate_gain_factor = 0.05
+            effect = {
+                custom_effect_tooltip = TSM_SF_SNOW_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_snow_3 = 1 popup = no } }
             }
         }
         reward_4 = {
             mastery = 60
-            category_rangers = {
-                max_organisation = 5
-                default_morale = 0.1
-                supply_consumption = -0.02
-                mountain = {
-                    attack = 0.10
-                    defence = 0.10
-                    movement = 0.05
-                }
+            acclimatization_cold_climate_gain_factor = 0.05
+            effect = {
+                custom_effect_tooltip = TSM_SF_SNOW_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_snow_4 = 1 popup = no } }
             }
         }
         reward_5 = {
             mastery = 60
-            category_rangers = {
-                max_organisation = 10
-                soft_attack = 0.10
-                breakthrough = 0.10
+            acclimatization_cold_climate_gain_factor = 0.05
+            effect = {
+                custom_effect_tooltip = TSM_SF_SNOW_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_snow_5 = 1 popup = no } }
             }
         }
     }
 }
 
 mountaineers_2 = {
-    track = { special_forces_first special_forces_second special_forces_third special_forces_fourth }
+    track = { special_forces_first special_forces_second special_forces_third special_forces_fourth special_forces_fifth }
     name = SUBDOCTRINE_MOUNTAINEERS_2
     description = SUBDOCTRINE_MOUNTAINEERS_2_DESC
     icon = GFX_special_forces_mountaineers_medium
@@ -124,8 +86,6 @@ mountaineers_2 = {
     xp_cost = 60
     xp_type = army
 
-    xor = { mountaineers_1 }
-
     mastery = {
         multiplier = 6
         categories = {
@@ -133,126 +93,65 @@ mountaineers_2 = {
         }
     }
 
-    available = {
-        always = yes
-    }
-
-    visible = {
-        always = yes
-    }
+    available = { always = yes }
+    visible = { always = yes }
 
     ai_will_do = {
         base = 1
         modifier = {
             factor = 25
-            OR = {
-                original_tag = GER
-                original_tag = SOV
-                original_tag = POL
-                original_tag = ITA
-                original_tag = BEL
-            }
+            OR = { original_tag = GER original_tag = SOV original_tag = POL original_tag = ITA original_tag = BEL }
         }
     }
 
-    # EFFECTS
+    # EFFECTS Ã¢â‚¬â€ Mountains & Hills (Maxed Vanilla Mountaineers: Mtn +45/20/35%, Hills +20/5/15%)
     effect = {
         unlock_subunit = rangers_support
-    }
-    rangers_special_forces_contribution_factor = -0.25
-    rangers_support = {
-        mountain = {
-            attack = 0.10
-            defence = 0.10
-            movement = 0.10
-        }
-    }
-    category_rangers = {
-        acclimatization_cold_climate_gain_factor = 0.25
-        hills = {
-            attack = 0.10
-        }
-        mountain = {
-            attack = 0.30
-            defence = 0.10
-            movement = 0.15
-        }
+        custom_effect_tooltip = TSM_SF_MTN_BASE_TT
+        hidden_effect = { set_technology = { tsm_sf_mtn_0 = 1 popup = no } }
     }
 
     rewards = {
         reward_1 = {
             mastery = 60
-            acclimatization_hot_climate_gain_factor = 0.10
-            acclimatization_cold_climate_gain_factor = 0.10
-            rangers_support = {
-                mountain = {
-                    attack = 0.05
-                    defence = 0.05
-                    movement = 0.05
-                }
-                hills = {
-                    attack = 0.05
-                    defence = 0.05
-                    movement = 0.05
-                }
-            }
-            category_rangers = {
-                forest = {
-                    movement = 0.05
-                }
-                hills = {
-                    movement = 0.05
-                }
-                mountain = {
-                    movement = 0.05
-                }
-                desert = {
-                    movement = 0.05
-                }
+            effect = {
+                custom_effect_tooltip = TSM_SF_MTN_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_mtn_1 = 1 popup = no } }
             }
         }
         reward_2 = {
             mastery = 60
-            category_rangers = {
-                initiative = 0.02
-                default_morale = 0.05
-                max_organisation = 10
-                soft_attack = 0.10
-                defense = 0.05
+            effect = {
+                custom_effect_tooltip = TSM_SF_MTN_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_mtn_2 = 1 popup = no } }
             }
         }
         reward_3 = {
             mastery = 60
-            special_forces_no_supply_grace = 36
-            artillery = {
-                battalion_mult = {
-                    category = category_rangers
-                    breakthrough = 0.15
-                }
+            effect = {
+                custom_effect_tooltip = TSM_SF_MTN_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_mtn_3 = 1 popup = no } }
             }
         }
         reward_4 = {
             mastery = 60
-            special_forces_training_time_factor = -0.1
-            rangers_special_forces_contribution_factor = -0.25
-            category_rangers = {
-                supply_consumption = -0.03
-                max_organisation = 10
+            effect = {
+                custom_effect_tooltip = TSM_SF_MTN_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_mtn_4 = 1 popup = no } }
             }
         }
         reward_5 = {
             mastery = 60
-            special_forces_attack_factor = 0.05
-            category_rangers = {
-                soft_attack = 0.05
-                breakthrough = 0.05
+            effect = {
+                custom_effect_tooltip = TSM_SF_MTN_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_mtn_5 = 1 popup = no } }
             }
         }
     }
 }
 
 marines_1 = {
-    track = { special_forces_first special_forces_second special_forces_third special_forces_fourth }
+    track = { special_forces_first special_forces_second special_forces_third special_forces_fourth special_forces_fifth }
     name = SUBDOCTRINE_MARINES_1
     description = SUBDOCTRINE_MARINES_1_DESC
     icon = GFX_marines_commandoes_medium
@@ -260,8 +159,6 @@ marines_1 = {
     xp_cost = 60
     xp_type = navy
 
-    xor = { marines_2 }
-
     mastery = {
         multiplier = 6
         categories = {
@@ -269,113 +166,65 @@ marines_1 = {
         }
     }
 
-    available = {
-        always = yes
-    }
-
-    visible = {
-        always = yes
-    }
+    available = { always = yes }
+    visible = { always = yes }
 
     ai_will_do = {
         base = 1
         modifier = {
             factor = 25
-            OR = {
-                original_tag = ENG
-                original_tag = CAN
-                original_tag = AST
-                original_tag = NZL
-                original_tag = SAF
-            }
+            OR = { original_tag = ENG original_tag = CAN original_tag = AST original_tag = NZL original_tag = SAF }
         }
     }
 
-    # EFFECTS
+    # EFFECTS Ã¢â‚¬â€ River & Marsh (Maxed Vanilla Marines: River Atk +30%, Marsh Atk +30%)
     effect = {
         unlock_subunit = pioneer_support
-    }
-    rangers_special_forces_contribution_factor = -0.25
-    pioneer_support = {
-        jungle = {
-            attack = 0.10
-            defence = 0.10
-            movement = 0.10
-        }
-    }
-    category_rangers = {
-        amphibious = {
-            attack = 0.40
-        }
+        custom_effect_tooltip = TSM_SF_RIVMARSH_BASE_TT
+        hidden_effect = { set_technology = { tsm_sf_rivmarsh_0 = 1 popup = no } }
     }
 
     rewards = {
         reward_1 = {
             mastery = 60
-            category_rangers = {
-                max_organisation = 5
-                amphibious = {
-                    attack = 0.10
-                    defence = 0.10
-                    movement = 0.10
-                }
+            effect = {
+                custom_effect_tooltip = TSM_SF_RIVMARSH_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_rivmarsh_1 = 1 popup = no } }
             }
         }
         reward_2 = {
             mastery = 60
-            category_rangers = {
-                max_organisation = 10
-                soft_attack = 0.05
-                default_morale = 0.05
+            effect = {
+                custom_effect_tooltip = TSM_SF_RIVMARSH_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_rivmarsh_2 = 1 popup = no } }
             }
         }
         reward_3 = {
             mastery = 60
-            category_rangers = {
-                breakthrough = 0.15
-            }
             effect = {
-                custom_effect_tooltip = SF_marine_demoliton_effect_TT
+                custom_effect_tooltip = TSM_SF_RIVMARSH_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_rivmarsh_3 = 1 popup = no } }
             }
         }
         reward_4 = {
             mastery = 60
-            naval_invasion_plan_cap = 2
-            rangers_special_forces_contribution_factor = -0.25
-            category_rangers = {
-                max_organisation = 5
+            effect = {
+                custom_effect_tooltip = TSM_SF_RIVMARSH_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_rivmarsh_4 = 1 popup = no } }
             }
         }
         reward_5 = {
             mastery = 60
             effect = {
-                add_ideas = GEN_cheaper_amphib
-            }
-
-            category_rangers = {
-                soft_attack = 0.10
-                breakthrough = 0.05
-            }
-
-            amphibious_mechanized = {
-                soft_attack = 0.1
-                breakthrough = 0.1
-                max_organisation = 5
-            }
-
-            pioneer_support = {
-                battalion_mult = {
-                    category = category_amphibious_tanks
-                    armor_value = 0.15
-                    breakthrough = 0.15
-                }
+                custom_effect_tooltip = TSM_SF_RIVMARSH_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_rivmarsh_5 = 1 popup = no } }
             }
         }
     }
 }
 
 marines_2 = {
-    track = { special_forces_first special_forces_second special_forces_third special_forces_fourth }
+    track = { special_forces_first special_forces_second special_forces_third special_forces_fourth special_forces_fifth }
     name = SUBDOCTRINE_MARINES_2
     description = SUBDOCTRINE_MARINES_2_DESC
     icon = GFX_marines_expeditionary_medium
@@ -383,8 +232,6 @@ marines_2 = {
     xp_cost = 60
     xp_type = navy
 
-    xor = { marines_1 }
-
     mastery = {
         multiplier = 6
         categories = {
@@ -392,113 +239,70 @@ marines_2 = {
         }
     }
 
-    available = {
-        always = yes
-    }
-
-    visible = {
-        always = yes
-    }
+    available = { always = yes }
+    visible = { always = yes }
 
     ai_will_do = {
         base = 1
         modifier = {
             factor = 25
-            OR = {
-                original_tag = JAP
-                original_tag = USA
-            }
+            OR = { original_tag = JAP original_tag = USA }
         }
     }
 
-    # EFFECTS
+    # EFFECTS Ã¢â‚¬â€ Amphibious (Maxed Vanilla Marines: Amphibious +65/15/15%)
     effect = {
         unlock_subunit = pioneer_support
-    }
-    rangers_special_forces_contribution_factor = -0.25
-    pioneer_support = {
-        amphibious = {
-            attack = 0.15
-            defence = 0.15
-            movement = 0.15
-        }
-    }
-    category_rangers = {
-        amphibious = {
-            attack = 0.40
-        }
+        custom_effect_tooltip = TSM_SF_AMPHIB_BASE_TT
+        hidden_effect = { set_technology = { tsm_sf_amphib_0 = 1 popup = no } }
     }
 
     rewards = {
         reward_1 = {
             mastery = 60
-            naval_invasion_prep_days = -5
-            naval_invasion_division_cap = 2
-            naval_invasion_plan_cap = 1
-            rangers_special_forces_contribution_factor = -0.25
+            naval_invasion_prep_days = -3
+            effect = {
+                custom_effect_tooltip = TSM_SF_AMPHIB_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_amphib_1 = 1 popup = no } }
+            }
         }
         reward_2 = {
             mastery = 60
-            category_rangers = {
-                max_organisation = 5
-                soft_attack = 0.05
-            }
-            pioneer_support = {
-                battalion_mult = {
-                    category = category_line_artillery
-                    max_organisation = 2
-                    add = yes
-                }
-            }
-            artillery = {
-                battalion_mult = {
-                    category = category_rangers
-                    defense = 0.05
-                }
-            }
-            anti_air = {
-                battalion_mult = {
-                    category = category_rangers
-                    defense = 0.05
-                }
-            }
-            anti_tank = {
-                battalion_mult = {
-                    category = category_rangers
-                    defense = 0.05
-                }
+            naval_invasion_plan_cap = 1
+            effect = {
+                custom_effect_tooltip = TSM_SF_AMPHIB_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_amphib_2 = 1 popup = no } }
             }
         }
         reward_3 = {
             mastery = 60
-            category_rangers = {
-                max_organisation = 5
-                soft_attack = 0.05
+            naval_invasion_division_cap = 2
+            effect = {
+                custom_effect_tooltip = TSM_SF_AMPHIB_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_amphib_3 = 1 popup = no } }
             }
-            special_forces_no_supply_grace = 36
         }
         reward_4 = {
             mastery = 60
-            naval_invasion_planning_bonus_speed = 0.2
-            shore_bombardment_bonus = 0.15
-            army_bonus_air_superiority_factor = 0.10
-            category_rangers = {
-                max_organisation = 5
+            naval_invasion_planning_bonus_speed = 0.15
+            effect = {
+                custom_effect_tooltip = TSM_SF_AMPHIB_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_amphib_4 = 1 popup = no } }
             }
         }
         reward_5 = {
             mastery = 60
-            special_forces_attack_factor = 0.05
-            category_rangers = {
-                soft_attack = 0.05
-                breakthrough = 0.05
+            shore_bombardment_bonus = 0.15
+            effect = {
+                custom_effect_tooltip = TSM_SF_AMPHIB_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_amphib_5 = 1 popup = no } }
             }
         }
     }
 }
 
 rangers_1 = {
-    track = { special_forces_first special_forces_second special_forces_third special_forces_fourth }
+    track = { special_forces_first special_forces_second special_forces_third special_forces_fourth special_forces_fifth }
     name = SUBDOCTRINE_RANGERS_1
     description = SUBDOCTRINE_RANGERS_1_DESC
     icon = GFX_rangers_jaegers_training_medium
@@ -506,8 +310,6 @@ rangers_1 = {
     xp_cost = 60
     xp_type = army
 
-    xor = { rangers_2 }
-
     mastery = {
         multiplier = 6
         categories = {
@@ -515,104 +317,65 @@ rangers_1 = {
         }
     }
 
-    available = {
-        always = yes
-    }
-
-    visible = {
-        always = yes
-    }
+    available = { always = yes }
+    visible = { always = yes }
 
     ai_will_do = {
         base = 1
         modifier = {
             factor = 25
-            OR = {
-                original_tag = FIN
-                original_tag = SWE
-                original_tag = NOR
-                original_tag = BEL
-            }
+            OR = { original_tag = FIN original_tag = SWE original_tag = NOR original_tag = BEL }
         }
     }
 
-    # EFFECTS
+    # EFFECTS Ã¢â‚¬â€ Forest (Maxed Vanilla Forest Rangers: Forest +20/20/20%)
     effect = {
         unlock_subunit = rangers_support
-    }
-    rangers_special_forces_contribution_factor = -0.25
-    rangers_support = {
-        acclimatization_cold_climate_gain_factor = 0.25
-        forest = {
-            attack = 0.10
-            defence = 0.10
-            movement = 0.10
-        }
-    }
-    category_rangers = {
-        acclimatization_cold_climate_gain_factor = 0.25
-        forest = {
-            attack = 0.10
-            defence = 0.10
-            movement = 0.05
-        }
+        custom_effect_tooltip = TSM_SF_FOREST_BASE_TT
+        hidden_effect = { set_technology = { tsm_sf_forest_0 = 1 popup = no } }
     }
 
     rewards = {
         reward_1 = {
             mastery = 60
-            special_forces_out_of_supply_factor = -0.1
-            acclimatization_cold_climate_gain_factor = 0.1
-            category_rangers = {
-                initiative = 0.01
-                maximum_speed = 0.10
+            effect = {
+                custom_effect_tooltip = TSM_SF_FOREST_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_forest_1 = 1 popup = no } }
             }
         }
         reward_2 = {
             mastery = 60
-            special_forces_training_time_factor = -0.1
-            rangers_special_forces_contribution_factor = -0.25
-            category_special_forces = {
-                max_organisation = 5
-                soft_attack = 0.05
-            }
-            category_rangers = {
-                max_organisation = 5
-                soft_attack = 0.05
+            effect = {
+                custom_effect_tooltip = TSM_SF_FOREST_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_forest_2 = 1 popup = no } }
             }
         }
         reward_3 = {
             mastery = 60
-            category_rangers = {
-                defense = 0.10
+            effect = {
+                custom_effect_tooltip = TSM_SF_FOREST_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_forest_3 = 1 popup = no } }
             }
         }
         reward_4 = {
             mastery = 60
-            category_rangers = {
-                max_organisation = 5
-                default_morale = 0.1
-                supply_consumption = -0.02
-                urban = {
-                    attack = 0.10
-                    defence = 0.10
-                    movement = 0.05
-                }
+            effect = {
+                custom_effect_tooltip = TSM_SF_FOREST_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_forest_4 = 1 popup = no } }
             }
         }
         reward_5 = {
             mastery = 60
-            category_rangers = {
-                max_organisation = 10
-                soft_attack = 0.10
-                breakthrough = 0.10
+            effect = {
+                custom_effect_tooltip = TSM_SF_FOREST_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_forest_5 = 1 popup = no } }
             }
         }
     }
 }
 
 rangers_2 = {
-    track = { special_forces_first special_forces_second special_forces_third special_forces_fourth }
+    track = { special_forces_first special_forces_second special_forces_third special_forces_fourth special_forces_fifth }
     name = SUBDOCTRINE_RANGERS_2
     description = SUBDOCTRINE_RANGERS_2_DESC
     icon = GFX_rangers_jungle_training_medium
@@ -620,8 +383,6 @@ rangers_2 = {
     xp_cost = 60
     xp_type = army
 
-    xor = { rangers_1 }
-
     mastery = {
         multiplier = 6
         categories = {
@@ -629,117 +390,64 @@ rangers_2 = {
         }
     }
 
-    available = {
-        always = yes
-    }
-
-    visible = {
-        always = yes
-    }
+    available = { always = yes }
+    visible = { always = yes }
 
     ai_will_do = {
         base = 1
         modifier = {
             factor = 25
-            OR = {
-                original_tag = SIA
-                original_tag = RAJ
-                original_tag = BRM
-            }
+            OR = { original_tag = SIA original_tag = RAJ original_tag = BRM }
         }
     }
 
-    # EFFECTS
+    # EFFECTS Ã¢â‚¬â€ Jungle (Maxed Vanilla Jungle Rangers: Jungle +35/25/25%, Hot Acclim +35%)
+    acclimatization_hot_climate_gain_factor = 0.10
     effect = {
         unlock_subunit = rangers_support
-    }
-    rangers_special_forces_contribution_factor = -0.25
-    rangers_support = {
-        jungle = {
-            attack = 0.10
-            defence = 0.10
-            movement = 0.10
-        }
-    }
-    category_rangers = {
-        acclimatization_hot_climate_gain_factor = 0.25
-        jungle = {
-            attack = 0.10
-            defence = 0.10
-            movement = 0.05
-        }
+        custom_effect_tooltip = TSM_SF_JUNGLE_BASE_TT
+        hidden_effect = { set_technology = { tsm_sf_jungle_0 = 1 popup = no } }
     }
 
     rewards = {
         reward_1 = {
             mastery = 60
-            acclimatization_hot_climate_gain_factor = 0.10
-            acclimatization_cold_climate_gain_factor = 0.10
-            rangers_support = {
-                jungle = {
-                    attack = 0.05
-                    defence = 0.05
-                    movement = 0.05
-                }
-                forest = {
-                    attack = 0.05
-                    defence = 0.05
-                    movement = 0.05
-                }
-            }
-            category_rangers = {
-                jungle = {
-                    movement = 0.05
-                }
-                forest = {
-                    movement = 0.05
-                }
-                marsh = {
-                    movement = 0.05
-                }
-                river = {
-                    movement = 0.05
-                }
-                desert = {
-                    movement = 0.05
-                }
+            acclimatization_hot_climate_gain_factor = 0.05
+            effect = {
+                custom_effect_tooltip = TSM_SF_JUNGLE_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_jungle_1 = 1 popup = no } }
             }
         }
         reward_2 = {
             mastery = 60
-            category_rangers = {
-                initiative = 0.02
-                default_morale = 0.05
-                max_organisation = 10
-                soft_attack = 0.10
-                defense = 0.05
+            acclimatization_hot_climate_gain_factor = 0.05
+            effect = {
+                custom_effect_tooltip = TSM_SF_JUNGLE_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_jungle_2 = 1 popup = no } }
             }
         }
         reward_3 = {
             mastery = 60
-            special_forces_no_supply_grace = 36
-            artillery = {
-                battalion_mult = {
-                    category = category_rangers
-                    breakthrough = 0.15
-                }
+            acclimatization_hot_climate_gain_factor = 0.05
+            effect = {
+                custom_effect_tooltip = TSM_SF_JUNGLE_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_jungle_3 = 1 popup = no } }
             }
         }
         reward_4 = {
             mastery = 60
-            special_forces_training_time_factor = -0.1
-            rangers_special_forces_contribution_factor = -0.25
-            category_rangers = {
-                supply_consumption = -0.03
-                max_organisation = 10
+            acclimatization_hot_climate_gain_factor = 0.05
+            effect = {
+                custom_effect_tooltip = TSM_SF_JUNGLE_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_jungle_4 = 1 popup = no } }
             }
         }
         reward_5 = {
             mastery = 60
-            special_forces_attack_factor = 0.05
-            category_rangers = {
-                soft_attack = 0.05
-                breakthrough = 0.05
+            acclimatization_hot_climate_gain_factor = 0.05
+            effect = {
+                custom_effect_tooltip = TSM_SF_JUNGLE_STEP_TT
+                hidden_effect = { set_technology = { tsm_sf_jungle_5 = 1 popup = no } }
             }
         }
     }

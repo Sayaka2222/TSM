@@ -95,7 +95,7 @@ sub_units = {
 		rangers = yes
 
 		ai_priority = 2
-		priority = 400
+		priority = 601
 		active = no
 
 		type = {
@@ -131,24 +131,11 @@ sub_units = {
 		breakthrough = 0.2
 		need = {
 			infantry_equipment = 100
-			support_equipment = 14
+			support_equipment = 10
 		}
 
-		river = {
-			attack = 0.3
-		}
-		jungle = {
-			attack = 0.10
-		}
-		fort = {
-			attack = 0.10
-			movement = 0.1
-		}
-		forest = {
-			attack = 0.1
-		}
 		desert = {
-			movement = 0.15
+			movement = 0.2
 		}
 	}
 
@@ -198,26 +185,11 @@ sub_units = {
 		breakthrough = 0.2
 		need = {
 			infantry_equipment = 100
-			support_equipment = 14
+			support_equipment = 10
 		}
 
-		
-		river = {
-			attack = 0.3
-		}
-		jungle = {
-
-			attack = 0.10
-		}
-		fort = {
-			attack = 0.10
-			movement = 0.1
-		}
-		forest = {
-			attack = 0.1
-		}
 		desert = {
-			movement = 0.15
+			movement = 0.2
 		}
 	}
 
@@ -229,7 +201,7 @@ sub_units = {
 		rangers = yes
 
 		ai_priority = 2
-		priority = 400
+		priority = 601
 		active = no
 
 		type = {
@@ -265,24 +237,11 @@ sub_units = {
 		breakthrough = 0.2
 		need = {
 			infantry_equipment = 100
-			support_equipment = 14
+			support_equipment = 10
 		}
 
-		river = {
-			attack = 0.3
-		}
-		jungle = {
-			attack = 0.10
-		}
-		fort = {
-			attack = 0.10
-			movement = 0.1
-		}
-		forest = {
-			attack = 0.1
-		}
 		desert = {
-			movement = 0.15
+			movement = 0.2
 		}
 	}
 
@@ -294,7 +253,7 @@ sub_units = {
 		rangers = yes
 
 		ai_priority = 2
-		priority = 400
+		priority = 601
 		active = no
 
 		type = {
@@ -330,24 +289,11 @@ sub_units = {
 		breakthrough = 0.2
 		need = {
 			infantry_equipment = 100
-			support_equipment = 14
+			support_equipment = 10
 		}
 
-		river = {
-			attack = 0.3
-		}
-		jungle = {
-			attack = 0.10
-		}
-		fort = {
-			attack = 0.10
-			movement = 0.1
-		}
-		forest = {
-			attack = 0.1
-		}
 		desert = {
-			movement = 0.15
+			movement = 0.2
 		}
 	}
 
@@ -359,7 +305,7 @@ sub_units = {
 		rangers = yes
 
 		ai_priority = 2
-		priority = 400
+		priority = 601
 		active = no
 
 		type = {
@@ -395,24 +341,11 @@ sub_units = {
 		breakthrough = 0.2
 		need = {
 			infantry_equipment = 100
-			support_equipment = 14
+			support_equipment = 10
 		}
 
-		river = {
-			attack = 0.3
-		}
-		jungle = {
-			attack = 0.10
-		}
-		fort = {
-			attack = 0.10
-			movement = 0.1
-		}
-		forest = {
-			attack = 0.1
-		}
 		desert = {
-			movement = 0.15
+			movement = 0.2
 		}
 	}
 
@@ -424,7 +357,7 @@ sub_units = {
 		rangers = yes
 
 		ai_priority = 2
-		priority = 400
+		priority = 601
 		active = no
 
 		type = {
@@ -460,24 +393,11 @@ sub_units = {
 		breakthrough = 0.2
 		need = {
 			infantry_equipment = 100
-			support_equipment = 14
+			support_equipment = 10
 		}
 
-		river = {
-			attack = 0.3
-		}
-		jungle = {
-			attack = 0.10
-		}
-		fort = {
-			attack = 0.10
-			movement = 0.1
-		}
-		forest = {
-			attack = 0.1
-		}
 		desert = {
-			movement = 0.15
+			movement = 0.2
 		}
 	}
 
@@ -489,7 +409,7 @@ sub_units = {
 		rangers = yes
 
 		ai_priority = 2
-		priority = 400
+		priority = 601
 		active = no
 
 		type = {
@@ -525,24 +445,11 @@ sub_units = {
 		breakthrough = 0.2
 		need = {
 			infantry_equipment = 100
-			support_equipment = 14
+			support_equipment = 10
 		}
 
-		river = {
-			attack = 0.3
-		}
-		jungle = {
-			attack = 0.10
-		}
-		fort = {
-			attack = 0.10
-			movement = 0.1
-		}
-		forest = {
-			attack = 0.1
-		}
 		desert = {
-			movement = 0.15
+			movement = 0.2
 		}
 	}
 
@@ -554,7 +461,7 @@ sub_units = {
 		rangers = yes
 
 		ai_priority = 2
-		priority = 400
+		priority = 601
 		active = no
 
 		type = {
@@ -590,24 +497,11 @@ sub_units = {
 		breakthrough = 0.2
 		need = {
 			infantry_equipment = 100
-			support_equipment = 14
+			support_equipment = 10
 		}
 
-		river = {
-			attack = 0.3
-		}
-		jungle = {
-			attack = 0.10
-		}
-		fort = {
-			attack = 0.10
-			movement = 0.1
-		}
-		forest = {
-			attack = 0.1
-		}
 		desert = {
-			movement = 0.15
+			movement = 0.2
 		}
 	}
 
@@ -619,7 +513,7 @@ sub_units = {
 		rangers = yes
 
 		ai_priority = 2
-		priority = 400
+		priority = 601
 		active = no
 
 		type = {
@@ -655,24 +549,11 @@ sub_units = {
 		breakthrough = 0.2
 		need = {
 			infantry_equipment = 100
-			support_equipment = 14
+			support_equipment = 10
 		}
 
-		river = {
-			attack = 0.3
-		}
-		jungle = {
-			attack = 0.10
-		}
-		fort = {
-			attack = 0.10
-			movement = 0.1
-		}
-		forest = {
-			attack = 0.1
-		}
 		desert = {
-			movement = 0.15
+			movement = 0.2
 		}
 	}
 
@@ -684,7 +565,7 @@ sub_units = {
 		rangers = yes
 
 		ai_priority = 2
-		priority = 400
+		priority = 601
 		active = no
 
 		type = {
@@ -720,24 +601,11 @@ sub_units = {
 		breakthrough = 0.2
 		need = {
 			infantry_equipment = 100
-			support_equipment = 14
+			support_equipment = 10
 		}
 
-		river = {
-			attack = 0.3
-		}
-		jungle = {
-			attack = 0.10
-		}
-		fort = {
-			attack = 0.10
-			movement = 0.1
-		}
-		forest = {
-			attack = 0.1
-		}
 		desert = {
-			movement = 0.15
+			movement = 0.2
 		}
 	}
 	ast_commandos = {
@@ -748,7 +616,7 @@ sub_units = {
 		rangers = yes
 
 		ai_priority = 2
-		priority = 400
+		priority = 601
 		active = no
 
 		type = {
@@ -784,24 +652,11 @@ sub_units = {
 		breakthrough = 0.2
 		need = {
 			infantry_equipment = 100
-			support_equipment = 14
+			support_equipment = 10
 		}
 
-		river = {
-			attack = 0.3
-		}
-		jungle = {
-			attack = 0.10
-		}
-		fort = {
-			attack = 0.10
-			movement = 0.1
-		}
-		forest = {
-			attack = 0.1
-		}
 		desert = {
-			movement = 0.15
+			movement = 0.2
 		}
 	}
 	nzl_commandos = {
@@ -812,7 +667,7 @@ sub_units = {
 		rangers = yes
 
 		ai_priority = 2
-		priority = 400
+		priority = 601
 		active = no
 
 		type = {
@@ -848,24 +703,11 @@ sub_units = {
 		breakthrough = 0.2
 		need = {
 			infantry_equipment = 100
-			support_equipment = 14
+			support_equipment = 10
 		}
 
-		river = {
-			attack = 0.3
-		}
-		jungle = {
-			attack = 0.10
-		}
-		fort = {
-			attack = 0.10
-			movement = 0.1
-		}
-		forest = {
-			attack = 0.1
-		}
 		desert = {
-			movement = 0.15
+			movement = 0.2
 		}
 	}
 	saf_commandos = {
@@ -876,7 +718,7 @@ sub_units = {
 		rangers = yes
 
 		ai_priority = 2
-		priority = 400
+		priority = 601
 		active = no
 
 		type = {
@@ -912,24 +754,11 @@ sub_units = {
 		breakthrough = 0.2
 		need = {
 			infantry_equipment = 100
-			support_equipment = 14
+			support_equipment = 10
 		}
 
-		river = {
-			attack = 0.3
-		}
-		jungle = {
-			attack = 0.10
-		}
-		fort = {
-			attack = 0.10
-			movement = 0.1
-		}
-		forest = {
-			attack = 0.1
-		}
 		desert = {
-			movement = 0.15
+			movement = 0.2
 		}
 	}
 	raj_gurkha_rifles = {
@@ -940,7 +769,7 @@ sub_units = {
 		rangers = yes
 
 		ai_priority = 2
-		priority = 400
+		priority = 601
 		active = no
 
 		type = {
@@ -976,24 +805,11 @@ sub_units = {
 		breakthrough = 0.2
 		need = {
 			infantry_equipment = 100
-			support_equipment = 14
+			support_equipment = 10
 		}
 
-		river = {
-			attack = 0.3
-		}
-		jungle = {
-			attack = 0.10
-		}
-		fort = {
-			attack = 0.10
-			movement = 0.1
-		}
-		forest = {
-			attack = 0.1
-		}
 		desert = {
-			movement = 0.15
+			movement = 0.2
 		}
 	}
 	mex_rurales = {
@@ -1004,7 +820,7 @@ sub_units = {
 		rangers = yes
 
 		ai_priority = 2
-		priority = 400
+		priority = 601
 		active = no
 
 		type = {
@@ -1040,24 +856,11 @@ sub_units = {
 		breakthrough = 0.2
 		need = {
 			infantry_equipment = 100
-			support_equipment = 14
+			support_equipment = 10
 		}
 
-		river = {
-			attack = 0.3
-		}
-		jungle = {
-			attack = 0.10
-		}
-		fort = {
-			attack = 0.10
-			movement = 0.1
-		}
-		forest = {
-			attack = 0.1
-		}
 		desert = {
-			movement = 0.15
+			movement = 0.2
 		}
 	}
 	hun_honved = {
@@ -1068,7 +871,7 @@ sub_units = {
 		rangers = yes
 
 		ai_priority = 2
-		priority = 400
+		priority = 601
 		active = no
 
 		type = {
@@ -1104,24 +907,11 @@ sub_units = {
 		breakthrough = 0.2
 		need = {
 			infantry_equipment = 100
-			support_equipment = 14
+			support_equipment = 10
 		}
 
-		river = {
-			attack = 0.3
-		}
-		jungle = {
-			attack = 0.10
-		}
-		fort = {
-			attack = 0.10
-			movement = 0.1
-		}
-		forest = {
-			attack = 0.1
-		}
 		desert = {
-			movement = 0.15
+			movement = 0.2
 		}
 	}
 	rom_vanatori = {
@@ -1132,7 +922,7 @@ sub_units = {
 		rangers = yes
 
 		ai_priority = 2
-		priority = 400
+		priority = 601
 		active = no
 
 		type = {
@@ -1168,24 +958,11 @@ sub_units = {
 		breakthrough = 0.2
 		need = {
 			infantry_equipment = 100
-			support_equipment = 14
+			support_equipment = 10
 		}
 
-		river = {
-			attack = 0.3
-		}
-		jungle = {
-			attack = 0.10
-		}
-		fort = {
-			attack = 0.10
-			movement = 0.1
-		}
-		forest = {
-			attack = 0.1
-		}
 		desert = {
-			movement = 0.15
+			movement = 0.2
 		}
 	}
 	bul_commandos = {
@@ -1196,7 +973,7 @@ sub_units = {
 		rangers = yes
 
 		ai_priority = 2
-		priority = 400
+		priority = 601
 		active = no
 
 		type = {
@@ -1232,24 +1009,11 @@ sub_units = {
 		breakthrough = 0.2
 		need = {
 			infantry_equipment = 100
-			support_equipment = 14
+			support_equipment = 10
 		}
 
-		river = {
-			attack = 0.3
-		}
-		jungle = {
-			attack = 0.10
-		}
-		fort = {
-			attack = 0.10
-			movement = 0.1
-		}
-		forest = {
-			attack = 0.1
-		}
 		desert = {
-			movement = 0.15
+			movement = 0.2
 		}
 	}
 	fin_jaegers = {
@@ -1260,7 +1024,7 @@ sub_units = {
 		rangers = yes
 
 		ai_priority = 2
-		priority = 400
+		priority = 601
 		active = no
 
 		type = {
@@ -1296,24 +1060,11 @@ sub_units = {
 		breakthrough = 0.2
 		need = {
 			infantry_equipment = 100
-			support_equipment = 14
+			support_equipment = 10
 		}
 
-		river = {
-			attack = 0.3
-		}
-		jungle = {
-			attack = 0.10
-		}
-		fort = {
-			attack = 0.10
-			movement = 0.1
-		}
-		forest = {
-			attack = 0.1
-		}
 		desert = {
-			movement = 0.15
+			movement = 0.2
 		}
 	}
 	sia_rangers = {
@@ -1324,7 +1075,7 @@ sub_units = {
 		rangers = yes
 
 		ai_priority = 2
-		priority = 400
+		priority = 601
 		active = no
 
 		type = {
@@ -1360,24 +1111,11 @@ sub_units = {
 		breakthrough = 0.2
 		need = {
 			infantry_equipment = 100
-			support_equipment = 14
+			support_equipment = 10
 		}
 
-		river = {
-			attack = 0.3
-		}
-		jungle = {
-			attack = 0.10
-		}
-		fort = {
-			attack = 0.10
-			movement = 0.1
-		}
-		forest = {
-			attack = 0.1
-		}
 		desert = {
-			movement = 0.15
+			movement = 0.2
 		}
 	}
 	man_bannermen = {
@@ -1388,7 +1126,7 @@ sub_units = {
 		rangers = yes
 
 		ai_priority = 2
-		priority = 400
+		priority = 601
 		active = no
 
 		type = {
@@ -1424,24 +1162,11 @@ sub_units = {
 		breakthrough = 0.2
 		need = {
 			infantry_equipment = 100
-			support_equipment = 14
+			support_equipment = 10
 		}
 
-		river = {
-			attack = 0.3
-		}
-		jungle = {
-			attack = 0.10
-		}
-		fort = {
-			attack = 0.10
-			movement = 0.1
-		}
-		forest = {
-			attack = 0.1
-		}
 		desert = {
-			movement = 0.15
+			movement = 0.2
 		}
 	}
 	spr_legion = {
@@ -1452,7 +1177,7 @@ sub_units = {
 		rangers = yes
 
 		ai_priority = 2
-		priority = 400
+		priority = 601
 		active = no
 
 		type = {
@@ -1488,24 +1213,11 @@ sub_units = {
 		breakthrough = 0.2
 		need = {
 			infantry_equipment = 100
-			support_equipment = 14
+			support_equipment = 10
 		}
 
-		river = {
-			attack = 0.3
-		}
-		jungle = {
-			attack = 0.10
-		}
-		fort = {
-			attack = 0.10
-			movement = 0.1
-		}
-		forest = {
-			attack = 0.1
-		}
 		desert = {
-			movement = 0.15
+			movement = 0.2
 		}
 	}
 	pol_cichociemni = {
@@ -1516,7 +1228,7 @@ sub_units = {
 		rangers = yes
 
 		ai_priority = 2
-		priority = 400
+		priority = 601
 		active = no
 
 		type = {
@@ -1552,24 +1264,11 @@ sub_units = {
 		breakthrough = 0.2
 		need = {
 			infantry_equipment = 100
-			support_equipment = 14
+			support_equipment = 10
 		}
 
-		river = {
-			attack = 0.3
-		}
-		jungle = {
-			attack = 0.10
-		}
-		fort = {
-			attack = 0.10
-			movement = 0.1
-		}
-		forest = {
-			attack = 0.1
-		}
 		desert = {
-			movement = 0.15
+			movement = 0.2
 		}
 	}
 	chi_dare_to_die = {
@@ -1580,7 +1279,7 @@ sub_units = {
 		rangers = yes
 
 		ai_priority = 2
-		priority = 400
+		priority = 601
 		active = no
 
 		type = {
@@ -1616,24 +1315,11 @@ sub_units = {
 		breakthrough = 0.2
 		need = {
 			infantry_equipment = 100
-			support_equipment = 14
+			support_equipment = 10
 		}
 
-		river = {
-			attack = 0.3
-		}
-		jungle = {
-			attack = 0.10
-		}
-		fort = {
-			attack = 0.10
-			movement = 0.1
-		}
-		forest = {
-			attack = 0.1
-		}
 		desert = {
-			movement = 0.15
+			movement = 0.2
 		}
 	}
 	jungletroop = {
@@ -1681,13 +1367,8 @@ sub_units = {
 			support_equipment = 14
 		}
 
-		jungle = {
-			attack = 0.2
-			defence = 0.05
-			movement = 0.1
-		}
-		amphibious = {
-			attack = 0.1
+		desert = {
+			movement = 0.2
 		}
 	}
 
@@ -1737,20 +1418,10 @@ sub_units = {
 			infantry_equipment = 100
 			support_equipment = 14
 		}
+
 		desert = {
 			movement = 0.2
 		}
-		urban = {
-			attack = 0.15
-			movement = 0.1
-			defence = 0.05
-
-		}
-		fort = {
-			attack = 0.10
-			movement = 0.1
-		}
-
 	}
 	
 	ss = {
@@ -1799,20 +1470,10 @@ sub_units = {
 			infantry_equipment = 100
 			support_equipment = 20
 		}
-		urban = {
-			attack = 0.15
-			movement = 0.1
-			defence = 0.05
 
-		}
 		desert = {
 			movement = 0.2
 		}
-		fort = {
-			attack = 0.10
-			movement = 0.1
-		}
-
 	}
 
 	desertinfantry = {
@@ -1861,11 +1522,8 @@ sub_units = {
 		}
 
 		desert = {
-			attack = 0.1
-			defence = 0.075
-			movement = 0.3
+			movement = 0.2
 		}
-
 	}
 
 	bicycle_battalion = {
@@ -1986,14 +1644,9 @@ sub_units = {
 			infantry_equipment = 100
 			support_equipment = 12
 		}
-		river = {
-			attack = 0.3
-		}
+
 		desert = {
 			movement = 0.2
-		}
-		amphibious = {
-			attack = 0.4
 		}
 	}
 	marine_commando  = {
@@ -2046,14 +1699,9 @@ sub_units = {
 			infantry_equipment = 100
 			support_equipment = 34
 		}
-		river = {
-			attack = 0.3
-		}
+
 		desert = {
 			movement = 0.2
-		}
-		amphibious = {
-			attack = 0.4
 		}
 	}
 	
@@ -2104,27 +1752,10 @@ sub_units = {
 			infantry_equipment = 100
 			support_equipment = 12
 		}
-		fort = {
-			attack = 0.10
-			movement = 0.1
-		}
 
-		river = {
-			attack = 0.3
-		}
 		desert = {
-			movement = 0.15
+			movement = 0.2
 		}
-		hills = {
-			attack = 0.1
-		}
-		mountain = {
-			attack = 0.2
-			movement = 0.1
-		}
-
-
-
 	}
 
 	# paratrooper = {

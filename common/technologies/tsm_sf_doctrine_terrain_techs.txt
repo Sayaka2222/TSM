@@ -1,0 +1,4178 @@
+technologies = {
+	tsm_sf_snow_0 = {
+		ranger_battalion = {
+			need = { support_equipment = 2 }
+			snow = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		paratrooper = {
+			need = { support_equipment = 2 }
+			snow = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		guards_infantry = {
+			need = { support_equipment = 2 }
+			snow = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		waffen_ss = {
+			need = { support_equipment = 2 }
+			snow = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		sas_infantry = {
+			need = { support_equipment = 2 }
+			snow = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		us_rangers = {
+			need = { support_equipment = 2 }
+			snow = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		foreign_legion = {
+			need = { support_equipment = 2 }
+			snow = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		bersaglieri_infantry = {
+			need = { support_equipment = 2 }
+			snow = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		imperial_guards = {
+			need = { support_equipment = 2 }
+			snow = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		can_commandos = {
+			need = { support_equipment = 2 }
+			snow = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		ast_commandos = {
+			need = { support_equipment = 2 }
+			snow = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		nzl_commandos = {
+			need = { support_equipment = 2 }
+			snow = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		saf_commandos = {
+			need = { support_equipment = 2 }
+			snow = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		raj_gurkha_rifles = {
+			need = { support_equipment = 2 }
+			snow = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		mex_rurales = {
+			need = { support_equipment = 2 }
+			snow = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		hun_honved = {
+			need = { support_equipment = 2 }
+			snow = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		rom_vanatori = {
+			need = { support_equipment = 2 }
+			snow = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		bul_commandos = {
+			need = { support_equipment = 2 }
+			snow = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		fin_jaegers = {
+			need = { support_equipment = 2 }
+			snow = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		sia_rangers = {
+			need = { support_equipment = 2 }
+			snow = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		man_bannermen = {
+			need = { support_equipment = 2 }
+			snow = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		spr_legion = {
+			need = { support_equipment = 2 }
+			snow = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		pol_cichociemni = {
+			need = { support_equipment = 2 }
+			snow = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		chi_dare_to_die = {
+			need = { support_equipment = 2 }
+			snow = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+	}
+	tsm_sf_snow_1 = {
+		ranger_battalion = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		paratrooper = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		guards_infantry = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		waffen_ss = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		sas_infantry = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		us_rangers = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		foreign_legion = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		bersaglieri_infantry = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		imperial_guards = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		can_commandos = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		ast_commandos = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		nzl_commandos = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		saf_commandos = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		raj_gurkha_rifles = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		mex_rurales = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		hun_honved = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		rom_vanatori = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		bul_commandos = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		fin_jaegers = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		sia_rangers = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		man_bannermen = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		spr_legion = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		pol_cichociemni = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		chi_dare_to_die = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+	}
+	tsm_sf_snow_2 = {
+		ranger_battalion = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		paratrooper = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		guards_infantry = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		waffen_ss = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		sas_infantry = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		us_rangers = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		foreign_legion = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		bersaglieri_infantry = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		imperial_guards = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		can_commandos = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		ast_commandos = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		nzl_commandos = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		saf_commandos = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		raj_gurkha_rifles = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		mex_rurales = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		hun_honved = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		rom_vanatori = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		bul_commandos = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		fin_jaegers = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		sia_rangers = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		man_bannermen = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		spr_legion = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		pol_cichociemni = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		chi_dare_to_die = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+	}
+	tsm_sf_snow_3 = {
+		ranger_battalion = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		paratrooper = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		guards_infantry = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		waffen_ss = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		sas_infantry = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		us_rangers = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		foreign_legion = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		bersaglieri_infantry = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		imperial_guards = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		can_commandos = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		ast_commandos = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		nzl_commandos = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		saf_commandos = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		raj_gurkha_rifles = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		mex_rurales = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		hun_honved = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		rom_vanatori = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		bul_commandos = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		fin_jaegers = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		sia_rangers = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		man_bannermen = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		spr_legion = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		pol_cichociemni = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		chi_dare_to_die = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+	}
+	tsm_sf_snow_4 = {
+		ranger_battalion = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		paratrooper = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		guards_infantry = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		waffen_ss = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		sas_infantry = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		us_rangers = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		foreign_legion = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		bersaglieri_infantry = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		imperial_guards = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		can_commandos = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		ast_commandos = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		nzl_commandos = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		saf_commandos = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		raj_gurkha_rifles = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		mex_rurales = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		hun_honved = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		rom_vanatori = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		bul_commandos = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		fin_jaegers = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		sia_rangers = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		man_bannermen = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		spr_legion = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		pol_cichociemni = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		chi_dare_to_die = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+	}
+	tsm_sf_snow_5 = {
+		ranger_battalion = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		paratrooper = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		guards_infantry = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		waffen_ss = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		sas_infantry = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		us_rangers = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		foreign_legion = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		bersaglieri_infantry = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		imperial_guards = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		can_commandos = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		ast_commandos = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		nzl_commandos = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		saf_commandos = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		raj_gurkha_rifles = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		mex_rurales = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		hun_honved = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		rom_vanatori = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		bul_commandos = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		fin_jaegers = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		sia_rangers = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		man_bannermen = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		spr_legion = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		pol_cichociemni = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		chi_dare_to_die = {
+			snow = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+	}
+	tsm_sf_mtn_0 = {
+		ranger_battalion = {
+			need = { support_equipment = 2 }
+			mountain = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			hills = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		paratrooper = {
+			need = { support_equipment = 2 }
+			mountain = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			hills = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		guards_infantry = {
+			need = { support_equipment = 2 }
+			mountain = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			hills = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		waffen_ss = {
+			need = { support_equipment = 2 }
+			mountain = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			hills = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		sas_infantry = {
+			need = { support_equipment = 2 }
+			mountain = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			hills = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		us_rangers = {
+			need = { support_equipment = 2 }
+			mountain = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			hills = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		foreign_legion = {
+			need = { support_equipment = 2 }
+			mountain = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			hills = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		bersaglieri_infantry = {
+			need = { support_equipment = 2 }
+			mountain = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			hills = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		imperial_guards = {
+			need = { support_equipment = 2 }
+			mountain = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			hills = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		can_commandos = {
+			need = { support_equipment = 2 }
+			mountain = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			hills = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		ast_commandos = {
+			need = { support_equipment = 2 }
+			mountain = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			hills = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		nzl_commandos = {
+			need = { support_equipment = 2 }
+			mountain = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			hills = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		saf_commandos = {
+			need = { support_equipment = 2 }
+			mountain = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			hills = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		raj_gurkha_rifles = {
+			need = { support_equipment = 2 }
+			mountain = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			hills = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		mex_rurales = {
+			need = { support_equipment = 2 }
+			mountain = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			hills = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		hun_honved = {
+			need = { support_equipment = 2 }
+			mountain = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			hills = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		rom_vanatori = {
+			need = { support_equipment = 2 }
+			mountain = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			hills = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		bul_commandos = {
+			need = { support_equipment = 2 }
+			mountain = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			hills = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		fin_jaegers = {
+			need = { support_equipment = 2 }
+			mountain = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			hills = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		sia_rangers = {
+			need = { support_equipment = 2 }
+			mountain = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			hills = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		man_bannermen = {
+			need = { support_equipment = 2 }
+			mountain = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			hills = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		spr_legion = {
+			need = { support_equipment = 2 }
+			mountain = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			hills = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		pol_cichociemni = {
+			need = { support_equipment = 2 }
+			mountain = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			hills = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		chi_dare_to_die = {
+			need = { support_equipment = 2 }
+			mountain = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			hills = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+	}
+	tsm_sf_mtn_1 = {
+		ranger_battalion = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		paratrooper = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		guards_infantry = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		waffen_ss = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		sas_infantry = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		us_rangers = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		foreign_legion = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		bersaglieri_infantry = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		imperial_guards = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		can_commandos = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		ast_commandos = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		nzl_commandos = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		saf_commandos = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		raj_gurkha_rifles = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		mex_rurales = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		hun_honved = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		rom_vanatori = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		bul_commandos = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		fin_jaegers = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		sia_rangers = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		man_bannermen = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		spr_legion = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		pol_cichociemni = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		chi_dare_to_die = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+	}
+	tsm_sf_mtn_2 = {
+		ranger_battalion = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		paratrooper = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		guards_infantry = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		waffen_ss = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		sas_infantry = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		us_rangers = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		foreign_legion = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		bersaglieri_infantry = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		imperial_guards = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		can_commandos = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		ast_commandos = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		nzl_commandos = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		saf_commandos = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		raj_gurkha_rifles = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		mex_rurales = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		hun_honved = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		rom_vanatori = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		bul_commandos = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		fin_jaegers = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		sia_rangers = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		man_bannermen = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		spr_legion = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		pol_cichociemni = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		chi_dare_to_die = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+	}
+	tsm_sf_mtn_3 = {
+		ranger_battalion = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		paratrooper = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		guards_infantry = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		waffen_ss = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		sas_infantry = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		us_rangers = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		foreign_legion = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		bersaglieri_infantry = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		imperial_guards = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		can_commandos = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		ast_commandos = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		nzl_commandos = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		saf_commandos = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		raj_gurkha_rifles = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		mex_rurales = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		hun_honved = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		rom_vanatori = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		bul_commandos = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		fin_jaegers = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		sia_rangers = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		man_bannermen = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		spr_legion = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		pol_cichociemni = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		chi_dare_to_die = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+	}
+	tsm_sf_mtn_4 = {
+		ranger_battalion = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		paratrooper = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		guards_infantry = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		waffen_ss = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		sas_infantry = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		us_rangers = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		foreign_legion = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		bersaglieri_infantry = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		imperial_guards = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		can_commandos = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		ast_commandos = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		nzl_commandos = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		saf_commandos = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		raj_gurkha_rifles = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		mex_rurales = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		hun_honved = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		rom_vanatori = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		bul_commandos = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		fin_jaegers = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		sia_rangers = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		man_bannermen = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		spr_legion = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		pol_cichociemni = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		chi_dare_to_die = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+	}
+	tsm_sf_mtn_5 = {
+		ranger_battalion = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		paratrooper = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		guards_infantry = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		waffen_ss = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		sas_infantry = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		us_rangers = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		foreign_legion = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		bersaglieri_infantry = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		imperial_guards = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		can_commandos = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		ast_commandos = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		nzl_commandos = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		saf_commandos = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		raj_gurkha_rifles = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		mex_rurales = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		hun_honved = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		rom_vanatori = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		bul_commandos = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		fin_jaegers = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		sia_rangers = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		man_bannermen = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		spr_legion = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		pol_cichociemni = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+		chi_dare_to_die = {
+			mountain = { attack = 0.08 defence = 0.03 movement = 0.06 }
+			hills = { attack = 0.03 movement = 0.02 }
+		}
+	}
+	tsm_sf_rivmarsh_0 = {
+		ranger_battalion = {
+			need = { support_equipment = 2 }
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		paratrooper = {
+			need = { support_equipment = 2 }
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		guards_infantry = {
+			need = { support_equipment = 2 }
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		waffen_ss = {
+			need = { support_equipment = 2 }
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		sas_infantry = {
+			need = { support_equipment = 2 }
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		us_rangers = {
+			need = { support_equipment = 2 }
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		foreign_legion = {
+			need = { support_equipment = 2 }
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		bersaglieri_infantry = {
+			need = { support_equipment = 2 }
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		imperial_guards = {
+			need = { support_equipment = 2 }
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		can_commandos = {
+			need = { support_equipment = 2 }
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		ast_commandos = {
+			need = { support_equipment = 2 }
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		nzl_commandos = {
+			need = { support_equipment = 2 }
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		saf_commandos = {
+			need = { support_equipment = 2 }
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		raj_gurkha_rifles = {
+			need = { support_equipment = 2 }
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		mex_rurales = {
+			need = { support_equipment = 2 }
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		hun_honved = {
+			need = { support_equipment = 2 }
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		rom_vanatori = {
+			need = { support_equipment = 2 }
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		bul_commandos = {
+			need = { support_equipment = 2 }
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		fin_jaegers = {
+			need = { support_equipment = 2 }
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		sia_rangers = {
+			need = { support_equipment = 2 }
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		man_bannermen = {
+			need = { support_equipment = 2 }
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		spr_legion = {
+			need = { support_equipment = 2 }
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		pol_cichociemni = {
+			need = { support_equipment = 2 }
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		chi_dare_to_die = {
+			need = { support_equipment = 2 }
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+	}
+	tsm_sf_rivmarsh_1 = {
+		ranger_battalion = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		paratrooper = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		guards_infantry = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		waffen_ss = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		sas_infantry = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		us_rangers = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		foreign_legion = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		bersaglieri_infantry = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		imperial_guards = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		can_commandos = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		ast_commandos = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		nzl_commandos = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		saf_commandos = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		raj_gurkha_rifles = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		mex_rurales = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		hun_honved = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		rom_vanatori = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		bul_commandos = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		fin_jaegers = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		sia_rangers = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		man_bannermen = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		spr_legion = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		pol_cichociemni = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		chi_dare_to_die = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+	}
+	tsm_sf_rivmarsh_2 = {
+		ranger_battalion = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		paratrooper = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		guards_infantry = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		waffen_ss = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		sas_infantry = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		us_rangers = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		foreign_legion = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		bersaglieri_infantry = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		imperial_guards = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		can_commandos = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		ast_commandos = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		nzl_commandos = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		saf_commandos = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		raj_gurkha_rifles = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		mex_rurales = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		hun_honved = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		rom_vanatori = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		bul_commandos = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		fin_jaegers = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		sia_rangers = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		man_bannermen = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		spr_legion = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		pol_cichociemni = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		chi_dare_to_die = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+	}
+	tsm_sf_rivmarsh_3 = {
+		ranger_battalion = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		paratrooper = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		guards_infantry = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		waffen_ss = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		sas_infantry = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		us_rangers = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		foreign_legion = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		bersaglieri_infantry = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		imperial_guards = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		can_commandos = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		ast_commandos = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		nzl_commandos = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		saf_commandos = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		raj_gurkha_rifles = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		mex_rurales = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		hun_honved = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		rom_vanatori = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		bul_commandos = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		fin_jaegers = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		sia_rangers = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		man_bannermen = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		spr_legion = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		pol_cichociemni = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		chi_dare_to_die = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+	}
+	tsm_sf_rivmarsh_4 = {
+		ranger_battalion = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		paratrooper = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		guards_infantry = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		waffen_ss = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		sas_infantry = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		us_rangers = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		foreign_legion = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		bersaglieri_infantry = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		imperial_guards = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		can_commandos = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		ast_commandos = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		nzl_commandos = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		saf_commandos = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		raj_gurkha_rifles = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		mex_rurales = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		hun_honved = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		rom_vanatori = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		bul_commandos = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		fin_jaegers = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		sia_rangers = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		man_bannermen = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		spr_legion = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		pol_cichociemni = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		chi_dare_to_die = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+	}
+	tsm_sf_rivmarsh_5 = {
+		ranger_battalion = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		paratrooper = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		guards_infantry = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		waffen_ss = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		sas_infantry = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		us_rangers = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		foreign_legion = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		bersaglieri_infantry = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		imperial_guards = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		can_commandos = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		ast_commandos = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		nzl_commandos = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		saf_commandos = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		raj_gurkha_rifles = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		mex_rurales = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		hun_honved = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		rom_vanatori = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		bul_commandos = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		fin_jaegers = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		sia_rangers = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		man_bannermen = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		spr_legion = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		pol_cichociemni = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+		chi_dare_to_die = {
+			river = { attack = 0.05 }
+			marsh = { attack = 0.05 }
+		}
+	}
+	tsm_sf_amphib_0 = {
+		ranger_battalion = {
+			need = { support_equipment = 2 }
+			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+		}
+		paratrooper = {
+			need = { support_equipment = 2 }
+			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+		}
+		guards_infantry = {
+			need = { support_equipment = 2 }
+			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+		}
+		waffen_ss = {
+			need = { support_equipment = 2 }
+			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+		}
+		sas_infantry = {
+			need = { support_equipment = 2 }
+			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+		}
+		us_rangers = {
+			need = { support_equipment = 2 }
+			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+		}
+		foreign_legion = {
+			need = { support_equipment = 2 }
+			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+		}
+		bersaglieri_infantry = {
+			need = { support_equipment = 2 }
+			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+		}
+		imperial_guards = {
+			need = { support_equipment = 2 }
+			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+		}
+		can_commandos = {
+			need = { support_equipment = 2 }
+			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+		}
+		ast_commandos = {
+			need = { support_equipment = 2 }
+			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+		}
+		nzl_commandos = {
+			need = { support_equipment = 2 }
+			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+		}
+		saf_commandos = {
+			need = { support_equipment = 2 }
+			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+		}
+		raj_gurkha_rifles = {
+			need = { support_equipment = 2 }
+			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+		}
+		mex_rurales = {
+			need = { support_equipment = 2 }
+			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+		}
+		hun_honved = {
+			need = { support_equipment = 2 }
+			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+		}
+		rom_vanatori = {
+			need = { support_equipment = 2 }
+			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+		}
+		bul_commandos = {
+			need = { support_equipment = 2 }
+			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+		}
+		fin_jaegers = {
+			need = { support_equipment = 2 }
+			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+		}
+		sia_rangers = {
+			need = { support_equipment = 2 }
+			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+		}
+		man_bannermen = {
+			need = { support_equipment = 2 }
+			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+		}
+		spr_legion = {
+			need = { support_equipment = 2 }
+			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+		}
+		pol_cichociemni = {
+			need = { support_equipment = 2 }
+			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+		}
+		chi_dare_to_die = {
+			need = { support_equipment = 2 }
+			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+		}
+	}
+	tsm_sf_amphib_1 = {
+		ranger_battalion = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		paratrooper = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		guards_infantry = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		waffen_ss = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		sas_infantry = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		us_rangers = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		foreign_legion = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		bersaglieri_infantry = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		imperial_guards = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		can_commandos = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		ast_commandos = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		nzl_commandos = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		saf_commandos = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		raj_gurkha_rifles = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		mex_rurales = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		hun_honved = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		rom_vanatori = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		bul_commandos = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		fin_jaegers = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		sia_rangers = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		man_bannermen = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		spr_legion = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		pol_cichociemni = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		chi_dare_to_die = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+	}
+	tsm_sf_amphib_2 = {
+		ranger_battalion = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		paratrooper = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		guards_infantry = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		waffen_ss = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		sas_infantry = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		us_rangers = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		foreign_legion = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		bersaglieri_infantry = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		imperial_guards = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		can_commandos = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		ast_commandos = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		nzl_commandos = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		saf_commandos = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		raj_gurkha_rifles = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		mex_rurales = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		hun_honved = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		rom_vanatori = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		bul_commandos = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		fin_jaegers = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		sia_rangers = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		man_bannermen = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		spr_legion = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		pol_cichociemni = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		chi_dare_to_die = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+	}
+	tsm_sf_amphib_3 = {
+		ranger_battalion = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		paratrooper = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		guards_infantry = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		waffen_ss = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		sas_infantry = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		us_rangers = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		foreign_legion = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		bersaglieri_infantry = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		imperial_guards = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		can_commandos = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		ast_commandos = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		nzl_commandos = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		saf_commandos = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		raj_gurkha_rifles = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		mex_rurales = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		hun_honved = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		rom_vanatori = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		bul_commandos = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		fin_jaegers = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		sia_rangers = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		man_bannermen = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		spr_legion = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		pol_cichociemni = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		chi_dare_to_die = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+	}
+	tsm_sf_amphib_4 = {
+		ranger_battalion = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		paratrooper = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		guards_infantry = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		waffen_ss = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		sas_infantry = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		us_rangers = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		foreign_legion = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		bersaglieri_infantry = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		imperial_guards = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		can_commandos = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		ast_commandos = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		nzl_commandos = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		saf_commandos = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		raj_gurkha_rifles = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		mex_rurales = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		hun_honved = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		rom_vanatori = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		bul_commandos = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		fin_jaegers = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		sia_rangers = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		man_bannermen = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		spr_legion = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		pol_cichociemni = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		chi_dare_to_die = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+	}
+	tsm_sf_amphib_5 = {
+		ranger_battalion = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		paratrooper = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		guards_infantry = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		waffen_ss = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		sas_infantry = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		us_rangers = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		foreign_legion = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		bersaglieri_infantry = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		imperial_guards = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		can_commandos = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		ast_commandos = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		nzl_commandos = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		saf_commandos = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		raj_gurkha_rifles = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		mex_rurales = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		hun_honved = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		rom_vanatori = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		bul_commandos = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		fin_jaegers = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		sia_rangers = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		man_bannermen = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		spr_legion = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		pol_cichociemni = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+		chi_dare_to_die = {
+			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+		}
+	}
+	tsm_sf_forest_0 = {
+		ranger_battalion = {
+			need = { support_equipment = 2 }
+			forest = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		paratrooper = {
+			need = { support_equipment = 2 }
+			forest = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		guards_infantry = {
+			need = { support_equipment = 2 }
+			forest = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		waffen_ss = {
+			need = { support_equipment = 2 }
+			forest = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		sas_infantry = {
+			need = { support_equipment = 2 }
+			forest = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		us_rangers = {
+			need = { support_equipment = 2 }
+			forest = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		foreign_legion = {
+			need = { support_equipment = 2 }
+			forest = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		bersaglieri_infantry = {
+			need = { support_equipment = 2 }
+			forest = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		imperial_guards = {
+			need = { support_equipment = 2 }
+			forest = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		can_commandos = {
+			need = { support_equipment = 2 }
+			forest = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		ast_commandos = {
+			need = { support_equipment = 2 }
+			forest = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		nzl_commandos = {
+			need = { support_equipment = 2 }
+			forest = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		saf_commandos = {
+			need = { support_equipment = 2 }
+			forest = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		raj_gurkha_rifles = {
+			need = { support_equipment = 2 }
+			forest = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		mex_rurales = {
+			need = { support_equipment = 2 }
+			forest = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		hun_honved = {
+			need = { support_equipment = 2 }
+			forest = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		rom_vanatori = {
+			need = { support_equipment = 2 }
+			forest = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		bul_commandos = {
+			need = { support_equipment = 2 }
+			forest = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		fin_jaegers = {
+			need = { support_equipment = 2 }
+			forest = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		sia_rangers = {
+			need = { support_equipment = 2 }
+			forest = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		man_bannermen = {
+			need = { support_equipment = 2 }
+			forest = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		spr_legion = {
+			need = { support_equipment = 2 }
+			forest = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		pol_cichociemni = {
+			need = { support_equipment = 2 }
+			forest = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		chi_dare_to_die = {
+			need = { support_equipment = 2 }
+			forest = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+	}
+	tsm_sf_forest_1 = {
+		ranger_battalion = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		paratrooper = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		guards_infantry = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		waffen_ss = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		sas_infantry = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		us_rangers = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		foreign_legion = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		bersaglieri_infantry = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		imperial_guards = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		can_commandos = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		ast_commandos = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		nzl_commandos = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		saf_commandos = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		raj_gurkha_rifles = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		mex_rurales = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		hun_honved = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		rom_vanatori = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		bul_commandos = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		fin_jaegers = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		sia_rangers = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		man_bannermen = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		spr_legion = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		pol_cichociemni = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		chi_dare_to_die = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+	}
+	tsm_sf_forest_2 = {
+		ranger_battalion = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		paratrooper = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		guards_infantry = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		waffen_ss = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		sas_infantry = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		us_rangers = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		foreign_legion = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		bersaglieri_infantry = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		imperial_guards = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		can_commandos = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		ast_commandos = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		nzl_commandos = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		saf_commandos = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		raj_gurkha_rifles = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		mex_rurales = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		hun_honved = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		rom_vanatori = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		bul_commandos = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		fin_jaegers = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		sia_rangers = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		man_bannermen = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		spr_legion = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		pol_cichociemni = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		chi_dare_to_die = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+	}
+	tsm_sf_forest_3 = {
+		ranger_battalion = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		paratrooper = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		guards_infantry = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		waffen_ss = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		sas_infantry = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		us_rangers = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		foreign_legion = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		bersaglieri_infantry = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		imperial_guards = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		can_commandos = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		ast_commandos = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		nzl_commandos = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		saf_commandos = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		raj_gurkha_rifles = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		mex_rurales = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		hun_honved = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		rom_vanatori = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		bul_commandos = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		fin_jaegers = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		sia_rangers = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		man_bannermen = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		spr_legion = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		pol_cichociemni = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		chi_dare_to_die = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+	}
+	tsm_sf_forest_4 = {
+		ranger_battalion = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		paratrooper = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		guards_infantry = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		waffen_ss = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		sas_infantry = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		us_rangers = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		foreign_legion = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		bersaglieri_infantry = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		imperial_guards = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		can_commandos = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		ast_commandos = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		nzl_commandos = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		saf_commandos = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		raj_gurkha_rifles = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		mex_rurales = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		hun_honved = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		rom_vanatori = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		bul_commandos = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		fin_jaegers = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		sia_rangers = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		man_bannermen = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		spr_legion = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		pol_cichociemni = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		chi_dare_to_die = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+	}
+	tsm_sf_forest_5 = {
+		ranger_battalion = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		paratrooper = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		guards_infantry = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		waffen_ss = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		sas_infantry = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		us_rangers = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		foreign_legion = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		bersaglieri_infantry = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		imperial_guards = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		can_commandos = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		ast_commandos = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		nzl_commandos = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		saf_commandos = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		raj_gurkha_rifles = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		mex_rurales = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		hun_honved = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		rom_vanatori = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		bul_commandos = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		fin_jaegers = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		sia_rangers = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		man_bannermen = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		spr_legion = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		pol_cichociemni = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+		chi_dare_to_die = {
+			forest = { attack = 0.03 defence = 0.03 movement = 0.03 }
+		}
+	}
+	tsm_sf_jungle_0 = {
+		ranger_battalion = {
+			need = { support_equipment = 2 }
+			jungle = { attack = 0.10 defence = 0.05 movement = 0.05 }
+		}
+		paratrooper = {
+			need = { support_equipment = 2 }
+			jungle = { attack = 0.10 defence = 0.05 movement = 0.05 }
+		}
+		guards_infantry = {
+			need = { support_equipment = 2 }
+			jungle = { attack = 0.10 defence = 0.05 movement = 0.05 }
+		}
+		waffen_ss = {
+			need = { support_equipment = 2 }
+			jungle = { attack = 0.10 defence = 0.05 movement = 0.05 }
+		}
+		sas_infantry = {
+			need = { support_equipment = 2 }
+			jungle = { attack = 0.10 defence = 0.05 movement = 0.05 }
+		}
+		us_rangers = {
+			need = { support_equipment = 2 }
+			jungle = { attack = 0.10 defence = 0.05 movement = 0.05 }
+		}
+		foreign_legion = {
+			need = { support_equipment = 2 }
+			jungle = { attack = 0.10 defence = 0.05 movement = 0.05 }
+		}
+		bersaglieri_infantry = {
+			need = { support_equipment = 2 }
+			jungle = { attack = 0.10 defence = 0.05 movement = 0.05 }
+		}
+		imperial_guards = {
+			need = { support_equipment = 2 }
+			jungle = { attack = 0.10 defence = 0.05 movement = 0.05 }
+		}
+		can_commandos = {
+			need = { support_equipment = 2 }
+			jungle = { attack = 0.10 defence = 0.05 movement = 0.05 }
+		}
+		ast_commandos = {
+			need = { support_equipment = 2 }
+			jungle = { attack = 0.10 defence = 0.05 movement = 0.05 }
+		}
+		nzl_commandos = {
+			need = { support_equipment = 2 }
+			jungle = { attack = 0.10 defence = 0.05 movement = 0.05 }
+		}
+		saf_commandos = {
+			need = { support_equipment = 2 }
+			jungle = { attack = 0.10 defence = 0.05 movement = 0.05 }
+		}
+		raj_gurkha_rifles = {
+			need = { support_equipment = 2 }
+			jungle = { attack = 0.10 defence = 0.05 movement = 0.05 }
+		}
+		mex_rurales = {
+			need = { support_equipment = 2 }
+			jungle = { attack = 0.10 defence = 0.05 movement = 0.05 }
+		}
+		hun_honved = {
+			need = { support_equipment = 2 }
+			jungle = { attack = 0.10 defence = 0.05 movement = 0.05 }
+		}
+		rom_vanatori = {
+			need = { support_equipment = 2 }
+			jungle = { attack = 0.10 defence = 0.05 movement = 0.05 }
+		}
+		bul_commandos = {
+			need = { support_equipment = 2 }
+			jungle = { attack = 0.10 defence = 0.05 movement = 0.05 }
+		}
+		fin_jaegers = {
+			need = { support_equipment = 2 }
+			jungle = { attack = 0.10 defence = 0.05 movement = 0.05 }
+		}
+		sia_rangers = {
+			need = { support_equipment = 2 }
+			jungle = { attack = 0.10 defence = 0.05 movement = 0.05 }
+		}
+		man_bannermen = {
+			need = { support_equipment = 2 }
+			jungle = { attack = 0.10 defence = 0.05 movement = 0.05 }
+		}
+		spr_legion = {
+			need = { support_equipment = 2 }
+			jungle = { attack = 0.10 defence = 0.05 movement = 0.05 }
+		}
+		pol_cichociemni = {
+			need = { support_equipment = 2 }
+			jungle = { attack = 0.10 defence = 0.05 movement = 0.05 }
+		}
+		chi_dare_to_die = {
+			need = { support_equipment = 2 }
+			jungle = { attack = 0.10 defence = 0.05 movement = 0.05 }
+		}
+	}
+	tsm_sf_jungle_1 = {
+		ranger_battalion = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		paratrooper = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		guards_infantry = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		waffen_ss = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		sas_infantry = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		us_rangers = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		foreign_legion = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		bersaglieri_infantry = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		imperial_guards = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		can_commandos = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		ast_commandos = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		nzl_commandos = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		saf_commandos = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		raj_gurkha_rifles = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		mex_rurales = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		hun_honved = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		rom_vanatori = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		bul_commandos = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		fin_jaegers = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		sia_rangers = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		man_bannermen = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		spr_legion = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		pol_cichociemni = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		chi_dare_to_die = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+	}
+	tsm_sf_jungle_2 = {
+		ranger_battalion = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		paratrooper = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		guards_infantry = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		waffen_ss = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		sas_infantry = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		us_rangers = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		foreign_legion = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		bersaglieri_infantry = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		imperial_guards = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		can_commandos = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		ast_commandos = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		nzl_commandos = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		saf_commandos = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		raj_gurkha_rifles = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		mex_rurales = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		hun_honved = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		rom_vanatori = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		bul_commandos = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		fin_jaegers = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		sia_rangers = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		man_bannermen = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		spr_legion = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		pol_cichociemni = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		chi_dare_to_die = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+	}
+	tsm_sf_jungle_3 = {
+		ranger_battalion = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		paratrooper = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		guards_infantry = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		waffen_ss = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		sas_infantry = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		us_rangers = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		foreign_legion = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		bersaglieri_infantry = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		imperial_guards = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		can_commandos = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		ast_commandos = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		nzl_commandos = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		saf_commandos = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		raj_gurkha_rifles = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		mex_rurales = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		hun_honved = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		rom_vanatori = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		bul_commandos = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		fin_jaegers = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		sia_rangers = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		man_bannermen = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		spr_legion = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		pol_cichociemni = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		chi_dare_to_die = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+	}
+	tsm_sf_jungle_4 = {
+		ranger_battalion = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		paratrooper = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		guards_infantry = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		waffen_ss = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		sas_infantry = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		us_rangers = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		foreign_legion = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		bersaglieri_infantry = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		imperial_guards = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		can_commandos = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		ast_commandos = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		nzl_commandos = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		saf_commandos = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		raj_gurkha_rifles = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		mex_rurales = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		hun_honved = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		rom_vanatori = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		bul_commandos = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		fin_jaegers = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		sia_rangers = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		man_bannermen = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		spr_legion = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		pol_cichociemni = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		chi_dare_to_die = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+	}
+	tsm_sf_jungle_5 = {
+		ranger_battalion = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		paratrooper = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		guards_infantry = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		waffen_ss = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		sas_infantry = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		us_rangers = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		foreign_legion = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		bersaglieri_infantry = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		imperial_guards = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		can_commandos = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		ast_commandos = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		nzl_commandos = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		saf_commandos = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		raj_gurkha_rifles = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		mex_rurales = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		hun_honved = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		rom_vanatori = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		bul_commandos = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		fin_jaegers = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		sia_rangers = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		man_bannermen = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		spr_legion = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		pol_cichociemni = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+		chi_dare_to_die = {
+			jungle = { attack = 0.05 defence = 0.04 movement = 0.04 }
+		}
+	}
+	tsm_sf_desert_0 = {
+		ranger_battalion = {
+			need = { support_equipment = 2 }
+			desert = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		paratrooper = {
+			need = { support_equipment = 2 }
+			desert = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		guards_infantry = {
+			need = { support_equipment = 2 }
+			desert = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		waffen_ss = {
+			need = { support_equipment = 2 }
+			desert = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		sas_infantry = {
+			need = { support_equipment = 2 }
+			desert = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		us_rangers = {
+			need = { support_equipment = 2 }
+			desert = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		foreign_legion = {
+			need = { support_equipment = 2 }
+			desert = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		bersaglieri_infantry = {
+			need = { support_equipment = 2 }
+			desert = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		imperial_guards = {
+			need = { support_equipment = 2 }
+			desert = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		can_commandos = {
+			need = { support_equipment = 2 }
+			desert = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		ast_commandos = {
+			need = { support_equipment = 2 }
+			desert = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		nzl_commandos = {
+			need = { support_equipment = 2 }
+			desert = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		saf_commandos = {
+			need = { support_equipment = 2 }
+			desert = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		raj_gurkha_rifles = {
+			need = { support_equipment = 2 }
+			desert = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		mex_rurales = {
+			need = { support_equipment = 2 }
+			desert = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		hun_honved = {
+			need = { support_equipment = 2 }
+			desert = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		rom_vanatori = {
+			need = { support_equipment = 2 }
+			desert = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		bul_commandos = {
+			need = { support_equipment = 2 }
+			desert = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		fin_jaegers = {
+			need = { support_equipment = 2 }
+			desert = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		sia_rangers = {
+			need = { support_equipment = 2 }
+			desert = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		man_bannermen = {
+			need = { support_equipment = 2 }
+			desert = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		spr_legion = {
+			need = { support_equipment = 2 }
+			desert = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		pol_cichociemni = {
+			need = { support_equipment = 2 }
+			desert = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+		chi_dare_to_die = {
+			need = { support_equipment = 2 }
+			desert = { attack = 0.05 defence = 0.05 movement = 0.05 }
+		}
+	}
+	tsm_sf_desert_1 = {
+		ranger_battalion = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		paratrooper = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		guards_infantry = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		waffen_ss = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		sas_infantry = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		us_rangers = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		foreign_legion = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		bersaglieri_infantry = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		imperial_guards = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		can_commandos = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		ast_commandos = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		nzl_commandos = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		saf_commandos = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		raj_gurkha_rifles = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		mex_rurales = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		hun_honved = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		rom_vanatori = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		bul_commandos = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		fin_jaegers = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		sia_rangers = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		man_bannermen = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		spr_legion = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		pol_cichociemni = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		chi_dare_to_die = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+	}
+	tsm_sf_desert_2 = {
+		ranger_battalion = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		paratrooper = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		guards_infantry = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		waffen_ss = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		sas_infantry = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		us_rangers = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		foreign_legion = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		bersaglieri_infantry = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		imperial_guards = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		can_commandos = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		ast_commandos = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		nzl_commandos = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		saf_commandos = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		raj_gurkha_rifles = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		mex_rurales = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		hun_honved = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		rom_vanatori = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		bul_commandos = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		fin_jaegers = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		sia_rangers = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		man_bannermen = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		spr_legion = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		pol_cichociemni = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		chi_dare_to_die = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+	}
+	tsm_sf_desert_3 = {
+		ranger_battalion = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		paratrooper = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		guards_infantry = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		waffen_ss = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		sas_infantry = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		us_rangers = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		foreign_legion = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		bersaglieri_infantry = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		imperial_guards = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		can_commandos = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		ast_commandos = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		nzl_commandos = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		saf_commandos = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		raj_gurkha_rifles = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		mex_rurales = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		hun_honved = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		rom_vanatori = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		bul_commandos = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		fin_jaegers = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		sia_rangers = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		man_bannermen = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		spr_legion = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		pol_cichociemni = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		chi_dare_to_die = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+	}
+	tsm_sf_desert_4 = {
+		ranger_battalion = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		paratrooper = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		guards_infantry = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		waffen_ss = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		sas_infantry = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		us_rangers = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		foreign_legion = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		bersaglieri_infantry = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		imperial_guards = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		can_commandos = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		ast_commandos = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		nzl_commandos = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		saf_commandos = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		raj_gurkha_rifles = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		mex_rurales = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		hun_honved = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		rom_vanatori = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		bul_commandos = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		fin_jaegers = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		sia_rangers = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		man_bannermen = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		spr_legion = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		pol_cichociemni = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		chi_dare_to_die = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+	}
+	tsm_sf_desert_5 = {
+		ranger_battalion = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		paratrooper = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		guards_infantry = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		waffen_ss = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		sas_infantry = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		us_rangers = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		foreign_legion = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		bersaglieri_infantry = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		imperial_guards = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		can_commandos = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		ast_commandos = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		nzl_commandos = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		saf_commandos = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		raj_gurkha_rifles = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		mex_rurales = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		hun_honved = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		rom_vanatori = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		bul_commandos = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		fin_jaegers = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		sia_rangers = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		man_bannermen = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		spr_legion = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		pol_cichociemni = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+		chi_dare_to_die = {
+			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+		}
+	}
+	tsm_sf_urban_0 = {
+		ranger_battalion = {
+			need = { support_equipment = 2 }
+			urban = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			fort = { attack = 0.05 }
+		}
+		paratrooper = {
+			need = { support_equipment = 2 }
+			urban = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			fort = { attack = 0.05 }
+		}
+		guards_infantry = {
+			need = { support_equipment = 2 }
+			urban = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			fort = { attack = 0.05 }
+		}
+		waffen_ss = {
+			need = { support_equipment = 2 }
+			urban = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			fort = { attack = 0.05 }
+		}
+		sas_infantry = {
+			need = { support_equipment = 2 }
+			urban = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			fort = { attack = 0.05 }
+		}
+		us_rangers = {
+			need = { support_equipment = 2 }
+			urban = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			fort = { attack = 0.05 }
+		}
+		foreign_legion = {
+			need = { support_equipment = 2 }
+			urban = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			fort = { attack = 0.05 }
+		}
+		bersaglieri_infantry = {
+			need = { support_equipment = 2 }
+			urban = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			fort = { attack = 0.05 }
+		}
+		imperial_guards = {
+			need = { support_equipment = 2 }
+			urban = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			fort = { attack = 0.05 }
+		}
+		can_commandos = {
+			need = { support_equipment = 2 }
+			urban = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			fort = { attack = 0.05 }
+		}
+		ast_commandos = {
+			need = { support_equipment = 2 }
+			urban = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			fort = { attack = 0.05 }
+		}
+		nzl_commandos = {
+			need = { support_equipment = 2 }
+			urban = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			fort = { attack = 0.05 }
+		}
+		saf_commandos = {
+			need = { support_equipment = 2 }
+			urban = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			fort = { attack = 0.05 }
+		}
+		raj_gurkha_rifles = {
+			need = { support_equipment = 2 }
+			urban = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			fort = { attack = 0.05 }
+		}
+		mex_rurales = {
+			need = { support_equipment = 2 }
+			urban = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			fort = { attack = 0.05 }
+		}
+		hun_honved = {
+			need = { support_equipment = 2 }
+			urban = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			fort = { attack = 0.05 }
+		}
+		rom_vanatori = {
+			need = { support_equipment = 2 }
+			urban = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			fort = { attack = 0.05 }
+		}
+		bul_commandos = {
+			need = { support_equipment = 2 }
+			urban = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			fort = { attack = 0.05 }
+		}
+		fin_jaegers = {
+			need = { support_equipment = 2 }
+			urban = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			fort = { attack = 0.05 }
+		}
+		sia_rangers = {
+			need = { support_equipment = 2 }
+			urban = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			fort = { attack = 0.05 }
+		}
+		man_bannermen = {
+			need = { support_equipment = 2 }
+			urban = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			fort = { attack = 0.05 }
+		}
+		spr_legion = {
+			need = { support_equipment = 2 }
+			urban = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			fort = { attack = 0.05 }
+		}
+		pol_cichociemni = {
+			need = { support_equipment = 2 }
+			urban = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			fort = { attack = 0.05 }
+		}
+		chi_dare_to_die = {
+			need = { support_equipment = 2 }
+			urban = { attack = 0.05 defence = 0.05 movement = 0.05 }
+			fort = { attack = 0.05 }
+		}
+	}
+	tsm_sf_urban_1 = {
+		ranger_battalion = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		paratrooper = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		guards_infantry = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		waffen_ss = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		sas_infantry = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		us_rangers = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		foreign_legion = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		bersaglieri_infantry = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		imperial_guards = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		can_commandos = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		ast_commandos = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		nzl_commandos = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		saf_commandos = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		raj_gurkha_rifles = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		mex_rurales = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		hun_honved = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		rom_vanatori = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		bul_commandos = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		fin_jaegers = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		sia_rangers = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		man_bannermen = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		spr_legion = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		pol_cichociemni = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		chi_dare_to_die = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+	}
+	tsm_sf_urban_2 = {
+		ranger_battalion = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		paratrooper = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		guards_infantry = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		waffen_ss = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		sas_infantry = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		us_rangers = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		foreign_legion = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		bersaglieri_infantry = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		imperial_guards = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		can_commandos = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		ast_commandos = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		nzl_commandos = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		saf_commandos = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		raj_gurkha_rifles = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		mex_rurales = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		hun_honved = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		rom_vanatori = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		bul_commandos = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		fin_jaegers = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		sia_rangers = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		man_bannermen = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		spr_legion = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		pol_cichociemni = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		chi_dare_to_die = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+	}
+	tsm_sf_urban_3 = {
+		ranger_battalion = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		paratrooper = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		guards_infantry = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		waffen_ss = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		sas_infantry = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		us_rangers = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		foreign_legion = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		bersaglieri_infantry = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		imperial_guards = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		can_commandos = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		ast_commandos = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		nzl_commandos = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		saf_commandos = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		raj_gurkha_rifles = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		mex_rurales = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		hun_honved = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		rom_vanatori = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		bul_commandos = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		fin_jaegers = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		sia_rangers = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		man_bannermen = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		spr_legion = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		pol_cichociemni = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		chi_dare_to_die = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+	}
+	tsm_sf_urban_4 = {
+		ranger_battalion = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		paratrooper = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		guards_infantry = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		waffen_ss = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		sas_infantry = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		us_rangers = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		foreign_legion = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		bersaglieri_infantry = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		imperial_guards = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		can_commandos = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		ast_commandos = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		nzl_commandos = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		saf_commandos = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		raj_gurkha_rifles = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		mex_rurales = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		hun_honved = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		rom_vanatori = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		bul_commandos = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		fin_jaegers = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		sia_rangers = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		man_bannermen = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		spr_legion = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		pol_cichociemni = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		chi_dare_to_die = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+	}
+	tsm_sf_urban_5 = {
+		ranger_battalion = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		paratrooper = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		guards_infantry = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		waffen_ss = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		sas_infantry = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		us_rangers = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		foreign_legion = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		bersaglieri_infantry = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		imperial_guards = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		can_commandos = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		ast_commandos = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		nzl_commandos = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		saf_commandos = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		raj_gurkha_rifles = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		mex_rurales = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		hun_honved = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		rom_vanatori = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		bul_commandos = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		fin_jaegers = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		sia_rangers = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		man_bannermen = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		spr_legion = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		pol_cichociemni = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+		chi_dare_to_die = {
+			urban = { attack = 0.02 defence = 0.02 movement = 0.01 }
+			fort = { attack = 0.04 }
+		}
+	}
+}

@@ -40,6 +40,44 @@ on_actions = {
 							popup = no
 						}
 					}
+					if = {
+						limit = { NOT = { has_template_containing_unit = guards_infantry } }
+						division_template = {
+							name = "Guards Infantry"
+							regiments = {
+								guards_infantry = { x = 0 y = 0 }
+								guards_infantry = { x = 0 y = 1 }
+								guards_infantry = { x = 0 y = 2 }
+								guards_infantry = { x = 0 y = 3 }
+								guards_infantry = { x = 0 y = 4 }
+								guards_infantry = { x = 0 y = 5 }
+								guards_infantry = { x = 1 y = 0 }
+								guards_infantry = { x = 1 y = 1 }
+								guards_infantry = { x = 1 y = 2 }
+								guards_infantry = { x = 1 y = 3 }
+								guards_infantry = { x = 1 y = 4 }
+								guards_infantry = { x = 2 y = 0 }
+								guards_infantry = { x = 2 y = 1 }
+								anti_tank_brigade = { x = 2 y = 2 }
+								anti_tank_brigade = { x = 2 y = 3 }
+								anti_air_brigade = { x = 2 y = 4 }
+								artillery_brigade = { x = 3 y = 0 }
+								artillery_brigade = { x = 3 y = 1 }
+								artillery_brigade = { x = 3 y = 2 }
+								artillery_brigade = { x = 3 y = 3 }
+							}
+							regimental_support = {
+								anti_air = { x = 0 y = 0 }
+								anti_tank = { x = 1 y = 0 }
+							}
+							support = {
+								engineer = { x = 0 y = 0 }
+								recon = { x = 0 y = 1 }
+								signal_company = { x = 0 y = 2 }
+							}
+							priority = 2
+						}
+					}
 				}
 				else_if = {
 					limit = {
@@ -50,6 +88,44 @@ on_actions = {
 						set_technology = {
 							start_waffen_ss_tech = 1
 							popup = no
+						}
+					}
+					if = {
+						limit = { NOT = { has_template_containing_unit = waffen_ss } }
+						division_template = {
+							name = "Waffen-SS Division"
+							regiments = {
+								waffen_ss = { x = 0 y = 0 }
+								waffen_ss = { x = 0 y = 1 }
+								waffen_ss = { x = 0 y = 2 }
+								waffen_ss = { x = 0 y = 3 }
+								waffen_ss = { x = 0 y = 4 }
+								waffen_ss = { x = 0 y = 5 }
+								waffen_ss = { x = 1 y = 0 }
+								waffen_ss = { x = 1 y = 1 }
+								waffen_ss = { x = 1 y = 2 }
+								waffen_ss = { x = 1 y = 3 }
+								waffen_ss = { x = 1 y = 4 }
+								waffen_ss = { x = 2 y = 0 }
+								waffen_ss = { x = 2 y = 1 }
+								anti_tank_brigade = { x = 2 y = 2 }
+								anti_tank_brigade = { x = 2 y = 3 }
+								anti_air_brigade = { x = 2 y = 4 }
+								artillery_brigade = { x = 3 y = 0 }
+								artillery_brigade = { x = 3 y = 1 }
+								artillery_brigade = { x = 3 y = 2 }
+								artillery_brigade = { x = 3 y = 3 }
+							}
+							regimental_support = {
+								anti_air = { x = 0 y = 0 }
+								anti_tank = { x = 1 y = 0 }
+							}
+							support = {
+								engineer = { x = 0 y = 0 }
+								recon = { x = 0 y = 1 }
+								signal_company = { x = 0 y = 2 }
+							}
+							priority = 2
 						}
 					}
 				}
@@ -64,6 +140,44 @@ on_actions = {
 							popup = no
 						}
 					}
+					if = {
+						limit = { NOT = { has_template_containing_unit = sas_infantry } }
+						division_template = {
+							name = "SAS Division"
+							regiments = {
+								sas_infantry = { x = 0 y = 0 }
+								sas_infantry = { x = 0 y = 1 }
+								sas_infantry = { x = 0 y = 2 }
+								sas_infantry = { x = 0 y = 3 }
+								sas_infantry = { x = 0 y = 4 }
+								sas_infantry = { x = 0 y = 5 }
+								sas_infantry = { x = 1 y = 0 }
+								sas_infantry = { x = 1 y = 1 }
+								sas_infantry = { x = 1 y = 2 }
+								sas_infantry = { x = 1 y = 3 }
+								sas_infantry = { x = 1 y = 4 }
+								sas_infantry = { x = 2 y = 0 }
+								sas_infantry = { x = 2 y = 1 }
+								anti_tank_brigade = { x = 2 y = 2 }
+								anti_tank_brigade = { x = 2 y = 3 }
+								anti_air_brigade = { x = 2 y = 4 }
+								artillery_brigade = { x = 3 y = 0 }
+								artillery_brigade = { x = 3 y = 1 }
+								artillery_brigade = { x = 3 y = 2 }
+								artillery_brigade = { x = 3 y = 3 }
+							}
+							regimental_support = {
+								anti_air = { x = 0 y = 0 }
+								anti_tank = { x = 1 y = 0 }
+							}
+							support = {
+								engineer = { x = 0 y = 0 }
+								recon = { x = 0 y = 1 }
+								signal_company = { x = 0 y = 2 }
+							}
+							priority = 2
+						}
+					}
 				}
 				else_if = {
 					limit = {
@@ -74,6 +188,44 @@ on_actions = {
 						set_technology = {
 							start_us_rangers_tech = 1
 							popup = no
+						}
+					}
+					if = {
+						limit = { NOT = { has_template_containing_unit = us_rangers } }
+						division_template = {
+							name = "USMC Division"
+							regiments = {
+								us_rangers = { x = 0 y = 0 }
+								us_rangers = { x = 0 y = 1 }
+								us_rangers = { x = 0 y = 2 }
+								us_rangers = { x = 0 y = 3 }
+								us_rangers = { x = 0 y = 4 }
+								us_rangers = { x = 0 y = 5 }
+								us_rangers = { x = 1 y = 0 }
+								us_rangers = { x = 1 y = 1 }
+								us_rangers = { x = 1 y = 2 }
+								us_rangers = { x = 1 y = 3 }
+								us_rangers = { x = 1 y = 4 }
+								us_rangers = { x = 2 y = 0 }
+								us_rangers = { x = 2 y = 1 }
+								anti_tank_brigade = { x = 2 y = 2 }
+								anti_tank_brigade = { x = 2 y = 3 }
+								anti_air_brigade = { x = 2 y = 4 }
+								artillery_brigade = { x = 3 y = 0 }
+								artillery_brigade = { x = 3 y = 1 }
+								artillery_brigade = { x = 3 y = 2 }
+								artillery_brigade = { x = 3 y = 3 }
+							}
+							regimental_support = {
+								anti_air = { x = 0 y = 0 }
+								anti_tank = { x = 1 y = 0 }
+							}
+							support = {
+								engineer = { x = 0 y = 0 }
+								recon = { x = 0 y = 1 }
+								signal_company = { x = 0 y = 2 }
+							}
+							priority = 2
 						}
 					}
 				}
@@ -88,6 +240,44 @@ on_actions = {
 							popup = no
 						}
 					}
+					if = {
+						limit = { NOT = { has_template_containing_unit = foreign_legion } }
+						division_template = {
+							name = "Foreign Legion"
+							regiments = {
+								foreign_legion = { x = 0 y = 0 }
+								foreign_legion = { x = 0 y = 1 }
+								foreign_legion = { x = 0 y = 2 }
+								foreign_legion = { x = 0 y = 3 }
+								foreign_legion = { x = 0 y = 4 }
+								foreign_legion = { x = 0 y = 5 }
+								foreign_legion = { x = 1 y = 0 }
+								foreign_legion = { x = 1 y = 1 }
+								foreign_legion = { x = 1 y = 2 }
+								foreign_legion = { x = 1 y = 3 }
+								foreign_legion = { x = 1 y = 4 }
+								foreign_legion = { x = 2 y = 0 }
+								foreign_legion = { x = 2 y = 1 }
+								anti_tank_brigade = { x = 2 y = 2 }
+								anti_tank_brigade = { x = 2 y = 3 }
+								anti_air_brigade = { x = 2 y = 4 }
+								artillery_brigade = { x = 3 y = 0 }
+								artillery_brigade = { x = 3 y = 1 }
+								artillery_brigade = { x = 3 y = 2 }
+								artillery_brigade = { x = 3 y = 3 }
+							}
+							regimental_support = {
+								anti_air = { x = 0 y = 0 }
+								anti_tank = { x = 1 y = 0 }
+							}
+							support = {
+								engineer = { x = 0 y = 0 }
+								recon = { x = 0 y = 1 }
+								signal_company = { x = 0 y = 2 }
+							}
+							priority = 2
+						}
+					}
 				}
 				else_if = {
 					limit = {
@@ -98,6 +288,44 @@ on_actions = {
 						set_technology = {
 							start_bersaglieri_infantry_tech = 1
 							popup = no
+						}
+					}
+					if = {
+						limit = { NOT = { has_template_containing_unit = bersaglieri_infantry } }
+						division_template = {
+							name = "Bersaglieri Division"
+							regiments = {
+								bersaglieri_infantry = { x = 0 y = 0 }
+								bersaglieri_infantry = { x = 0 y = 1 }
+								bersaglieri_infantry = { x = 0 y = 2 }
+								bersaglieri_infantry = { x = 0 y = 3 }
+								bersaglieri_infantry = { x = 0 y = 4 }
+								bersaglieri_infantry = { x = 0 y = 5 }
+								bersaglieri_infantry = { x = 1 y = 0 }
+								bersaglieri_infantry = { x = 1 y = 1 }
+								bersaglieri_infantry = { x = 1 y = 2 }
+								bersaglieri_infantry = { x = 1 y = 3 }
+								bersaglieri_infantry = { x = 1 y = 4 }
+								bersaglieri_infantry = { x = 2 y = 0 }
+								bersaglieri_infantry = { x = 2 y = 1 }
+								anti_tank_brigade = { x = 2 y = 2 }
+								anti_tank_brigade = { x = 2 y = 3 }
+								anti_air_brigade = { x = 2 y = 4 }
+								artillery_brigade = { x = 3 y = 0 }
+								artillery_brigade = { x = 3 y = 1 }
+								artillery_brigade = { x = 3 y = 2 }
+								artillery_brigade = { x = 3 y = 3 }
+							}
+							regimental_support = {
+								anti_air = { x = 0 y = 0 }
+								anti_tank = { x = 1 y = 0 }
+							}
+							support = {
+								engineer = { x = 0 y = 0 }
+								recon = { x = 0 y = 1 }
+								signal_company = { x = 0 y = 2 }
+							}
+							priority = 2
 						}
 					}
 				}
@@ -112,6 +340,44 @@ on_actions = {
 							popup = no
 						}
 					}
+					if = {
+						limit = { NOT = { has_template_containing_unit = imperial_guards } }
+						division_template = {
+							name = "SNLF Division"
+							regiments = {
+								imperial_guards = { x = 0 y = 0 }
+								imperial_guards = { x = 0 y = 1 }
+								imperial_guards = { x = 0 y = 2 }
+								imperial_guards = { x = 0 y = 3 }
+								imperial_guards = { x = 0 y = 4 }
+								imperial_guards = { x = 0 y = 5 }
+								imperial_guards = { x = 1 y = 0 }
+								imperial_guards = { x = 1 y = 1 }
+								imperial_guards = { x = 1 y = 2 }
+								imperial_guards = { x = 1 y = 3 }
+								imperial_guards = { x = 1 y = 4 }
+								imperial_guards = { x = 2 y = 0 }
+								imperial_guards = { x = 2 y = 1 }
+								anti_tank_brigade = { x = 2 y = 2 }
+								anti_tank_brigade = { x = 2 y = 3 }
+								anti_air_brigade = { x = 2 y = 4 }
+								artillery_brigade = { x = 3 y = 0 }
+								artillery_brigade = { x = 3 y = 1 }
+								artillery_brigade = { x = 3 y = 2 }
+								artillery_brigade = { x = 3 y = 3 }
+							}
+							regimental_support = {
+								anti_air = { x = 0 y = 0 }
+								anti_tank = { x = 1 y = 0 }
+							}
+							support = {
+								engineer = { x = 0 y = 0 }
+								recon = { x = 0 y = 1 }
+								signal_company = { x = 0 y = 2 }
+							}
+							priority = 2
+						}
+					}
 				}
 				else_if = {
 					limit = {
@@ -122,6 +388,44 @@ on_actions = {
 						set_technology = {
 							start_can_commandos_tech = 1
 							popup = no
+						}
+					}
+					if = {
+						limit = { NOT = { has_template_containing_unit = can_commandos } }
+						division_template = {
+							name = "Devil's Brigade"
+							regiments = {
+								can_commandos = { x = 0 y = 0 }
+								can_commandos = { x = 0 y = 1 }
+								can_commandos = { x = 0 y = 2 }
+								can_commandos = { x = 0 y = 3 }
+								can_commandos = { x = 0 y = 4 }
+								can_commandos = { x = 0 y = 5 }
+								can_commandos = { x = 1 y = 0 }
+								can_commandos = { x = 1 y = 1 }
+								can_commandos = { x = 1 y = 2 }
+								can_commandos = { x = 1 y = 3 }
+								can_commandos = { x = 1 y = 4 }
+								can_commandos = { x = 2 y = 0 }
+								can_commandos = { x = 2 y = 1 }
+								anti_tank_brigade = { x = 2 y = 2 }
+								anti_tank_brigade = { x = 2 y = 3 }
+								anti_air_brigade = { x = 2 y = 4 }
+								artillery_brigade = { x = 3 y = 0 }
+								artillery_brigade = { x = 3 y = 1 }
+								artillery_brigade = { x = 3 y = 2 }
+								artillery_brigade = { x = 3 y = 3 }
+							}
+							regimental_support = {
+								anti_air = { x = 0 y = 0 }
+								anti_tank = { x = 1 y = 0 }
+							}
+							support = {
+								engineer = { x = 0 y = 0 }
+								recon = { x = 0 y = 1 }
+								signal_company = { x = 0 y = 2 }
+							}
+							priority = 2
 						}
 					}
 				}
@@ -136,6 +440,44 @@ on_actions = {
 							popup = no
 						}
 					}
+					if = {
+						limit = { NOT = { has_template_containing_unit = ast_commandos } }
+						division_template = {
+							name = "ANZAC Commandos"
+							regiments = {
+								ast_commandos = { x = 0 y = 0 }
+								ast_commandos = { x = 0 y = 1 }
+								ast_commandos = { x = 0 y = 2 }
+								ast_commandos = { x = 0 y = 3 }
+								ast_commandos = { x = 0 y = 4 }
+								ast_commandos = { x = 0 y = 5 }
+								ast_commandos = { x = 1 y = 0 }
+								ast_commandos = { x = 1 y = 1 }
+								ast_commandos = { x = 1 y = 2 }
+								ast_commandos = { x = 1 y = 3 }
+								ast_commandos = { x = 1 y = 4 }
+								ast_commandos = { x = 2 y = 0 }
+								ast_commandos = { x = 2 y = 1 }
+								anti_tank_brigade = { x = 2 y = 2 }
+								anti_tank_brigade = { x = 2 y = 3 }
+								anti_air_brigade = { x = 2 y = 4 }
+								artillery_brigade = { x = 3 y = 0 }
+								artillery_brigade = { x = 3 y = 1 }
+								artillery_brigade = { x = 3 y = 2 }
+								artillery_brigade = { x = 3 y = 3 }
+							}
+							regimental_support = {
+								anti_air = { x = 0 y = 0 }
+								anti_tank = { x = 1 y = 0 }
+							}
+							support = {
+								engineer = { x = 0 y = 0 }
+								recon = { x = 0 y = 1 }
+								signal_company = { x = 0 y = 2 }
+							}
+							priority = 2
+						}
+					}
 				}
 				else_if = {
 					limit = {
@@ -146,6 +488,44 @@ on_actions = {
 						set_technology = {
 							start_nzl_commandos_tech = 1
 							popup = no
+						}
+					}
+					if = {
+						limit = { NOT = { has_template_containing_unit = nzl_commandos } }
+						division_template = {
+							name = "Maori Battalion"
+							regiments = {
+								nzl_commandos = { x = 0 y = 0 }
+								nzl_commandos = { x = 0 y = 1 }
+								nzl_commandos = { x = 0 y = 2 }
+								nzl_commandos = { x = 0 y = 3 }
+								nzl_commandos = { x = 0 y = 4 }
+								nzl_commandos = { x = 0 y = 5 }
+								nzl_commandos = { x = 1 y = 0 }
+								nzl_commandos = { x = 1 y = 1 }
+								nzl_commandos = { x = 1 y = 2 }
+								nzl_commandos = { x = 1 y = 3 }
+								nzl_commandos = { x = 1 y = 4 }
+								nzl_commandos = { x = 2 y = 0 }
+								nzl_commandos = { x = 2 y = 1 }
+								anti_tank_brigade = { x = 2 y = 2 }
+								anti_tank_brigade = { x = 2 y = 3 }
+								anti_air_brigade = { x = 2 y = 4 }
+								artillery_brigade = { x = 3 y = 0 }
+								artillery_brigade = { x = 3 y = 1 }
+								artillery_brigade = { x = 3 y = 2 }
+								artillery_brigade = { x = 3 y = 3 }
+							}
+							regimental_support = {
+								anti_air = { x = 0 y = 0 }
+								anti_tank = { x = 1 y = 0 }
+							}
+							support = {
+								engineer = { x = 0 y = 0 }
+								recon = { x = 0 y = 1 }
+								signal_company = { x = 0 y = 2 }
+							}
+							priority = 2
 						}
 					}
 				}
@@ -160,6 +540,44 @@ on_actions = {
 							popup = no
 						}
 					}
+					if = {
+						limit = { NOT = { has_template_containing_unit = saf_commandos } }
+						division_template = {
+							name = "Springbok Commandos"
+							regiments = {
+								saf_commandos = { x = 0 y = 0 }
+								saf_commandos = { x = 0 y = 1 }
+								saf_commandos = { x = 0 y = 2 }
+								saf_commandos = { x = 0 y = 3 }
+								saf_commandos = { x = 0 y = 4 }
+								saf_commandos = { x = 0 y = 5 }
+								saf_commandos = { x = 1 y = 0 }
+								saf_commandos = { x = 1 y = 1 }
+								saf_commandos = { x = 1 y = 2 }
+								saf_commandos = { x = 1 y = 3 }
+								saf_commandos = { x = 1 y = 4 }
+								saf_commandos = { x = 2 y = 0 }
+								saf_commandos = { x = 2 y = 1 }
+								anti_tank_brigade = { x = 2 y = 2 }
+								anti_tank_brigade = { x = 2 y = 3 }
+								anti_air_brigade = { x = 2 y = 4 }
+								artillery_brigade = { x = 3 y = 0 }
+								artillery_brigade = { x = 3 y = 1 }
+								artillery_brigade = { x = 3 y = 2 }
+								artillery_brigade = { x = 3 y = 3 }
+							}
+							regimental_support = {
+								anti_air = { x = 0 y = 0 }
+								anti_tank = { x = 1 y = 0 }
+							}
+							support = {
+								engineer = { x = 0 y = 0 }
+								recon = { x = 0 y = 1 }
+								signal_company = { x = 0 y = 2 }
+							}
+							priority = 2
+						}
+					}
 				}
 				else_if = {
 					limit = {
@@ -170,6 +588,44 @@ on_actions = {
 						set_technology = {
 							start_raj_gurkha_rifles_tech = 1
 							popup = no
+						}
+					}
+					if = {
+						limit = { NOT = { has_template_containing_unit = raj_gurkha_rifles } }
+						division_template = {
+							name = "Gurkha Rifles"
+							regiments = {
+								raj_gurkha_rifles = { x = 0 y = 0 }
+								raj_gurkha_rifles = { x = 0 y = 1 }
+								raj_gurkha_rifles = { x = 0 y = 2 }
+								raj_gurkha_rifles = { x = 0 y = 3 }
+								raj_gurkha_rifles = { x = 0 y = 4 }
+								raj_gurkha_rifles = { x = 0 y = 5 }
+								raj_gurkha_rifles = { x = 1 y = 0 }
+								raj_gurkha_rifles = { x = 1 y = 1 }
+								raj_gurkha_rifles = { x = 1 y = 2 }
+								raj_gurkha_rifles = { x = 1 y = 3 }
+								raj_gurkha_rifles = { x = 1 y = 4 }
+								raj_gurkha_rifles = { x = 2 y = 0 }
+								raj_gurkha_rifles = { x = 2 y = 1 }
+								anti_tank_brigade = { x = 2 y = 2 }
+								anti_tank_brigade = { x = 2 y = 3 }
+								anti_air_brigade = { x = 2 y = 4 }
+								artillery_brigade = { x = 3 y = 0 }
+								artillery_brigade = { x = 3 y = 1 }
+								artillery_brigade = { x = 3 y = 2 }
+								artillery_brigade = { x = 3 y = 3 }
+							}
+							regimental_support = {
+								anti_air = { x = 0 y = 0 }
+								anti_tank = { x = 1 y = 0 }
+							}
+							support = {
+								engineer = { x = 0 y = 0 }
+								recon = { x = 0 y = 1 }
+								signal_company = { x = 0 y = 2 }
+							}
+							priority = 2
 						}
 					}
 				}
@@ -184,6 +640,44 @@ on_actions = {
 							popup = no
 						}
 					}
+					if = {
+						limit = { NOT = { has_template_containing_unit = mex_rurales } }
+						division_template = {
+							name = "Rurales Division"
+							regiments = {
+								mex_rurales = { x = 0 y = 0 }
+								mex_rurales = { x = 0 y = 1 }
+								mex_rurales = { x = 0 y = 2 }
+								mex_rurales = { x = 0 y = 3 }
+								mex_rurales = { x = 0 y = 4 }
+								mex_rurales = { x = 0 y = 5 }
+								mex_rurales = { x = 1 y = 0 }
+								mex_rurales = { x = 1 y = 1 }
+								mex_rurales = { x = 1 y = 2 }
+								mex_rurales = { x = 1 y = 3 }
+								mex_rurales = { x = 1 y = 4 }
+								mex_rurales = { x = 2 y = 0 }
+								mex_rurales = { x = 2 y = 1 }
+								anti_tank_brigade = { x = 2 y = 2 }
+								anti_tank_brigade = { x = 2 y = 3 }
+								anti_air_brigade = { x = 2 y = 4 }
+								artillery_brigade = { x = 3 y = 0 }
+								artillery_brigade = { x = 3 y = 1 }
+								artillery_brigade = { x = 3 y = 2 }
+								artillery_brigade = { x = 3 y = 3 }
+							}
+							regimental_support = {
+								anti_air = { x = 0 y = 0 }
+								anti_tank = { x = 1 y = 0 }
+							}
+							support = {
+								engineer = { x = 0 y = 0 }
+								recon = { x = 0 y = 1 }
+								signal_company = { x = 0 y = 2 }
+							}
+							priority = 2
+						}
+					}
 				}
 				else_if = {
 					limit = {
@@ -194,6 +688,44 @@ on_actions = {
 						set_technology = {
 							start_hun_honved_tech = 1
 							popup = no
+						}
+					}
+					if = {
+						limit = { NOT = { has_template_containing_unit = hun_honved } }
+						division_template = {
+							name = "HonvÃ©d Commandos"
+							regiments = {
+								hun_honved = { x = 0 y = 0 }
+								hun_honved = { x = 0 y = 1 }
+								hun_honved = { x = 0 y = 2 }
+								hun_honved = { x = 0 y = 3 }
+								hun_honved = { x = 0 y = 4 }
+								hun_honved = { x = 0 y = 5 }
+								hun_honved = { x = 1 y = 0 }
+								hun_honved = { x = 1 y = 1 }
+								hun_honved = { x = 1 y = 2 }
+								hun_honved = { x = 1 y = 3 }
+								hun_honved = { x = 1 y = 4 }
+								hun_honved = { x = 2 y = 0 }
+								hun_honved = { x = 2 y = 1 }
+								anti_tank_brigade = { x = 2 y = 2 }
+								anti_tank_brigade = { x = 2 y = 3 }
+								anti_air_brigade = { x = 2 y = 4 }
+								artillery_brigade = { x = 3 y = 0 }
+								artillery_brigade = { x = 3 y = 1 }
+								artillery_brigade = { x = 3 y = 2 }
+								artillery_brigade = { x = 3 y = 3 }
+							}
+							regimental_support = {
+								anti_air = { x = 0 y = 0 }
+								anti_tank = { x = 1 y = 0 }
+							}
+							support = {
+								engineer = { x = 0 y = 0 }
+								recon = { x = 0 y = 1 }
+								signal_company = { x = 0 y = 2 }
+							}
+							priority = 2
 						}
 					}
 				}
@@ -208,6 +740,44 @@ on_actions = {
 							popup = no
 						}
 					}
+					if = {
+						limit = { NOT = { has_template_containing_unit = rom_vanatori } }
+						division_template = {
+							name = "VÃ¢nÄƒtori Division"
+							regiments = {
+								rom_vanatori = { x = 0 y = 0 }
+								rom_vanatori = { x = 0 y = 1 }
+								rom_vanatori = { x = 0 y = 2 }
+								rom_vanatori = { x = 0 y = 3 }
+								rom_vanatori = { x = 0 y = 4 }
+								rom_vanatori = { x = 0 y = 5 }
+								rom_vanatori = { x = 1 y = 0 }
+								rom_vanatori = { x = 1 y = 1 }
+								rom_vanatori = { x = 1 y = 2 }
+								rom_vanatori = { x = 1 y = 3 }
+								rom_vanatori = { x = 1 y = 4 }
+								rom_vanatori = { x = 2 y = 0 }
+								rom_vanatori = { x = 2 y = 1 }
+								anti_tank_brigade = { x = 2 y = 2 }
+								anti_tank_brigade = { x = 2 y = 3 }
+								anti_air_brigade = { x = 2 y = 4 }
+								artillery_brigade = { x = 3 y = 0 }
+								artillery_brigade = { x = 3 y = 1 }
+								artillery_brigade = { x = 3 y = 2 }
+								artillery_brigade = { x = 3 y = 3 }
+							}
+							regimental_support = {
+								anti_air = { x = 0 y = 0 }
+								anti_tank = { x = 1 y = 0 }
+							}
+							support = {
+								engineer = { x = 0 y = 0 }
+								recon = { x = 0 y = 1 }
+								signal_company = { x = 0 y = 2 }
+							}
+							priority = 2
+						}
+					}
 				}
 				else_if = {
 					limit = {
@@ -218,6 +788,44 @@ on_actions = {
 						set_technology = {
 							start_bul_commandos_tech = 1
 							popup = no
+						}
+					}
+					if = {
+						limit = { NOT = { has_template_containing_unit = bul_commandos } }
+						division_template = {
+							name = "Balkan Jaegers"
+							regiments = {
+								bul_commandos = { x = 0 y = 0 }
+								bul_commandos = { x = 0 y = 1 }
+								bul_commandos = { x = 0 y = 2 }
+								bul_commandos = { x = 0 y = 3 }
+								bul_commandos = { x = 0 y = 4 }
+								bul_commandos = { x = 0 y = 5 }
+								bul_commandos = { x = 1 y = 0 }
+								bul_commandos = { x = 1 y = 1 }
+								bul_commandos = { x = 1 y = 2 }
+								bul_commandos = { x = 1 y = 3 }
+								bul_commandos = { x = 1 y = 4 }
+								bul_commandos = { x = 2 y = 0 }
+								bul_commandos = { x = 2 y = 1 }
+								anti_tank_brigade = { x = 2 y = 2 }
+								anti_tank_brigade = { x = 2 y = 3 }
+								anti_air_brigade = { x = 2 y = 4 }
+								artillery_brigade = { x = 3 y = 0 }
+								artillery_brigade = { x = 3 y = 1 }
+								artillery_brigade = { x = 3 y = 2 }
+								artillery_brigade = { x = 3 y = 3 }
+							}
+							regimental_support = {
+								anti_air = { x = 0 y = 0 }
+								anti_tank = { x = 1 y = 0 }
+							}
+							support = {
+								engineer = { x = 0 y = 0 }
+								recon = { x = 0 y = 1 }
+								signal_company = { x = 0 y = 2 }
+							}
+							priority = 2
 						}
 					}
 				}
@@ -232,6 +840,44 @@ on_actions = {
 							popup = no
 						}
 					}
+					if = {
+						limit = { NOT = { has_template_containing_unit = fin_jaegers } }
+						division_template = {
+							name = "Finnish Jaegers"
+							regiments = {
+								fin_jaegers = { x = 0 y = 0 }
+								fin_jaegers = { x = 0 y = 1 }
+								fin_jaegers = { x = 0 y = 2 }
+								fin_jaegers = { x = 0 y = 3 }
+								fin_jaegers = { x = 0 y = 4 }
+								fin_jaegers = { x = 0 y = 5 }
+								fin_jaegers = { x = 1 y = 0 }
+								fin_jaegers = { x = 1 y = 1 }
+								fin_jaegers = { x = 1 y = 2 }
+								fin_jaegers = { x = 1 y = 3 }
+								fin_jaegers = { x = 1 y = 4 }
+								fin_jaegers = { x = 2 y = 0 }
+								fin_jaegers = { x = 2 y = 1 }
+								anti_tank_brigade = { x = 2 y = 2 }
+								anti_tank_brigade = { x = 2 y = 3 }
+								anti_air_brigade = { x = 2 y = 4 }
+								artillery_brigade = { x = 3 y = 0 }
+								artillery_brigade = { x = 3 y = 1 }
+								artillery_brigade = { x = 3 y = 2 }
+								artillery_brigade = { x = 3 y = 3 }
+							}
+							regimental_support = {
+								anti_air = { x = 0 y = 0 }
+								anti_tank = { x = 1 y = 0 }
+							}
+							support = {
+								engineer = { x = 0 y = 0 }
+								recon = { x = 0 y = 1 }
+								signal_company = { x = 0 y = 2 }
+							}
+							priority = 2
+						}
+					}
 				}
 				else_if = {
 					limit = {
@@ -244,6 +890,44 @@ on_actions = {
 							popup = no
 						}
 					}
+					if = {
+						limit = { NOT = { has_template_containing_unit = sia_rangers } }
+						division_template = {
+							name = "Siamese Rangers"
+							regiments = {
+								sia_rangers = { x = 0 y = 0 }
+								sia_rangers = { x = 0 y = 1 }
+								sia_rangers = { x = 0 y = 2 }
+								sia_rangers = { x = 0 y = 3 }
+								sia_rangers = { x = 0 y = 4 }
+								sia_rangers = { x = 0 y = 5 }
+								sia_rangers = { x = 1 y = 0 }
+								sia_rangers = { x = 1 y = 1 }
+								sia_rangers = { x = 1 y = 2 }
+								sia_rangers = { x = 1 y = 3 }
+								sia_rangers = { x = 1 y = 4 }
+								sia_rangers = { x = 2 y = 0 }
+								sia_rangers = { x = 2 y = 1 }
+								anti_tank_brigade = { x = 2 y = 2 }
+								anti_tank_brigade = { x = 2 y = 3 }
+								anti_air_brigade = { x = 2 y = 4 }
+								artillery_brigade = { x = 3 y = 0 }
+								artillery_brigade = { x = 3 y = 1 }
+								artillery_brigade = { x = 3 y = 2 }
+								artillery_brigade = { x = 3 y = 3 }
+							}
+							regimental_support = {
+								anti_air = { x = 0 y = 0 }
+								anti_tank = { x = 1 y = 0 }
+							}
+							support = {
+								engineer = { x = 0 y = 0 }
+								recon = { x = 0 y = 1 }
+								signal_company = { x = 0 y = 2 }
+							}
+							priority = 2
+						}
+					}
 				}
 				else_if = {
 					limit = {
@@ -254,6 +938,44 @@ on_actions = {
 						set_technology = {
 							start_man_bannermen_tech = 1
 							popup = no
+						}
+					}
+					if = {
+						limit = { NOT = { has_template_containing_unit = man_bannermen } }
+						division_template = {
+							name = "Imperial Bannermen"
+							regiments = {
+								man_bannermen = { x = 0 y = 0 }
+								man_bannermen = { x = 0 y = 1 }
+								man_bannermen = { x = 0 y = 2 }
+								man_bannermen = { x = 0 y = 3 }
+								man_bannermen = { x = 0 y = 4 }
+								man_bannermen = { x = 0 y = 5 }
+								man_bannermen = { x = 1 y = 0 }
+								man_bannermen = { x = 1 y = 1 }
+								man_bannermen = { x = 1 y = 2 }
+								man_bannermen = { x = 1 y = 3 }
+								man_bannermen = { x = 1 y = 4 }
+								man_bannermen = { x = 2 y = 0 }
+								man_bannermen = { x = 2 y = 1 }
+								anti_tank_brigade = { x = 2 y = 2 }
+								anti_tank_brigade = { x = 2 y = 3 }
+								anti_air_brigade = { x = 2 y = 4 }
+								artillery_brigade = { x = 3 y = 0 }
+								artillery_brigade = { x = 3 y = 1 }
+								artillery_brigade = { x = 3 y = 2 }
+								artillery_brigade = { x = 3 y = 3 }
+							}
+							regimental_support = {
+								anti_air = { x = 0 y = 0 }
+								anti_tank = { x = 1 y = 0 }
+							}
+							support = {
+								engineer = { x = 0 y = 0 }
+								recon = { x = 0 y = 1 }
+								signal_company = { x = 0 y = 2 }
+							}
+							priority = 2
 						}
 					}
 				}
@@ -271,6 +993,44 @@ on_actions = {
 							popup = no
 						}
 					}
+					if = {
+						limit = { NOT = { has_template_containing_unit = spr_legion } }
+						division_template = {
+							name = "Spanish Legion"
+							regiments = {
+								spr_legion = { x = 0 y = 0 }
+								spr_legion = { x = 0 y = 1 }
+								spr_legion = { x = 0 y = 2 }
+								spr_legion = { x = 0 y = 3 }
+								spr_legion = { x = 0 y = 4 }
+								spr_legion = { x = 0 y = 5 }
+								spr_legion = { x = 1 y = 0 }
+								spr_legion = { x = 1 y = 1 }
+								spr_legion = { x = 1 y = 2 }
+								spr_legion = { x = 1 y = 3 }
+								spr_legion = { x = 1 y = 4 }
+								spr_legion = { x = 2 y = 0 }
+								spr_legion = { x = 2 y = 1 }
+								anti_tank_brigade = { x = 2 y = 2 }
+								anti_tank_brigade = { x = 2 y = 3 }
+								anti_air_brigade = { x = 2 y = 4 }
+								artillery_brigade = { x = 3 y = 0 }
+								artillery_brigade = { x = 3 y = 1 }
+								artillery_brigade = { x = 3 y = 2 }
+								artillery_brigade = { x = 3 y = 3 }
+							}
+							regimental_support = {
+								anti_air = { x = 0 y = 0 }
+								anti_tank = { x = 1 y = 0 }
+							}
+							support = {
+								engineer = { x = 0 y = 0 }
+								recon = { x = 0 y = 1 }
+								signal_company = { x = 0 y = 2 }
+							}
+							priority = 2
+						}
+					}
 				}
 				else_if = {
 					limit = {
@@ -281,6 +1041,44 @@ on_actions = {
 						set_technology = {
 							start_pol_cichociemni_tech = 1
 							popup = no
+						}
+					}
+					if = {
+						limit = { NOT = { has_template_containing_unit = pol_cichociemni } }
+						division_template = {
+							name = "Cichociemni"
+							regiments = {
+								pol_cichociemni = { x = 0 y = 0 }
+								pol_cichociemni = { x = 0 y = 1 }
+								pol_cichociemni = { x = 0 y = 2 }
+								pol_cichociemni = { x = 0 y = 3 }
+								pol_cichociemni = { x = 0 y = 4 }
+								pol_cichociemni = { x = 0 y = 5 }
+								pol_cichociemni = { x = 1 y = 0 }
+								pol_cichociemni = { x = 1 y = 1 }
+								pol_cichociemni = { x = 1 y = 2 }
+								pol_cichociemni = { x = 1 y = 3 }
+								pol_cichociemni = { x = 1 y = 4 }
+								pol_cichociemni = { x = 2 y = 0 }
+								pol_cichociemni = { x = 2 y = 1 }
+								anti_tank_brigade = { x = 2 y = 2 }
+								anti_tank_brigade = { x = 2 y = 3 }
+								anti_air_brigade = { x = 2 y = 4 }
+								artillery_brigade = { x = 3 y = 0 }
+								artillery_brigade = { x = 3 y = 1 }
+								artillery_brigade = { x = 3 y = 2 }
+								artillery_brigade = { x = 3 y = 3 }
+							}
+							regimental_support = {
+								anti_air = { x = 0 y = 0 }
+								anti_tank = { x = 1 y = 0 }
+							}
+							support = {
+								engineer = { x = 0 y = 0 }
+								recon = { x = 0 y = 1 }
+								signal_company = { x = 0 y = 2 }
+							}
+							priority = 2
 						}
 					}
 				}
@@ -295,14 +1093,90 @@ on_actions = {
 							popup = no
 						}
 					}
-				}
-				else_if = {
-					limit = {
-						NOT = { has_tech = rangers_tech }
+					if = {
+						limit = { NOT = { has_template_containing_unit = chi_dare_to_die } }
+						division_template = {
+							name = "Dare-to-Die Corps"
+							regiments = {
+								chi_dare_to_die = { x = 0 y = 0 }
+								chi_dare_to_die = { x = 0 y = 1 }
+								chi_dare_to_die = { x = 0 y = 2 }
+								chi_dare_to_die = { x = 0 y = 3 }
+								chi_dare_to_die = { x = 0 y = 4 }
+								chi_dare_to_die = { x = 0 y = 5 }
+								chi_dare_to_die = { x = 1 y = 0 }
+								chi_dare_to_die = { x = 1 y = 1 }
+								chi_dare_to_die = { x = 1 y = 2 }
+								chi_dare_to_die = { x = 1 y = 3 }
+								chi_dare_to_die = { x = 1 y = 4 }
+								chi_dare_to_die = { x = 2 y = 0 }
+								chi_dare_to_die = { x = 2 y = 1 }
+								anti_tank_brigade = { x = 2 y = 2 }
+								anti_tank_brigade = { x = 2 y = 3 }
+								anti_air_brigade = { x = 2 y = 4 }
+								artillery_brigade = { x = 3 y = 0 }
+								artillery_brigade = { x = 3 y = 1 }
+								artillery_brigade = { x = 3 y = 2 }
+								artillery_brigade = { x = 3 y = 3 }
+							}
+							regimental_support = {
+								anti_air = { x = 0 y = 0 }
+								anti_tank = { x = 1 y = 0 }
+							}
+							support = {
+								engineer = { x = 0 y = 0 }
+								recon = { x = 0 y = 1 }
+								signal_company = { x = 0 y = 2 }
+							}
+							priority = 2
+						}
 					}
-					set_technology = {
-						rangers_tech = 1
-						popup = no
+				}
+				else = {
+					if = {
+						limit = { NOT = { has_tech = rangers_tech } }
+						set_technology = {
+							rangers_tech = 1
+							popup = no
+						}
+					}
+					if = {
+						limit = { NOT = { has_template_containing_unit = ranger_battalion } }
+						division_template = {
+							name = "Special Forces Division"
+							regiments = {
+								ranger_battalion = { x = 0 y = 0 }
+								ranger_battalion = { x = 0 y = 1 }
+								ranger_battalion = { x = 0 y = 2 }
+								ranger_battalion = { x = 0 y = 3 }
+								ranger_battalion = { x = 0 y = 4 }
+								ranger_battalion = { x = 0 y = 5 }
+								ranger_battalion = { x = 1 y = 0 }
+								ranger_battalion = { x = 1 y = 1 }
+								ranger_battalion = { x = 1 y = 2 }
+								ranger_battalion = { x = 1 y = 3 }
+								ranger_battalion = { x = 1 y = 4 }
+								ranger_battalion = { x = 2 y = 0 }
+								ranger_battalion = { x = 2 y = 1 }
+								anti_tank_brigade = { x = 2 y = 2 }
+								anti_tank_brigade = { x = 2 y = 3 }
+								anti_air_brigade = { x = 2 y = 4 }
+								artillery_brigade = { x = 3 y = 0 }
+								artillery_brigade = { x = 3 y = 1 }
+								artillery_brigade = { x = 3 y = 2 }
+								artillery_brigade = { x = 3 y = 3 }
+							}
+							regimental_support = {
+								anti_air = { x = 0 y = 0 }
+								anti_tank = { x = 1 y = 0 }
+							}
+							support = {
+								engineer = { x = 0 y = 0 }
+								recon = { x = 0 y = 1 }
+								signal_company = { x = 0 y = 2 }
+							}
+							priority = 2
+						}
 					}
 				}
 			}

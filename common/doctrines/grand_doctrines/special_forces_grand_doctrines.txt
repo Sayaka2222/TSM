@@ -20,6 +20,7 @@ special_forces_quantity = {
         special_forces_second
         special_forces_third
         special_forces_fourth
+        special_forces_fifth
     }
 
     # EFFECTS
@@ -111,6 +112,26 @@ special_forces_quantity = {
                 }
             }
         }
+        {
+            special_forces_cap = 0.04
+            category_special_forces = {
+                soft_attack = 0.05
+                max_organisation = 5
+            }
+            effect = {
+                if = {
+                    limit = {
+                        NOT = {
+                            has_variable = special_forces_milestone_var
+                        }
+                    }
+                    set_variable = { special_forces_milestone_var = 1 }
+                }
+                else = {
+                    add_to_variable = { special_forces_milestone_var = 1 }
+                }
+            }
+        }
     }
 }
 
@@ -136,6 +157,7 @@ special_forces_quality = {
         special_forces_second
         special_forces_third
         special_forces_fourth
+        special_forces_fifth
     }
 
     # EFFECTS
@@ -216,6 +238,27 @@ special_forces_quality = {
             category_special_forces = {
                 max_organisation = 5
                 soft_attack = 0.05
+                defense = 0.05
+            }
+            special_forces_cap = 0.02
+            effect = {
+                if = {
+                    limit = {
+                        NOT = {
+                            has_variable = special_forces_milestone_var
+                        }
+                    }
+                    set_variable = { special_forces_milestone_var = 1 }
+                }
+                else = {
+                    add_to_variable = { special_forces_milestone_var = 1 }
+                }
+            }
+        }
+        {
+            category_special_forces = {
+                max_organisation = 5
+                breakthrough = 0.05
                 defense = 0.05
             }
             special_forces_cap = 0.02
