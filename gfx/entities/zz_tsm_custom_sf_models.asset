@@ -352,3 +352,61 @@ entity = { clone = "ENG_sas_infantry_entity" name = "AST_ranger_battalion_2_enti
 entity = { clone = "ENG_sas_infantry_entity" name = "AST_ranger_battalion_3_entity_desert" pdxmesh = "tsm_ast_commandos_desert_mg_mesh" }
 entity = { clone = "ENG_sas_infantry_entity" name = "AST_ast_commandos_alt_0_entity" pdxmesh = "tsm_ast_commandos_desert_mg_mesh" }
 entity = { clone = "ENG_sas_infantry_entity" name = "AST_ranger_battalion_alt_0_entity" pdxmesh = "tsm_ast_commandos_desert_mg_mesh" }
+
+# German Waffen-SS Selectable Black Uniform (alt_0, non-default)
+entity = { clone = "GER_infantry_entity" name = "GER_waffen_ss_alt_0_entity" pdxmesh = "tsm_waffen_ss_black_rifle_mesh" }
+entity = { clone = "GER_infantry_2_entity" name = "GER_waffen_ss_2_alt_0_entity" pdxmesh = "tsm_waffen_ss_black_mg_mesh" }
+entity = { clone = "GER_infantry_2_entity" name = "GER_waffen_ss_3_alt_0_entity" pdxmesh = "tsm_waffen_ss_black_mg_mesh" }
+entity = { clone = "GER_infantry_entity" name = "GER_ranger_battalion_alt_0_entity" pdxmesh = "tsm_waffen_ss_black_rifle_mesh" }
+entity = { clone = "GER_infantry_2_entity" name = "GER_ranger_battalion_2_alt_0_entity" pdxmesh = "tsm_waffen_ss_black_mg_mesh" }
+entity = { clone = "GER_infantry_2_entity" name = "GER_ranger_battalion_3_alt_0_entity" pdxmesh = "tsm_waffen_ss_black_mg_mesh" }
+
+# ==============================================================================
+# CLIMATE PACK: GER/SOV/FIN Winter Snow & ITA/USA Desert Special Forces
+# ==============================================================================
+# GER Waffen-SS Winter Snow (_snow + selectable alt_1)
+entity = { clone = "GER_infantry_entity"   name = "GER_waffen_ss_entity_snow"          pdxmesh = "tsm_waffen_ss_snow_rifle_mesh" }
+entity = { clone = "GER_infantry_2_entity" name = "GER_waffen_ss_2_entity_snow"        pdxmesh = "tsm_waffen_ss_snow_mg_mesh" }
+entity = { clone = "GER_infantry_2_entity" name = "GER_waffen_ss_3_entity_snow"        pdxmesh = "tsm_waffen_ss_snow_mg_mesh" }
+entity = { clone = "GER_infantry_entity"   name = "GER_ranger_battalion_entity_snow"   pdxmesh = "tsm_waffen_ss_snow_rifle_mesh" }
+entity = { clone = "GER_infantry_2_entity" name = "GER_ranger_battalion_2_entity_snow" pdxmesh = "tsm_waffen_ss_snow_mg_mesh" }
+entity = { clone = "GER_infantry_2_entity" name = "GER_ranger_battalion_3_entity_snow" pdxmesh = "tsm_waffen_ss_snow_mg_mesh" }
+entity = { clone = "GER_infantry_entity"   name = "GER_waffen_ss_alt_1_entity"         pdxmesh = "tsm_waffen_ss_snow_rifle_mesh" }
+entity = { clone = "GER_infantry_2_entity" name = "GER_waffen_ss_2_alt_1_entity"       pdxmesh = "tsm_waffen_ss_snow_mg_mesh" }
+
+# SOV Guards Winter Snow (_snow + selectable alt_0)
+entity = { clone = "SOV_infantry_2_entity" name = "SOV_guards_infantry_entity_snow"    pdxmesh = "tsm_guards_infantry_snow_mg_mesh" }
+entity = { clone = "SOV_infantry_2_entity" name = "SOV_guards_infantry_2_entity_snow"  pdxmesh = "tsm_guards_infantry_snow_mg_mesh" }
+entity = { clone = "SOV_infantry_2_entity" name = "SOV_guards_infantry_3_entity_snow"  pdxmesh = "tsm_guards_infantry_snow_mg_mesh" }
+entity = { clone = "SOV_infantry_2_entity" name = "SOV_ranger_battalion_entity_snow"   pdxmesh = "tsm_guards_infantry_snow_mg_mesh" }
+entity = { clone = "SOV_infantry_2_entity" name = "SOV_ranger_battalion_2_entity_snow" pdxmesh = "tsm_guards_infantry_snow_mg_mesh" }
+entity = { clone = "SOV_infantry_2_entity" name = "SOV_ranger_battalion_3_entity_snow" pdxmesh = "tsm_guards_infantry_snow_mg_mesh" }
+entity = { clone = "SOV_infantry_2_entity" name = "SOV_guards_infantry_alt_0_entity"   pdxmesh = "tsm_guards_infantry_snow_mg_mesh" }
+entity = { clone = "SOV_infantry_2_entity" name = "SOV_ranger_battalion_alt_0_entity"  pdxmesh = "tsm_guards_infantry_snow_mg_mesh" }
+
+# FIN Jaegers Winter War White Snow (_snow + selectable alt_0)
+entity = { clone = "GER_infantry_entity"   name = "FIN_fin_jaegers_entity_snow"        pdxmesh = "tsm_fin_jaegers_snow_rifle_mesh" }
+entity = { clone = "GER_infantry_2_entity" name = "FIN_fin_jaegers_2_entity_snow"      pdxmesh = "tsm_fin_jaegers_snow_mg_mesh" }
+entity = { clone = "GER_infantry_2_entity" name = "FIN_fin_jaegers_3_entity_snow"      pdxmesh = "tsm_fin_jaegers_snow_mg_mesh" }
+entity = { clone = "GER_infantry_entity"   name = "FIN_ranger_battalion_entity_snow"   pdxmesh = "tsm_fin_jaegers_snow_rifle_mesh" }
+entity = { clone = "GER_infantry_2_entity" name = "FIN_ranger_battalion_2_entity_snow" pdxmesh = "tsm_fin_jaegers_snow_mg_mesh" }
+entity = { clone = "GER_infantry_entity"   name = "FIN_fin_jaegers_alt_0_entity"       pdxmesh = "tsm_fin_jaegers_snow_rifle_mesh" }
+entity = { clone = "GER_infantry_entity"   name = "FIN_ranger_battalion_alt_0_entity"  pdxmesh = "tsm_fin_jaegers_snow_rifle_mesh" }
+
+# ITA Bersaglieri North Africa Desert (_desert + selectable alt_0)
+entity = { clone = "ITA_infantry_entity"   name = "ITA_bersaglieri_infantry_entity_desert"   pdxmesh = "tsm_bersaglieri_desert_rifle_mesh" }
+entity = { clone = "ITA_infantry_2_entity" name = "ITA_bersaglieri_infantry_2_entity_desert" pdxmesh = "tsm_bersaglieri_desert_mg_mesh" }
+entity = { clone = "ITA_infantry_2_entity" name = "ITA_bersaglieri_infantry_3_entity_desert" pdxmesh = "tsm_bersaglieri_desert_mg_mesh" }
+entity = { clone = "ITA_infantry_entity"   name = "ITA_ranger_battalion_entity_desert"       pdxmesh = "tsm_bersaglieri_desert_rifle_mesh" }
+entity = { clone = "ITA_infantry_2_entity" name = "ITA_ranger_battalion_2_entity_desert"     pdxmesh = "tsm_bersaglieri_desert_mg_mesh" }
+entity = { clone = "ITA_infantry_entity"   name = "ITA_bersaglieri_infantry_alt_0_entity"    pdxmesh = "tsm_bersaglieri_desert_rifle_mesh" }
+entity = { clone = "ITA_infantry_entity"   name = "ITA_ranger_battalion_alt_0_entity"        pdxmesh = "tsm_bersaglieri_desert_rifle_mesh" }
+
+# USA USMC Pacific Tan Frogskin (_desert + selectable alt_0)
+entity = { clone = "USA_infantry_entity"   name = "USA_us_rangers_entity_desert"       pdxmesh = "tsm_usmc_desert_rifle_mesh" }
+entity = { clone = "USA_infantry_2_entity" name = "USA_us_rangers_2_entity_desert"     pdxmesh = "tsm_usmc_desert_mg_mesh" }
+entity = { clone = "USA_infantry_2_entity" name = "USA_us_rangers_3_entity_desert"     pdxmesh = "tsm_usmc_desert_mg_mesh" }
+entity = { clone = "USA_infantry_entity"   name = "USA_ranger_battalion_entity_desert" pdxmesh = "tsm_usmc_desert_rifle_mesh" }
+entity = { clone = "USA_infantry_2_entity" name = "USA_ranger_battalion_2_entity_desert" pdxmesh = "tsm_usmc_desert_mg_mesh" }
+entity = { clone = "USA_infantry_entity"   name = "USA_us_rangers_alt_0_entity"        pdxmesh = "tsm_usmc_desert_rifle_mesh" }
+entity = { clone = "USA_infantry_entity"   name = "USA_ranger_battalion_alt_0_entity"  pdxmesh = "tsm_usmc_desert_rifle_mesh" }
