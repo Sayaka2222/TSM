@@ -6,7 +6,7 @@ tsm_long_range_commandos = {
     track = { special_forces_first special_forces_second special_forces_third special_forces_fourth special_forces_fifth }
     name = SUBDOCTRINE_TSM_LONG_RANGE_COMMANDOS
     description = SUBDOCTRINE_TSM_LONG_RANGE_COMMANDOS_DESC
-    icon = GFX_extreme_environment_training_medium
+    icon = GFX_tsm_desert_commandos_medium
 
     xp_cost = 60
     xp_type = army

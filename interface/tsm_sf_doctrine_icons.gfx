@@ -1,0 +1,7 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_tsm_desert_commandos_medium"
+		texturefile = "gfx/interface/technologies/tsm_desert_commandos_medium.dds"
+		alwaystransparent = yes
+	}
+}

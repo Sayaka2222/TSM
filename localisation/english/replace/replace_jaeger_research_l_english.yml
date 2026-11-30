@@ -76,3 +76,5 @@
  pol_cichociemni_desc:0 "Elite Polish 'Silent Unseen' special operations formations trained for sabotage, reconnaissance, and daring behind-the-lines action."
  chi_dare_to_die:0 "Dare-to-Die Corps"
  chi_dare_to_die_desc:0 "Elite Chinese shock assault formations dedicated to high-risk breakthroughs, urban combat, and close-quarters engagements."
+ SUBDOCTRINE_MARINES_1:0 "River & Marsh Assault"
+ SUBDOCTRINE_MARINES_1_DESC:0 "Special forces trained to force contested river crossings and fight effectively through treacherous marshes and swamps."
