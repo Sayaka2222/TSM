@@ -4,7 +4,7 @@ strategic_region={
 	provinces={
 		2349 2373 2397 5425 5451 5498 5522 5578 5748
 	}
-	naval_terrain=water_fjords
+	naval_terrain=water_shallow_sea
 	weather={
 		period={
 			between={ 0.0 30.0 }

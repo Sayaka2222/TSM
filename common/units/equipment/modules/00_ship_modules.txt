@@ -851,13 +851,15 @@ equipment_modules = {
  		sfx = sfx_ui_sd_module_turret
  		add_stats = {
  			lg_attack = 4
- 			build_cost_ic = 180
+			anti_air_attack = 2
+ 			build_cost_ic = 300
  		}
  		multiply_stats = {
  			naval_speed = -0.02
+			build_cost_ic = 0.01
  		}
  		add_average_stats = {
- 			lg_armor_piercing = 3
+ 			lg_armor_piercing = 4
  		}
  		can_convert_from = {
  			module_category = ship_secondaries
@@ -869,18 +871,59 @@ equipment_modules = {
  		category = ship_secondaries
  		sfx = sfx_ui_sd_module_turret
  		add_stats = {
- 			lg_attack = 12
+ 			lg_attack = 8
  			build_cost_ic = 300
  		}
  		multiply_stats = {
  			naval_speed = -0.02
+			build_cost_ic = 0.01
  		}
  		add_average_stats = {
- 			lg_armor_piercing = 1
+ 			lg_armor_piercing = 4
  		}
  		can_convert_from = {
  			module_category = ship_secondaries
  			convert_cost_ic = 120
+ 		}
+ 		critical_parts = { damaged_secondaries }
+ 	}
+	ship_secondaries_light_1 = {
+ 		category = ship_secondaries_light
+		gui_category = ship_secondaries
+ 		gfx = dp_secondary_battery_1
+ 		sfx = sfx_ui_sd_module_turret
+ 		add_stats = {
+ 			lg_attack = 2
+			anti_air_attack = 4
+ 			build_cost_ic = 120
+ 		}
+ 		multiply_stats = {
+ 			naval_speed = -0.01
+			build_cost_ic = 0.01
+ 		}
+ 		can_convert_from = {
+ 			module_category = ship_secondaries
+ 			convert_cost_ic = 90
+ 		}
+ 		critical_parts = { damaged_secondaries }
+ 	}
+	ship_secondaries_light_2 = {
+ 		category = ship_secondaries_light
+		gui_category = ship_secondaries
+ 		gfx = dp_secondary_battery_2
+ 		sfx = sfx_ui_sd_module_turret
+ 		add_stats = {
+ 			lg_attack = 4
+			anti_air_attack = 2
+ 			build_cost_ic = 120
+ 		}
+ 		multiply_stats = {
+ 			naval_speed = -0.01
+			build_cost_ic = 0.01
+ 		}
+ 		can_convert_from = {
+ 			module_category = ship_secondaries
+ 			convert_cost_ic = 90
  		}
  		critical_parts = { damaged_secondaries }
  	}
@@ -973,99 +1016,19 @@ equipment_modules = {
 		}
 		critical_parts = { damaged_secondaries }
 	}
-	dp_ship_secondaries_light_1 = {
- 		category = ship_secondaries_light
-		gui_category = ship_secondaries
-		gfx = dp_secondary_battery_1
- 		sfx = sfx_ui_sd_module_turret
- 		add_stats = {
- 			lg_attack = 1
- 			anti_air_attack = 2
- 			build_cost_ic = 200
- 		}
- 		multiply_stats = {
- 			naval_speed = -0.02
- 			build_cost_ic = 0.01
- 		}
- 		can_convert_from = {
- 			module_category = ship_secondaries
- 			convert_cost_ic = 100
- 		}
- 		critical_parts = { damaged_secondaries }
- 	}
-	dp_ship_secondaries_light_2 = {
- 		category = ship_secondaries_light
-		gui_category = ship_secondaries
-		gfx = dp_secondary_battery_2
- 		sfx = sfx_ui_sd_module_turret
- 		add_stats = {
- 			lg_attack = 2
- 			anti_air_attack = 3
- 			build_cost_ic = 250
- 		}
- 		multiply_stats = {
- 			naval_speed = -0.02
- 			build_cost_ic = 0.01
- 		}
- 		can_convert_from = {
- 			module_category = ship_secondaries
- 			convert_cost_ic = 150
- 		}
- 		critical_parts = { damaged_secondaries }
- 	}
-	dp_ship_secondaries_light_3 = {
- 		category = ship_secondaries_light
-		gui_category = ship_secondaries
-		gfx = dp_secondary_battery_3
- 		sfx = sfx_ui_sd_module_turret
- 		add_stats = {
- 			lg_attack = 3
- 			anti_air_attack = 4
- 			build_cost_ic = 300
- 		}
- 		multiply_stats = {
- 			naval_speed = -0.03
- 			build_cost_ic = 0.01
- 		}
- 		can_convert_from = {
- 			module_category = ship_secondaries
- 			convert_cost_ic = 200
- 		}
- 		critical_parts = { damaged_secondaries }
- 	}
-	dp_ship_secondaries_light_4 = {
-		abbreviation = "sba"
- 		category = ship_secondaries_light
-		gui_category = ship_secondaries
-		gfx = dp_secondary_battery_4
-		sfx = sfx_ui_sd_module_turret
-		add_stats = {
-			lg_attack = 4
-			anti_air_attack = 5
-			build_cost_ic = 350
-		}
-		multiply_stats = {
-			naval_speed = -0.03
-			build_cost_ic = 0.01
-		}
-		can_convert_from = {
-			module_category = ship_secondaries
-			convert_cost_ic = 200
-		}
-		critical_parts = { damaged_secondaries }
-	}
 	dp_ship_medium_1 = {
 		abbreviation = "sdq"
 		category = ship_secondaries
 		sfx = sfx_ui_sd_module_turret
 		add_stats = {
-			lg_attack = 12
+			lg_attack = 10
 			anti_air_attack = 5
-			build_cost_ic = 550
+			build_cost_ic = 500
 		}
 
 		multiply_stats = {
 			naval_speed = -0.04
+			build_cost_ic = 0.01
 		}
 		
 		add_average_stats = {
@@ -1074,7 +1037,7 @@ equipment_modules = {
 		
 		can_convert_from = {
 			module_category = ship_secondaries
-			convert_cost_ic = 250
+			convert_cost_ic = 200
 		}
 		critical_parts = { damaged_secondaries }
 	}
@@ -1089,7 +1052,8 @@ equipment_modules = {
  		add_equipment_type = anti_air
  		add_stats = {
  			anti_air_attack = 3
- 			build_cost_ic = 10
+ 			build_cost_ic = 30
+			lg_attack = 1
  		}
  		multiply_stats = {
  			naval_speed = -0.01
@@ -1107,7 +1071,8 @@ equipment_modules = {
  		add_equipment_type = anti_air
  		add_stats = {
  			anti_air_attack = 4
- 			build_cost_ic = 20
+ 			build_cost_ic = 60
+			lg_attack = 1.5
  		}
  		multiply_stats = {
  			naval_speed = -0.01
@@ -1129,7 +1094,8 @@ equipment_modules = {
  		add_equipment_type = anti_air
  		add_stats = {
  			anti_air_attack = 5
- 			build_cost_ic = 30
+ 			build_cost_ic = 90
+			lg_attack = 2
  		}
  		multiply_stats = {
  			naval_speed = -0.01
@@ -1151,7 +1117,8 @@ equipment_modules = {
  		add_equipment_type = anti_air
  		add_stats = {
  			anti_air_attack = 6
- 			build_cost_ic = 40
+ 			build_cost_ic = 120
+			lg_attack = 2.5
  		}
  		multiply_stats = {
  			naval_speed = -0.01
@@ -1170,6 +1137,77 @@ equipment_modules = {
  			convert_cost_ic = 10
  		}
  	}
+	ship_113_mm_aa = {
+		category = ship_secondaries
+		sfx = sfx_ui_sd_module_turret
+		gfx = ship_113_mm_aa
+		add_stats = {
+			anti_air_attack = 10
+			build_cost_ic = 360
+		}
+
+		multiply_stats = {
+			naval_speed = -0.03
+			build_cost_ic = 0.01
+		}
+		
+		can_convert_from = {
+			module_category = ship_secondaries
+			convert_cost_ic = 200
+		}
+		critical_parts = { damaged_secondaries }
+	}
+	ship_134_mm_aa = {
+		category = ship_secondaries
+		sfx = sfx_ui_sd_module_turret
+		gfx = ship_134_mm_aa
+		add_stats = {
+			lg_attack = 10
+			anti_air_attack = 2.5
+			build_cost_ic = 360
+		}
+
+		multiply_stats = {
+			naval_speed = -0.03
+			build_cost_ic = 0.01
+		}
+		
+		add_average_stats = {
+			lg_armor_piercing = 4
+		}
+		
+		can_convert_from = {
+			module_category = ship_secondaries
+			convert_cost_ic = 200
+		}
+		critical_parts = { damaged_secondaries }
+	}
+	ship_76_mm_aa = {
+		category = ship_secondaries
+		sfx = sfx_ui_sd_module_turret
+		gfx = ship_76_mm_aa
+		add_stats = {
+			lg_attack = 5
+			anti_air_attack = 5
+			build_cost_ic = 360
+			naval_light_gun_hit_chance_factor = 0.1
+		}
+
+		multiply_stats = {
+			naval_speed = -0.03
+			build_cost_ic = 0.01
+		}
+
+		add_average_stats = {
+			lg_armor_piercing = 4
+		}
+		
+		can_convert_from = {
+			module_category = ship_secondaries
+			convert_cost_ic = 200
+		}
+		critical_parts = { damaged_secondaries }
+	}
  	### ### ###  ###      ##   ##  #  # ### ###   ##  #        ## #   #  ## ### ### #   #
  	#    #  #  # #       #  # #  # ## #  #  #  # #  # #       #    # #  #    #  #   ## ##
  	##   #  ###  ##      #    #  # # ##  #  ###  #  # #        #    #    #   #  ##  # # #
@@ -2935,7 +2973,7 @@ equipment_modules = {
 		gfx = ship_sap_shell
 		multiply_stats = {
 			build_cost_ic = 0.075
-			lg_attack = 0.2
+			lg_attack = 0.1
 			lg_armor_piercing = 0.1
 		}
 		can_convert_from = {
@@ -2977,8 +3015,7 @@ equipment_modules = {
 		gfx = ship_he_shell
 		multiply_stats = {
 			build_cost_ic = 0.075
-			lg_attack = 0.1
-			lg_armor_piercing = 0.1
+			lg_attack = 0.2
 		}
 		can_convert_from = {
 			module_category = ship_special_slot
