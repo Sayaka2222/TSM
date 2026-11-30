@@ -1,4 +1,4 @@
-﻿﻿division_template = {
+division_template = {
 	name = "Pekhotna Divizija"
 	division_names_group = BUL_INF_01
 	regiments = {

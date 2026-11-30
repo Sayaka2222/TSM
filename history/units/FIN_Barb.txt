@@ -1,4 +1,4 @@
-﻿﻿division_template = {
+division_template = {
 	name = "JalkavÃ¤kidivisioona"
 	division_names_group = FIN_INF_01
 	regiments = {

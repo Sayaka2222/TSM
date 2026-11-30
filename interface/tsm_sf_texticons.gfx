@@ -1,0 +1,285 @@
+spriteTypes = {
+	# Custom Special Forces small texticons (standard + NATO fallback)
+
+	spriteType = {
+		name = "GFX_nato_unit_ranger_battalion_icon_small"
+		texturefile = "gfx/texticons/nato_unit_paratrooper_icon_small.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_unit_guards_infantry_icon_small"
+		texturefile = "gfx/interface/counters/divisions_small/onmap_unit_guards_infantry_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_guards_infantry_icon_small"
+		texturefile = "gfx/texticons/nato_unit_paratrooper_icon_small.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_unit_waffen_ss_icon_small"
+		texturefile = "gfx/interface/counters/divisions_small/onmap_unit_waffen_ss_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_waffen_ss_icon_small"
+		texturefile = "gfx/texticons/nato_unit_paratrooper_icon_small.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_unit_sas_infantry_icon_small"
+		texturefile = "gfx/interface/counters/divisions_small/onmap_unit_sas_infantry_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_sas_infantry_icon_small"
+		texturefile = "gfx/texticons/nato_unit_paratrooper_icon_small.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_unit_us_rangers_icon_small"
+		texturefile = "gfx/interface/counters/divisions_small/onmap_unit_us_rangers_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_us_rangers_icon_small"
+		texturefile = "gfx/texticons/nato_unit_paratrooper_icon_small.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_unit_foreign_legion_icon_small"
+		texturefile = "gfx/interface/counters/divisions_small/onmap_unit_foreign_legion_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_foreign_legion_icon_small"
+		texturefile = "gfx/texticons/nato_unit_paratrooper_icon_small.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_unit_bersaglieri_infantry_icon_small"
+		texturefile = "gfx/interface/counters/divisions_small/onmap_unit_bersaglieri_infantry_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_bersaglieri_infantry_icon_small"
+		texturefile = "gfx/texticons/nato_unit_paratrooper_icon_small.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_unit_imperial_guards_icon_small"
+		texturefile = "gfx/interface/counters/divisions_small/onmap_unit_imperial_guards_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_imperial_guards_icon_small"
+		texturefile = "gfx/texticons/nato_unit_paratrooper_icon_small.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_unit_can_commandos_icon_small"
+		texturefile = "gfx/interface/counters/divisions_small/onmap_unit_can_commandos_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_can_commandos_icon_small"
+		texturefile = "gfx/texticons/nato_unit_paratrooper_icon_small.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_unit_ast_commandos_icon_small"
+		texturefile = "gfx/interface/counters/divisions_small/onmap_unit_ast_commandos_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_ast_commandos_icon_small"
+		texturefile = "gfx/texticons/nato_unit_paratrooper_icon_small.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_unit_nzl_commandos_icon_small"
+		texturefile = "gfx/interface/counters/divisions_small/onmap_unit_nzl_commandos_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_nzl_commandos_icon_small"
+		texturefile = "gfx/texticons/nato_unit_paratrooper_icon_small.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_unit_saf_commandos_icon_small"
+		texturefile = "gfx/interface/counters/divisions_small/onmap_unit_saf_commandos_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_saf_commandos_icon_small"
+		texturefile = "gfx/texticons/nato_unit_paratrooper_icon_small.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_unit_raj_gurkha_rifles_icon_small"
+		texturefile = "gfx/interface/counters/divisions_small/onmap_unit_raj_gurkha_rifles_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_raj_gurkha_rifles_icon_small"
+		texturefile = "gfx/texticons/nato_unit_paratrooper_icon_small.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_unit_mex_rurales_icon_small"
+		texturefile = "gfx/interface/counters/divisions_small/onmap_unit_mex_rurales_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_mex_rurales_icon_small"
+		texturefile = "gfx/texticons/nato_unit_paratrooper_icon_small.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_unit_hun_honved_icon_small"
+		texturefile = "gfx/interface/counters/divisions_small/onmap_unit_hun_honved_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_hun_honved_icon_small"
+		texturefile = "gfx/texticons/nato_unit_paratrooper_icon_small.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_unit_rom_vanatori_icon_small"
+		texturefile = "gfx/interface/counters/divisions_small/onmap_unit_rom_vanatori_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_rom_vanatori_icon_small"
+		texturefile = "gfx/texticons/nato_unit_paratrooper_icon_small.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_unit_bul_commandos_icon_small"
+		texturefile = "gfx/interface/counters/divisions_small/onmap_unit_bul_commandos_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_bul_commandos_icon_small"
+		texturefile = "gfx/texticons/nato_unit_paratrooper_icon_small.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_unit_fin_jaegers_icon_small"
+		texturefile = "gfx/interface/counters/divisions_small/onmap_unit_fin_jaegers_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_fin_jaegers_icon_small"
+		texturefile = "gfx/texticons/nato_unit_paratrooper_icon_small.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_unit_sia_rangers_icon_small"
+		texturefile = "gfx/interface/counters/divisions_small/onmap_unit_sia_rangers_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_sia_rangers_icon_small"
+		texturefile = "gfx/texticons/nato_unit_paratrooper_icon_small.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_unit_man_bannermen_icon_small"
+		texturefile = "gfx/interface/counters/divisions_small/onmap_unit_man_bannermen_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_man_bannermen_icon_small"
+		texturefile = "gfx/texticons/nato_unit_paratrooper_icon_small.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_unit_spr_legion_icon_small"
+		texturefile = "gfx/interface/counters/divisions_small/onmap_unit_spr_legion_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_spr_legion_icon_small"
+		texturefile = "gfx/texticons/nato_unit_paratrooper_icon_small.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_unit_pol_cichociemni_icon_small"
+		texturefile = "gfx/interface/counters/divisions_small/onmap_unit_pol_cichociemni_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_pol_cichociemni_icon_small"
+		texturefile = "gfx/texticons/nato_unit_paratrooper_icon_small.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_unit_chi_dare_to_die_icon_small"
+		texturefile = "gfx/interface/counters/divisions_small/onmap_unit_chi_dare_to_die_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_chi_dare_to_die_icon_small"
+		texturefile = "gfx/texticons/nato_unit_paratrooper_icon_small.dds"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_unit_jungletroop_icon_small"
+		texturefile = "gfx/interface/counters/divisions_small/onmap_unit_jungletroop_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_jungletroop_icon_small"
+		texturefile = "gfx/texticons/nato_unit_jungletroops_icon_small.dds"
+		legacy_lazy_load = no
+	}
+}

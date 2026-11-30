@@ -1,4 +1,4 @@
-﻿﻿
+
 division_template = {
 	name = "Division d'Infanterie Vichy"
 	regiments = {

@@ -172,8 +172,6 @@ entity = { clone = "USA_infantry_2_entity" name = "can_commandos_3_entity" pdxme
 entity = { clone = "ENG_sas_infantry_entity" name = "AST_ast_commandos_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
 entity = { clone = "ENG_sas_infantry_entity" name = "AST_ast_commandos_2_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
 entity = { clone = "ENG_sas_infantry_entity" name = "AST_ast_commandos_3_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
-entity = { clone = "ENG_sas_infantry_entity" name = "AST_ranger_battalion_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
-entity = { clone = "ENG_sas_infantry_entity" name = "AST_ranger_battalion_2_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
 entity = { clone = "ENG_sas_infantry_entity" name = "AST_ranger_battalion_3_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
 entity = { clone = "ENG_sas_infantry_entity" name = "ast_commandos_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
 entity = { clone = "ENG_sas_infantry_entity" name = "ast_commandos_2_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
@@ -339,11 +337,8 @@ entity = { clone = "infantry_2_entity" name = "pol_cichociemni_3_entity" pdxmesh
 
 # --- chi_dare_to_die (woodland camo) ---
 entity = { clone = "CHI_ranger_battalion_entity" name = "CHI_chi_dare_to_die_entity" pdxmesh = "tsm_chi_dare_to_die_rifle_mesh" }
-entity = { clone = "CHI_ranger_battalion_entity" name = "CHI_ranger_battalion_entity" pdxmesh = "tsm_chi_dare_to_die_rifle_mesh" }
 entity = { clone = "CHI_ranger_battalion_2_entity" name = "CHI_chi_dare_to_die_2_entity" pdxmesh = "tsm_chi_dare_to_die_mg_mesh" }
-entity = { clone = "CHI_ranger_battalion_2_entity" name = "CHI_ranger_battalion_2_entity" pdxmesh = "tsm_chi_dare_to_die_mg_mesh" }
 entity = { clone = "CHI_ranger_battalion_3_entity" name = "CHI_chi_dare_to_die_3_entity" pdxmesh = "tsm_chi_dare_to_die_mg_mesh" }
-entity = { clone = "CHI_ranger_battalion_3_entity" name = "CHI_ranger_battalion_3_entity" pdxmesh = "tsm_chi_dare_to_die_mg_mesh" }
 entity = { clone = "CHI_ranger_battalion_entity" name = "chi_dare_to_die_entity" pdxmesh = "tsm_chi_dare_to_die_rifle_mesh" }
 entity = { clone = "CHI_ranger_battalion_2_entity" name = "chi_dare_to_die_2_entity" pdxmesh = "tsm_chi_dare_to_die_mg_mesh" }
 entity = { clone = "CHI_ranger_battalion_3_entity" name = "chi_dare_to_die_3_entity" pdxmesh = "tsm_chi_dare_to_die_mg_mesh" }

@@ -1,4 +1,4 @@
-﻿﻿division_template = {
+division_template = {
 	name = "District Force"
 	division_names_group = AST_INF_01
 	regiments = {
