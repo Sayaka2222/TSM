@@ -1182,7 +1182,7 @@ technologies = {
 			leads_to_tech = infantry_support_guns_2
 			research_cost_coeff = 1
 		}
-		research_cost = 1.25
+		research_cost = 0.625
 		start_year = 1936
 		special_project_specialization = { specialization_land }
 		folder = {
@@ -1221,7 +1221,7 @@ technologies = {
 			leads_to_tech = infantry_support_guns_3
 			research_cost_coeff = 1
 		}
-		research_cost = 1.25
+		research_cost = 0.625
 		start_year = 1939
 		special_project_specialization = { specialization_land }
 		folder = {
@@ -1258,7 +1258,7 @@ technologies = {
 			leads_to_tech = infantry_support_guns_4
 			research_cost_coeff = 1
 		}
-		research_cost = 1
+		research_cost = 0.5
 		start_year = 1940
 		special_project_specialization = { specialization_land }
 		folder = {
@@ -1297,7 +1297,7 @@ technologies = {
 			leads_to_tech = infantry_support_guns_5
 			research_cost_coeff = 1
 		}
-		research_cost = 1.5
+		research_cost = 0.75
 		start_year = 1942
 		special_project_specialization = { specialization_land }
 		folder = {
@@ -1331,7 +1331,7 @@ technologies = {
 			hard_attack = 0.15
 			ap_attack = 0.2
 		}
-		research_cost = 1
+		research_cost = 0.5
 		start_year = 1943
 		special_project_specialization = { specialization_land }
 		folder = {
@@ -1377,7 +1377,7 @@ technologies = {
 			leads_to_tech = heavy_mortars_2
 			research_cost_coeff = 1
 		}
-		research_cost = 1.25
+		research_cost = 0.625
 		start_year = 1936
 		special_project_specialization = { specialization_land }
 		folder = {
@@ -1416,7 +1416,7 @@ technologies = {
 			leads_to_tech = heavy_mortars_3
 			research_cost_coeff = 1
 		}
-		research_cost = 1.25
+		research_cost = 0.625
 		start_year = 1939
 		special_project_specialization = { specialization_land }
 		folder = {
@@ -1453,7 +1453,7 @@ technologies = {
 			leads_to_tech = heavy_mortars_4
 			research_cost_coeff = 1
 		}
-		research_cost = 1
+		research_cost = 0.5
 		start_year = 1940
 		special_project_specialization = { specialization_land }
 		folder = {
@@ -1492,7 +1492,7 @@ technologies = {
 			leads_to_tech = heavy_mortars_5
 			research_cost_coeff = 1
 		}
-		research_cost = 1.5
+		research_cost = 0.75
 		start_year = 1942
 		special_project_specialization = { specialization_land }
 		folder = {
@@ -1525,7 +1525,7 @@ technologies = {
 			soft_attack = 0.15
 			breakthrough = 0.1
 		}
-		research_cost = 1
+		research_cost = 0.5
 		start_year = 1943
 		special_project_specialization = { specialization_land }
 		folder = {

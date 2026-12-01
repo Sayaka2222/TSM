@@ -17,6 +17,7 @@ state={
 			industrial_complex = 2
  			3912 = {
  				naval_base = 20
+ 				naval_headquarters = 1
  			}
 			9228 = {
  				naval_base = 20

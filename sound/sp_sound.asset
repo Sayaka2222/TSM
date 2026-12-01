@@ -168,4 +168,11 @@ sound =
 	file = "speeches/untergang2.wav"
 	always_load = yes
 	volume = 3
+}
+sound =
+{
+	name = "sp_reznov_stalingrad"
+	file = "speeches/sp_reznov_stalingrad.wav"
+	always_load = no
+	volume = 1
 } 

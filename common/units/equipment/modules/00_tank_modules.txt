@@ -456,6 +456,7 @@ equipment_modules = {
  			}
  		}
 			forbid_equipment_type = {
+			rocket
 				artillery 
 				anti_tank
 			}
@@ -488,6 +489,7 @@ equipment_modules = {
  			}
  		}
 		forbid_equipment_type = {
+			rocket
 				artillery 
 				anti_tank
 			}
@@ -514,6 +516,7 @@ equipment_modules = {
  		category = tank_light_turret_type
  		sfx = sfx_ui_sd_module_turret
 		forbid_equipment_type = {
+			rocket
 				artillery 
 				anti_tank
 			}
@@ -659,6 +662,7 @@ equipment_modules = {
  		multiply_stats = {
  		}
 		forbid_equipment_type = {
+			rocket
 				artillery 
 				anti_tank
 			}
@@ -687,6 +691,7 @@ equipment_modules = {
  			}
  		}
 		forbid_equipment_type = {
+			rocket
 				artillery 
 				anti_tank
 			}
@@ -717,6 +722,7 @@ equipment_modules = {
  			}
  		}
 		forbid_equipment_type = {
+			rocket
 				artillery 
 				anti_tank
 			}
@@ -778,6 +784,7 @@ equipment_modules = {
  			}
  		}
 		forbid_equipment_type = {
+			rocket
 				artillery 
 				anti_tank
 			}
@@ -813,6 +820,7 @@ equipment_modules = {
  			}
  		}
 		forbid_equipment_type = {
+			rocket
 				artillery 
 				anti_tank
 			}
@@ -888,6 +896,7 @@ equipment_modules = {
  		multiply_stats = {
  			hard_attack = -0.1
  		}
+		forbid_equipment_type = { rocket }
  	}
  	tank_super_heavy_four_man_tank_turret = {
  		abbreviation = "s4m"

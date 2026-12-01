@@ -1,0 +1,5 @@
+﻿l_english:
+ soviet.142.t:0 "The Spirit of Stalingrad"
+ soviet.142.d:0 "Stalingrad has fallen into enemy hands, reduced to ash and rubble along the Volga. From the ruins, Sergeant Viktor Reznov has rallied ten hardened Guards divisions bent on vengeance. As long as one Red Army soldier still breathes, the invaders will know no peace."
+ soviet.142.a:0 "They will pay in blood!"
+ soviet_142_reznov_guards_tt:0 "Spawns §Y10 Seasoned Stalingrad Guards§! divisions in §YSaratov§! (or the nearest Soviet-controlled state further east)."

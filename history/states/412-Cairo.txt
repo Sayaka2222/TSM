@@ -22,6 +22,7 @@ state=
  			}
 			3809 = {
  				naval_base = 20
+				naval_headquarters = 1
  			}
  			3812 = {
  				naval_base = 8

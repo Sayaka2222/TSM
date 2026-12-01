@@ -18,7 +18,8 @@ state={
  			arms_factory = 2
  			air_base = 5
  			4136 = {
- 				naval_base = 6
+ 				naval_base = 8
+ 				naval_headquarters = 1
  			}
 			9483 = {
 				naval_base = 1
