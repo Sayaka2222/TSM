@@ -1694,469 +1694,469 @@ technologies = {
 	tsm_sf_amphib_0 = {
 		ranger_battalion = {
 			need = { support_equipment = 2 }
-			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+			amphibious = { attack = 0.30 defence = 0.075 movement = 0.075 }
 		}
 		paratrooper = {
 			need = { support_equipment = 2 }
-			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+			amphibious = { attack = 0.30 defence = 0.075 movement = 0.075 }
 		}
 		guards_infantry = {
 			need = { support_equipment = 2 }
-			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+			amphibious = { attack = 0.30 defence = 0.075 movement = 0.075 }
 		}
 		waffen_ss = {
 			need = { support_equipment = 2 }
-			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+			amphibious = { attack = 0.30 defence = 0.075 movement = 0.075 }
 		}
 		sas_infantry = {
 			need = { support_equipment = 2 }
-			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+			amphibious = { attack = 0.30 defence = 0.075 movement = 0.075 }
 		}
 		us_rangers = {
 			need = { support_equipment = 2 }
-			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+			amphibious = { attack = 0.30 defence = 0.075 movement = 0.075 }
 		}
 		foreign_legion = {
 			need = { support_equipment = 2 }
-			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+			amphibious = { attack = 0.30 defence = 0.075 movement = 0.075 }
 		}
 		bersaglieri_infantry = {
 			need = { support_equipment = 2 }
-			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+			amphibious = { attack = 0.30 defence = 0.075 movement = 0.075 }
 		}
 		imperial_guards = {
 			need = { support_equipment = 2 }
-			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+			amphibious = { attack = 0.30 defence = 0.075 movement = 0.075 }
 		}
 		can_commandos = {
 			need = { support_equipment = 2 }
-			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+			amphibious = { attack = 0.30 defence = 0.075 movement = 0.075 }
 		}
 		ast_commandos = {
 			need = { support_equipment = 2 }
-			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+			amphibious = { attack = 0.30 defence = 0.075 movement = 0.075 }
 		}
 		nzl_commandos = {
 			need = { support_equipment = 2 }
-			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+			amphibious = { attack = 0.30 defence = 0.075 movement = 0.075 }
 		}
 		saf_commandos = {
 			need = { support_equipment = 2 }
-			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+			amphibious = { attack = 0.30 defence = 0.075 movement = 0.075 }
 		}
 		raj_gurkha_rifles = {
 			need = { support_equipment = 2 }
-			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+			amphibious = { attack = 0.30 defence = 0.075 movement = 0.075 }
 		}
 		mex_rurales = {
 			need = { support_equipment = 2 }
-			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+			amphibious = { attack = 0.30 defence = 0.075 movement = 0.075 }
 		}
 		hun_honved = {
 			need = { support_equipment = 2 }
-			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+			amphibious = { attack = 0.30 defence = 0.075 movement = 0.075 }
 		}
 		rom_vanatori = {
 			need = { support_equipment = 2 }
-			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+			amphibious = { attack = 0.30 defence = 0.075 movement = 0.075 }
 		}
 		bul_commandos = {
 			need = { support_equipment = 2 }
-			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+			amphibious = { attack = 0.30 defence = 0.075 movement = 0.075 }
 		}
 		fin_jaegers = {
 			need = { support_equipment = 2 }
-			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+			amphibious = { attack = 0.30 defence = 0.075 movement = 0.075 }
 		}
 		sia_rangers = {
 			need = { support_equipment = 2 }
-			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+			amphibious = { attack = 0.30 defence = 0.075 movement = 0.075 }
 		}
 		man_bannermen = {
 			need = { support_equipment = 2 }
-			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+			amphibious = { attack = 0.30 defence = 0.075 movement = 0.075 }
 		}
 		spr_legion = {
 			need = { support_equipment = 2 }
-			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+			amphibious = { attack = 0.30 defence = 0.075 movement = 0.075 }
 		}
 		pol_cichociemni = {
 			need = { support_equipment = 2 }
-			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+			amphibious = { attack = 0.30 defence = 0.075 movement = 0.075 }
 		}
 		chi_dare_to_die = {
 			need = { support_equipment = 2 }
-			amphibious = { attack = 0.15 defence = 0.05 movement = 0.05 }
+			amphibious = { attack = 0.30 defence = 0.075 movement = 0.075 }
 		}
 	}
 	tsm_sf_amphib_1 = {
 		ranger_battalion = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		paratrooper = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		guards_infantry = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		waffen_ss = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		sas_infantry = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		us_rangers = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		foreign_legion = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		bersaglieri_infantry = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		imperial_guards = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		can_commandos = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		ast_commandos = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		nzl_commandos = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		saf_commandos = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		raj_gurkha_rifles = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		mex_rurales = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		hun_honved = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		rom_vanatori = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		bul_commandos = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		fin_jaegers = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		sia_rangers = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		man_bannermen = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		spr_legion = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		pol_cichociemni = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		chi_dare_to_die = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 	}
 	tsm_sf_amphib_2 = {
 		ranger_battalion = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		paratrooper = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		guards_infantry = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		waffen_ss = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		sas_infantry = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		us_rangers = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		foreign_legion = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		bersaglieri_infantry = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		imperial_guards = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		can_commandos = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		ast_commandos = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		nzl_commandos = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		saf_commandos = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		raj_gurkha_rifles = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		mex_rurales = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		hun_honved = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		rom_vanatori = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		bul_commandos = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		fin_jaegers = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		sia_rangers = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		man_bannermen = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		spr_legion = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		pol_cichociemni = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		chi_dare_to_die = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 	}
 	tsm_sf_amphib_3 = {
 		ranger_battalion = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		paratrooper = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		guards_infantry = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		waffen_ss = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		sas_infantry = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		us_rangers = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		foreign_legion = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		bersaglieri_infantry = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		imperial_guards = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		can_commandos = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		ast_commandos = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		nzl_commandos = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		saf_commandos = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		raj_gurkha_rifles = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		mex_rurales = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		hun_honved = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		rom_vanatori = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		bul_commandos = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		fin_jaegers = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		sia_rangers = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		man_bannermen = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		spr_legion = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		pol_cichociemni = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		chi_dare_to_die = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 	}
 	tsm_sf_amphib_4 = {
 		ranger_battalion = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		paratrooper = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		guards_infantry = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		waffen_ss = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		sas_infantry = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		us_rangers = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		foreign_legion = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		bersaglieri_infantry = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		imperial_guards = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		can_commandos = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		ast_commandos = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		nzl_commandos = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		saf_commandos = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		raj_gurkha_rifles = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		mex_rurales = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		hun_honved = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		rom_vanatori = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		bul_commandos = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		fin_jaegers = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		sia_rangers = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		man_bannermen = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		spr_legion = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		pol_cichociemni = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		chi_dare_to_die = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 	}
 	tsm_sf_amphib_5 = {
 		ranger_battalion = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		paratrooper = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		guards_infantry = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		waffen_ss = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		sas_infantry = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		us_rangers = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		foreign_legion = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		bersaglieri_infantry = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		imperial_guards = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		can_commandos = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		ast_commandos = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		nzl_commandos = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		saf_commandos = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		raj_gurkha_rifles = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		mex_rurales = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		hun_honved = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		rom_vanatori = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		bul_commandos = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		fin_jaegers = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		sia_rangers = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		man_bannermen = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		spr_legion = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		pol_cichociemni = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 		chi_dare_to_die = {
-			amphibious = { attack = 0.10 defence = 0.02 movement = 0.02 }
+			amphibious = { attack = 0.06 defence = 0.015 movement = 0.015 }
 		}
 	}
 	tsm_sf_forest_0 = {
@@ -3195,372 +3195,372 @@ technologies = {
 	}
 	tsm_sf_desert_1 = {
 		ranger_battalion = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		paratrooper = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		guards_infantry = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		waffen_ss = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		sas_infantry = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		us_rangers = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		foreign_legion = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		bersaglieri_infantry = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		imperial_guards = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		can_commandos = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		ast_commandos = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		nzl_commandos = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		saf_commandos = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		raj_gurkha_rifles = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		mex_rurales = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		hun_honved = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		rom_vanatori = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		bul_commandos = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		fin_jaegers = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		sia_rangers = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		man_bannermen = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		spr_legion = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		pol_cichociemni = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		chi_dare_to_die = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 	}
 	tsm_sf_desert_2 = {
 		ranger_battalion = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		paratrooper = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		guards_infantry = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		waffen_ss = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		sas_infantry = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		us_rangers = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		foreign_legion = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		bersaglieri_infantry = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		imperial_guards = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		can_commandos = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		ast_commandos = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		nzl_commandos = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		saf_commandos = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		raj_gurkha_rifles = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		mex_rurales = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		hun_honved = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		rom_vanatori = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		bul_commandos = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		fin_jaegers = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		sia_rangers = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		man_bannermen = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		spr_legion = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		pol_cichociemni = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		chi_dare_to_die = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 	}
 	tsm_sf_desert_3 = {
 		ranger_battalion = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		paratrooper = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		guards_infantry = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		waffen_ss = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		sas_infantry = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		us_rangers = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		foreign_legion = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		bersaglieri_infantry = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		imperial_guards = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		can_commandos = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		ast_commandos = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		nzl_commandos = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		saf_commandos = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		raj_gurkha_rifles = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		mex_rurales = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		hun_honved = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		rom_vanatori = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		bul_commandos = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		fin_jaegers = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		sia_rangers = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		man_bannermen = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		spr_legion = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		pol_cichociemni = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		chi_dare_to_die = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 	}
 	tsm_sf_desert_4 = {
 		ranger_battalion = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		paratrooper = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		guards_infantry = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		waffen_ss = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		sas_infantry = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		us_rangers = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		foreign_legion = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		bersaglieri_infantry = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		imperial_guards = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		can_commandos = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		ast_commandos = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		nzl_commandos = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		saf_commandos = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		raj_gurkha_rifles = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		mex_rurales = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		hun_honved = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		rom_vanatori = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		bul_commandos = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		fin_jaegers = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		sia_rangers = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		man_bannermen = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		spr_legion = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		pol_cichociemni = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		chi_dare_to_die = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 	}
 	tsm_sf_desert_5 = {
 		ranger_battalion = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		paratrooper = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		guards_infantry = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		waffen_ss = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		sas_infantry = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		us_rangers = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		foreign_legion = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		bersaglieri_infantry = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		imperial_guards = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		can_commandos = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		ast_commandos = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		nzl_commandos = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		saf_commandos = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		raj_gurkha_rifles = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		mex_rurales = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		hun_honved = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		rom_vanatori = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		bul_commandos = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		fin_jaegers = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		sia_rangers = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		man_bannermen = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		spr_legion = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		pol_cichociemni = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 		chi_dare_to_die = {
-			desert = { attack = 0.02 defence = 0.02 movement = 0.02 }
+			desert = { attack = 0.03 defence = 0.03 movement = 0.03 }
 		}
 	}
 	tsm_sf_urban_0 = {

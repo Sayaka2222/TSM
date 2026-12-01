@@ -71,7 +71,7 @@ sub_units = {
 		}
 		
 		group = support
-		allowed_battalion_groups = { infantry mobile combat_support mobile_combat_support armor armor_combat_support }
+		allowed_battalion_groups = { mobile }
 		
 		categories = {
 			category_support_battalions
