@@ -158,10 +158,6 @@ tsm_littoral_ambush = {
         }
         {
             #4 Capital Ships
-            heavy_cruiser = {
-                hg_attack = 0.10
-                naval_speed = 0.06
-            }
             battle_cruiser = {
                 hg_attack = 0.08
                 naval_speed = 0.06
