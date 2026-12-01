@@ -88,34 +88,34 @@ country_event = {
 	division_template = {
 		name = "Siberian Divisions"
 		regiments = {
-		infantry = { x = 0 y = 0 }
-		infantry = { x = 0 y = 1 }
-		infantry = { x = 0 y = 2 }
-		infantry = { x = 0 y = 3 }
-		artillery_brigade = { x = 0 y = 4 }
-		infantry = { x = 1 y = 0 }
-		infantry = { x = 1 y = 1 }
-		infantry = { x = 1 y = 2 }
-		infantry = { x = 1 y = 3 }
-		artillery_brigade = { x = 1 y = 4 }
-		artillery_brigade = { x = 1 y = 5 }
-		infantry = { x = 2 y = 0 }
-		infantry = { x = 2 y = 1 }
-		infantry = { x = 2 y = 2 }
-		artillery_brigade = { x = 2 y = 3 }
-		infantry = { x = 3 y = 0 }
-		infantry = { x = 3 y = 1 }
-		anti_tank_brigade = { x = 3 y = 2 }
-		anti_air_brigade = { x = 3 y = 4 }
-		artillery_brigade = { x = 3 y = 3 }
-	}
-	regimental_support = {
-		anti_air = { x = 0 y = 0 }
-		anti_tank = { x = 1 y = 0 }
-	}
-	support = {
-		engineer = { x = 0 y = 0 }
-	}
+			infantry = { x = 0 y = 0 }
+			infantry = { x = 0 y = 1 }
+			infantry = { x = 0 y = 2 }
+			infantry = { x = 0 y = 3 }
+			infantry = { x = 0 y = 4 }
+			infantry = { x = 1 y = 0 }
+			infantry = { x = 1 y = 1 }
+			infantry = { x = 1 y = 2 }
+			infantry = { x = 1 y = 3 }
+			infantry = { x = 1 y = 4 }
+			infantry = { x = 2 y = 0 }
+			infantry = { x = 2 y = 1 }
+			infantry = { x = 2 y = 2 }
+			infantry = { x = 2 y = 3 }
+			artillery_brigade = { x = 3 y = 0 }
+			artillery_brigade = { x = 3 y = 1 }
+			artillery_brigade = { x = 3 y = 2 }
+			artillery_brigade = { x = 3 y = 3 }
+			artillery_brigade = { x = 3 y = 4 }
+			artillery_brigade = { x = 3 y = 5 }
+		}
+		regimental_support = {
+			anti_air = { x = 0 y = 0 }
+		}
+		support = {
+			recon = { x = 0 y = 0 }
+			engineer = { x = 0 y = 1 }
+		}
 	}
 	load_oob = "sov_spawn"
 	}
@@ -621,6 +621,102 @@ country_event = {
 		set_country_flag = SOV_justify_finland
 		activate_decision = SOV_prepare_finland
 		FIN = { country_event = finland.21 }
+	}
+}
+
+country_event = {
+	id = soviet.142
+	title = soviet.142.t
+	desc = soviet.142.d
+	picture = GFX_report_event_soldiers_marching
+	fire_only_once = yes
+	is_triggered_only = yes
+	immediate = {
+		hidden_effect = {
+			scoped_sound_effect = "sp_reznov_stalingrad"
+		}
+	}
+	option = {
+		name = soviet.142.a
+		if = {
+			limit = { NOT = { has_country_flag = SOV_viktor_reznov_spawned } }
+			set_country_flag = SOV_viktor_reznov_spawned
+			create_corps_commander = {
+				name = "Viktor Reznov"
+				gfx = "GFX_portrait_sov_viktor_reznov"
+				traits = { infantry_leader urban_assault_specialist winter_specialist winter_expert }
+				skill = 4
+				attack_skill = 6
+				defense_skill = 3
+				planning_skill = 3
+				logistics_skill = 3
+			}
+		}
+		hidden_effect = {
+			division_template = {
+				name = "Stalingrad Guards"
+				division_names_group = SOV_MNT_01
+				regiments = {
+					guards_infantry = { x = 0 y = 0 }
+					guards_infantry = { x = 0 y = 1 }
+					guards_infantry = { x = 0 y = 2 }
+					guards_infantry = { x = 0 y = 3 }
+					guards_infantry = { x = 0 y = 4 }
+					guards_infantry = { x = 1 y = 0 }
+					guards_infantry = { x = 1 y = 1 }
+					guards_infantry = { x = 1 y = 2 }
+					guards_infantry = { x = 1 y = 3 }
+					guards_infantry = { x = 1 y = 4 }
+					guards_infantry = { x = 2 y = 0 }
+					guards_infantry = { x = 2 y = 1 }
+					guards_infantry = { x = 2 y = 2 }
+					guards_infantry = { x = 2 y = 3 }
+					artillery_brigade = { x = 3 y = 0 }
+					artillery_brigade = { x = 3 y = 1 }
+					artillery_brigade = { x = 3 y = 2 }
+					artillery_brigade = { x = 3 y = 3 }
+					artillery_brigade = { x = 3 y = 4 }
+					artillery_brigade = { x = 3 y = 5 }
+				}
+				support = {
+					engineer = { x = 0 y = 0 }
+					recon = { x = 0 y = 1 }
+				}
+			}
+			if = {
+				limit = { 232 = { is_controlled_by = SOV } }
+				232 = { save_event_target_as = reznov_guards_spawn }
+			}
+			else_if = {
+				limit = { 368 = { is_controlled_by = SOV } }
+				368 = { save_event_target_as = reznov_guards_spawn }
+			}
+			else_if = {
+				limit = { 244 = { is_controlled_by = SOV } }
+				244 = { save_event_target_as = reznov_guards_spawn }
+			}
+			else_if = {
+				limit = { 374 = { is_controlled_by = SOV } }
+				374 = { save_event_target_as = reznov_guards_spawn }
+			}
+			else_if = {
+				limit = { 506 = { is_controlled_by = SOV } }
+				506 = { save_event_target_as = reznov_guards_spawn }
+			}
+			else = {
+				capital_scope = { save_event_target_as = reznov_guards_spawn }
+			}
+			event_target:reznov_guards_spawn = {
+				for_loop_effect = {
+					end = 10
+					create_unit = {
+						division = "name = \"Stalingrad Guards\" division_template = \"Stalingrad Guards\" start_experience_factor = 0.45"
+						owner = SOV
+					}
+				}
+			}
+		}
+		custom_effect_tooltip = soviet_142_reznov_guards_tt
 	}
 }
 

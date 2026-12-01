@@ -932,6 +932,20 @@ focus = {
 				add_unit_leader_trait=scavenger
 				add_unit_leader_trait=skilled_staffer
 			}
+			if = {
+				limit = { NOT = { has_country_flag = SOV_viktor_reznov_spawned } }
+				set_country_flag = SOV_viktor_reznov_spawned
+				create_corps_commander = {
+					name = "Viktor Reznov"
+					gfx = "GFX_portrait_sov_viktor_reznov"
+					traits = { infantry_leader urban_assault_specialist winter_specialist winter_expert }
+					skill = 4
+					attack_skill = 6
+					defense_skill = 3
+					planning_skill = 3
+					logistics_skill = 3
+				}
+			}
 		}
 	}
 	

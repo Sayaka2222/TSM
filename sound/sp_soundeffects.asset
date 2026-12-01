@@ -173,3 +173,10 @@ soundeffect = {
 	}
 	volume = 3
 }
+soundeffect = {
+	name = "sp_reznov_stalingrad"
+	sounds = {
+		sound = sp_reznov_stalingrad
+	}
+	volume = 1
+}
