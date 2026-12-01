@@ -19,6 +19,7 @@ state= {
  			air_base = 5
  			5898 ={
  				naval_base = 20
+				naval_headquarters = 1
  			}
  		}
  		add_core_of = GER

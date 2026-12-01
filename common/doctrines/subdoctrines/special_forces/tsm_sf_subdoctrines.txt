@@ -1,5 +1,5 @@
 # ==============================================================================
-# TSM GEMINI REWORK ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â 2 SPECIAL FORCES SUBDOCTRINES (VANILLA-MATCHED INCREMENTAL)
+# TSM GEMINI REWORK ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â 2 SPECIAL FORCES SUBDOCTRINES (VANILLA-MATCHED INCREMENTAL)
 # ==============================================================================
 
 tsm_long_range_commandos = {
@@ -12,7 +12,7 @@ tsm_long_range_commandos = {
     xp_type = army
 
     mastery = {
-        multiplier = 6
+        multiplier = 2
         categories = {
             category_rangers
         }
@@ -22,7 +22,7 @@ tsm_long_range_commandos = {
     visible = { always = yes }
     ai_will_do = { base = 1 }
 
-    # EFFECTS ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â Desert & Hot Weather (Mirrors Maxed Vanilla Ski Troops: Desert +15/15/15%, Hot Acclim +35%)
+    # EFFECTS ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â Desert & Hot Weather (Mirrors Maxed Vanilla Ski Troops: Desert +15/15/15%, Hot Acclim +35%)
     acclimatization_hot_climate_gain_factor = 0.15
     effect = {
         custom_effect_tooltip = TSM_SF_DESERT_BASE_TT
@@ -31,7 +31,7 @@ tsm_long_range_commandos = {
 
     rewards = {
         reward_1 = {
-            mastery = 60
+            mastery = 100
             acclimatization_hot_climate_gain_factor = 0.06
             effect = {
                 custom_effect_tooltip = TSM_SF_DESERT_STEP_TT
@@ -39,7 +39,7 @@ tsm_long_range_commandos = {
             }
         }
         reward_2 = {
-            mastery = 60
+            mastery = 100
             acclimatization_hot_climate_gain_factor = 0.06
             effect = {
                 custom_effect_tooltip = TSM_SF_DESERT_STEP_TT
@@ -47,7 +47,7 @@ tsm_long_range_commandos = {
             }
         }
         reward_3 = {
-            mastery = 60
+            mastery = 100
             acclimatization_hot_climate_gain_factor = 0.06
             effect = {
                 custom_effect_tooltip = TSM_SF_DESERT_STEP_TT
@@ -55,7 +55,7 @@ tsm_long_range_commandos = {
             }
         }
         reward_4 = {
-            mastery = 60
+            mastery = 100
             acclimatization_hot_climate_gain_factor = 0.06
             effect = {
                 custom_effect_tooltip = TSM_SF_DESERT_STEP_TT
@@ -63,7 +63,7 @@ tsm_long_range_commandos = {
             }
         }
         reward_5 = {
-            mastery = 60
+            mastery = 100
             acclimatization_hot_climate_gain_factor = 0.06
             effect = {
                 custom_effect_tooltip = TSM_SF_DESERT_STEP_TT
@@ -83,7 +83,7 @@ tsm_urban_storm_pioneers = {
     xp_type = army
 
     mastery = {
-        multiplier = 6
+        multiplier = 2
         categories = {
             category_rangers
         }
@@ -93,7 +93,7 @@ tsm_urban_storm_pioneers = {
     visible = { always = yes }
     ai_will_do = { base = 1 }
 
-    # EFFECTS ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â Urban & Forts (Vanilla-Matched: Urban +15/15/10%, Fort Atk +25%)
+    # EFFECTS ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â Urban & Forts (Vanilla-Matched: Urban +15/15/10%, Fort Atk +25%)
     effect = {
         custom_effect_tooltip = TSM_SF_URBAN_BASE_TT
         hidden_effect = { set_technology = { tsm_sf_urban_0 = 1 popup = no } }
@@ -101,35 +101,35 @@ tsm_urban_storm_pioneers = {
 
     rewards = {
         reward_1 = {
-            mastery = 60
+            mastery = 100
             effect = {
                 custom_effect_tooltip = TSM_SF_URBAN_STEP_TT
                 hidden_effect = { set_technology = { tsm_sf_urban_1 = 1 popup = no } }
             }
         }
         reward_2 = {
-            mastery = 60
+            mastery = 100
             effect = {
                 custom_effect_tooltip = TSM_SF_URBAN_STEP_TT
                 hidden_effect = { set_technology = { tsm_sf_urban_2 = 1 popup = no } }
             }
         }
         reward_3 = {
-            mastery = 60
+            mastery = 100
             effect = {
                 custom_effect_tooltip = TSM_SF_URBAN_STEP_TT
                 hidden_effect = { set_technology = { tsm_sf_urban_3 = 1 popup = no } }
             }
         }
         reward_4 = {
-            mastery = 60
+            mastery = 100
             effect = {
                 custom_effect_tooltip = TSM_SF_URBAN_STEP_TT
                 hidden_effect = { set_technology = { tsm_sf_urban_4 = 1 popup = no } }
             }
         }
         reward_5 = {
-            mastery = 60
+            mastery = 100
             effect = {
                 custom_effect_tooltip = TSM_SF_URBAN_STEP_TT
                 hidden_effect = { set_technology = { tsm_sf_urban_5 = 1 popup = no } }

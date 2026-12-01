@@ -21,6 +21,7 @@ state={
  			}
  			8888 = {
  				naval_base = 20
+				naval_headquarters = 1
  			}
  			9022 = {
  				naval_base = 5

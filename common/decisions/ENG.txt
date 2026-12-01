@@ -160,6 +160,12 @@ UK_foreign_politics = {
 					instant_build = yes
 				}
 				set_building_level = {
+					type = naval_headquarters
+					level = 1
+					province = 11524
+					instant_build = yes
+				}
+				set_building_level = {
 					type = infrastructure
 					level = 10
 					instant_build = yes

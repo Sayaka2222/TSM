@@ -12,6 +12,7 @@ state={
  			infrastructure = 4
  			4749 = {
  				naval_base = 20
+				naval_headquarters = 1
  			}
  		}
  	}

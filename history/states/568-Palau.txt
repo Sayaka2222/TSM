@@ -18,6 +18,7 @@ state=
  			air_base = 10
  			4086 = {
  				naval_base = 20
+				naval_headquarters = 1
  			}
  		}
  		victory_points = {

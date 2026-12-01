@@ -18,6 +18,7 @@ state={
  			air_base = 20
  			10062 ={
  				naval_base = 20
+				naval_headquarters = 1
  			}
  			135 ={
  				naval_base = 10

@@ -20,7 +20,8 @@ state=
  			industrial_complex = 1
  			air_base = 3
  			9378 = {
- 				naval_base = 5
+ 				naval_base = 8
+ 				naval_headquarters = 1
  			}
  			6725 = {
  				naval_base = 3

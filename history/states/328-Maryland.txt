@@ -21,6 +21,7 @@ state={
  			}
  			3702 = {
  				naval_base = 20
+				naval_headquarters = 1
  			}
  		}
  		add_core_of = USA

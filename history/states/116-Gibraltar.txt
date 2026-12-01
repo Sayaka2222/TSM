@@ -13,7 +13,8 @@ state=
  			air_base = 2
  			anti_air_building = 6
  			3867 = {
- 				naval_base = 5
+ 				naval_base = 8
+ 				naval_headquarters = 1
  			}
  			11883 = {
  				naval_base = 6

@@ -5,7 +5,7 @@ special_forces_first = {
     icon_frame = "GFX_doctrine_decor_special_forces"
 
     mastery = {
-        multiplier = 6
+        multiplier = 2
         categories = {
             category_special_forces
         }
@@ -23,7 +23,7 @@ special_forces_second = {
     }
 
     mastery = {
-        multiplier = 6
+        multiplier = 2
         categories = {
             category_special_forces
         }
@@ -41,7 +41,7 @@ special_forces_third = {
     }
 
     mastery = {
-        multiplier = 6
+        multiplier = 2
         categories = {
             category_special_forces
         }
@@ -59,7 +59,7 @@ special_forces_fourth = {
     }
 
     mastery = {
-        multiplier = 6
+        multiplier = 2
         categories = {
             category_special_forces
         }
@@ -77,7 +77,7 @@ special_forces_fifth = {
     }
 
     mastery = {
-        multiplier = 6
+        multiplier = 2
         categories = {
             category_special_forces
         }
