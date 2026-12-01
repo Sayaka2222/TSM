@@ -136,7 +136,6 @@ if = {
 		early_ship_hull_heavy = 1
 		early_ship_hull_carrier = 1
 		basic_battery = 1
-		basic_light_battery = 1
 		basic_heavy_battery = 1
 		basic_torpedo = 1
 		improved_ship_torpedo_launcher = 1

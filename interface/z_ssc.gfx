@@ -91,4 +91,14 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/shock_formations.dds"
 		alwaystransparent = yes
 	}	
+
+	SpriteType = {
+		name = "GFX_damage_control_4_medium"
+		texturefile = "gfx/interface/technologies/damage_control_4.dds"
+	}	
+
+	SpriteType = {
+		name = "GFX_damage_control_5_medium"
+		texturefile = "gfx/interface/technologies/damage_control_5.dds"
+	}	
 }
