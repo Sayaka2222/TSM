@@ -1,15 +1,15 @@
 spriteTypes = {
 	SpriteType = {
 		name = "GFX_Improved_medium_guns_medium"
-		texturefile = "gfx/interface/equipmentdesigner/tanks/modules/tank_module_medium_cannon_2.dds"
+		texturefile = "gfx/interface/technologies/tech_improved_medium_guns.dds"
 	}
 	SpriteType = {
 		name = "GFX_Improved_heavy_guns_medium"
-		texturefile = "gfx/interface/equipmentdesigner/tanks/modules/tank_module_heavy_cannon_2.dds"
+		texturefile = "gfx/interface/technologies/tech_improved_heavy_guns.dds"
 	}
 	SpriteType = {
 		name = "GFX_Advanced_heavy_guns_medium"
-		texturefile = "gfx/interface/equipmentdesigner/tanks/modules/tank_module_heavy_cannon_3.dds"
+		texturefile = "gfx/interface/technologies/tech_advanced_heavy_guns.dds"
 	}
 	SpriteType = {
 		name = "GFX_pol_goal_popup_bg2"
@@ -59,17 +59,89 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_antiair1_medium"
 		texturefile = "gfx/interface/technologies/AA_2_allies.dds"
-	}	
+	}
+	SpriteType = {
+		name = "GFX_GER_antiair1_medium"
+		texturefile = "gfx/interface/technologies/AA_2_axis.dds"
+	}
+	SpriteType = {
+		name = "GFX_ITA_antiair1_medium"
+		texturefile = "gfx/interface/technologies/AA_2_axis.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_antiair1_medium"
+		texturefile = "gfx/interface/technologies/AA_2_axis.dds"
+	}
+	SpriteType = {
+		name = "GFX_SOV_antiair1_medium"
+		texturefile = "gfx/interface/technologies/AA_2_comintern.dds"
+	}
 
 	SpriteType = {
 		name = "GFX_antiair2_medium"
 		texturefile = "gfx/interface/technologies/antiair1.dds"
 	}
-	
+	# Override vanilla/DLC equipment icons on antiair2 (which is a 72x72 small upgrade tech in TSM)
+	SpriteType = {
+		name = "GFX_ENG_antiair2_medium"
+		texturefile = "gfx/interface/technologies/antiair1.dds"
+	}
+	SpriteType = {
+		name = "GFX_FRA_antiair2_medium"
+		texturefile = "gfx/interface/technologies/antiair1.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_antiair2_medium"
+		texturefile = "gfx/interface/technologies/antiair1.dds"
+	}
+	SpriteType = {
+		name = "GFX_ITA_antiair2_medium"
+		texturefile = "gfx/interface/technologies/antiair1.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_antiair2_medium"
+		texturefile = "gfx/interface/technologies/antiair1.dds"
+	}
+	SpriteType = {
+		name = "GFX_SOV_antiair2_medium"
+		texturefile = "gfx/interface/technologies/antiair1.dds"
+	}
+	SpriteType = {
+		name = "GFX_USA_antiair2_medium"
+		texturefile = "gfx/interface/technologies/antiair1.dds"
+	}
+	SpriteType = {
+		name = "GFX_CZE_antiair2_medium"
+		texturefile = "gfx/interface/technologies/antiair1.dds"
+	}
+	SpriteType = {
+		name = "GFX_PHI_antiair2_medium"
+		texturefile = "gfx/interface/technologies/antiair1.dds"
+	}
 	
 	SpriteType = {
 		name = "GFX_antitank1_medium"
 		texturefile = "gfx/interface/technologies/AT_2_allies.dds"
+	}
+	SpriteType = {
+		name = "GFX_GER_antitank1_medium"
+		texturefile = "gfx/interface/technologies/AT_2_axis.dds"
+	}
+	SpriteType = {
+		name = "GFX_ITA_antitank1_medium"
+		texturefile = "gfx/interface/technologies/AT_2_axis.dds"
+	}
+	SpriteType = {
+		name = "GFX_JAP_antitank1_medium"
+		texturefile = "gfx/interface/technologies/AT_2_axis.dds"
+	}
+	SpriteType = {
+		name = "GFX_SOV_antitank1_medium"
+		texturefile = "gfx/interface/technologies/AT_2_comintern.dds"
+	}
+	SpriteType = {
+		name = "GFX_PHI_antitank3_medium"
+		texturefile = "gfx/interface/technologies/antitank3.dds"
 	}	
 		
 	SpriteType = {
