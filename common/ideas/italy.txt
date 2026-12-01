@@ -316,6 +316,21 @@ ideas = {
 				country_resource_rubber = 250
 			}
 		}
+		ITA_no_fleet_stack = {
+			allowed = {
+				original_tag = ITA
+			}
+			cancel = {
+				FRA = {
+					has_country_leader = { ruling_only = yes name = "Charles de Gaulle"}
+				}
+			}
+
+			targeted_modifier = {
+                tag = FRA
+                naval_hit_chance_against = 1
+            }
+		}
 		vittoria_mutilata = {
 			allowed = {
 				original_tag = "ITA"

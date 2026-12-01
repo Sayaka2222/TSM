@@ -171,6 +171,21 @@ spriteTypes = {
 		textureFile = "gfx/interface/equipmentdesigner/naval/modules/icons/ship_radar_jammer.dds"
 	}
 
+	spriteType = {
+		name = "GFX_SMI_ship_76_mm_aa"
+		textureFile = "gfx/interface/equipmentdesigner/naval/modules/icons/ship_76_mm_aa.dds"
+	}
+
+	spriteType = {
+		name = "GFX_SMI_ship_113_mm_aa"
+		textureFile = "gfx/interface/equipmentdesigner/naval/modules/icons/ship_113_mm_aa.dds"
+	}
+
+	spriteType = {
+		name = "GFX_SMI_ship_134_mm_aa"
+		textureFile = "gfx/interface/equipmentdesigner/naval/modules/icons/ship_134_mm_aa.dds"
+	}
+
 	###Armor New
 	spriteType = {
 		name = "GFX_SMI_ship_scheme_mixed"

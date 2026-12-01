@@ -594,6 +594,11 @@ operations = {
 				set_variable = { fra_core_penalty = 0 }
 				add_dynamic_modifier    = { modifier = fra_core_penalty_scaling }
 			}
+			ITA = {
+				add_ideas = {
+					ITA_no_fleet_stack
+				}
+			}
 			effect_tooltip = {
 				declare_war_on = {
 					target = HOL

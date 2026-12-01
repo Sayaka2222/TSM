@@ -32,7 +32,7 @@ equipments = {
  			}
  			fixed_ship_secondaries_slot = {
  				required = no
- 				allowed_module_categories = { ship_secondaries_light }
+ 				allowed_module_categories = { ship_secondaries_light ship_anti_air }
  			}
  			fixed_ship_armor_slot = {
  				required = yes
