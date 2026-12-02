@@ -450,6 +450,11 @@ equipment_modules = {
  		abbreviation = "l1m"
  		category = tank_light_turret_type
  		sfx = sfx_ui_sd_module_turret
+ 		forbid_module_categories = {
+ 			tank_medium_main_armament
+ 			tank_heavy_main_armament
+ 			tank_super_heavy_main_armament
+ 		}
  	allowed_module_categories = {
  			main_armament_slot = {
  				tank_small_main_armament
@@ -483,6 +488,11 @@ equipment_modules = {
  		abbreviation = "l2m"
  		category = tank_light_turret_type
  		sfx = sfx_ui_sd_module_turret
+ 		forbid_module_categories = {
+ 			tank_medium_main_armament
+ 			tank_heavy_main_armament
+ 			tank_super_heavy_main_armament
+ 		}
  	allowed_module_categories = {
  			main_armament_slot = {
  				tank_small_main_armament
@@ -515,6 +525,11 @@ equipment_modules = {
  		abbreviation = "l3m"
  		category = tank_light_turret_type
  		sfx = sfx_ui_sd_module_turret
+ 		forbid_module_categories = {
+ 			tank_medium_main_armament
+ 			tank_heavy_main_armament
+ 			tank_super_heavy_main_armament
+ 		}
 		forbid_equipment_type = {
 			rocket
 				artillery 
@@ -549,6 +564,10 @@ equipment_modules = {
  		abbreviation = "lfs"
  		category = tank_light_turret_type
  		sfx = sfx_ui_sd_module_turret
+ 		forbid_module_categories = {
+ 			tank_heavy_main_armament
+ 			tank_super_heavy_main_armament
+ 		}
  		forbid_equipment_type = anti_air
  		allow_equipment_type = { artillery anti_tank}
  		forbid_equipment_type_exact_match = armor
@@ -579,6 +598,10 @@ equipment_modules = {
  		abbreviation = "lfs"
  		category = tank_light_turret_type
  		sfx = sfx_ui_sd_module_turret
+ 		forbid_module_categories = {
+ 			tank_heavy_main_armament
+ 			tank_super_heavy_main_armament
+ 		}
  		forbid_equipment_type = anti_air
  		allow_equipment_type = { artillery anti_tank}
  		forbid_equipment_type_exact_match = armor
@@ -610,6 +633,9 @@ equipment_modules = {
  		abbreviation = "mo"
  		category = tank_medium_turret_type
  		sfx = sfx_ui_sd_module_turret
+ 		forbid_module_categories = {
+ 			tank_super_heavy_main_armament
+ 		}
  		forbid_equipment_type = anti_air
  		allow_equipment_type = { artillery anti_tank}
  		forbid_equipment_type_exact_match = armor
@@ -642,6 +668,10 @@ equipment_modules = {
  		abbreviation = "m1m"
  		category = tank_medium_turret_type
  		sfx = sfx_ui_sd_module_turret
+ 		forbid_module_categories = {
+ 			tank_heavy_main_armament
+ 			tank_super_heavy_main_armament
+ 		}
  		add_stats = {
  			build_cost_ic = 1
  			breakthrough = 10
@@ -675,6 +705,10 @@ equipment_modules = {
  		abbreviation = "m2m"
  		category = tank_medium_turret_type
  		sfx = sfx_ui_sd_module_turret
+ 		forbid_module_categories = {
+ 			tank_heavy_main_armament
+ 			tank_super_heavy_main_armament
+ 		}
  		add_stats = {
  			build_cost_ic = 2
  			breakthrough = 15
@@ -704,6 +738,10 @@ equipment_modules = {
  		abbreviation = "m3m"
  		category = tank_medium_turret_type
  		sfx = sfx_ui_sd_module_turret
+ 		forbid_module_categories = {
+ 			tank_heavy_main_armament
+ 			tank_super_heavy_main_armament
+ 		}
  		add_stats = {
  			build_cost_ic = 2.5
  			maximum_speed = -0.25
@@ -735,6 +773,9 @@ equipment_modules = {
  		abbreviation = "mfs"
  		category = tank_medium_turret_type
  		sfx = sfx_ui_sd_module_turret
+ 		forbid_module_categories = {
+ 			tank_super_heavy_main_armament
+ 		}
  		forbid_equipment_type = {anti_air amphibious flame}
  		allow_equipment_type = {artillery anti_tank}
  		allowed_module_categories = {
@@ -762,6 +803,9 @@ equipment_modules = {
  		abbreviation = "h2m"
  		category = tank_heavy_turret_type
  		sfx = sfx_ui_sd_module_turret
+ 		forbid_module_categories = {
+ 			tank_super_heavy_main_armament
+ 		}
  		allowed_module_categories = {
  			main_armament_slot = {
  				tank_heavy_main_armament
@@ -796,6 +840,9 @@ equipment_modules = {
  		abbreviation = "h3m"
  		category = tank_heavy_turret_type
  		sfx = sfx_ui_sd_module_turret
+ 		forbid_module_categories = {
+ 			tank_super_heavy_main_armament
+ 		}
  		allowed_module_categories = {
  			main_armament_slot = {
  				tank_heavy_main_armament

@@ -1585,7 +1585,7 @@ focus_tree = {
 					add_building_construction = {
 						type = coastal_bunker
 						level = 5
-						province =5139
+						province = 4749
 						instant_build = yes
 					}
 					set_state_flag = FRA_colonial_naval_bases
