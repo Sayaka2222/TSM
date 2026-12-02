@@ -32,6 +32,8 @@ duplicate_archetypes = {
 		}
 		air_map_icon_frame = 17
 		interface_overview_category_index = 0
+		forbid_mission_type = air_superiority
+		forbid_mission_type = interception
 	}
 	small_plane_naval_bomber_airframe = {
 		archetype = small_plane_airframe
@@ -61,6 +63,8 @@ duplicate_archetypes = {
 		air_map_icon_frame = 18
 		interface_overview_category_index = 2
 		default_carrier_composition_weight = 1
+		forbid_mission_type = air_superiority
+		forbid_mission_type = interception
 	}
 
 	small_plane_suicide_airframe = {

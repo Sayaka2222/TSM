@@ -1,5 +1,10 @@
 ﻿l_english:
  EQ_MOD_CAT_plane_ammunition_TITLE:0 "Fighter ammunition"
+ EQ_MOD_CAT_special_bombs_TITLE:0 "CAS Ordnance"
+ armor_piercing_bomb_locks_nav:0 "Armor-Piercing Bomb Locks (Naval)"
+ armor_piercing_bomb_locks_nav_desc:0 "Specialized armor-piercing bombs designed to punch through armored ship decks."
+ small_bomb_bay_nav:0 "Small Bomb Bay (Naval)"
+ small_bomb_bay_nav_desc:0 "An auxiliary internal bomb bay fitted with light anti-ship ordnance for naval bombers."
  self_sealing_fuel_tanks_desc:0 "By adding a layer of specially-treated rubber around the fuel tanks, a hit to the fuel tank does not cripple an airplane as the tank will seal itself over time, preventing loss of fuel."
  ammunition_1:0 "Ammunition I"
  ammunition_2:0 "Ammunition II"

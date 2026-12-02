@@ -435,12 +435,6 @@ equipments = {
 					fighter_weapon_secondary
 				}
 			}
-			fixed_auxiliary_weapon_slot_3 = { 
-				required = no
-				allowed_module_categories = {
-					special_bombs
-				}
-			}
 			engine_type_slot = {
 				required = yes
 				allowed_module_categories = {
@@ -817,6 +811,8 @@ equipments = {
 					tac_weapon
 					fighter_weapon
 					cas_weapon
+					special_bombs
+					tank_buster_weapon
 					nav_bomber_weapon
 				}
 			}
@@ -824,6 +820,8 @@ equipments = {
 				required = no
 				allowed_module_categories = {
 					cas_weapon
+					special_bombs
+					tank_buster_weapon
                     plane_special_module_defense_turret
 					fighter_weapon_secondary
 				}
@@ -1060,6 +1058,8 @@ equipments = {
 					tac_weapon
 					fighter_weapon
 					cas_weapon
+					special_bombs
+					tank_buster_weapon
 					nav_bomber_weapon
 					mine_warfare_offense
 				}
@@ -1177,6 +1177,8 @@ equipments = {
 					tac_weapon
 					fighter_weapon
 					cas_weapon
+					special_bombs
+					tank_buster_weapon
 					nav_bomber_weapon
 					mine_warfare_offense
 				}
@@ -1185,6 +1187,8 @@ equipments = {
 				required = no
 				allowed_module_categories = {
 					cas_weapon
+					special_bombs
+					tank_buster_weapon
 					nav_bomber_weapon
 					tac_weapon
 					fighter_weapon_secondary
@@ -1306,6 +1310,8 @@ equipments = {
 					fighter_weapon
 					tac_weapon
 					cas_weapon
+					special_bombs
+					tank_buster_weapon
 					nav_bomber_weapon
 					mine_warfare_offense
 				}
@@ -1317,6 +1323,8 @@ equipments = {
 					fighter_weapon
 					tac_weapon
 					cas_weapon
+					special_bombs
+					tank_buster_weapon
 					nav_bomber_weapon
 					mine_warfare_offense
 				}
@@ -1437,6 +1445,8 @@ equipments = {
 					recon_camera
 					fighter_weapon
 					cas_weapon
+					special_bombs
+					tank_buster_weapon
 					nav_bomber_weapon
 					tac_weapon
 					mine_warfare_offense
@@ -1446,9 +1456,10 @@ equipments = {
 				required = no
 				allowed_module_categories = {
 					cas_weapon
+					special_bombs
+					tank_buster_weapon
 					recon_camera
 					fighter_weapon
-					cas_weapon
 					nav_bomber_weapon
 					tac_weapon
 					mine_warfare_offense
@@ -2241,9 +2252,9 @@ cv_small_plane_airframe = {
 			}
 
 			fixed_auxiliary_weapon_slot_1 = { 
-				required = yes
+				required = no
 				allowed_module_categories = {
-					fighter_weapon_secondary
+					special_bombs
 				}
 			}
 
@@ -2305,7 +2316,7 @@ cv_small_plane_airframe = {
 		}
 		module_count_limit = {
 			category = special_bombs
-			count < 3
+			count < 4
 		}
 		
 		module_count_limit = {
@@ -2437,7 +2448,7 @@ cv_small_plane_airframe = {
 			fixed_auxiliary_weapon_slot_1 = { 
 				required = no
 				allowed_module_categories = {
-					fighter_weapon_secondary
+					special_bombs
 				}
 			}
 			engine_type_slot = {
@@ -2519,16 +2530,16 @@ cv_small_plane_airframe = {
 			}
 
 			fixed_auxiliary_weapon_slot_1 = { 
-				required = yes
+				required = no
 				allowed_module_categories = {
-					fighter_weapon_secondary
+					special_bombs
 				}
 			}
 			fixed_auxiliary_weapon_slot_2 = { 
 				required = no
 				allowed_module_categories = {
 					plane_special_module_defense_turret
-					fighter_weapon_secondary
+					special_bombs
 				}
 			}
 			engine_type_slot = {
@@ -2617,20 +2628,20 @@ cv_small_plane_airframe = {
 			fixed_auxiliary_weapon_slot_1 = { 
 				required = no
 				allowed_module_categories = {
-					fighter_weapon_secondary
+					special_bombs
 				}
 			}
 			fixed_auxiliary_weapon_slot_2 = { 
 				required = no
 				allowed_module_categories = {
 					plane_special_module_defense_turret
-					fighter_weapon_secondary
+					special_bombs
 				}
 			}
 			fixed_auxiliary_weapon_slot_3 = { 
 				required = no
 				allowed_module_categories = {
-					fighter_weapon_secondary
+					special_bombs
 				}
 			}
 			engine_type_slot = {
@@ -2712,7 +2723,6 @@ cv_small_plane_airframe = {
 				allowed_module_categories = {
 					cas_weapon
 					nav_bomber_weapon
-					special_bombs
 					kamikaze_bomber_weapon
 				}
 			}
@@ -2720,20 +2730,20 @@ cv_small_plane_airframe = {
 			fixed_auxiliary_weapon_slot_1 = { 
 				required = no
 				allowed_module_categories = {
-					fighter_weapon_secondary
+					special_bombs
 				}
 			}
 			fixed_auxiliary_weapon_slot_2 = { 
 				required = no
 				allowed_module_categories = {
 					plane_special_module_defense_turret
-					fighter_weapon_secondary
+					special_bombs
 				}
 			}
 			fixed_auxiliary_weapon_slot_3 = { 
 				required = no
 				allowed_module_categories = {
-					fighter_weapon_secondary
+					special_bombs
 				}
 			}
 
