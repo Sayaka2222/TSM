@@ -720,3 +720,54 @@ country_event = {
 	}
 }
 
+country_event = {
+	id = soviet.143
+	title = soviet.143.t
+	desc = soviet.143.d
+	picture = GFX_report_event_soviet_tank_parade
+	fire_only_once = yes
+	is_triggered_only = yes
+	immediate = {
+		hidden_effect = {
+			scoped_sound_effect = "sp_reznov_germany"
+		}
+	}
+	option = {
+		name = soviet.143.a
+	}
+}
+
+country_event = {
+	id = soviet.144
+	title = soviet.144.t
+	desc = soviet.144.d
+	picture = GFX_report_event_soviet_tank_parade
+	fire_only_once = yes
+	is_triggered_only = yes
+	immediate = {
+		hidden_effect = {
+			scoped_sound_effect = "sp_reznov_brandenburg"
+		}
+	}
+	option = {
+		name = soviet.144.a
+	}
+}
+
+country_event = {
+	id = soviet.145
+	title = soviet.145.t
+	desc = soviet.145.d
+	picture = GFX_report_event_soviet_tank_parade
+	fire_only_once = yes
+	is_triggered_only = yes
+	immediate = {
+		hidden_effect = {
+			scoped_sound_effect = "sp_reznov_berlin"
+		}
+	}
+	option = {
+		name = soviet.145.a
+	}
+}
+

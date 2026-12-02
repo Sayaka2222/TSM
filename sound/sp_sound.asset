@@ -175,4 +175,25 @@ sound =
 	file = "speeches/sp_reznov_stalingrad.wav"
 	always_load = no
 	volume = 1
+}
+sound =
+{
+	name = "sp_reznov_germany"
+	file = "speeches/sp_reznov_germany.wav"
+	always_load = no
+	volume = 1
+}
+sound =
+{
+	name = "sp_reznov_brandenburg"
+	file = "speeches/sp_reznov_brandenburg.wav"
+	always_load = no
+	volume = 1
+}
+sound =
+{
+	name = "sp_reznov_berlin"
+	file = "speeches/sp_reznov_berlin.wav"
+	always_load = no
+	volume = 1
 } 

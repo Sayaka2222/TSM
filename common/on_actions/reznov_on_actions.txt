@@ -1,0 +1,60 @@
+on_actions = {
+	on_daily_SOV = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = SOV_viktor_reznov_spawned
+					NOT = { has_country_flag = SOV_reznov_germany_invaded }
+					has_war_with = GER
+					any_state = {
+						is_core_of = GER
+						OR = {
+							is_controlled_by = SOV
+							SOV = {
+								divisions_in_state = {
+									state = PREV
+									size > 0
+								}
+							}
+						}
+					}
+				}
+				set_country_flag = SOV_reznov_germany_invaded
+				country_event = { id = soviet.143 }
+			}
+			if = {
+				limit = {
+					has_country_flag = SOV_viktor_reznov_spawned
+					NOT = { has_country_flag = SOV_reznov_brandenburg_invaded }
+					has_war_with = GER
+					OR = {
+						64 = { is_controlled_by = SOV }
+						divisions_in_state = {
+							state = 64
+							size > 0
+						}
+					}
+				}
+				set_country_flag = SOV_reznov_brandenburg_invaded
+				country_event = { id = soviet.144 }
+			}
+			if = {
+				limit = {
+					has_country_flag = SOV_viktor_reznov_spawned
+					NOT = { has_country_flag = SOV_reznov_berlin_taken }
+					has_war_with = GER
+					OR = {
+						controls_province = 341
+						controls_province = 3276
+						controls_province = 8652
+						controls_province = 10372
+						controls_province = 10433
+						controls_province = 6026
+					}
+				}
+				set_country_flag = SOV_reznov_berlin_taken
+				country_event = { id = soviet.145 }
+			}
+		}
+	}
+}

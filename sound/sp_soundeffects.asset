@@ -180,3 +180,24 @@ soundeffect = {
 	}
 	volume = 1
 }
+soundeffect = {
+	name = "sp_reznov_germany"
+	sounds = {
+		sound = sp_reznov_germany
+	}
+	volume = 1
+}
+soundeffect = {
+	name = "sp_reznov_brandenburg"
+	sounds = {
+		sound = sp_reznov_brandenburg
+	}
+	volume = 1
+}
+soundeffect = {
+	name = "sp_reznov_berlin"
+	sounds = {
+		sound = sp_reznov_berlin
+	}
+	volume = 1
+}
