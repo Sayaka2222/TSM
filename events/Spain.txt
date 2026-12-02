@@ -65,20 +65,20 @@ country_event = {
 				}
 				SPR = {remove_ideas = peace_training add_ideas = speed3_scw add_ideas = SPR_kindergarten add_timed_idea={ idea = SPR_prep_scw days = 20} }
 				SPN = {remove_ideas = peace_training add_ideas = speed3_scw add_ideas = SPR_kindergarten add_timed_idea={ idea = SPR_prep_scw days = 20} }
-				GER = {remove_ideas = peace_training add_ideas = speed3_scw add_ideas = SPR_kindergarten add_timed_idea={ idea = SPR_prep_scw days = 20} }
-				ITA = {remove_ideas = peace_training add_ideas = speed3_scw add_ideas = SPR_kindergarten add_timed_idea={ idea = SPR_prep_scw days = 20} }
+				GER = {remove_ideas = peace_training add_ideas = speed3_scw add_ideas = SPR_kindergarten add_ideas = SCW_air_volunteers add_timed_idea={ idea = SPR_prep_scw days = 20} }
+				ITA = {remove_ideas = peace_training add_ideas = speed3_scw add_ideas = SPR_kindergarten add_ideas = SCW_air_volunteers add_timed_idea={ idea = SPR_prep_scw days = 20} }
 				JAP = {remove_ideas = peace_training add_ideas = speed3_scw add_ideas = SPR_kindergarten add_timed_idea={ idea = SPR_prep_scw days = 20} }
 				HUN = {remove_ideas = peace_training add_ideas = speed3_scw add_ideas = SPR_kindergarten add_timed_idea={ idea = SPR_prep_scw days = 20} }
 				ROM = {remove_ideas = peace_training add_ideas = speed3_scw add_ideas = SPR_kindergarten add_timed_idea={ idea = SPR_prep_scw days = 20} }
 				BUL = {remove_ideas = peace_training add_ideas = speed3_scw add_ideas = SPR_kindergarten add_timed_idea={ idea = SPR_prep_scw days = 20} }
-				ENG = {remove_ideas = peace_training add_ideas = speed3_scw add_ideas = SPR_kindergarten add_timed_idea={ idea = SPR_prep_scw days = 20} }
+				ENG = {remove_ideas = peace_training add_ideas = speed3_scw add_ideas = SPR_kindergarten add_ideas = SCW_air_volunteers add_timed_idea={ idea = SPR_prep_scw days = 20} }
 				FRA = {remove_ideas = peace_training add_ideas = speed3_scw add_ideas = SPR_kindergarten add_timed_idea={ idea = SPR_prep_scw days = 20} }
 				CAN = {remove_ideas = peace_training add_ideas = speed3_scw add_ideas = SPR_kindergarten add_timed_idea={ idea = SPR_prep_scw days = 20} }
 				SAF = {remove_ideas = peace_training add_ideas = speed3_scw add_ideas = SPR_kindergarten add_timed_idea={ idea = SPR_prep_scw days = 20} }
 				RAJ = {remove_ideas = peace_training add_ideas = speed3_scw add_ideas = SPR_kindergarten add_timed_idea={ idea = SPR_prep_scw days = 20} }
 				AST = {remove_ideas = peace_training add_ideas = speed3_scw add_ideas = SPR_kindergarten add_timed_idea={ idea = SPR_prep_scw days = 20} }
 				NZL = {remove_ideas = peace_training add_ideas = speed3_scw add_ideas = SPR_kindergarten add_timed_idea={ idea = SPR_prep_scw days = 20} }
-				SOV = {remove_ideas = peace_training add_ideas = speed3_scw add_ideas = SPR_kindergarten add_timed_idea={ idea = SPR_prep_scw days = 20} }
+				SOV = {remove_ideas = peace_training add_ideas = speed3_scw add_ideas = SPR_kindergarten add_ideas = SCW_air_volunteers add_timed_idea={ idea = SPR_prep_scw days = 20} }
 				MEX = {remove_ideas = peace_training add_ideas = speed3_scw add_ideas = SPR_kindergarten add_timed_idea={ idea = SPR_prep_scw days = 20} }
 				MAN = {remove_ideas = peace_training add_ideas = speed3_scw add_ideas = SPR_kindergarten add_timed_idea={ idea = SPR_prep_scw days = 20} }
 				SIA = {remove_ideas = peace_training add_ideas = speed3_scw add_ideas = SPR_kindergarten add_timed_idea={ idea = SPR_prep_scw days = 20} }
@@ -234,6 +234,7 @@ country_event = {
 			remove_ideas = speed3_scw
 			set_rule = {can_send_volunteers  = no}
 			remove_ideas = SPR_kindergarten
+			remove_ideas = SCW_air_volunteers
 			remove_ideas = Donated_Vol
 			remove_ideas = Donated_Vol2
 			remove_ideas = Donated_Vol3
@@ -246,6 +247,7 @@ country_event = {
 			remove_ideas = speed3_scw
 			set_rule = {can_send_volunteers  = no}
 			remove_ideas = SPR_kindergarten
+			remove_ideas = SCW_air_volunteers
 		}
 		JAP = {
 			add_ideas = peace_training
@@ -307,6 +309,7 @@ country_event = {
 			remove_ideas = Donated_Vol6
 			remove_ideas = ENG_allied_exped_corp
 			remove_ideas = SPR_kindergarten
+			remove_ideas = SCW_air_volunteers
 		}
 		FRA = {
 			add_ideas = peace_training
@@ -363,6 +366,7 @@ country_event = {
 			remove_ideas = speed3_scw
 			set_rule = {can_send_volunteers  = no}
 			remove_ideas = SPR_kindergarten
+			remove_ideas = SCW_air_volunteers
 		}	
 	}
 }
@@ -430,6 +434,7 @@ country_event = {
 			remove_ideas = speed3_scw
 			set_rule = {can_send_volunteers  = no}
 			remove_ideas = SPR_kindergarten
+			remove_ideas = SCW_air_volunteers
 			remove_ideas = Donated_Vol
 			remove_ideas = Donated_Vol2
 			remove_ideas = Donated_Vol3
@@ -442,6 +447,7 @@ country_event = {
 			remove_ideas = speed3_scw
 			set_rule = {can_send_volunteers  = no}
 			remove_ideas = SPR_kindergarten
+			remove_ideas = SCW_air_volunteers
 		}
 		JAP = {
 			add_ideas = peace_training
@@ -503,6 +509,7 @@ country_event = {
 			remove_ideas = Donated_Vol6
 			remove_ideas = ENG_allied_exped_corp
 			remove_ideas = SPR_kindergarten
+			remove_ideas = SCW_air_volunteers
 		}
 		FRA = {
 			add_ideas = peace_training
@@ -559,6 +566,7 @@ country_event = {
 			remove_ideas = speed3_scw
 			set_rule = {can_send_volunteers  = no}
 			remove_ideas = SPR_kindergarten
+			remove_ideas = SCW_air_volunteers
 		}	
 	}
 }

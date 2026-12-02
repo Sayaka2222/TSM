@@ -743,6 +743,19 @@ ideas = {
 				army_attack_factor = -1.5
 			}
 		}
+		SCW_air_volunteers = {
+			picture = generic_air_bonus
+			allowed = {
+				always = yes
+			}
+			cancel = {
+				has_global_flag = end_of_spanish_civil_war
+			}
+			removal_cost = -1
+			modifier = {
+				air_volunteer_cap = 2
+			}
+		}
 		SPA_crusade_against_democracy_6 = {
 			name = SPA_crusade_against_democracy
 			picture = SPA_crusade_against_democracy
