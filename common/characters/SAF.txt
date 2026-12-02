@@ -91,7 +91,7 @@ characters={
 		name="Dan Pienaar"
 		portraits={
 			army={
-				large="gfx/leaders/Portrait_Europe_Generic_land_2.dds"
+				large="gfx/leaders/SAF/Portrait_SAF_Dan_Pienaar.dds"
 				small="gfx/leaders/Portrait_Europe_Generic_land_2.dds"
 			}
 		}

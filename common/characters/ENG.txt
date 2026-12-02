@@ -676,14 +676,14 @@ characters={
 			}
 		}
 		advisor={
-			slot = high_command
+			slot = navy_chief
 			idea_token = henry_harwood
 			ledger = navy
 			allowed = {
 				original_tag = ENG
 			}
 			traits = {
-				navy_screen_2
+				navy_chief_maneuver_2
 			}
 			cost = 100
 			ai_will_do = {
@@ -692,11 +692,11 @@ characters={
 		}
 		
 		navy_leader={
-			traits={ old_guard_navy  }
+			traits={ old_guard_navy fly_swatter }
 			skill=3
-			attack_skill=3
+			attack_skill=4
 			defense_skill=2
-			maneuvering_skill=3
+			maneuvering_skill=4
 			coordination_skill=2
 			legacy_id=984
 		}
@@ -750,12 +750,12 @@ characters={
 			}
 		}
 		navy_leader={
-			traits = { naval_lineage blockade_runner }
+			traits = { naval_lineage blockade_runner ironside }
 	skill = 5
-	attack_skill = 3
-	defense_skill = 2
+	attack_skill = 4
+	defense_skill = 3
 	maneuvering_skill = 6
-	coordination_skill = 6
+	coordination_skill = 5
 			legacy_id=986
 		}
 	}
@@ -807,9 +807,9 @@ characters={
 			}
 		}
 		navy_leader={
-			traits={ navy_career_officer green_water_expert }
+			traits={ navy_career_officer green_water_expert superior_tactician }
 			skill=4
-			attack_skill=2
+			attack_skill=3
 			defense_skill=4
 			maneuvering_skill=4
 			coordination_skill=3
@@ -826,7 +826,7 @@ characters={
 			}
 		}
 		navy_leader={
-			traits = { fly_swatter superior_tactician }
+			traits = { fly_swatter superior_tactician  }
 	skill = 4
 	attack_skill = 5
 	defense_skill = 2
@@ -1154,20 +1154,6 @@ characters={
 		portraits={
 			army={
 				small="GFX_idea_ernle_chatfield"
-			}
-		}
-		advisor={
-			slot = navy_chief
-			idea_token = ernle_chatfield
-			allowed = {
-				original_tag = ENG
-			}
-			traits = {
-				navy_chief_maneuver_2
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1.000
 			}
 		}
 	}

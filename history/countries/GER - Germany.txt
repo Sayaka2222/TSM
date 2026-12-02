@@ -191,6 +191,7 @@ recruit_character = GER_karl_donitz
 recruit_character = GER_hermann_goring
 recruit_character = GER_albert_kesselring
 recruit_character = GER_erwin_rommel
+recruit_character = GER_wilhelm_bittrich
 recruit_character = GER_ferdinand_schorner
 recruit_character = GER_gerd_von_rundstedt
 recruit_character = GER_werner_von_fritsch

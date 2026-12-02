@@ -710,7 +710,7 @@ characters={
 			}
 		}
 		navy_leader={
-			traits={ battleship_adherent superior_tactician spotter }
+			traits={ battleship_adherent superior_tactician big_guns_expert blue_water_expert }
 			skill=5
 			attack_skill=6
 			defense_skill=2
@@ -748,12 +748,12 @@ characters={
 			}
 		}
 		navy_leader={
-			traits={ navy_career_officer aviation_enthusiast }
-			skill=2
-			attack_skill=2
-			defense_skill=1
-			maneuvering_skill=1
-			coordination_skill=3
+			traits={ navy_career_officer air_controller }
+			skill=3
+			attack_skill=3
+			defense_skill=2
+			maneuvering_skill=3
+			coordination_skill=4
 			legacy_id=0
 		}
 	}
@@ -767,12 +767,12 @@ characters={
 			}
 		}
 		navy_leader={
-			traits={ battleship_adherent naval_lineage fly_swatter superior_tactician }
+			traits={ battleship_adherent naval_lineage fly_swatter superior_tactician inshore_fighter }
 			skill=5
 			attack_skill=5
 			defense_skill=3
-			maneuvering_skill=4
-			coordination_skill=3
+			maneuvering_skill=5
+			coordination_skill=4
 			legacy_id=0
 		}
 	}
@@ -786,12 +786,12 @@ characters={
 			}
 		}
 		navy_leader={
-			traits={ spotter }
-			skill=3
-			attack_skill=3
-			defense_skill=1
-			maneuvering_skill=3
-			coordination_skill=3
+			traits={ spotter air_controller inshore_fighter }
+			skill=4
+			attack_skill=4
+			defense_skill=2
+			maneuvering_skill=4
+			coordination_skill=4
 			legacy_id=0
 		}
 	}
@@ -832,6 +832,42 @@ characters={
 			attack_skill=7
 			defense_skill=3
 			maneuvering_skill=6
+			coordination_skill=4
+			legacy_id=0
+		}
+	}
+
+	JAP_raizo_tanaka={
+		name=JAP_raizo_tanaka
+		portraits={
+			navy={
+				large="gfx/leaders/JAP/Portrait_Japan_Raizo_Tanaka.dds"
+			}
+		}
+		navy_leader={
+			traits={ torpedo_expert loading_drill_master superior_tactician inshore_fighter }
+			skill=5
+			attack_skill=7
+			defense_skill=3
+			maneuvering_skill=8
+			coordination_skill=4
+			legacy_id=0
+		}
+	}
+
+	JAP_takeo_kurita={
+		name=JAP_takeo_kurita
+		portraits={
+			navy={
+				large="gfx/leaders/JAP/Portrait_Japan_Takeo_Kurita.dds"
+			}
+		}
+		navy_leader={
+			traits={ battleship_adherent superior_tactician inshore_fighter }
+			skill=5
+			attack_skill=5
+			defense_skill=3
+			maneuvering_skill=5
 			coordination_skill=4
 			legacy_id=0
 		}
@@ -1338,6 +1374,15 @@ characters={
 			army={
 				small="GFX_idea_chuichi_nagumo"
 			}
+		}
+		navy_leader={
+			traits={ air_controller superior_tactician inshore_fighter }
+			skill=5
+			attack_skill=5
+			defense_skill=3
+			maneuvering_skill=5
+			coordination_skill=5
+			legacy_id=0
 		}
 	}
 

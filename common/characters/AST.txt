@@ -73,7 +73,7 @@ characters={
 		name=AST_leslie_morshead
 		portraits={
 			army={
-				large="gfx/leaders/Portrait_Europe_Generic_land_3.dds"
+				large="gfx/leaders/AST/Portrait_Australia_Leslie_Morshead.dds"
 				small="gfx/leaders/Portrait_Europe_Generic_land_3.dds"
 			}
 		}
@@ -92,7 +92,7 @@ characters={
 		name=AST_thomas_blamey
 		portraits={
 			army={
-				large="gfx/leaders/Portrait_Europe_Generic_land_4.dds"
+				large="gfx/leaders/AST/Portrait_Australia_Thomas_Blamey.dds"
 				small="gfx/leaders/Portrait_Europe_Generic_land_4.dds"
 			}
 		}
@@ -111,7 +111,7 @@ characters={
 		name=AST_henry_wynter
 		portraits={
 			army={
-				large="gfx/leaders/Portrait_Europe_Generic_land_3.dds"
+				large="gfx/leaders/AST/Portrait_Australia_Henry_Wynter.dds"
 				small="gfx/leaders/Portrait_Europe_Generic_land_3.dds"
 			}
 		}
@@ -130,7 +130,7 @@ characters={
 		name=AST_alan_vasey
 		portraits={
 			army={
-				large="gfx/leaders/Portrait_Europe_Generic_land_5.dds"
+				large="gfx/leaders/AST/Portrait_Australia_Alan_Vasey.dds"
 				small="gfx/leaders/Portrait_Europe_Generic_land_5.dds"
 			}
 		}
@@ -149,7 +149,7 @@ characters={
 		name=AST_horace_robertson
 		portraits={
 			army={
-				large="gfx/leaders/Portrait_Europe_Generic_land_1.dds"
+				large="gfx/leaders/AST/Portrait_Australia_Horace_Robertson.dds"
 				small="gfx/leaders/Portrait_Europe_Generic_land_1.dds"
 			}
 		}
@@ -168,7 +168,7 @@ characters={
 		name=AST_john_northcott
 		portraits={
 			army={
-				large="gfx/leaders/Portrait_Europe_Generic_land_2.dds"
+				large="gfx/leaders/AST/Portrait_Australia_John_Northcott.dds"
 				small="gfx/leaders/Portrait_Europe_Generic_land_2.dds"
 			}
 		}

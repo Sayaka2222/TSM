@@ -308,6 +308,24 @@ characters={
 		}
 	}
 
+	GER_wilhelm_bittrich={
+		name=GER_wilhelm_bittrich
+		portraits={
+			army={
+				large="gfx/leaders/GER/Portrait_Germany_Wilhelm_Bittrich.dds"
+			}
+		}
+		corps_commander={
+			traits={ panzer_leader politically_connected }
+			skill=5
+			attack_skill=4
+			defense_skill=5
+			planning_skill=4
+			logistics_skill=3
+			legacy_id=0
+		}
+	}
+
 	GER_maximilian_von_weichs={
 		name=GER_maximilian_von_weichs
 		portraits={
@@ -731,7 +749,7 @@ characters={
 		}
 		
 		navy_leader={
-			traits={ naval_lineage battleship_adherent ironside }
+			traits={ naval_lineage battleship_adherent ironside cruiser_captain }
 			skill=5
 			attack_skill=5
 			defense_skill=4
@@ -753,12 +771,12 @@ characters={
 			}
 		}
 		navy_leader={
-			traits={ superior_tactician }
+			traits={ superior_tactician blockade_runner green_water_expert }
 			skill=4
-			attack_skill=6
+			attack_skill=5
 			defense_skill=2
-			maneuvering_skill=10
-			coordination_skill=4
+			maneuvering_skill=7
+			coordination_skill=7
 			legacy_id=28
 		}
 	}
@@ -772,12 +790,12 @@ characters={
 			}
 		}
 		navy_leader={
-			traits={ craven superior_tactician }
+			traits={ green_water_expert cruiser_captain }
 			skill=4
 			attack_skill=3
 			defense_skill=4
 			maneuvering_skill=4
-			coordination_skill=2
+			coordination_skill=4
 			legacy_id=29
 		}
 	}
@@ -791,12 +809,12 @@ characters={
 			}
 		}
 		navy_leader={
-			traits={ old_guard_navy bold superior_tactician air_controller }
+			traits={ old_guard_navy bold superior_tactician big_guns_expert }
 			skill=5
-			attack_skill=4
+			attack_skill=5
 			defense_skill=2
-			maneuvering_skill=3
-			coordination_skill=4
+			maneuvering_skill=5
+			coordination_skill=3
 			legacy_id=30
 		}
 	}

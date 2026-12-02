@@ -808,7 +808,7 @@ characters={
 			}
 		}
 		navy_leader={
-			traits={ superior_tactician spotter air_controller green_water_expert }
+			traits={ superior_tactician spotter air_controller inshore_fighter }
 			skill=6
 			attack_skill=6
 			defense_skill=3
@@ -868,7 +868,7 @@ characters={
 			}
 		}
 		navy_leader={
-			traits={ cuts_corners blockade_runner spotter seawolf }
+			traits={ cuts_corners blockade_runner spotter green_water_expert }
 			skill=4
 			attack_skill=4
 			defense_skill=1
@@ -906,7 +906,7 @@ characters={
 			}
 		}
 		navy_leader={
-			traits={ career_officer }
+			traits={ career_officer big_guns_expert }
 			skill=2
 			attack_skill=1
 			defense_skill=1
@@ -947,6 +947,7 @@ characters={
 		name=USA_marc_mitscher
 		portraits={
 			army={
+				large="gfx/leaders/USA/Portrait_USA_Marc_Mitscher.dds"
 				small="GFX_idea_marc_mitscher"
 			}
 		}
@@ -961,6 +962,15 @@ characters={
 			traits = {
 				naval_aviation_pioneer
 			}
+		}
+		navy_leader={
+			traits={ air_controller fly_swatter fleet_protector }
+			skill=6
+			attack_skill=5
+			defense_skill=4
+			maneuvering_skill=5
+			coordination_skill=8
+			legacy_id=0
 		}
 	}
 

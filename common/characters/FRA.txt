@@ -549,21 +549,6 @@ characters={
 				small="GFX_idea_rene_emile_godfroy"
 			}
 		}
-		advisor={
-			slot = high_command
-			idea_token = rene_emile_godfroy
-			ledger = navy
-			allowed = {
-				original_tag = FRA
-			}
-			traits = {
-				navy_screen_2
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1.000
-			}
-		}
 		
 		navy_leader={
 			traits={ old_guard_navy gentlemanly battleship_adherent spotter }
@@ -584,21 +569,6 @@ characters={
 			}
 			army={
 				large="gfx/leaders/FRA/Portrait_France_Jean_de_Laborde.dds"
-			}
-		}
-		advisor={
-			slot = high_command
-			idea_token = jean_de_laborde
-			ledger = navy
-			allowed = {
-				original_tag = FRA
-			}
-			traits = {
-				navy_capital_ship_1
-			}
-			cost =  50
-			ai_will_do = {
-				factor = 1.000
 			}
 		}
 		
