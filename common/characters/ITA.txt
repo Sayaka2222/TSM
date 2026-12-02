@@ -415,6 +415,42 @@ characters={
 		}
 	}
 
+	ITA_angelo_lachino={
+		name=ITA_angelo_lachino
+		portraits={
+			navy={
+				large="gfx/leaders/ITA/Portrait_Italy_Angelo_Lachino.dds"
+			}
+		}
+		navy_leader={
+			traits={ superior_tactician green_water_expert blockade_runner }
+			skill=6
+			attack_skill=6
+			defense_skill=3
+			maneuvering_skill=7
+			coordination_skill=5
+			legacy_id=0
+		}
+	}
+
+	ITA_giovanni_galati={
+		name=ITA_giovanni_galati
+		portraits={
+			navy={
+				large="gfx/leaders/ITA/Portrait_Italy_Giovanni_Galati.dds"
+			}
+		}
+		navy_leader={
+			traits={ fleet_protector blockade_runner green_water_expert }
+			skill=5
+			attack_skill=6
+			defense_skill=3
+			maneuvering_skill=7
+			coordination_skill=4
+			legacy_id=0
+		}
+	}
+
 	### THEORISTS ###
 
 	# Messe up there
