@@ -172,5 +172,25 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_damage_control_5_medium"
 		texturefile = "gfx/interface/technologies/damage_control_5.dds"
-	}	
+	}
+
+	SpriteType = {
+		name = "GFX_SOV_improved_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/SOV_t34_76.tga"
+	}
+
+	SpriteType = {
+		name = "GFX_SOV_advanced_medium_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/SOV_t34_85.tga"
+	}
+
+	SpriteType = {
+		name = "GFX_SOV_improved_medium_tank_medium"
+		texturefile = "gfx/interface/technologies/SOV_t34_76.tga"
+	}
+
+	SpriteType = {
+		name = "GFX_SOV_advanced_medium_tank_medium"
+		texturefile = "gfx/interface/technologies/SOV_t34_85.tga"
+	}
 }
