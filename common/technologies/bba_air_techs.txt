@@ -1011,7 +1011,7 @@ technologies = {
 		enable_equipment_modules = {
 			bomb_locks
 			medium_bomb_bay
-			armor_piercing_bomb_locks
+			armor_piercing_bomb_locks_nav
 		}
 		
 		research_cost = 0.5
@@ -1107,6 +1107,7 @@ technologies = {
 	
 	cas_2 = {
 		enable_equipment_modules = {
+			armor_piercing_bomb_locks
 			cluster_bombs
 		}
 		
@@ -1183,6 +1184,7 @@ technologies = {
 	air_torpedoe_1 = {
 		enable_equipment_modules = {
 			torpedo_mounting
+			small_bomb_bay_nav
 		}
 		
 		research_cost = 0.5

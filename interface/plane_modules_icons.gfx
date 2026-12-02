@@ -25,6 +25,11 @@ spriteTypes = {
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/airplane_armor_piercing_bomb_locks_icon.dds"
 		legacy_lazy_load = no
 	}
+	spriteType = {
+		name = "GFX_EMI_armor_piercing_bomb_locks_nav"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/airplane_armor_piercing_bomb_locks_icon.dds"
+		legacy_lazy_load = no
+	}
 	
 	spriteType = {
 		name = "GFX_EMI_ammunition_1"
@@ -325,6 +330,11 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_EMI_small_bomb_bay"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/airplane_small_bomb_bay_icon.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EMI_small_bomb_bay_nav"
 		textureFile = "gfx/interface/equipmentdesigner/planes/modules/airplane_small_bomb_bay_icon.dds"
 		legacy_lazy_load = no
 	}

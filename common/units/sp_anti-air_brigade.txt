@@ -444,6 +444,7 @@ sub_units = {
 		priority = 301
 		ai_priority = 100
 		active = yes
+		affects_speed = no
 
 		type = {
 			support
@@ -493,6 +494,7 @@ sub_units = {
 		priority = 301
 		ai_priority = 100
 		active = yes
+		affects_speed = no
 
 		type = {
 			support
@@ -542,6 +544,7 @@ sub_units = {
 		priority = 301
 		ai_priority = 100
 		active = yes
+		affects_speed = no
 		training_time = 120
 
 		type = {
@@ -592,6 +595,7 @@ sub_units = {
 		priority = 301
 		ai_priority = 100
 		active = yes
+		affects_speed = no
 
 		type = {
 			support
