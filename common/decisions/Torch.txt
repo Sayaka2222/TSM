@@ -106,7 +106,7 @@ operations = {
  		}
  		remove_effect = {
  			custom_effect_tooltip = "Operation Torch will begin"
- 			hidden_effect = { activate_decision = USA_execute_operation_torch }
+ 			hidden_effect = { country_event = { id = britain.1118 hours = 1 } }
  		}
  	}
  	USA_execute_operation_torch = {

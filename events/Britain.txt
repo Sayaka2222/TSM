@@ -397,3 +397,12 @@ country_event = {
         }
 	}
 }
+
+country_event = {
+	id = britain.1118
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		activate_decision = USA_execute_operation_torch
+	}
+}
