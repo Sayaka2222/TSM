@@ -214,7 +214,7 @@ focus_tree = {
  		available_if_capitulated = yes
  		completion_reward = {
 		division_template = {
-	name = "Panzer-Dywizja"
+	name = "Panzer Dywizja"
 	regiments = {
 		light_armor = { x = 0 y = 0 }
 		light_armor = { x = 0 y = 1 }
@@ -249,7 +249,7 @@ focus_tree = {
  						end = 6
  						create_unit = {
  							prioritize_location =9135
- 							division = "name = \"Panzer-Dywizja\" division_template = \"Panzer-Dywizja\" start_experience_factor = 0.2"
+ 							division = "name = \"Panzer Dywizja\" division_template = \"Panzer Dywizja\" start_experience_factor = 0.2"
  							owner = POL
  						}
  						}}

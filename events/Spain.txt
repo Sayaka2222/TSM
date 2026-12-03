@@ -631,6 +631,7 @@ country_event = {
 		}
 		random_owned_controlled_state = {
 			limit = {
+				impassable = no
 				NOT = {
 					state = 173
 					state = 277
@@ -1525,6 +1526,9 @@ country_event = {
 			}
 		}
 		random_owned_controlled_state = {
+			limit = {
+				impassable = no
+			}
 			for_loop_effect = {
 				end = 2
 				create_unit = {

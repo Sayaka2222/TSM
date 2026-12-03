@@ -185,6 +185,7 @@ focus_tree = {
 				limit = {
 					not = { is_core_of = ROOT }
 					not = { is_on_continent = europe }
+					has_resistance = yes
 				}
 				add_compliance = 30
 			}
@@ -1803,7 +1804,7 @@ focus_tree = {
 							fixed_ship_radar_slot = empty
 							fixed_ship_engine_slot = carrier_ship_engine_2
 							fixed_ship_secondaries_slot = dp_ship_secondaries_2
-							front_1_custom_slot = ship_deck_space
+							mid_1_custom_slot = ship_deck_space
 						}
 					}
 					add_equipment_production = {

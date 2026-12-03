@@ -2083,10 +2083,8 @@ focus = {
 				}
 			}
 			YUG = {
-				retire_country_leader = yes
-				create_country_leader = {
-					name = CRO_ante_pavelic
-					picture = GFX_portrait_Ante_Pavelic
+				promote_character = {
+					character = CRO_ante_pavelic
 					ideology = fascism_ideology
 				}
 				set_cosmetic_tag = YUG_CRO

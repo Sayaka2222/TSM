@@ -387,7 +387,7 @@ focus_tree = {
             create_country_leader = {
                 name = "Plaek Phibunsongkhram"
                 desc = "POLITICS_PLAEK_PHIBUNSONGKHRAM_DESC"
-                picture = "gfx/leaders/SIA/Plaek_Phibunsongkhram.dds"
+                picture = "GFX_portrait_Plaek_Phibunsongkhram"
                 expire = "1965.1.1"
                 ideology = fascism_ideology
 			}
@@ -754,13 +754,13 @@ focus_tree = {
 			}
 			build_railway = {
 				path = {
-					6870 9426 11057 9573 7021 6818 6949
+					6870 9426 9397 11057 9573 7021 6818 6949
 				}
 				level = 4
 			}
 			build_railway = {
 				path = {
-					6870 1372 11006 11102 4117 1253 1226 11084 1339 1282 4100 5891
+					6870 1372 11006 11102 4117 1253 1226 11084 4041 1282 4100 6701
 				}
 				level = 4
 			}

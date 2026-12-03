@@ -1707,7 +1707,7 @@ focus_tree = {
 					}
 					capital_scope = {
 						create_unit = {
-							division = "name = \"200. Mechanised Division\" division_template = \"Experimental Mechanised Division\" start_experience_factor = 1.0 force_equipment_variants = { ger_light_tank_chassis_p1 = { creator = \"GER\" version_name = \"PzKpfw I A\"} }" 
+							division = "name = \"200. Mechanised Division\" division_template = \"Experimental Mechanised Division\" start_experience_factor = 1.0 force_equipment_variants = { light_tank_chassis_2 = { creator = \"GER\" version_name = \"Panzer 38(t)\" } }" 
 							owner = ROOT
 						}
 					}

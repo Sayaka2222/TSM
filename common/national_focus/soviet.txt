@@ -2935,9 +2935,7 @@ focus = {
 					mid_1_custom_slot=dp_ship_secondaries_2
 					mid_2_custom_slot=dp_ship_secondaries_2
 					rear_1_custom_slot=ship_460_battery
-					front_2_custom_slot=ship_460_battery
 					mid_3_custom_slot=dp_ship_secondaries_2
-					rear_2_custom_slot=ship_460_battery
 				}
 			}
 			custom_effect_tooltip = "Adds Two Sovetsky Soyuz Class super heavy battleship to the production queue at 70% completion"

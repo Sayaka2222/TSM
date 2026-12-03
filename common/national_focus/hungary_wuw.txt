@@ -330,8 +330,8 @@ focus_tree = {
 				long_name = HUN_arrow_cross_party_hungarist_movement_long
 				name = HUN_arrow_cross_party_hungarist_movement
 			}
-			retire_character = HUN_gyula_gombos_de_jakfa
 			remove_ideas = HUN_gyula_gombos_de_jakfa
+			retire_character = HUN_gyula_gombos_de_jakfa
 		}
 	}
 

@@ -39,6 +39,12 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/heavy_mortars_4.tga"
 	}
 
+	# MIO Equipment Icon
+	spriteType = {
+		name = "GFX_military_industrial_organization_heavy_mortar_equipment"
+		texturefile = "gfx/interface/military_industrial_organization/department_icons/generic_mio_department_icon_artillery.dds"
+	}
+
 	# Subunit Counter Icons (Division Designer & Map)
 	spriteType = {
 		name = "GFX_unit_heavy_mortars_icon_medium"

@@ -287,10 +287,8 @@ focus_tree = {
 		}
 		completion_reward = {
 			remove_ideas = ROM_king_carol_ii_hedonist
-			retire_country_leader = yes
-			create_country_leader = {
-				name = ROM_king_michael
-				picture = GFX_Portrait_romania_michael_i
+			promote_character = {
+				character = ROM_king_michael
 				ideology = despotism
 			}
 		}
@@ -484,10 +482,8 @@ focus_tree = {
 				elections_allowed = no
 			}
 			remove_ideas = ROM_king_carol_ii_hedonist
-			retire_country_leader = yes
-			create_country_leader = {
-				name = ROM_corneliu_codreanu
-				picture = GFX_Portrait_romania_corneliu_zelea_codreanu
+			promote_character = {
+				character = ROM_corneliu_codreanu
 				ideology = fascism_ideology
 			}
 			add_ideas = war_economy
