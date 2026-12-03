@@ -10,7 +10,7 @@ sub_units = {
 
 		type = {
 			armor
-			artillery
+			rocket
 		}
 
 		group = armor
@@ -80,7 +80,7 @@ sub_units = {
 
 		type = {
 			armor
-			artillery
+			rocket
 		}
 
 		group = armor
@@ -154,7 +154,7 @@ sub_units = {
 
 		type = {
 			armor
-			artillery
+			rocket
 		}
 
 		group = armor
