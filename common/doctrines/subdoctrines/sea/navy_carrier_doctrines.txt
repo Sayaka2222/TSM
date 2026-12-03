@@ -78,11 +78,8 @@ floating_airfields = {
     sortie_efficiency = 0.10
 
     rewards = {
-        traffic_control_systems = {
-            carrier = { armor_value = 0.20 }
-        }
         floating_city = {
-            carrier = { armor_value = 0.20 max_organisation = 15 }
+            carrier = { max_organisation = 15 }
         }
         veteran_pilots = {
             navy_carrier_air_attack_factor = 0.12

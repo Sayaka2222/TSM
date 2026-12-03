@@ -205,11 +205,6 @@ air_subdoctrine_tactical_battlefield_support = {
 			army_bonus_air_superiority_factor = 0.05
 			air_cas_efficiency = 0.05
 		}
-		ship_hunters = {
-			category_tac_bomber = {
-				naval_strike_attack = 0.1 
-			}
-		}
 		dedicated_record_keeping = {
 			air_fuel_consumption_factor = -0.05
 		}
@@ -264,9 +259,6 @@ air_subdoctrine_theater_interdiction = {
 				air_agility = 0.05
 			}
 		}
-		port_raids = {
-			port_strike = 0.2
-		}
 		improved_casualty_recovery = {
 			air_accidents_factor = -0.05
 			air_wing_xp_loss_when_killed_factor = -0.1
@@ -306,10 +298,6 @@ air_subdoctrine_aerial_reconnaissance = {
         improved_observation_procedures = {
 			intel_from_combat_factor = 0.1
 			army_intel_factor = 0.1
-		}
-		naval_recon = {
-			navy_intel_factor = 0.1
-			spotting_chance = 0.05
 		}
 		distant_aerial_observation = {
 			airforce_intel_factor = 0.1

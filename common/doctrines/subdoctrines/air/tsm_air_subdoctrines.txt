@@ -76,19 +76,11 @@ tsm_tank_busters = {
         tsm_tb_1 = {
             air_cas_efficiency = 0.12
         }
-        tsm_tb_2 = {
-            naval_strike_attack_factor = 0.12
-            category_nav_bomber = { naval_strike_attack = 0.10 }
-        }
         tsm_tb_3 = {
             category_cas = { air_defence = 0.10 }
         }
         tsm_tb_4 = {
             air_close_air_support_org_damage_factor = 0.12
-            naval_strike_targetting_factor = 0.12
-        }
-        tsm_tb_5 = {
-            air_nav_efficiency = 0.12
         }
     }
 }
@@ -165,29 +157,18 @@ tsm_maritime_patrol_bombers = {
     ai_will_do = { base = 1 }
 
     air_range_factor = 0.10
-    naval_strike_targetting_factor = 0.10
-
     rewards = {
-        tsm_mpb_1 = {
-            air_nav_efficiency = 0.15
-            spotting_chance = 0.15
-        }
         tsm_mpb_2 = {
             category_strat_bomber = {
                 air_range = 0.15
                 air_defence = 0.12
             }
         }
-        tsm_mpb_3 = {
-            naval_strike_attack_factor = 0.15
-            navy_submarine_detection_factor = 0.15
-        }
         tsm_mpb_4 = {
             strategic_bomb_visibility = -0.20
             air_strategic_bomber_defence_factor = 0.15
         }
         tsm_mpb_5 = {
-            air_nav_efficiency = 0.15
             air_range_factor = 0.15
         }
     }

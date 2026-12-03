@@ -53,7 +53,6 @@ new_strategic_destruction = {
         {
             #2 Strike Aircraft
             army_bonus_air_superiority_factor = 0.10
-            air_nav_efficiency = 0.12
 
             effect = {
                 if = {
@@ -260,7 +259,6 @@ new_operational_integrity = {
             #2 Strike Aircraft
             air_ace_generation_chance_factor = 0.10
             army_bonus_air_superiority_factor = 0.08
-            air_nav_efficiency = 0.08
 
             effect = {
                 if = {

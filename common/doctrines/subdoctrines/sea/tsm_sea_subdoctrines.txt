@@ -47,8 +47,8 @@ tsm_fast_pocket_battleships = {
             naval_retreat_chance_after_initial_combat = 0.15
         }
         tsm_fsf_5 = {
-            heavy_cruiser = { armor_value = 0.10 naval_speed = 0.08 }
-            battle_cruiser = { armor_value = 0.10 naval_speed = 0.08 }
+            heavy_cruiser = { naval_speed = 0.08 }
+            battle_cruiser = { naval_speed = 0.08 }
         }
     }
 }

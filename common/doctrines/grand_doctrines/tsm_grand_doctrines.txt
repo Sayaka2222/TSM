@@ -32,7 +32,6 @@ tsm_air_denial_command = {
     # EFFECTS
     air_home_defence_factor = 0.10
     air_intercept_efficiency = 0.10
-    air_nav_efficiency = 0.10
     fighter_aircraft_track_mastery_gain_factor = 0.15
     strike_aircraft_track_mastery_gain_factor = 0.15
 
@@ -51,7 +50,6 @@ tsm_air_denial_command = {
         }
         {
             #2 Strike Aircraft
-            naval_strike_attack_factor = 0.12
             air_cas_efficiency = 0.08
             effect = {
                 if = { limit = { NOT = { has_variable = strikers_milestone_var } } set_variable = { strikers_milestone_var = 1 } }
@@ -72,7 +70,6 @@ tsm_air_denial_command = {
         }
         {
             #4 Heavy Aircraft
-            naval_strike_targetting_factor = 0.12
             air_range_factor = 0.08
             effect = {
                 if = { limit = { NOT = { has_variable = heavies_milestone_var } } set_variable = { heavies_milestone_var = 1 } }

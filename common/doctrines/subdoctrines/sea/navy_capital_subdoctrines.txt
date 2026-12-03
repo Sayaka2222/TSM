@@ -51,11 +51,9 @@ line_of_battle = {
         }
         bulkhead_drills = {
             battleship = {
-                armor_value = 0.10
                 naval_torpedo_damage_reduction_factor = 0.05
             }
             battle_cruiser = {
-                armor_value = 0.10
                 naval_torpedo_damage_reduction_factor = 0.05
             }
         }
@@ -259,7 +257,6 @@ battleship_antiair_screen = {
         capital_screens = {
             equipment_bonus = {
                 ship_hull_heavy = {
-                    armor_value = 0.10
                     max_strength = 0.05
                     lg_attack = 0.05
                     instant = yes
