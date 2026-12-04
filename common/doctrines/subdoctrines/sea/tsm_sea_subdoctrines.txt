@@ -20,35 +20,27 @@ tsm_fast_pocket_battleships = {
 
     ai_will_do = { base = 1 }
 
-    heavy_cruiser = {
-        naval_speed = 0.10
-        hg_attack = 0.10
-    }
     battle_cruiser = {
-        naval_speed = 0.10
+        naval_speed = 0.05
         hg_attack = 0.10
     }
 
     rewards = {
         tsm_fsf_1 = {
-            heavy_cruiser = { max_organisation = 15 surface_visibility = -0.08 }
             battle_cruiser = { max_organisation = 15 surface_visibility = -0.08 }
         }
         tsm_fsf_2 = {
             naval_night_attack = 0.15
-            spotting_chance = 0.10
         }
         tsm_fsf_3 = {
-            heavy_cruiser = { hg_attack = 0.15 lg_attack = 0.10 }
-            battle_cruiser = { hg_attack = 0.15 lg_attack = 0.10 }
+            battle_cruiser = { lg_attack = 0.15 }
         }
         tsm_fsf_4 = {
             naval_retreat_speed = 0.20
             naval_retreat_chance_after_initial_combat = 0.15
         }
         tsm_fsf_5 = {
-            heavy_cruiser = { naval_speed = 0.08 }
-            battle_cruiser = { naval_speed = 0.08 }
+            battle_cruiser = { naval_speed = 0.05 }
         }
     }
 }
@@ -93,7 +85,7 @@ tsm_escort_carrier_hunters = {
             }
         }
         tsm_cve_4 = {
-            naval_strike_targetting_factor = 0.15
+            navy_carrier_air_targetting_factor = 0.10
             convoy_escort_efficiency = 0.15
         }
         tsm_cve_5 = {
@@ -125,24 +117,23 @@ tsm_night_torpedo_flotillas = {
     ai_will_do = { base = 1 }
 
     naval_night_attack = 0.10
-    naval_torpedo_hit_chance_factor = 0.07
 
     rewards = {
         tsm_ntf_1 = {
             destroyer = {
-                torpedo_attack = 0.12
+                torpedo_attack = 0.10
                 surface_visibility = -0.05
             }
         }
         tsm_ntf_2 = {
             light_cruiser = {
-                torpedo_attack = 0.12
-                lg_attack = 0.08
+                torpedo_attack = 0.10
+                lg_attack = 0.05
             }
         }
         tsm_ntf_3 = {
-            naval_torpedo_screen_penetration_factor = 0.12
-            screening_efficiency = 0.08
+            naval_torpedo_screen_penetration_factor = 0.15
+            screening_efficiency = 0.10
         }
         tsm_ntf_4 = {
             destroyer = {
@@ -155,8 +146,7 @@ tsm_night_torpedo_flotillas = {
             }
         }
         tsm_ntf_5 = {
-            naval_night_attack = 0.10
-            naval_torpedo_hit_chance_factor = 0.08
+            naval_torpedo_hit_chance_factor = 0.10
         }
     }
 }
