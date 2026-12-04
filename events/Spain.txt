@@ -82,6 +82,8 @@ country_event = {
 				MEX = {remove_ideas = peace_training add_ideas = speed3_scw add_ideas = SPR_kindergarten add_timed_idea={ idea = SPR_prep_scw days = 20} }
 				MAN = {remove_ideas = peace_training add_ideas = speed3_scw add_ideas = SPR_kindergarten add_timed_idea={ idea = SPR_prep_scw days = 20} }
 				SIA = {remove_ideas = peace_training add_ideas = speed3_scw add_ideas = SPR_kindergarten add_timed_idea={ idea = SPR_prep_scw days = 20} }
+				USA = {remove_ideas = peace_training add_ideas = speed3_scw add_ideas = SPR_kindergarten add_timed_idea={ idea = SPR_prep_scw days = 20} }
+				YUG = {remove_ideas = peace_training add_ideas = speed3_scw add_ideas = SPR_kindergarten add_timed_idea={ idea = SPR_prep_scw days = 20} }
 			}
 			}
 			custom_effect_tooltip = nationalists_chosen
@@ -228,6 +230,10 @@ country_event = {
 					army_experience = 100
 				}
 				every_country={army_experience = 50}
+				every_country = {
+					limit = { has_idea = ENG_allied_exped_corp2_legion }
+					remove_ideas = ENG_allied_exped_corp2_legion
+				}
 		GER = {
 			add_to_faction = SPR
 			add_ideas = peace_training
@@ -253,6 +259,7 @@ country_event = {
 			add_ideas = peace_training
 			remove_ideas = speed3_scw
 			set_rule = {can_send_volunteers  = no}
+			remove_ideas = ENG_allied_exped_corp2
 			remove_ideas = SPR_kindergarten
 		}
 		HUN = {
@@ -428,6 +435,10 @@ country_event = {
 					army_experience = 100
 				}
 				every_country={army_experience = 50}
+				every_country = {
+					limit = { has_idea = ENG_allied_exped_corp2_legion }
+					remove_ideas = ENG_allied_exped_corp2_legion
+				}
 		GER = {
 			add_to_faction = SPR
 			add_ideas = peace_training
@@ -453,6 +464,7 @@ country_event = {
 			add_ideas = peace_training
 			remove_ideas = speed3_scw
 			set_rule = {can_send_volunteers  = no}
+			remove_ideas = ENG_allied_exped_corp2
 			remove_ideas = SPR_kindergarten
 		}
 		HUN = {
@@ -1535,6 +1547,13 @@ country_event = {
 					division = "name = \"Spanish Legion\" division_template = \"Spanish Legion\" start_experience_factor = 0.3"
 					owner = ROOT
 				}
+			}
+		}
+		if = {
+			limit = { has_idea = ENG_allied_exped_corp2 }
+			swap_ideas = {
+				remove_idea = ENG_allied_exped_corp2
+				add_idea = ENG_allied_exped_corp2_legion
 			}
 		}
 	}

@@ -1,6 +1,7 @@
 capital = 328
 oob = "USA_1936"
 set_rule = {can_be_spymaster = no}
+set_rule = { can_send_volunteers = yes }
 add_ideas = volunteer_only
 add_ideas = reliance_on_natural_rubber
 add_ideas = peace_training

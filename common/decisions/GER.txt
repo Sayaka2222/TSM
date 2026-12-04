@@ -526,53 +526,56 @@ operations = {
 				}
 			}
 			hidden_effect = {
-				IF = { limit = { FRA = { has_country_flag = FRA_norway_bullshit } } 
-				division_template = {
-					name = "Norwegian Rats"
-					regiments = {
-						waffen_ss = { x = 0 y = 0 }
-						waffen_ss = { x = 0 y = 1 }
-	    				waffen_ss = { x = 0 y = 2 }
-						waffen_ss = { x = 0 y = 3 }
-						artillery_brigade = { x = 0 y = 4 }
-						waffen_ss = { x = 1 y = 0 }
-						waffen_ss = { x = 1 y = 1 }
-						waffen_ss = { x = 1 y = 2 }
-						waffen_ss = { x = 1 y = 3 }
-						artillery_brigade = { x = 1 y = 4 }
-						waffen_ss = { x = 2 y = 0 }
-						waffen_ss = { x = 2 y = 1 }
-						waffen_ss = { x = 2 y = 2 }
-						artillery_brigade = { x = 2 y = 3 }
-						waffen_ss = { x = 3 y = 0 }
-						artillery_brigade = { x = 3 y = 1 }
-						artillery_brigade = { x = 3 y = 2 }
-						anti_tank_brigade = { x = 2 y = 4 }
-						anti_tank_brigade = { x = 4 y = 0 }
-						anti_air_brigade = { x = 4 y = 0 }
-					}
-					
-					support = {
-						light_tank_recon = { x = 0 y = 0 }
-						engineer = { x = 0 y = 1 }
-						logistics_company = { x = 0 y = 2 }
-						signal_company = { x = 0 y = 3 }
-					}
-					}
-				}
-				149 = {
-					for_loop_effect = {
-						end = 6
-						create_unit = {
-							division = "name = \"Norwegian Rats\" division_template = \"Norwegian Rats\" start_experience_factor = 0.5"
-							owner = FRA
-						}
-					}
-				}
-				ENG = { add_to_faction = DEN }	
+				ENG = { add_to_faction = DEN }
 				ENG = { add_to_faction = NOR }
 				DEN = { add_to_war = { targeted_alliance = ENG enemy = GER } }
 				NOR = { add_to_war = { targeted_alliance = ENG enemy = GER } }
+				if = {
+					limit = { FRA = { has_country_flag = FRA_norway_bullshit } }
+					FRA = {
+						division_template = {
+							name = "Norwegian Rats"
+							regiments = {
+								foreign_legion = { x = 0 y = 0 }
+								foreign_legion = { x = 0 y = 1 }
+								foreign_legion = { x = 0 y = 2 }
+								foreign_legion = { x = 0 y = 3 }
+								foreign_legion = { x = 0 y = 4 }
+								foreign_legion = { x = 0 y = 5 }
+								foreign_legion = { x = 1 y = 0 }
+								foreign_legion = { x = 1 y = 1 }
+								foreign_legion = { x = 1 y = 2 }
+								foreign_legion = { x = 1 y = 3 }
+								foreign_legion = { x = 1 y = 4 }
+								foreign_legion = { x = 1 y = 5 }
+								artillery_brigade = { x = 2 y = 0 }
+								artillery_brigade = { x = 2 y = 1 }
+								artillery_brigade = { x = 2 y = 2 }
+								artillery_brigade = { x = 2 y = 3 }
+								artillery_brigade = { x = 2 y = 4 }
+								anti_tank_brigade = { x = 3 y = 0 }
+								anti_tank_brigade = { x = 3 y = 1 }
+								anti_air_brigade = { x = 3 y = 2 }
+							}
+							support = {
+								light_tank_recon = { x = 0 y = 0 }
+								engineer = { x = 0 y = 1 }
+								logistics_company = { x = 0 y = 2 }
+								signal_company = { x = 0 y = 3 }
+							}
+						}
+					}
+					139 = {
+						for_loop_effect = {
+							end = 6
+							create_unit = {
+								division = "name = \"Norwegian Rats\" division_template = \"Norwegian Rats\" start_experience_factor = 0.5"
+								owner = FRA
+								prioritize_location = 2834
+							}
+						}
+					}
+				}
 			}
 		}
 	}

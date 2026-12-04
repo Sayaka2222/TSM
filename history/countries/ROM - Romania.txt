@@ -2,6 +2,7 @@ capital = 46
 oob = "ROM_1936"
 add_ideas = peace_training
 set_rule = {can_be_spymaster = no}
+set_rule = { can_send_volunteers = yes }
 set_research_slots = 3
 set_stability = 0.45
 set_war_support = 0.6

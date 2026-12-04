@@ -2,11 +2,11 @@ ideas = {
 	country = {
 		ENG_allied_exped_corp = {
 			allowed = {
+				always = yes
 			}
 			picture = generic_goods_red_bonus
 			removal_cost = -1
 			modifier = {
-			    send_volunteer_size	= 1
 				send_volunteer_divisions_required = -1
 				send_volunteers_tension	 = -1
 			}
@@ -16,11 +16,30 @@ ideas = {
 		}
 		ENG_allied_exped_corp2 = {
 			allowed = {
+				always = yes
 			}
 			picture = generic_goods_red_bonus
 			removal_cost = -1
 			modifier = {
-			    send_volunteer_size	= 1
+				send_volunteer_divisions_required = -1
+				send_volunteers_tension	 = -1
+			}
+			rule = {
+				can_send_volunteers = yes
+			}
+		}
+		ENG_allied_exped_corp2_legion = {
+			name = ENG_allied_exped_corp2
+			allowed = {
+				always = yes
+			}
+			cancel = {
+				has_global_flag = end_of_spanish_civil_war
+			}
+			picture = generic_goods_red_bonus
+			removal_cost = -1
+			modifier = {
+				send_volunteer_size = 1
 				send_volunteer_divisions_required = -1
 				send_volunteers_tension	 = -1
 			}

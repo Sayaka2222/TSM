@@ -43,6 +43,10 @@ SPR_civil_war = {
 			AST = {set_rule = {can_send_volunteers  = no}}
 			NZL = {set_rule = {can_send_volunteers  = no}}
 			SOV = {set_rule = {can_send_volunteers  = no}}
+			USA = {set_rule = {can_send_volunteers  = no}}
+			YUG = {set_rule = {can_send_volunteers  = no}}
+			MEX = {set_rule = {can_send_volunteers  = no}}
+			SIA = {set_rule = {can_send_volunteers  = no}}
 		}
 	}	
 }

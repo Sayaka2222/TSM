@@ -5,6 +5,7 @@ set_variable = {
 	value = 0.800
 }
 add_ideas = ENG_allied_exped_corp
+set_rule = { can_send_volunteers = yes }
 set_research_slots = 5
 create_intelligence_agency = yes
 set_stability = 0.40

@@ -5,6 +5,7 @@ set_variable = {
 }
 oob = "FRA_1936"
 set_rule = {can_be_spymaster = no}
+set_rule = { can_send_volunteers = yes }
 set_research_slots = 4
 set_stability = 0.46
 set_war_support = 0.2

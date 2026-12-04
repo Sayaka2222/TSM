@@ -62,6 +62,7 @@ recruit_character = CRO_ante_pavelic
 
 add_ideas = peace_training
 add_ideas = ENG_allied_exped_corp2
+set_rule = { can_send_volunteers = yes }
  add_equipment_to_stockpile = {
 	type = train_equipment
 	amount = 50
