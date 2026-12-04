@@ -471,7 +471,7 @@ equipment_modules = {
  			tank_super_heavy_main_armament = armor
  		}
  		add_stats = {
- 			breakthrough = 6
+ 			breakthrough = 8
  			reliability =0.1
  			maximum_speed = 0.2
  		}
@@ -510,7 +510,7 @@ equipment_modules = {
  		}
  		add_stats = {
  			build_cost_ic = 1
- 			breakthrough = 10
+ 			breakthrough = 12
  		}
 		multiply_stats = {
 			breakthrough = 0.1
@@ -547,7 +547,7 @@ equipment_modules = {
  		}
  		add_stats = {
  			build_cost_ic = 1.5
- 			breakthrough = 10
+ 			breakthrough = 12
  			reliability = -0.05
  			maximum_speed = -0.2
  		}
@@ -674,7 +674,7 @@ equipment_modules = {
  		}
  		add_stats = {
  			build_cost_ic = 1
- 			breakthrough = 10
+ 			breakthrough = 13
  			reliability = 0.1
  			maximum_speed = 0.25
  		}
@@ -711,7 +711,7 @@ equipment_modules = {
  		}
  		add_stats = {
  			build_cost_ic = 2
- 			breakthrough = 15
+ 			breakthrough = 18
  		}
  		xp_cost = 0
  		multiply_stats = {
@@ -746,7 +746,7 @@ equipment_modules = {
  			build_cost_ic = 2.5
  			maximum_speed = -0.25
             reliability = -0.05
- 			breakthrough = 15
+ 			breakthrough = 18
  		}
 		multiply_stats = {
 			soft_attack = 0.05
@@ -814,7 +814,7 @@ equipment_modules = {
  		xp_cost = 0
  		add_stats = {
  			build_cost_ic = 3.5
- 			breakthrough = 18
+ 			breakthrough = 22
  		}
 		multiply_stats = {
 			armor_value = 0.10
@@ -853,7 +853,7 @@ equipment_modules = {
  			build_cost_ic = 4.5
  			maximum_speed = -0.25
  			reliability = -0.05
- 			breakthrough = 24
+ 			breakthrough = 28
  		}
 		multiply_stats = {
 			soft_attack = 0.05

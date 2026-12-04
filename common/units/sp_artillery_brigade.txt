@@ -35,8 +35,6 @@ sub_units = {
 		training_time = 180
 		weight = 1
 		supply_consumption = 0.2
-		hard_attack = -0.2
-		breakthrough = -0.5
 		
 
 		suppression = 1.25
@@ -119,8 +117,6 @@ sub_units = {
 		training_time = 180
 		weight = 1
 		supply_consumption = 0.22
-		hard_attack = -0.2
-		breakthrough = -0.5
 
 		suppression = 1.25
 
@@ -203,8 +199,6 @@ sub_units = {
 		training_time = 180
 		weight = 1.25
 		supply_consumption = 0.25
-		hard_attack = -0.2
-		breakthrough = -0.5
 		suppression = 1.5
 
 		forest = {
@@ -282,8 +276,6 @@ sub_units = {
 		max_strength = 0.6
 		weight = 1.5
 		supply_consumption = 0.32
-		hard_attack = -0.2
-		breakthrough = -0.5
 
 		suppression = 1.5
 
@@ -366,8 +358,6 @@ sub_units = {
 		training_time = 180
 		weight = 1.75
 		supply_consumption = 0.8
-		hard_attack = -0.2
-		breakthrough = -0.5
 
 		suppression = 1.25
 
@@ -447,8 +437,6 @@ sub_units = {
 		training_time = 180
 		weight = 1.5
 		supply_consumption = 0.5
-		hard_attack = -0.2
-		breakthrough = -0.5
 
 		suppression = 1.5
 

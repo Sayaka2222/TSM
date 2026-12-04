@@ -801,8 +801,11 @@ focus_tree = {
 		available = {
 		}
 		completion_reward = {
-			set_technology = {
-				rom_green_devils = 1
+			custom_effect_tooltip = ROM_green_devils_tt
+			hidden_effect = {
+				set_technology = {
+					rom_green_devils = 1
+				}
 			}
 		}
 	}

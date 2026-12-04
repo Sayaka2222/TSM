@@ -291,6 +291,7 @@
  ROM_battle_rifle_development:0 "Battle Rifle Development"
  ROM_at_advancements:0 "Anti Tank Advancements"
  ROM_green_devils:0 "The Green Devils"
+ ROM_green_devils_tt:0 "Enables §HGreen Devils§! §Y(A-historical)§!\n§HSpecial Forces§!:\n    Breakthrough: §G+10%§!\n    Forest Attack: §G+5%§!"
  RAJ_revive_the_screw_guns_effect:0 "Enables §HMountain Gun§!\n§HArtillery\n    Mountain§!: Movement: §G+15%§!\n§HAnti-Tank\n    Mountain§!: Movement: §G+15%§!"
  RAJ_borneo:0 "Entrench the Colonies"
  RAJ_borneo_2:0 "Protect Singapore"

@@ -157,7 +157,7 @@ marines_1 = {
     icon = GFX_marines_commandoes_medium
 
     xp_cost = 60
-    xp_type = navy
+    xp_type = army
 
     mastery = {
         multiplier = 2
@@ -230,7 +230,7 @@ marines_2 = {
     icon = GFX_marines_expeditionary_medium
 
     xp_cost = 60
-    xp_type = navy
+    xp_type = army
 
     mastery = {
         multiplier = 2
