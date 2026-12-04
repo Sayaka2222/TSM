@@ -41,21 +41,15 @@ line_of_battle = {
         }
         blue_water_logistics = {
             battleship = {
-                naval_heavy_gun_hit_chance_factor = 0.05
                 hg_attack = 0.10
             }
             battle_cruiser = {
-                naval_heavy_gun_hit_chance_factor = 0.05
                 hg_attack = 0.10
             }
         }
         bulkhead_drills = {
-            battleship = {
-                naval_torpedo_damage_reduction_factor = 0.05
-            }
-            battle_cruiser = {
-                naval_torpedo_damage_reduction_factor = 0.05
-            }
+            battleship = { max_organisation = 10 }
+            battle_cruiser = { max_organisation = 10 }
         }
         modernized_line_of_battle = {
             battleship = { max_organisation = 10 }
@@ -89,8 +83,6 @@ battlecruiser_supremacy = {
         }
     }
 
-    naval_has_potf_in_combat_attack = 0.05
-
     rewards = {
         ship_of_the_line = {
             battle_cruiser = { max_organisation = 15 }
@@ -105,8 +97,8 @@ battlecruiser_supremacy = {
             battleship = { reliability = 0.05 }
         }
         planning_at_speed = {
-            battleship = { naval_heavy_gun_hit_chance_factor = 0.10 }
-            battle_cruiser = { naval_heavy_gun_hit_chance_factor = 0.10 }
+            battleship = { naval_heavy_gun_hit_chance_factor = 0.15 }
+            battle_cruiser = { naval_heavy_gun_hit_chance_factor = 0.15 }
         }
         capital_drills = {
             battleship = { max_organisation = 15 }
@@ -235,33 +227,26 @@ battleship_antiair_screen = {
         }
     }
 
-    navy_anti_air_attack_factor = 0.1
-
     rewards = {
         all_seas_anti_aircraft = {
+            battleship = { lg_attack = 0.05 }
+            battle_cruiser = { lg_attack = 0.05 }
+        }
+        efficient_navigation = {
+            battleship = { max_organisation = 20 }
+            battle_cruiser = { max_organisation = 20 }
+        }
+        broad_air_cover = {
+            battleship = { max_organisation = 20 }
+            battle_cruiser = { max_organisation = 20 }
+        }
+        inaccessible_skies = {
             battleship = { anti_air_attack = 0.15 }
             battle_cruiser = { anti_air_attack = 0.15 }
         }
-        efficient_navigation = {
-            battleship = { fuel_consumption = -0.1 }
-            battle_cruiser = { fuel_consumption = -0.1 }
-        }
-        broad_air_cover = {
-            battleship = { max_organisation = 15 surface_detection = 0.05 }
-            battle_cruiser = { max_organisation = 15 surface_detection = 0.05 }
-        }
-        inaccessible_skies = {
-            battleship = { anti_air_attack = 0.15 lg_attack = 0.05 }
-            battle_cruiser = { anti_air_attack = 0.15 lg_attack = 0.05 }
-        }
         capital_screens = {
-            equipment_bonus = {
-                ship_hull_heavy = {
-                    max_strength = 0.05
-                    lg_attack = 0.05
-                    instant = yes
-                }
-            }
+            battleship = { lg_attack = 0.05 }
+            battle_cruiser = { lg_attack = 0.05 }
         }
     }
 }
