@@ -1,3 +1,4 @@
+
 ########    ###    ##    ## ##    ##  ######  
    ##      ## ##   ###   ## ##   ##  ##    ## 
    ##     ##   ##  ####  ## ##  ##   ##       
@@ -5,2143 +6,406 @@
    ##    ######### ##  #### ##  ##         ## 
    ##    ##     ## ##   ### ##   ##  ##    ## 
    ##    ##     ## ##    ## ##    ##  ######  
+
 ENG_vauxhall_organization = {
 	include = generic_heavy_tank_organization
 	icon = GFX_idea_vauxhall
-	allowed = {
-		OR = {
-			original_tag = ENG
-			original_tag = FRA
-			original_tag = CAN
-			original_tag = AST
-			original_tag = SAF
-			original_tag = RAJ
-			original_tag = NZL
-			original_tag = MEX
-		}
+	allowed = {	
+		or = {
+					original_TAG = ENG
+					original_TAG = FRA
+					original_TAG = CAN
+					original_TAG = AST
+					original_TAG = SAF
+					original_TAG = RAJ
+					original_TAG = NZL
+					original_TAG = MEX
+				}
+	
 		has_dlc = "Arms Against Tyranny"
 	}
-	tree_header_text = {
-		text = mio_header_normal_tanks
-		x = 0
-	}
-	tree_header_text = {
-		text = mio_header_tank_destroyers
-		x = 2
-	}
-	tree_header_text = {
-		text = mio_header_sp_artillery
-		x = 4
-	}
-	tree_header_text = {
-		text = mio_header_sp_anti_air
-		x = 6
-	}
 	initial_trait = {
+		limit_to_equipment_type = { heavy_tank_chassis } 
+		
+		equipment_bonus = {				
+					hard_attack = 0.1
+					soft_attack = 0.05
+					armor_value = 0.05
+			}
 	}
 	add_trait = {
-		token = tank_lvl_1
-		name = mio_tank_lvl_1
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 0 }
-		limit_to_equipment_type = { heavy_tank_chassis }
-		equipment_bonus = {
-			hard_attack = 0.01
+		name = mio_trait_heavy_spaa
+		token = trait1
+		icon = GFX_generic_mio_department_icon_tank_heavy_tank_aa
+		position = { x=1 y=0 }
+		limit_to_equipment_type = { heavy_tank_aa_chassis   } 
+		equipment_bonus = {		
+					air_attack = 0.1		
 		}
+	
 	}
 	add_trait = {
-		token = tank_lvl_2
-		name = mio_tank_lvl_2
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 1 }
-		parent = { traits = { tank_lvl_1 } }
-		limit_to_equipment_type = { heavy_tank_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-			hard_attack = 0.02
-			armor_value = 0.01
+		name = mio_trait_heavy_spg
+		token = trait2
+		icon = GFX_generic_mio_department_icon_tank_heavy_tank_spg
+		position = { x=2 y=0 }
+		limit_to_equipment_type = { heavy_tank_artillery_chassis   } 
+		equipment_bonus = {		
+					soft_attack = 0.1
+					hard_attack = -0.1
 		}
+	
 	}
 	add_trait = {
-		token = tank_lvl_3
-		name = mio_tank_lvl_3
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 2 }
-		parent = { traits = { tank_lvl_2 } }
-		limit_to_equipment_type = { heavy_tank_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-			hard_attack = 0.01
-			armor_value = 0.01
+		name = mio_trait_heavy_td
+		token = trait3
+		icon = GFX_generic_mio_department_icon_tank_heavy_tank_at
+		position = { x=3 y=0 }
+		limit_to_equipment_type = { heavy_tank_destroyer_chassis   } 
+		equipment_bonus = {		
+					hard_attack = 0.1
+					soft_attack = -0.05
 		}
-	}
-	add_trait = {
-		token = tank_lvl_4
-		name = mio_tank_lvl_4
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 3 }
-		parent = { traits = { tank_lvl_3 } }
-		limit_to_equipment_type = { heavy_tank_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-			hard_attack = 0.02
-			armor_value = 0.01
-		}
-	}
-	add_trait = {
-		token = tank_lvl_5
-		name = mio_tank_lvl_5
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 4 }
-		parent = { traits = { tank_lvl_4 } }
-		limit_to_equipment_type = { heavy_tank_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-			hard_attack = 0.02
-			armor_value = 0.01
-		}
-	}
-	add_trait = {
-		token = tank_lvl_6
-		name = mio_tank_lvl_6
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 5 }
-		parent = { traits = { tank_lvl_5 } }
-		limit_to_equipment_type = { heavy_tank_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-			hard_attack = 0.02
-			armor_value = 0.01
-		}
-	}
-	add_trait = {
-		token = td_lvl_1
-		name = mio_td_lvl_1
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 2 y = 0 }
-		limit_to_equipment_type = { heavy_tank_destroyer_chassis }
-		equipment_bonus = {
-			hard_attack = 0.01
-		}
-	}
-	add_trait = {
-		token = td_lvl_2
-		name = mio_td_lvl_2
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 2 y = 1 }
-		parent = { traits = { td_lvl_1 } }
-		limit_to_equipment_type = { heavy_tank_destroyer_chassis }
-		equipment_bonus = {
-			soft_attack = -0.01
-			hard_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = td_lvl_3
-		name = mio_td_lvl_3
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 2 y = 2 }
-		parent = { traits = { td_lvl_2 } }
-		limit_to_equipment_type = { heavy_tank_destroyer_chassis }
-		equipment_bonus = {
-			soft_attack = -0.01
-			hard_attack = 0.01
-		}
-	}
-	add_trait = {
-		token = td_lvl_4
-		name = mio_td_lvl_4
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 2 y = 3 }
-		parent = { traits = { td_lvl_3 } }
-		limit_to_equipment_type = { heavy_tank_destroyer_chassis }
-		equipment_bonus = {
-			soft_attack = -0.01
-			hard_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = td_lvl_5
-		name = mio_td_lvl_5
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 2 y = 4 }
-		parent = { traits = { td_lvl_4 } }
-		limit_to_equipment_type = { heavy_tank_destroyer_chassis }
-		equipment_bonus = {
-			soft_attack = -0.01
-			hard_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = td_lvl_6
-		name = mio_td_lvl_6
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 2 y = 5 }
-		parent = { traits = { td_lvl_5 } }
-		limit_to_equipment_type = { heavy_tank_destroyer_chassis }
-		equipment_bonus = {
-			soft_attack = -0.01
-			hard_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = spg_lvl_1
-		name = mio_spg_lvl_1
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 4 y = 0 }
-		limit_to_equipment_type = { heavy_tank_artillery_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-			hard_attack = -0.01
-		}
-	}
-	add_trait = {
-		token = spg_lvl_2
-		name = mio_spg_lvl_2
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 4 y = 1 }
-		parent = { traits = { spg_lvl_1 } }
-		limit_to_equipment_type = { heavy_tank_artillery_chassis }
-		equipment_bonus = {
-			soft_attack = 0.02
-			hard_attack = -0.02
-		}
-	}
-	add_trait = {
-		token = spg_lvl_3
-		name = mio_spg_lvl_3
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 4 y = 2 }
-		parent = { traits = { spg_lvl_2 } }
-		limit_to_equipment_type = { heavy_tank_artillery_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-			hard_attack = -0.01
-		}
-	}
-	add_trait = {
-		token = spg_lvl_4
-		name = mio_spg_lvl_4
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 4 y = 3 }
-		parent = { traits = { spg_lvl_3 } }
-		limit_to_equipment_type = { heavy_tank_artillery_chassis }
-		equipment_bonus = {
-			soft_attack = 0.02
-			hard_attack = -0.02
-		}
-	}
-	add_trait = {
-		token = spg_lvl_5
-		name = mio_spg_lvl_5
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 4 y = 4 }
-		parent = { traits = { spg_lvl_4 } }
-		limit_to_equipment_type = { heavy_tank_artillery_chassis }
-		equipment_bonus = {
-			soft_attack = 0.02
-			hard_attack = -0.02
-		}
-	}
-	add_trait = {
-		token = spg_lvl_6
-		name = mio_spg_lvl_6
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 4 y = 5 }
-		parent = { traits = { spg_lvl_5 } }
-		limit_to_equipment_type = { heavy_tank_artillery_chassis }
-		equipment_bonus = {
-			soft_attack = 0.02
-			hard_attack = -0.02
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_1
-		name = mio_spaa_lvl_1
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 6 y = 0 }
-		limit_to_equipment_type = { heavy_tank_aa_chassis }
-		equipment_bonus = {
-			air_attack = 0.01
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_2
-		name = mio_spaa_lvl_2
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 6 y = 1 }
-		parent = { traits = { spaa_lvl_1 } }
-		limit_to_equipment_type = { heavy_tank_aa_chassis }
-		equipment_bonus = {
-			air_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_3
-		name = mio_spaa_lvl_3
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 6 y = 2 }
-		parent = { traits = { spaa_lvl_2 } }
-		limit_to_equipment_type = { heavy_tank_aa_chassis }
-		equipment_bonus = {
-			air_attack = 0.01
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_4
-		name = mio_spaa_lvl_4
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 6 y = 3 }
-		parent = { traits = { spaa_lvl_3 } }
-		limit_to_equipment_type = { heavy_tank_aa_chassis }
-		equipment_bonus = {
-			air_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_5
-		name = mio_spaa_lvl_5
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 6 y = 4 }
-		parent = { traits = { spaa_lvl_4 } }
-		limit_to_equipment_type = { heavy_tank_aa_chassis }
-		equipment_bonus = {
-			air_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_6
-		name = mio_spaa_lvl_6
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 6 y = 5 }
-		parent = { traits = { spaa_lvl_5 } }
-		limit_to_equipment_type = { heavy_tank_aa_chassis }
-		equipment_bonus = {
-			air_attack = 0.02
-		}
+	
 	}
 }
-
 ENG_churchillgrad_eng_organization = {
 	include = generic_medium_tank_organization
 	icon = GFX_idea_churchillgrad
-	allowed = {
-		OR = {
-			original_tag = ENG
-			original_tag = FRA
-			original_tag = CAN
-			original_tag = AST
-			original_tag = SAF
-			original_tag = RAJ
-			original_tag = NZL
-			original_tag = MEX
-		}
+	
+	
+	allowed = {	
+		or = {
+					original_TAG = ENG
+					original_TAG = FRA
+					original_TAG = CAN
+					original_TAG = AST
+					original_TAG = SAF
+					original_TAG = RAJ
+					original_TAG = NZL
+					original_TAG = MEX
+				}
 	}
-	tree_header_text = {
-		text = mio_header_normal_tanks
-		x = 0
-	}
-	tree_header_text = {
-		text = mio_header_assault_guns
-		x = 2
-	}
-	tree_header_text = {
-		text = mio_header_tank_destroyers
-		x = 4
-	}
-	tree_header_text = {
-		text = mio_header_sp_artillery
-		x = 6
-	}
-	tree_header_text = {
-		text = mio_header_sp_anti_air
-		x = 8
-	}
+	
 	initial_trait = {
+		limit_to_equipment_type = { medium_tank_chassis } 
+		
+		equipment_bonus = {				
+					build_cost_ic = -0.05
+					soft_attack = 0.05
+					hard_attack = 0.05
+			}
 	}
 	add_trait = {
-		token = tank_lvl_1
-		name = mio_tank_lvl_1
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 0 }
-		limit_to_equipment_type = { medium_tank_chassis }
-		equipment_bonus = {
+		name = mio_trait_medium_spaa
+		token = trait1
+		icon = GFX_generic_mio_department_icon_tank_medium_tank_aa
+		position = { x=1 y=0 }
+		limit_to_equipment_type = { medium_tank_aa_chassis   } 
+		equipment_bonus = {		
+					air_attack = 0.1		
 		}
+	
 	}
 	add_trait = {
-		token = tank_lvl_2
-		name = mio_tank_lvl_2
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 1 }
-		parent = { traits = { tank_lvl_1 } }
-		limit_to_equipment_type = { medium_tank_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-			hard_attack = 0.01
-			build_cost_ic = -0.01
+		name = mio_trait_medium_spg
+		token = trait2
+		icon = GFX_generic_mio_department_icon_tank_medium_tank_spg
+		position = { x=2 y=0 }
+		limit_to_equipment_type = { medium_tank_artillery_chassis   } 
+		equipment_bonus = {		
+					soft_attack = 0.05
+					hard_attack = -0.05
 		}
+	
 	}
 	add_trait = {
-		token = tank_lvl_3
-		name = mio_tank_lvl_3
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 2 }
-		parent = { traits = { tank_lvl_2 } }
-		limit_to_equipment_type = { medium_tank_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-			hard_attack = 0.01
-			build_cost_ic = -0.01
+		name = mio_trait_medium_td
+		token = trait3
+		icon = GFX_generic_mio_department_icon_tank_medium_tank_at
+		position = { x=3 y=0 }
+		limit_to_equipment_type = { medium_tank_destroyer_chassis   } 
+		equipment_bonus = {		
+					hard_attack = 0.05
+					ap_attack = 0.15
+					soft_attack = -0.05	
 		}
-	}
-	add_trait = {
-		token = tank_lvl_4
-		name = mio_tank_lvl_4
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 3 }
-		parent = { traits = { tank_lvl_3 } }
-		limit_to_equipment_type = { medium_tank_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-			hard_attack = 0.01
-			build_cost_ic = -0.01
-		}
-	}
-	add_trait = {
-		token = tank_lvl_5
-		name = mio_tank_lvl_5
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 4 }
-		parent = { traits = { tank_lvl_4 } }
-		limit_to_equipment_type = { medium_tank_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-			hard_attack = 0.01
-			build_cost_ic = -0.01
-		}
-	}
-	add_trait = {
-		token = tank_lvl_6
-		name = mio_tank_lvl_6
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 5 }
-		parent = { traits = { tank_lvl_5 } }
-		limit_to_equipment_type = { medium_tank_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-			hard_attack = 0.01
-			build_cost_ic = -0.01
-		}
-	}
-	add_trait = {
-		token = ag_lvl_1
-		name = mio_ag_lvl_1
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 0 }
-		limit_to_equipment_type = { medium_tank_rocket_chassis }
-		equipment_bonus = {
-		}
-	}
-	add_trait = {
-		token = ag_lvl_2
-		name = mio_ag_lvl_2
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 1 }
-		parent = { traits = { ag_lvl_1 } }
-		limit_to_equipment_type = { medium_tank_rocket_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-			hard_attack = 0.01
-			build_cost_ic = -0.01
-		}
-	}
-	add_trait = {
-		token = ag_lvl_3
-		name = mio_ag_lvl_3
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 2 }
-		parent = { traits = { ag_lvl_2 } }
-		limit_to_equipment_type = { medium_tank_rocket_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-			hard_attack = 0.01
-			build_cost_ic = -0.01
-		}
-	}
-	add_trait = {
-		token = ag_lvl_4
-		name = mio_ag_lvl_4
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 3 }
-		parent = { traits = { ag_lvl_3 } }
-		limit_to_equipment_type = { medium_tank_rocket_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-			hard_attack = 0.01
-			build_cost_ic = -0.01
-		}
-	}
-	add_trait = {
-		token = ag_lvl_5
-		name = mio_ag_lvl_5
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 4 }
-		parent = { traits = { ag_lvl_4 } }
-		limit_to_equipment_type = { medium_tank_rocket_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-			hard_attack = 0.01
-			build_cost_ic = -0.01
-		}
-	}
-	add_trait = {
-		token = ag_lvl_6
-		name = mio_ag_lvl_6
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 5 }
-		parent = { traits = { ag_lvl_5 } }
-		limit_to_equipment_type = { medium_tank_rocket_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-			hard_attack = 0.01
-			build_cost_ic = -0.01
-		}
-	}
-	add_trait = {
-		token = td_lvl_1
-		name = mio_td_lvl_1
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 4 y = 0 }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis }
-		equipment_bonus = {
-			ap_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = td_lvl_2
-		name = mio_td_lvl_2
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 4 y = 1 }
-		parent = { traits = { td_lvl_1 } }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis }
-		equipment_bonus = {
-			ap_attack = 0.03
-			hard_attack = 0.01
-			soft_attack = -0.01
-		}
-	}
-	add_trait = {
-		token = td_lvl_3
-		name = mio_td_lvl_3
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 4 y = 2 }
-		parent = { traits = { td_lvl_2 } }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis }
-		equipment_bonus = {
-			ap_attack = 0.02
-			hard_attack = 0.01
-			soft_attack = -0.01
-		}
-	}
-	add_trait = {
-		token = td_lvl_4
-		name = mio_td_lvl_4
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 4 y = 3 }
-		parent = { traits = { td_lvl_3 } }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis }
-		equipment_bonus = {
-			ap_attack = 0.03
-			hard_attack = 0.01
-			soft_attack = -0.01
-		}
-	}
-	add_trait = {
-		token = td_lvl_5
-		name = mio_td_lvl_5
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 4 y = 4 }
-		parent = { traits = { td_lvl_4 } }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis }
-		equipment_bonus = {
-			ap_attack = 0.02
-			hard_attack = 0.01
-			soft_attack = -0.01
-		}
-	}
-	add_trait = {
-		token = td_lvl_6
-		name = mio_td_lvl_6
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 4 y = 5 }
-		parent = { traits = { td_lvl_5 } }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis }
-		equipment_bonus = {
-			ap_attack = 0.03
-			hard_attack = 0.01
-			soft_attack = -0.01
-		}
-	}
-	add_trait = {
-		token = spg_lvl_1
-		name = mio_spg_lvl_1
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 6 y = 0 }
-		limit_to_equipment_type = { medium_tank_artillery_chassis }
-		equipment_bonus = {
-		}
-	}
-	add_trait = {
-		token = spg_lvl_2
-		name = mio_spg_lvl_2
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 6 y = 1 }
-		parent = { traits = { spg_lvl_1 } }
-		limit_to_equipment_type = { medium_tank_artillery_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-			hard_attack = -0.01
-		}
-	}
-	add_trait = {
-		token = spg_lvl_3
-		name = mio_spg_lvl_3
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 6 y = 2 }
-		parent = { traits = { spg_lvl_2 } }
-		limit_to_equipment_type = { medium_tank_artillery_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-			hard_attack = -0.01
-		}
-	}
-	add_trait = {
-		token = spg_lvl_4
-		name = mio_spg_lvl_4
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 6 y = 3 }
-		parent = { traits = { spg_lvl_3 } }
-		limit_to_equipment_type = { medium_tank_artillery_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-			hard_attack = -0.01
-		}
-	}
-	add_trait = {
-		token = spg_lvl_5
-		name = mio_spg_lvl_5
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 6 y = 4 }
-		parent = { traits = { spg_lvl_4 } }
-		limit_to_equipment_type = { medium_tank_artillery_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-			hard_attack = -0.01
-		}
-	}
-	add_trait = {
-		token = spg_lvl_6
-		name = mio_spg_lvl_6
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 6 y = 5 }
-		parent = { traits = { spg_lvl_5 } }
-		limit_to_equipment_type = { medium_tank_artillery_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-			hard_attack = -0.01
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_1
-		name = mio_spaa_lvl_1
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 8 y = 0 }
-		limit_to_equipment_type = { medium_tank_aa_chassis }
-		equipment_bonus = {
-			air_attack = 0.01
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_2
-		name = mio_spaa_lvl_2
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 8 y = 1 }
-		parent = { traits = { spaa_lvl_1 } }
-		limit_to_equipment_type = { medium_tank_aa_chassis }
-		equipment_bonus = {
-			air_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_3
-		name = mio_spaa_lvl_3
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 8 y = 2 }
-		parent = { traits = { spaa_lvl_2 } }
-		limit_to_equipment_type = { medium_tank_aa_chassis }
-		equipment_bonus = {
-			air_attack = 0.01
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_4
-		name = mio_spaa_lvl_4
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 8 y = 3 }
-		parent = { traits = { spaa_lvl_3 } }
-		limit_to_equipment_type = { medium_tank_aa_chassis }
-		equipment_bonus = {
-			air_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_5
-		name = mio_spaa_lvl_5
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 8 y = 4 }
-		parent = { traits = { spaa_lvl_4 } }
-		limit_to_equipment_type = { medium_tank_aa_chassis }
-		equipment_bonus = {
-			air_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_6
-		name = mio_spaa_lvl_6
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 8 y = 5 }
-		parent = { traits = { spaa_lvl_5 } }
-		limit_to_equipment_type = { medium_tank_aa_chassis }
-		equipment_bonus = {
-			air_attack = 0.02
-		}
+	
 	}
 }
-
-ENG_massachusetts_design_bureau_organization = {
+ENG_massachusetts_design_bureau_organization  = {
 	include = generic_medium_tank_organization
 	icon = GFX_idea_massachusetts_design_bureau
-	allowed = {
-		OR = {
-			original_tag = ENG
-			original_tag = FRA
-			original_tag = CAN
-			original_tag = AST
-			original_tag = SAF
-			original_tag = RAJ
-			original_tag = NZL
-			original_tag = MEX
-		}
-	}
-	tree_header_text = {
-		text = mio_header_normal_tanks
-		x = 0
-	}
-	tree_header_text = {
-		text = mio_header_assault_guns
-		x = 2
-	}
-	tree_header_text = {
-		text = mio_header_amphibious_tanks
-		x = 4
+	
+	
+	allowed = {	
+		or = {
+					original_TAG = ENG
+					original_TAG = FRA
+					original_TAG = CAN
+					original_TAG = AST
+					original_TAG = SAF
+					original_TAG = RAJ
+					original_TAG = NZL
+					original_TAG = MEX
+				}
 	}
 	initial_trait = {
+		limit_to_equipment_type = { medium_tank_chassis } 
+		
+		equipment_bonus = {				
+					build_cost_ic = -0.1
+			}
 	}
 	add_trait = {
-		token = tank_lvl_1
-		name = mio_tank_lvl_1
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 0 }
-		limit_to_equipment_type = { medium_tank_chassis }
-		equipment_bonus = {
-			build_cost_ic = -0.01
+		name = mio_trait_medium_amphib
+		token = trait1
+		icon = GFX_generic_mio_department_icon_tank_medium_tank
+		position = { x=2 y=0 }
+		limit_to_equipment_type = { medium_tank_amphibious_chassis   } 
+		equipment_bonus = {							
+					build_cost_ic = -0.1	
 		}
-	}
-	add_trait = {
-		token = tank_lvl_2
-		name = mio_tank_lvl_2
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 1 }
-		parent = { traits = { tank_lvl_1 } }
-		limit_to_equipment_type = { medium_tank_chassis }
-		equipment_bonus = {
-			build_cost_ic = -0.02
-		}
-	}
-	add_trait = {
-		token = tank_lvl_3
-		name = mio_tank_lvl_3
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 2 }
-		parent = { traits = { tank_lvl_2 } }
-		limit_to_equipment_type = { medium_tank_chassis }
-		equipment_bonus = {
-			build_cost_ic = -0.01
-		}
-	}
-	add_trait = {
-		token = tank_lvl_4
-		name = mio_tank_lvl_4
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 3 }
-		parent = { traits = { tank_lvl_3 } }
-		limit_to_equipment_type = { medium_tank_chassis }
-		equipment_bonus = {
-			build_cost_ic = -0.02
-		}
-	}
-	add_trait = {
-		token = tank_lvl_5
-		name = mio_tank_lvl_5
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 4 }
-		parent = { traits = { tank_lvl_4 } }
-		limit_to_equipment_type = { medium_tank_chassis }
-		equipment_bonus = {
-			build_cost_ic = -0.02
-		}
-	}
-	add_trait = {
-		token = tank_lvl_6
-		name = mio_tank_lvl_6
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 5 }
-		parent = { traits = { tank_lvl_5 } }
-		limit_to_equipment_type = { medium_tank_chassis }
-		equipment_bonus = {
-			build_cost_ic = -0.02
-		}
-	}
-	add_trait = {
-		token = ag_lvl_1
-		name = mio_ag_lvl_1
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 0 }
-		limit_to_equipment_type = { medium_tank_rocket_chassis }
-		equipment_bonus = {
-			build_cost_ic = -0.01
-		}
-	}
-	add_trait = {
-		token = ag_lvl_2
-		name = mio_ag_lvl_2
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 1 }
-		parent = { traits = { ag_lvl_1 } }
-		limit_to_equipment_type = { medium_tank_rocket_chassis }
-		equipment_bonus = {
-			build_cost_ic = -0.02
-		}
-	}
-	add_trait = {
-		token = ag_lvl_3
-		name = mio_ag_lvl_3
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 2 }
-		parent = { traits = { ag_lvl_2 } }
-		limit_to_equipment_type = { medium_tank_rocket_chassis }
-		equipment_bonus = {
-			build_cost_ic = -0.01
-		}
-	}
-	add_trait = {
-		token = ag_lvl_4
-		name = mio_ag_lvl_4
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 3 }
-		parent = { traits = { ag_lvl_3 } }
-		limit_to_equipment_type = { medium_tank_rocket_chassis }
-		equipment_bonus = {
-			build_cost_ic = -0.02
-		}
-	}
-	add_trait = {
-		token = ag_lvl_5
-		name = mio_ag_lvl_5
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 4 }
-		parent = { traits = { ag_lvl_4 } }
-		limit_to_equipment_type = { medium_tank_rocket_chassis }
-		equipment_bonus = {
-			build_cost_ic = -0.02
-		}
-	}
-	add_trait = {
-		token = ag_lvl_6
-		name = mio_ag_lvl_6
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 5 }
-		parent = { traits = { ag_lvl_5 } }
-		limit_to_equipment_type = { medium_tank_rocket_chassis }
-		equipment_bonus = {
-			build_cost_ic = -0.02
-		}
-	}
-	add_trait = {
-		token = amphib_lvl_1
-		name = mio_amphib_lvl_1
-		icon = GFX_generic_mio_department_icon_tank_general_production
-		position = { x = 4 y = 0 }
-		limit_to_equipment_type = { medium_tank_amphibious_chassis }
-		equipment_bonus = {
-			build_cost_ic = -0.01
-		}
-	}
-	add_trait = {
-		token = amphib_lvl_2
-		name = mio_amphib_lvl_2
-		icon = GFX_generic_mio_department_icon_tank_general_production
-		position = { x = 4 y = 1 }
-		parent = { traits = { amphib_lvl_1 } }
-		limit_to_equipment_type = { medium_tank_amphibious_chassis }
-		equipment_bonus = {
-			build_cost_ic = -0.02
-		}
-	}
-	add_trait = {
-		token = amphib_lvl_3
-		name = mio_amphib_lvl_3
-		icon = GFX_generic_mio_department_icon_tank_general_production
-		position = { x = 4 y = 2 }
-		parent = { traits = { amphib_lvl_2 } }
-		limit_to_equipment_type = { medium_tank_amphibious_chassis }
-		equipment_bonus = {
-			build_cost_ic = -0.01
-		}
-	}
-	add_trait = {
-		token = amphib_lvl_4
-		name = mio_amphib_lvl_4
-		icon = GFX_generic_mio_department_icon_tank_general_production
-		position = { x = 4 y = 3 }
-		parent = { traits = { amphib_lvl_3 } }
-		limit_to_equipment_type = { medium_tank_amphibious_chassis }
-		equipment_bonus = {
-			build_cost_ic = -0.02
-		}
-	}
-	add_trait = {
-		token = amphib_lvl_5
-		name = mio_amphib_lvl_5
-		icon = GFX_generic_mio_department_icon_tank_general_production
-		position = { x = 4 y = 4 }
-		parent = { traits = { amphib_lvl_4 } }
-		limit_to_equipment_type = { medium_tank_amphibious_chassis }
-		equipment_bonus = {
-			build_cost_ic = -0.02
-		}
-	}
-	add_trait = {
-		token = amphib_lvl_6
-		name = mio_amphib_lvl_6
-		icon = GFX_generic_mio_department_icon_tank_general_production
-		position = { x = 4 y = 5 }
-		parent = { traits = { amphib_lvl_5 } }
-		limit_to_equipment_type = { medium_tank_amphibious_chassis }
-		equipment_bonus = {
-			build_cost_ic = -0.02
-		}
+	
 	}
 }
 
-ENG_gloucestershire_diesel_factory_organization = {
+ENG_gloucestershire_diesel_factory_organization  = {
 	include = generic_mobile_tank_organization
 	icon = GFX_idea_gloucestershire_diesel_factory
-	allowed = {
-		OR = {
-			original_tag = ENG
-			original_tag = FRA
-			original_tag = CAN
-			original_tag = AST
-			original_tag = SAF
-			original_tag = RAJ
-			original_tag = NZL
-			original_tag = MEX
-		}
-	}
-	tree_header_text = {
-		text = mio_header_normal_tanks
-		x = 0
-	}
-	tree_header_text = {
-		text = mio_header_assault_guns
-		x = 2
-	}
-	tree_header_text = {
-		text = mio_header_tank_destroyers
-		x = 4
-	}
-	tree_header_text = {
-		text = mio_header_sp_artillery
-		x = 6
-	}
-	tree_header_text = {
-		text = mio_header_sp_anti_air
-		x = 8
+	
+	
+	allowed = {	
+		or = {
+					original_TAG = ENG
+					original_TAG = FRA
+					original_TAG = CAN
+					original_TAG = AST
+					original_TAG = SAF
+					original_TAG = RAJ
+					original_TAG = NZL
+					original_TAG = MEX
+				}
 	}
 	initial_trait = {
+		limit_to_equipment_type = { medium_tank_chassis } 
+		
+		equipment_bonus = {				
+					build_cost_ic = 0.05
+					hardness = 0.1
+					soft_attack = 0.1
+					hard_attack = 0.1
+			}
 	}
 	add_trait = {
-		token = tank_lvl_1
-		name = mio_tank_lvl_1
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 0 }
-		limit_to_equipment_type = { medium_tank_chassis }
-		equipment_bonus = {
-			hardness = 0.01
-			hard_attack = 0.01
-			soft_attack = 0.01
+		name = mio_trait_medium_spaa
+		token = trait1
+		icon = GFX_generic_mio_department_icon_tank_medium_tank_aa
+		position = { x=1 y=0 }
+		limit_to_equipment_type = { medium_tank_aa_chassis  } 
+		equipment_bonus = {					
+					air_attack = 0.2	
 		}
+	
 	}
 	add_trait = {
-		token = tank_lvl_2
-		name = mio_tank_lvl_2
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 1 }
-		parent = { traits = { tank_lvl_1 } }
-		limit_to_equipment_type = { medium_tank_chassis }
-		equipment_bonus = {
-			hardness = 0.02
-			hard_attack = 0.02
-			build_cost_ic = 0.01
-			soft_attack = 0.02
+		name = mio_trait_medium_spg
+		token = trait2
+		icon = GFX_generic_mio_department_icon_tank_medium_tank_spg
+		position = { x=2 y=0 }
+		limit_to_equipment_type = { medium_tank_artillery_chassis  } 
+		equipment_bonus = {			
+					soft_attack = 0.1	
 		}
+	
 	}
 	add_trait = {
-		token = tank_lvl_3
-		name = mio_tank_lvl_3
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 2 }
-		parent = { traits = { tank_lvl_2 } }
-		limit_to_equipment_type = { medium_tank_chassis }
-		equipment_bonus = {
-			hardness = 0.01
-			hard_attack = 0.01
-			build_cost_ic = 0.01
-			soft_attack = 0.01
+		name = mio_trait_medium_td
+		token = trait3
+		icon = GFX_generic_mio_department_icon_tank_medium_tank_at
+		position = { x=3 y=0 }
+		limit_to_equipment_type = { medium_tank_destroyer_chassis  } 
+		equipment_bonus = {					
+					hard_attack = 0.1
+					ap_attack = 0.2
 		}
-	}
-	add_trait = {
-		token = tank_lvl_4
-		name = mio_tank_lvl_4
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 3 }
-		parent = { traits = { tank_lvl_3 } }
-		limit_to_equipment_type = { medium_tank_chassis }
-		equipment_bonus = {
-			hardness = 0.02
-			hard_attack = 0.02
-			build_cost_ic = 0.01
-			soft_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = tank_lvl_5
-		name = mio_tank_lvl_5
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 4 }
-		parent = { traits = { tank_lvl_4 } }
-		limit_to_equipment_type = { medium_tank_chassis }
-		equipment_bonus = {
-			hardness = 0.02
-			hard_attack = 0.02
-			build_cost_ic = 0.01
-			soft_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = tank_lvl_6
-		name = mio_tank_lvl_6
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 5 }
-		parent = { traits = { tank_lvl_5 } }
-		limit_to_equipment_type = { medium_tank_chassis }
-		equipment_bonus = {
-			hardness = 0.02
-			hard_attack = 0.02
-			build_cost_ic = 0.01
-			soft_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = ag_lvl_1
-		name = mio_ag_lvl_1
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 0 }
-		limit_to_equipment_type = { medium_tank_rocket_chassis }
-		equipment_bonus = {
-			hardness = 0.01
-			hard_attack = 0.01
-			soft_attack = 0.01
-		}
-	}
-	add_trait = {
-		token = ag_lvl_2
-		name = mio_ag_lvl_2
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 1 }
-		parent = { traits = { ag_lvl_1 } }
-		limit_to_equipment_type = { medium_tank_rocket_chassis }
-		equipment_bonus = {
-			hardness = 0.02
-			hard_attack = 0.02
-			build_cost_ic = 0.01
-			soft_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = ag_lvl_3
-		name = mio_ag_lvl_3
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 2 }
-		parent = { traits = { ag_lvl_2 } }
-		limit_to_equipment_type = { medium_tank_rocket_chassis }
-		equipment_bonus = {
-			hardness = 0.01
-			hard_attack = 0.01
-			build_cost_ic = 0.01
-			soft_attack = 0.01
-		}
-	}
-	add_trait = {
-		token = ag_lvl_4
-		name = mio_ag_lvl_4
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 3 }
-		parent = { traits = { ag_lvl_3 } }
-		limit_to_equipment_type = { medium_tank_rocket_chassis }
-		equipment_bonus = {
-			hardness = 0.02
-			hard_attack = 0.02
-			build_cost_ic = 0.01
-			soft_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = ag_lvl_5
-		name = mio_ag_lvl_5
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 4 }
-		parent = { traits = { ag_lvl_4 } }
-		limit_to_equipment_type = { medium_tank_rocket_chassis }
-		equipment_bonus = {
-			hardness = 0.02
-			hard_attack = 0.02
-			build_cost_ic = 0.01
-			soft_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = ag_lvl_6
-		name = mio_ag_lvl_6
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 5 }
-		parent = { traits = { ag_lvl_5 } }
-		limit_to_equipment_type = { medium_tank_rocket_chassis }
-		equipment_bonus = {
-			hardness = 0.02
-			hard_attack = 0.02
-			build_cost_ic = 0.01
-			soft_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = td_lvl_1
-		name = mio_td_lvl_1
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 4 y = 0 }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis }
-		equipment_bonus = {
-			ap_attack = 0.03
-			hard_attack = 0.01
-		}
-	}
-	add_trait = {
-		token = td_lvl_2
-		name = mio_td_lvl_2
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 4 y = 1 }
-		parent = { traits = { td_lvl_1 } }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis }
-		equipment_bonus = {
-			ap_attack = 0.03
-			hard_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = td_lvl_3
-		name = mio_td_lvl_3
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 4 y = 2 }
-		parent = { traits = { td_lvl_2 } }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis }
-		equipment_bonus = {
-			ap_attack = 0.03
-			hard_attack = 0.01
-		}
-	}
-	add_trait = {
-		token = td_lvl_4
-		name = mio_td_lvl_4
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 4 y = 3 }
-		parent = { traits = { td_lvl_3 } }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis }
-		equipment_bonus = {
-			ap_attack = 0.04
-			hard_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = td_lvl_5
-		name = mio_td_lvl_5
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 4 y = 4 }
-		parent = { traits = { td_lvl_4 } }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis }
-		equipment_bonus = {
-			ap_attack = 0.03
-			hard_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = td_lvl_6
-		name = mio_td_lvl_6
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 4 y = 5 }
-		parent = { traits = { td_lvl_5 } }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis }
-		equipment_bonus = {
-			ap_attack = 0.04
-			hard_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = spg_lvl_1
-		name = mio_spg_lvl_1
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 6 y = 0 }
-		limit_to_equipment_type = { medium_tank_artillery_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-		}
-	}
-	add_trait = {
-		token = spg_lvl_2
-		name = mio_spg_lvl_2
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 6 y = 1 }
-		parent = { traits = { spg_lvl_1 } }
-		limit_to_equipment_type = { medium_tank_artillery_chassis }
-		equipment_bonus = {
-			soft_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = spg_lvl_3
-		name = mio_spg_lvl_3
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 6 y = 2 }
-		parent = { traits = { spg_lvl_2 } }
-		limit_to_equipment_type = { medium_tank_artillery_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-		}
-	}
-	add_trait = {
-		token = spg_lvl_4
-		name = mio_spg_lvl_4
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 6 y = 3 }
-		parent = { traits = { spg_lvl_3 } }
-		limit_to_equipment_type = { medium_tank_artillery_chassis }
-		equipment_bonus = {
-			soft_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = spg_lvl_5
-		name = mio_spg_lvl_5
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 6 y = 4 }
-		parent = { traits = { spg_lvl_4 } }
-		limit_to_equipment_type = { medium_tank_artillery_chassis }
-		equipment_bonus = {
-			soft_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = spg_lvl_6
-		name = mio_spg_lvl_6
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 6 y = 5 }
-		parent = { traits = { spg_lvl_5 } }
-		limit_to_equipment_type = { medium_tank_artillery_chassis }
-		equipment_bonus = {
-			soft_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_1
-		name = mio_spaa_lvl_1
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 8 y = 0 }
-		limit_to_equipment_type = { medium_tank_aa_chassis }
-		equipment_bonus = {
-			air_attack = 0.03
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_2
-		name = mio_spaa_lvl_2
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 8 y = 1 }
-		parent = { traits = { spaa_lvl_1 } }
-		limit_to_equipment_type = { medium_tank_aa_chassis }
-		equipment_bonus = {
-			air_attack = 0.03
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_3
-		name = mio_spaa_lvl_3
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 8 y = 2 }
-		parent = { traits = { spaa_lvl_2 } }
-		limit_to_equipment_type = { medium_tank_aa_chassis }
-		equipment_bonus = {
-			air_attack = 0.03
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_4
-		name = mio_spaa_lvl_4
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 8 y = 3 }
-		parent = { traits = { spaa_lvl_3 } }
-		limit_to_equipment_type = { medium_tank_aa_chassis }
-		equipment_bonus = {
-			air_attack = 0.04
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_5
-		name = mio_spaa_lvl_5
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 8 y = 4 }
-		parent = { traits = { spaa_lvl_4 } }
-		limit_to_equipment_type = { medium_tank_aa_chassis }
-		equipment_bonus = {
-			air_attack = 0.03
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_6
-		name = mio_spaa_lvl_6
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 8 y = 5 }
-		parent = { traits = { spaa_lvl_5 } }
-		limit_to_equipment_type = { medium_tank_aa_chassis }
-		equipment_bonus = {
-			air_attack = 0.04
-		}
+	
 	}
 }
 
-ENG_vickers_armstrong_eng_organization = {
+ENG_vickers_armstrong_eng_organization  = {
 	include = generic_mobile_tank_organization
 	icon = GFX_idea_generic_tank_manufacturer_2
-	allowed = {
-		OR = {
-			original_tag = ENG
-			original_tag = FRA
-			original_tag = CAN
-			original_tag = AST
-			original_tag = SAF
-			original_tag = RAJ
-			original_tag = NZL
-			original_tag = MEX
-			original_tag = USA
-		}
+	
+	
+	allowed = {	
+		or = {
+					original_TAG = ENG
+					original_TAG = FRA
+					original_TAG = CAN
+					original_TAG = AST
+					original_TAG = SAF
+					original_TAG = RAJ
+					original_TAG = NZL
+					original_TAG = MEX
+					original_TAG = USA
+				}
 	}
-	tree_header_text = {
-		text = mio_header_normal_tanks
-		x = 0
-	}
-	tree_header_text = {
-		text = mio_header_assault_guns
-		x = 2
-	}
-	tree_header_text = {
-		text = mio_header_tank_destroyers
-		x = 4
-	}
-	tree_header_text = {
-		text = mio_header_sp_artillery
-		x = 6
-	}
-	tree_header_text = {
-		text = mio_header_sp_anti_air
-		x = 8
-	}
+	
 	initial_trait = {
+		limit_to_equipment_type = { light_tank_chassis } 
+		
+		equipment_bonus = {				
+					maximum_speed = 0.1
+					soft_attack = 0.1
+			}
 	}
 	add_trait = {
-		token = tank_lvl_1
-		name = mio_tank_lvl_1
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 0 }
-		limit_to_equipment_type = { light_tank_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-			maximum_speed = 0.01
+		name = mio_trait_light_spaa
+		token = trait1
+		icon = GFX_generic_mio_department_icon_tank_light_tank_aa
+		position = { x=1 y=0 }
+		limit_to_equipment_type = { light_tank_aa_chassis  } 
+		equipment_bonus = {			
+					air_attack = 0.1	
+		}
+	
+	}
+	add_trait = {
+		name = mio_trait_light_td
+		token = trait2
+		icon = GFX_generic_mio_department_icon_tank_light_tank_at
+		position = { x=2 y=0 }
+		limit_to_equipment_type = { light_tank_destroyer_chassis  } 
+		equipment_bonus = {			
+					hard_attack = 0.1
+					soft_attack = -0.1
+		}
+	
+	}
+	add_trait = {
+		name = mio_trait_light_spg
+		token = trait3
+		icon = GFX_generic_mio_department_icon_tank_light_tank_spg
+		position = { x=3 y=0 }
+		limit_to_equipment_type = { light_tank_artillery_chassis  } 
+		equipment_bonus = {				
+					soft_attack = 0.1
+		}
+	
+	}
+	add_trait = {
+		name = mio_trait_mech_spg
+		token = trait4
+		icon = GFX_generic_mio_department_icon_tank_general_spg
+		position = { x=4 y=0 }
+		limit_to_equipment_type = { mechanized_spg_equipment   } 
+		equipment_bonus = {			
+					#ap_attack=0.15
+					soft_attack = 0.1
+		}
+	
+	}
+	add_trait = {
+		name = mio_trait_mech_td
+		token = trait5
+		icon = GFX_generic_mio_department_icon_tank_general_at
+		position = { x=5 y=0 }
+		limit_to_equipment_type = { mechanized_td_equipment } 
+		equipment_bonus = {	
+					ap_attack=0.15
+					hard_attack = 0.1
+					soft_attack = -0.1	
 		}
 	}
 	add_trait = {
-		token = tank_lvl_2
-		name = mio_tank_lvl_2
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 1 }
-		parent = { traits = { tank_lvl_1 } }
-		limit_to_equipment_type = { light_tank_chassis }
-		equipment_bonus = {
-			soft_attack = 0.02
-			maximum_speed = 0.02
+		name = mio_trait_mech_spaa
+		token = trait6
+		icon = GFX_generic_mio_department_icon_tank_general_aa
+		position = { x=6 y=0 }
+		limit_to_equipment_type = { mechanized_aa_equipment } 
+		equipment_bonus = {					
+					air_attack = 0.1
+					maximum_speed = 0.05
+					
 		}
-	}
-	add_trait = {
-		token = tank_lvl_3
-		name = mio_tank_lvl_3
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 2 }
-		parent = { traits = { tank_lvl_2 } }
-		limit_to_equipment_type = { light_tank_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-			maximum_speed = 0.01
-		}
-	}
-	add_trait = {
-		token = tank_lvl_4
-		name = mio_tank_lvl_4
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 3 }
-		parent = { traits = { tank_lvl_3 } }
-		limit_to_equipment_type = { light_tank_chassis }
-		equipment_bonus = {
-			soft_attack = 0.02
-			maximum_speed = 0.02
-		}
-	}
-	add_trait = {
-		token = tank_lvl_5
-		name = mio_tank_lvl_5
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 4 }
-		parent = { traits = { tank_lvl_4 } }
-		limit_to_equipment_type = { light_tank_chassis }
-		equipment_bonus = {
-			soft_attack = 0.02
-			maximum_speed = 0.02
-		}
-	}
-	add_trait = {
-		token = tank_lvl_6
-		name = mio_tank_lvl_6
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 5 }
-		parent = { traits = { tank_lvl_5 } }
-		limit_to_equipment_type = { light_tank_chassis }
-		equipment_bonus = {
-			soft_attack = 0.02
-			maximum_speed = 0.02
-		}
-	}
-	add_trait = {
-		token = ag_lvl_1
-		name = mio_ag_lvl_1
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 0 }
-		limit_to_equipment_type = { light_tank_rocket_chassis mechanized_assault_gun_equipment }
-		equipment_bonus = {
-			soft_attack = 0.01
-			maximum_speed = 0.01
-		}
-	}
-	add_trait = {
-		token = ag_lvl_2
-		name = mio_ag_lvl_2
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 1 }
-		parent = { traits = { ag_lvl_1 } }
-		limit_to_equipment_type = { light_tank_rocket_chassis mechanized_assault_gun_equipment }
-		equipment_bonus = {
-			soft_attack = 0.02
-			maximum_speed = 0.02
-		}
-	}
-	add_trait = {
-		token = ag_lvl_3
-		name = mio_ag_lvl_3
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 2 }
-		parent = { traits = { ag_lvl_2 } }
-		limit_to_equipment_type = { light_tank_rocket_chassis mechanized_assault_gun_equipment }
-		equipment_bonus = {
-			soft_attack = 0.01
-			maximum_speed = 0.01
-		}
-	}
-	add_trait = {
-		token = ag_lvl_4
-		name = mio_ag_lvl_4
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 3 }
-		parent = { traits = { ag_lvl_3 } }
-		limit_to_equipment_type = { light_tank_rocket_chassis mechanized_assault_gun_equipment }
-		equipment_bonus = {
-			soft_attack = 0.02
-			maximum_speed = 0.02
-		}
-	}
-	add_trait = {
-		token = ag_lvl_5
-		name = mio_ag_lvl_5
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 4 }
-		parent = { traits = { ag_lvl_4 } }
-		limit_to_equipment_type = { light_tank_rocket_chassis mechanized_assault_gun_equipment }
-		equipment_bonus = {
-			soft_attack = 0.02
-			maximum_speed = 0.02
-		}
-	}
-	add_trait = {
-		token = ag_lvl_6
-		name = mio_ag_lvl_6
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 5 }
-		parent = { traits = { ag_lvl_5 } }
-		limit_to_equipment_type = { light_tank_rocket_chassis mechanized_assault_gun_equipment }
-		equipment_bonus = {
-			soft_attack = 0.02
-			maximum_speed = 0.02
-		}
-	}
-	add_trait = {
-		token = td_lvl_1
-		name = mio_td_lvl_1
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 4 y = 0 }
-		limit_to_equipment_type = { light_tank_destroyer_chassis mechanized_td_equipment }
-		equipment_bonus = {
-			ap_attack = 0.02
-			hard_attack = 0.01
-			soft_attack = -0.01
-		}
-	}
-	add_trait = {
-		token = td_lvl_2
-		name = mio_td_lvl_2
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 4 y = 1 }
-		parent = { traits = { td_lvl_1 } }
-		limit_to_equipment_type = { light_tank_destroyer_chassis mechanized_td_equipment }
-		equipment_bonus = {
-			ap_attack = 0.03
-			hard_attack = 0.02
-			soft_attack = -0.02
-		}
-	}
-	add_trait = {
-		token = td_lvl_3
-		name = mio_td_lvl_3
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 4 y = 2 }
-		parent = { traits = { td_lvl_2 } }
-		limit_to_equipment_type = { light_tank_destroyer_chassis mechanized_td_equipment }
-		equipment_bonus = {
-			ap_attack = 0.02
-			hard_attack = 0.01
-			soft_attack = -0.01
-		}
-	}
-	add_trait = {
-		token = td_lvl_4
-		name = mio_td_lvl_4
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 4 y = 3 }
-		parent = { traits = { td_lvl_3 } }
-		limit_to_equipment_type = { light_tank_destroyer_chassis mechanized_td_equipment }
-		equipment_bonus = {
-			ap_attack = 0.03
-			hard_attack = 0.02
-			soft_attack = -0.02
-		}
-	}
-	add_trait = {
-		token = td_lvl_5
-		name = mio_td_lvl_5
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 4 y = 4 }
-		parent = { traits = { td_lvl_4 } }
-		limit_to_equipment_type = { light_tank_destroyer_chassis mechanized_td_equipment }
-		equipment_bonus = {
-			ap_attack = 0.02
-			hard_attack = 0.02
-			soft_attack = -0.02
-		}
-	}
-	add_trait = {
-		token = td_lvl_6
-		name = mio_td_lvl_6
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 4 y = 5 }
-		parent = { traits = { td_lvl_5 } }
-		limit_to_equipment_type = { light_tank_destroyer_chassis mechanized_td_equipment }
-		equipment_bonus = {
-			ap_attack = 0.03
-			hard_attack = 0.02
-			soft_attack = -0.02
-		}
-	}
-	add_trait = {
-		token = spg_lvl_1
-		name = mio_spg_lvl_1
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 6 y = 0 }
-		limit_to_equipment_type = { light_tank_artillery_chassis mechanized_spg_equipment }
-		equipment_bonus = {
-			soft_attack = 0.01
-		}
-	}
-	add_trait = {
-		token = spg_lvl_2
-		name = mio_spg_lvl_2
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 6 y = 1 }
-		parent = { traits = { spg_lvl_1 } }
-		limit_to_equipment_type = { light_tank_artillery_chassis mechanized_spg_equipment }
-		equipment_bonus = {
-			soft_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = spg_lvl_3
-		name = mio_spg_lvl_3
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 6 y = 2 }
-		parent = { traits = { spg_lvl_2 } }
-		limit_to_equipment_type = { light_tank_artillery_chassis mechanized_spg_equipment }
-		equipment_bonus = {
-			soft_attack = 0.01
-		}
-	}
-	add_trait = {
-		token = spg_lvl_4
-		name = mio_spg_lvl_4
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 6 y = 3 }
-		parent = { traits = { spg_lvl_3 } }
-		limit_to_equipment_type = { light_tank_artillery_chassis mechanized_spg_equipment }
-		equipment_bonus = {
-			soft_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = spg_lvl_5
-		name = mio_spg_lvl_5
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 6 y = 4 }
-		parent = { traits = { spg_lvl_4 } }
-		limit_to_equipment_type = { light_tank_artillery_chassis mechanized_spg_equipment }
-		equipment_bonus = {
-			soft_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = spg_lvl_6
-		name = mio_spg_lvl_6
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 6 y = 5 }
-		parent = { traits = { spg_lvl_5 } }
-		limit_to_equipment_type = { light_tank_artillery_chassis mechanized_spg_equipment }
-		equipment_bonus = {
-			soft_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_1
-		name = mio_spaa_lvl_1
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 8 y = 0 }
-		limit_to_equipment_type = { light_tank_aa_chassis mechanized_aa_equipment }
-		equipment_bonus = {
-			air_attack = 0.01
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_2
-		name = mio_spaa_lvl_2
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 8 y = 1 }
-		parent = { traits = { spaa_lvl_1 } }
-		limit_to_equipment_type = { light_tank_aa_chassis mechanized_aa_equipment }
-		equipment_bonus = {
-			maximum_speed = 0.01
-			air_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_3
-		name = mio_spaa_lvl_3
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 8 y = 2 }
-		parent = { traits = { spaa_lvl_2 } }
-		limit_to_equipment_type = { light_tank_aa_chassis mechanized_aa_equipment }
-		equipment_bonus = {
-			maximum_speed = 0.01
-			air_attack = 0.01
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_4
-		name = mio_spaa_lvl_4
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 8 y = 3 }
-		parent = { traits = { spaa_lvl_3 } }
-		limit_to_equipment_type = { light_tank_aa_chassis mechanized_aa_equipment }
-		equipment_bonus = {
-			maximum_speed = 0.01
-			air_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_5
-		name = mio_spaa_lvl_5
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 8 y = 4 }
-		parent = { traits = { spaa_lvl_4 } }
-		limit_to_equipment_type = { light_tank_aa_chassis mechanized_aa_equipment }
-		equipment_bonus = {
-			maximum_speed = 0.01
-			air_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_6
-		name = mio_spaa_lvl_6
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 8 y = 5 }
-		parent = { traits = { spaa_lvl_5 } }
-		limit_to_equipment_type = { light_tank_aa_chassis mechanized_aa_equipment }
-		equipment_bonus = {
-			maximum_speed = 0.01
-			air_attack = 0.02
-		}
+	
 	}
 }
 
+#Benz has appeared, with no art
 ENG_Leyland_eng_organization = {
 	include = generic_medium_tank_organization
-	icon = GFX_idea_Leyland
-	allowed = {
-		OR = {
-			original_tag = ENG
-			original_tag = FRA
-			original_tag = CAN
-			original_tag = AST
-			original_tag = SAF
-			original_tag = RAJ
-			original_tag = NZL
-			original_tag = MEX
-		}
-	}
-	tree_header_text = {
-		text = mio_header_normal_tanks
-		x = 0
-	}
-	tree_header_text = {
-		text = mio_header_assault_guns
-		x = 2
-	}
-	tree_header_text = {
-		text = mio_header_tank_destroyers
-		x = 4
-	}
-	tree_header_text = {
-		text = mio_header_sp_artillery
-		x = 6
-	}
-	tree_header_text = {
-		text = mio_header_sp_anti_air
-		x = 8
+	icon = GFX_idea_Leyland # TODO change
+	
+	
+	allowed = {	
+		or = {
+					original_TAG = ENG
+					original_TAG = FRA
+					original_TAG = CAN
+					original_TAG = AST
+					original_TAG = SAF
+					original_TAG = RAJ
+					original_TAG = NZL
+					original_TAG = MEX
+				}
 	}
 	initial_trait = {
+		limit_to_equipment_type = { medium_tank_chassis } 
+		
+		equipment_bonus = {			
+					maximum_speed = 0.05
+					soft_attack = 0.1
+					hard_attack = 0.05
+			}
 	}
 	add_trait = {
-		token = tank_lvl_1
-		name = mio_tank_lvl_1
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 0 }
-		limit_to_equipment_type = { medium_tank_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
+		name = mio_trait_medium_spaa
+		token = trait1
+		icon = GFX_generic_mio_department_icon_tank_medium_tank_aa
+		position = { x=1 y=0 }
+		limit_to_equipment_type = { medium_tank_aa_chassis  } 
+		equipment_bonus = {				
+					air_attack = 0.1
 		}
+	
 	}
 	add_trait = {
-		token = tank_lvl_2
-		name = mio_tank_lvl_2
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 1 }
-		parent = { traits = { tank_lvl_1 } }
-		limit_to_equipment_type = { medium_tank_chassis }
-		equipment_bonus = {
-			soft_attack = 0.02
-			hard_attack = 0.01
-			maximum_speed = 0.01
+		name = mio_trait_medium_spg
+		token = trait2
+		icon = GFX_generic_mio_department_icon_tank_medium_tank_spg
+		position = { x=2 y=0 }
+		limit_to_equipment_type = { medium_tank_artillery_chassis  } 
+		equipment_bonus = {			
+					soft_attack = 0.1
+					hard_attack = -0.05
 		}
+	
 	}
 	add_trait = {
-		token = tank_lvl_3
-		name = mio_tank_lvl_3
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 2 }
-		parent = { traits = { tank_lvl_2 } }
-		limit_to_equipment_type = { medium_tank_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-			hard_attack = 0.01
-			maximum_speed = 0.01
+		name = mio_trait_medium_td
+		token = trait3
+		icon = GFX_generic_mio_department_icon_tank_medium_tank_at
+		position = { x=3 y=0 }
+		limit_to_equipment_type = { medium_tank_destroyer_chassis  } 
+		equipment_bonus = {				
+					hard_attack = 0.1
+					soft_attack = -0.1
+					ap_attack = 0.15
 		}
+	
 	}
-	add_trait = {
-		token = tank_lvl_4
-		name = mio_tank_lvl_4
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 3 }
-		parent = { traits = { tank_lvl_3 } }
-		limit_to_equipment_type = { medium_tank_chassis }
-		equipment_bonus = {
-			soft_attack = 0.02
-			hard_attack = 0.01
-			maximum_speed = 0.01
-		}
-	}
-	add_trait = {
-		token = tank_lvl_5
-		name = mio_tank_lvl_5
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 4 }
-		parent = { traits = { tank_lvl_4 } }
-		limit_to_equipment_type = { medium_tank_chassis }
-		equipment_bonus = {
-			soft_attack = 0.02
-			hard_attack = 0.01
-			maximum_speed = 0.01
-		}
-	}
-	add_trait = {
-		token = tank_lvl_6
-		name = mio_tank_lvl_6
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-		position = { x = 0 y = 5 }
-		parent = { traits = { tank_lvl_5 } }
-		limit_to_equipment_type = { medium_tank_chassis }
-		equipment_bonus = {
-			soft_attack = 0.02
-			hard_attack = 0.01
-			maximum_speed = 0.01
-		}
-	}
-	add_trait = {
-		token = ag_lvl_1
-		name = mio_ag_lvl_1
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 0 }
-		limit_to_equipment_type = { medium_tank_rocket_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-		}
-	}
-	add_trait = {
-		token = ag_lvl_2
-		name = mio_ag_lvl_2
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 1 }
-		parent = { traits = { ag_lvl_1 } }
-		limit_to_equipment_type = { medium_tank_rocket_chassis }
-		equipment_bonus = {
-			soft_attack = 0.02
-			hard_attack = 0.01
-			maximum_speed = 0.01
-		}
-	}
-	add_trait = {
-		token = ag_lvl_3
-		name = mio_ag_lvl_3
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 2 }
-		parent = { traits = { ag_lvl_2 } }
-		limit_to_equipment_type = { medium_tank_rocket_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-			hard_attack = 0.01
-			maximum_speed = 0.01
-		}
-	}
-	add_trait = {
-		token = ag_lvl_4
-		name = mio_ag_lvl_4
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 3 }
-		parent = { traits = { ag_lvl_3 } }
-		limit_to_equipment_type = { medium_tank_rocket_chassis }
-		equipment_bonus = {
-			soft_attack = 0.02
-			hard_attack = 0.01
-			maximum_speed = 0.01
-		}
-	}
-	add_trait = {
-		token = ag_lvl_5
-		name = mio_ag_lvl_5
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 4 }
-		parent = { traits = { ag_lvl_4 } }
-		limit_to_equipment_type = { medium_tank_rocket_chassis }
-		equipment_bonus = {
-			soft_attack = 0.02
-			hard_attack = 0.01
-			maximum_speed = 0.01
-		}
-	}
-	add_trait = {
-		token = ag_lvl_6
-		name = mio_ag_lvl_6
-		icon = GFX_generic_mio_trait_icon_breakthrough
-		position = { x = 2 y = 5 }
-		parent = { traits = { ag_lvl_5 } }
-		limit_to_equipment_type = { medium_tank_rocket_chassis }
-		equipment_bonus = {
-			soft_attack = 0.02
-			hard_attack = 0.01
-			maximum_speed = 0.01
-		}
-	}
-	add_trait = {
-		token = td_lvl_1
-		name = mio_td_lvl_1
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 4 y = 0 }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis }
-		equipment_bonus = {
-			soft_attack = -0.01
-			hard_attack = 0.01
-			ap_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = td_lvl_2
-		name = mio_td_lvl_2
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 4 y = 1 }
-		parent = { traits = { td_lvl_1 } }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis }
-		equipment_bonus = {
-			soft_attack = -0.02
-			hard_attack = 0.02
-			ap_attack = 0.03
-		}
-	}
-	add_trait = {
-		token = td_lvl_3
-		name = mio_td_lvl_3
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 4 y = 2 }
-		parent = { traits = { td_lvl_2 } }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis }
-		equipment_bonus = {
-			soft_attack = -0.01
-			hard_attack = 0.01
-			ap_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = td_lvl_4
-		name = mio_td_lvl_4
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 4 y = 3 }
-		parent = { traits = { td_lvl_3 } }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis }
-		equipment_bonus = {
-			soft_attack = -0.02
-			hard_attack = 0.02
-			ap_attack = 0.03
-		}
-	}
-	add_trait = {
-		token = td_lvl_5
-		name = mio_td_lvl_5
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 4 y = 4 }
-		parent = { traits = { td_lvl_4 } }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis }
-		equipment_bonus = {
-			soft_attack = -0.02
-			hard_attack = 0.02
-			ap_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = td_lvl_6
-		name = mio_td_lvl_6
-		icon = GFX_generic_mio_trait_icon_ap_attack
-		position = { x = 4 y = 5 }
-		parent = { traits = { td_lvl_5 } }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis }
-		equipment_bonus = {
-			soft_attack = -0.02
-			hard_attack = 0.02
-			ap_attack = 0.03
-		}
-	}
-	add_trait = {
-		token = spg_lvl_1
-		name = mio_spg_lvl_1
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 6 y = 0 }
-		limit_to_equipment_type = { medium_tank_artillery_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-		}
-	}
-	add_trait = {
-		token = spg_lvl_2
-		name = mio_spg_lvl_2
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 6 y = 1 }
-		parent = { traits = { spg_lvl_1 } }
-		limit_to_equipment_type = { medium_tank_artillery_chassis }
-		equipment_bonus = {
-			soft_attack = 0.02
-			hard_attack = -0.01
-		}
-	}
-	add_trait = {
-		token = spg_lvl_3
-		name = mio_spg_lvl_3
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 6 y = 2 }
-		parent = { traits = { spg_lvl_2 } }
-		limit_to_equipment_type = { medium_tank_artillery_chassis }
-		equipment_bonus = {
-			soft_attack = 0.01
-			hard_attack = -0.01
-		}
-	}
-	add_trait = {
-		token = spg_lvl_4
-		name = mio_spg_lvl_4
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 6 y = 3 }
-		parent = { traits = { spg_lvl_3 } }
-		limit_to_equipment_type = { medium_tank_artillery_chassis }
-		equipment_bonus = {
-			soft_attack = 0.02
-			hard_attack = -0.01
-		}
-	}
-	add_trait = {
-		token = spg_lvl_5
-		name = mio_spg_lvl_5
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 6 y = 4 }
-		parent = { traits = { spg_lvl_4 } }
-		limit_to_equipment_type = { medium_tank_artillery_chassis }
-		equipment_bonus = {
-			soft_attack = 0.02
-			hard_attack = -0.01
-		}
-	}
-	add_trait = {
-		token = spg_lvl_6
-		name = mio_spg_lvl_6
-		icon = GFX_generic_mio_trait_icon_soft_attack
-		position = { x = 6 y = 5 }
-		parent = { traits = { spg_lvl_5 } }
-		limit_to_equipment_type = { medium_tank_artillery_chassis }
-		equipment_bonus = {
-			soft_attack = 0.02
-			hard_attack = -0.01
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_1
-		name = mio_spaa_lvl_1
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 8 y = 0 }
-		limit_to_equipment_type = { medium_tank_aa_chassis }
-		equipment_bonus = {
-			air_attack = 0.01
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_2
-		name = mio_spaa_lvl_2
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 8 y = 1 }
-		parent = { traits = { spaa_lvl_1 } }
-		limit_to_equipment_type = { medium_tank_aa_chassis }
-		equipment_bonus = {
-			air_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_3
-		name = mio_spaa_lvl_3
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 8 y = 2 }
-		parent = { traits = { spaa_lvl_2 } }
-		limit_to_equipment_type = { medium_tank_aa_chassis }
-		equipment_bonus = {
-			air_attack = 0.01
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_4
-		name = mio_spaa_lvl_4
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 8 y = 3 }
-		parent = { traits = { spaa_lvl_3 } }
-		limit_to_equipment_type = { medium_tank_aa_chassis }
-		equipment_bonus = {
-			air_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_5
-		name = mio_spaa_lvl_5
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 8 y = 4 }
-		parent = { traits = { spaa_lvl_4 } }
-		limit_to_equipment_type = { medium_tank_aa_chassis }
-		equipment_bonus = {
-			air_attack = 0.02
-		}
-	}
-	add_trait = {
-		token = spaa_lvl_6
-		name = mio_spaa_lvl_6
-		icon = GFX_generic_mio_trait_icon_air_attack
-		position = { x = 8 y = 5 }
-		parent = { traits = { spaa_lvl_5 } }
-		limit_to_equipment_type = { medium_tank_aa_chassis }
-		equipment_bonus = {
-			air_attack = 0.02
-		}
-	}
+
+	
 }
+
+
+
+
+
+
+
 
 
  ######  ##     ## #### ########   ######  
