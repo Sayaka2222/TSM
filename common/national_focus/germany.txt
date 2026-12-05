@@ -2755,6 +2755,18 @@ focus = {
 				idea = GER_fall_rot
 				days = 60
 			}
+			hidden_effect = {
+				every_country = {
+					limit = {
+						check_variable = { speeches_enabled > 0 }
+						OR = {
+							tag = GER
+							is_in_faction_with = GER
+						}
+					}
+					scoped_sound_effect = "sp_ger_fall_rot"
+				}
+			}
 		}
 	}
 	focus = {
@@ -3549,6 +3561,18 @@ focus = {
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		completion_reward = {
 			add_ideas = GER_modular_construction
+			hidden_effect = {
+				every_country = {
+					limit = {
+						check_variable = { speeches_enabled > 0 }
+						OR = {
+							tag = GER
+							is_in_faction_with = GER
+						}
+					}
+					scoped_sound_effect = "sp_ger_uboats"
+				}
+			}
 		}
 	}
 	focus = {

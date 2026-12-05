@@ -201,3 +201,24 @@ soundeffect = {
 	}
 	volume = 1
 }
+soundeffect = {
+	name = "sp_ger_uboats"
+	sounds = {
+		sound = sp_ger_uboats
+	}
+	volume = 1
+}
+soundeffect = {
+	name = "sp_ger_fall_weiss"
+	sounds = {
+		sound = sp_ger_fall_weiss
+	}
+	volume = 1
+}
+soundeffect = {
+	name = "sp_ger_fall_rot"
+	sounds = {
+		sound = sp_ger_fall_rot
+	}
+	volume = 1
+}

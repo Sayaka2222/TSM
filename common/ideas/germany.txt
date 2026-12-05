@@ -589,7 +589,7 @@ ideas = {
 				}
 			targeted_modifier = {
 				tag = SOV
-				attack_bonus_against = 0.25
+				attack_bonus_against = 0.15
 			}
 		}
 		GER_barbarossa_inf = {

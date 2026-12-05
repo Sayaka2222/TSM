@@ -196,4 +196,25 @@ sound =
 	file = "speeches/sp_reznov_berlin.wav"
 	always_load = no
 	volume = 1
-} 
+}
+sound =
+{
+	name = "sp_ger_uboats"
+	file = "speeches/sp_ger_uboats.wav"
+	always_load = no
+	volume = 0.5
+}
+sound =
+{
+	name = "sp_ger_fall_weiss"
+	file = "speeches/sp_ger_fall_weiss.wav"
+	always_load = no
+	volume = 0.85
+}
+sound =
+{
+	name = "sp_ger_fall_rot"
+	file = "speeches/sp_ger_fall_rot.wav"
+	always_load = no
+	volume = 0.5
+}
