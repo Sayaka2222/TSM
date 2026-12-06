@@ -109,7 +109,7 @@
 
  # --- SUPPORT TRACK MILESTONE TOOLTIPS & INFANTRY REGIMENTAL SUPPORT UNLOCKS ---
  SF_SUPPORT_MILESTONE_TT:0 "£unit_infantry_icon_small £unit_mechanized_icon_small  §YInfantry & Mobile Infantry Regiments§!:\n§GUnlocks§! £unit_light_sp_artillery_brigade_icon_small £unit_medium_sp_artillery_brigade_icon_small £unit_heavy_sp_artillery_brigade_icon_small  §YSelf-Propelled Artillery§! regimental support companies (Light, Medium, Heavy, and Mechanized)."
- MW_SUPPORT_MILESTONE_TT:0 "£unit_infantry_icon_small £unit_mechanized_icon_small  §YInfantry & Mobile Infantry Regiments§!:\n§GUnlocks§! £unit_light_armor_icon_small £unit_medium_armor_icon_small  §YAssault Gun§! regimental support companies (Light, Medium, and Mechanized)."
+ MW_SUPPORT_MILESTONE_TT:0 "£unit_infantry_icon_small £unit_mechanized_icon_small  §YInfantry & Mobile Infantry Regiments§!:\n§GUnlocks§! £unit_light_armor_icon_small £unit_medium_armor_icon_small £unit_heavy_armor_icon_small  §YAssault Gun§! regimental support companies (Light, Medium, Heavy, and Mechanized)."
  MA_SUPPORT_MILESTONE_TT:0 "£unit_infantry_icon_small £unit_mechanized_icon_small  §YInfantry & Mobile Infantry Regiments§!:\n§GUnlocks§! £unit_motorized_rocket_brigade_icon_small  §YSupport Motorized Rocket Artillery§! (Katyusha) regimental support companies."
  GBP_SUPPORT_MILESTONE_TT:0 "£unit_infantry_icon_small £unit_mechanized_icon_small  §YInfantry & Mobile Infantry Regiments§!:\n§GUnlocks§! £unit_heavy_armor_icon_small  §YHeavy Tank Detachment§! regimental support companies (requires §YBasic Heavy Tank Chassis§!)."
  sf_inf_spg_support_tech:0 "Infantry Regimental SP Artillery Integration"
@@ -122,6 +122,8 @@
  mech_sp_artillery_support_inf:0 "Mechanized SP Artillery (Support)"
  light_assault_gun_support_inf:0 "Light Assault Gun (Support)"
  medium_assault_gun_support_inf:0 "Medium Assault Gun (Support)"
+ heavy_assault_gun_support_inf:0 "Heavy Assault Gun (Support)"
+ heavy_assault_gun_support_inf_desc:0 "A regimental heavy assault gun support company."
  mech_assault_gun_support_inf:0 "Mechanized Assault Gun (Support)"
  motorized_rocket_artillery_inf:0 "Support Motorized Rocket Artillery"
  heavy_tank_detachment_inf:0 "Heavy Tank Detachment"

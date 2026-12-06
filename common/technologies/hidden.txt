@@ -138,6 +138,7 @@ technologies = {
 		enable_subunits = {
 			light_assault_gun_support_inf
 			medium_assault_gun_support_inf
+			heavy_assault_gun_support_inf
 			mech_assault_gun_support_inf
 		}
 	}

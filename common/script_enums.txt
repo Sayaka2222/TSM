@@ -701,4 +701,9 @@ script_enum_equipment_bonus_type = {
 	medium_tank_rocket_chassis_1
 	medium_tank_rocket_chassis_2
 	medium_tank_rocket_chassis_3
+	heavy_tank_rocket_chassis
+	heavy_tank_rocket_chassis_0
+	heavy_tank_rocket_chassis_1
+	heavy_tank_rocket_chassis_2
+	heavy_tank_rocket_chassis_3
 }

@@ -883,10 +883,12 @@ equipment_modules = {
  		allow_equipment_type = {artillery anti_tank}
  		allowed_module_categories = {
  			main_armament_slot = {
+ 				tank_heavy_main_armament
  				tank_super_heavy_main_armament
  			}
  		}
  		forbid_equipment_type_exact_match_for_category = {
+ 			tank_heavy_main_armament = armor
  			tank_super_heavy_main_armament = armor
  		}
  		xp_cost = 0
@@ -911,10 +913,12 @@ equipment_modules = {
  		allow_equipment_type = {artillery anti_tank}
  		allowed_module_categories = {
  			main_armament_slot = {
+ 				tank_heavy_main_armament
  				tank_super_heavy_main_armament
  			}
  		}
  		forbid_equipment_type_exact_match_for_category = {
+ 			tank_heavy_main_armament = armor
  			tank_super_heavy_main_armament = armor
  		}
  		xp_cost = 0

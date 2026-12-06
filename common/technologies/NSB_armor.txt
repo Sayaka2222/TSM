@@ -24,6 +24,7 @@ technologies = {
 			medium_tank_artillery_chassis_0
 			medium_tank_rocket_chassis_0
 			heavy_tank_artillery_chassis_0
+			heavy_tank_rocket_chassis_0
 			light_tank_aa_chassis_0
 			medium_tank_aa_chassis_0
 			heavy_tank_aa_chassis_0
@@ -633,6 +634,7 @@ technologies = {
 			heavy_tank_chassis_1
 			heavy_tank_destroyer_chassis_1
 			heavy_tank_artillery_chassis_1
+			heavy_tank_rocket_chassis_1
 			heavy_tank_aa_chassis_1
 		}
 		enable_equipment_modules = {
@@ -648,6 +650,8 @@ technologies = {
 		enable_subunits = {
 			heavy_armor
 			heavy_tank_detachment
+			heavy_assault_gun_brigade
+			heavy_assault_gun_support
 		}
 		
 		on_research_complete = {
@@ -709,6 +713,7 @@ technologies = {
 			heavy_tank_chassis_2
 			heavy_tank_destroyer_chassis_2
 			heavy_tank_artillery_chassis_2
+			heavy_tank_rocket_chassis_2
 			heavy_tank_aa_chassis_2
 		}
 		enable_equipment_modules = {
@@ -777,6 +782,7 @@ technologies = {
 			heavy_tank_chassis_3
 			heavy_tank_destroyer_chassis_3
 			heavy_tank_artillery_chassis_3
+			heavy_tank_rocket_chassis_3
 			heavy_tank_aa_chassis_3
 		}
 		enable_equipment_modules = {

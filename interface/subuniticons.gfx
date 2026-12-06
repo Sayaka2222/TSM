@@ -36,6 +36,9 @@ spriteTypes = {
 	spriteType = { name = "GFX_unit_medium_assault_gun_brigade_icon_medium" 			textureFile = "gfx/interface/counters/divisions_large/unit_assault_gun_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_medium_assault_gun_support_icon_medium" 			textureFile = "gfx/interface/counters/divisions_large/support_unit_assault_gun_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_medium_assault_gun_support_inf_icon_medium" 		textureFile = "gfx/interface/counters/divisions_large/support_unit_assault_gun_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_heavy_assault_gun_brigade_icon_medium" 				textureFile = "gfx/interface/counters/divisions_large/unit_heavy_assault_gun_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_heavy_assault_gun_support_icon_medium" 				textureFile = "gfx/interface/counters/divisions_large/support_unit_heavy_assault_gun_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_heavy_assault_gun_support_inf_icon_medium" 			textureFile = "gfx/interface/counters/divisions_large/support_unit_heavy_assault_gun_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_modern_sp_artillery_brigade_icon_medium" 				textureFile = "gfx/interface/counters/divisions_large/unit_modern_armor_artillery_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_super_heavy_sp_artillery_brigade_icon_medium"			textureFile = "gfx/interface/counters/divisions_large/unit_super_heavy_armor_artillery_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_heavy_sp_artillery_brigade_icon_medium"					textureFile = "gfx/interface/counters/divisions_large/unit_heavy_armor_artillery_icon.dds" noOfFrames = 2 }
@@ -263,6 +266,9 @@ spriteTypes = {
 	spriteType = { name = "GFX_unit_medium_assault_gun_brigade_icon_medium_white"			textureFile = "gfx/interface/counters/divisions_small/onmap_unit_assault_gun_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_medium_assault_gun_support_icon_medium_white"			textureFile = "gfx/interface/counters/divisions_small/onmap_unit_assault_gun_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_medium_assault_gun_support_inf_icon_medium_white"		textureFile = "gfx/interface/counters/divisions_small/onmap_unit_assault_gun_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_heavy_assault_gun_brigade_icon_medium_white"			textureFile = "gfx/interface/counters/divisions_small/onmap_unit_heavy_assault_gun_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_heavy_assault_gun_support_icon_medium_white"			textureFile = "gfx/interface/counters/divisions_small/onmap_unit_heavy_assault_gun_icon.dds" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_heavy_assault_gun_support_inf_icon_medium_white"		textureFile = "gfx/interface/counters/divisions_small/onmap_unit_heavy_assault_gun_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_heavy_sp_artillery_inf_icon_medium_white"				textureFile = "gfx/interface/counters/divisions_small/onmap_unit_heavy_armor_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_medium_sp_artillery_inf_icon_medium_white"				textureFile = "gfx/interface/counters/divisions_small/onmap_unit_medium_tank_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_light_sp_artillery_inf_icon_medium_white"				textureFile = "gfx/interface/counters/divisions_small/onmap_unit_light_tank_icon.dds" noOfFrames = 2 }

@@ -440,4 +440,37 @@ spriteTypes = {
 		texturefile = "gfx/texticons/nato_unit_motorized_artillery_icon_small.dds"
 		legacy_lazy_load = no
 	}
+	spriteType = {
+		name = "GFX_unit_heavy_assault_gun_brigade_icon_small"
+		texturefile = "gfx/interface/counters/divisions_small/onmap_unit_heavy_assault_gun_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_heavy_assault_gun_brigade_icon_small"
+		texturefile = "gfx/texticons/nato_unit_motorized_artillery_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_heavy_assault_gun_support_icon_small"
+		texturefile = "gfx/interface/counters/divisions_small/onmap_unit_heavy_assault_gun_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_heavy_assault_gun_support_icon_small"
+		texturefile = "gfx/texticons/nato_unit_motorized_artillery_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_unit_heavy_assault_gun_support_inf_icon_small"
+		texturefile = "gfx/interface/counters/divisions_small/onmap_unit_heavy_assault_gun_icon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_nato_unit_heavy_assault_gun_support_inf_icon_small"
+		texturefile = "gfx/texticons/nato_unit_motorized_artillery_icon_small.dds"
+		legacy_lazy_load = no
+	}
 }
