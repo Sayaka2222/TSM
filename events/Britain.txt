@@ -406,3 +406,16 @@ country_event = {
 		activate_decision = USA_execute_operation_torch
 	}
 }
+
+country_event = {
+	id = britain.1119
+	title = britain.1119.t
+	desc = britain.1119.d
+	picture = GFX_report_event_degaulle_churchill
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = britain.1119.a
+		custom_effect_tooltip = britain.1119.a_tt
+	}
+}

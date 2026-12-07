@@ -1,4 +1,10 @@
 on_actions = {
+	on_annex = {
+		effect = {
+			set_temp_variable = { annexed_tag = FROM.id }
+			tsm_transfer_scw_volunteers_on_annex = yes
+		}
+	}
 	on_startup = {
 		effect = {
 			if = {
@@ -28,18 +34,24 @@ on_actions = {
 						annex_country = { target = ROM transfer_troops = yes }
 						every_state = {
 							limit = {
-								AND = {
-									OR = {
-										is_core_of = ROM
-									}
-									is_owned_and_controlled_by = HUN
-								}
+								is_core_of = ROM
+								is_owned_and_controlled_by = HUN
 							}
 							add_core_of = HUN
 						}
-						add_ideas = {
-							minor_annexed
+						set_temp_variable = { annexed_tag = ROM.id }
+						tsm_transfer_scw_volunteers_on_annex = yes
+					}
+				}
+				if = {
+					limit = {
+						OR = {
+							SIA = { is_ai = yes }
+							MAN = { is_ai = yes }
 						}
+					}
+					JAP = {
+						add_research_slot = 1
 					}
 				}
 				if = {
@@ -52,18 +64,13 @@ on_actions = {
 						annex_country = { target = SIA transfer_troops = yes }
 						every_state = {
 							limit = {
-								AND = {
-									OR = {
-										is_core_of = SIA
-									}
-									is_owned_and_controlled_by = JAP
-								}
+								is_core_of = SIA
+								is_owned_and_controlled_by = JAP
 							}
 							add_compliance = 100
 						}
-						add_ideas = {
-							siam_annexed
-						}
+						set_temp_variable = { annexed_tag = SIA.id }
+						tsm_transfer_scw_volunteers_on_annex = yes
 					}
 				}
 				if = {
@@ -76,21 +83,55 @@ on_actions = {
 						annex_country = { target = MAN transfer_troops = yes }
 						every_state = {
 							limit = {
-								AND = {
-									OR = {
-										is_core_of = MAN
-									}
-									is_owned_and_controlled_by = JAP
-								}
+								is_core_of = MAN
+								is_owned_and_controlled_by = JAP
 							}
 							add_core_of = JAP
 						}
-						add_ideas = {
-							minor_annexed
-						}
+						set_temp_variable = { annexed_tag = MAN.id }
+						tsm_transfer_scw_volunteers_on_annex = yes
 					}
 				}
 				if = {
+					limit = {
+						CAN = {
+							is_ai = yes
+						}
+					}
+					ENG = {
+						annex_country = { target = CAN transfer_troops = yes }
+						every_state = {
+							limit = {
+								is_core_of = CAN
+								is_owned_and_controlled_by = ENG
+							}
+							add_core_of = ENG
+						}
+						add_research_slot = 1
+						set_temp_variable = { annexed_tag = CAN.id }
+						tsm_transfer_scw_volunteers_on_annex = yes
+					}
+					if = {
+						limit = {
+							SAF = {
+								is_ai = yes
+							}
+						}
+						ENG = {
+							annex_country = { target = SAF transfer_troops = yes }
+							every_state = {
+								limit = {
+									is_core_of = SAF
+									is_owned_and_controlled_by = ENG
+								}
+								add_core_of = ENG
+							}
+							set_temp_variable = { annexed_tag = SAF.id }
+							tsm_transfer_scw_volunteers_on_annex = yes
+						}
+					}
+				}
+				else_if = {
 					limit = {
 						SAF = {
 							is_ai = yes
@@ -100,18 +141,13 @@ on_actions = {
 						annex_country = { target = SAF transfer_troops = yes }
 						every_state = {
 							limit = {
-								AND = {
-									OR = {
-										is_core_of = SAF
-									}
-									is_owned_and_controlled_by = CAN
-								}
+								is_core_of = SAF
+								is_owned_and_controlled_by = CAN
 							}
 							add_core_of = CAN
 						}
-						add_ideas = {
-							minor_annexed
-						}
+						set_temp_variable = { annexed_tag = SAF.id }
+						tsm_transfer_scw_volunteers_on_annex = yes
 					}
 				}
 				if = {
@@ -124,18 +160,13 @@ on_actions = {
 						annex_country = { target = AST transfer_troops = yes }
 						every_state = {
 							limit = {
-								AND = {
-									OR = {
-										is_core_of = AST
-									}
-									is_owned_and_controlled_by = RAJ
-								}
+								is_core_of = AST
+								is_owned_and_controlled_by = RAJ
 							}
 							add_core_of = RAJ
 						}
-						add_ideas = {
-							minor_annexed
-						}
+						set_temp_variable = { annexed_tag = AST.id }
+						tsm_transfer_scw_volunteers_on_annex = yes
 					}
 				}
 				if = {
@@ -148,15 +179,13 @@ on_actions = {
 						annex_country = { target = MEX transfer_troops = yes }
 						every_state = {
 							limit = {
-								AND = {
-									OR = {
-										is_core_of = MEX
-									}
-									is_owned_and_controlled_by = USA
-								}
+								is_core_of = MEX
+								is_owned_and_controlled_by = USA
 							}
 							add_core_of = USA
 						}
+						set_temp_variable = { annexed_tag = MEX.id }
+						tsm_transfer_scw_volunteers_on_annex = yes
 					}
 				}
 				if = {
@@ -169,19 +198,25 @@ on_actions = {
 						annex_country = { target = BUL transfer_troops = yes }
 						every_state = {
 							limit = {
-								AND = {
-									OR = {
-										is_core_of = BUL
-									}
-									is_owned_and_controlled_by = ITA
-								}
+								is_core_of = BUL
+								is_owned_and_controlled_by = ITA
 							}
 							add_core_of = ITA
 						}
-						add_ideas = {
-							minor_annexed
-						}
 						set_global_flag = bulgaria_annex
+						set_temp_variable = { annexed_tag = BUL.id }
+						tsm_transfer_scw_volunteers_on_annex = yes
+					}
+				}
+				# Shadow Scheme applies to every UK core in Small Game (including cored CAN / SAF)
+				ENG = {
+					clear_array = ENG.starting_core_states
+					every_owned_state = {
+						limit = { is_core_of = ENG }
+						add_to_array = {
+							array = ENG.starting_core_states
+							value = THIS
+						}
 					}
 				}
 			}

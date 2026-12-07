@@ -237,7 +237,10 @@ country_event = {
 			set_capital = { state = 466 }
 			country_event = france.20
 		}
-		ENG = { add_to_faction = FRA }
+		ENG = {
+			add_to_faction = FRA
+			country_event = { id = britain.1119 }
+		}
 		GER ={
 			declare_war_on = {
 				target = FRA

@@ -4,6 +4,7 @@ foreign_politics = {
 	ITA_annex_bul = {
 		icon = generic_operation
 		available = {
+			country_exists = BUL
 			BUL = { is_ai = yes }
 		}
 		allowed = {
@@ -11,6 +12,7 @@ foreign_politics = {
 		}
 		cost = 0
 		visible = {
+			country_exists = BUL
 			BUL = { is_ai = yes }
 		}
 		fire_only_once = yes

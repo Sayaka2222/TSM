@@ -38,6 +38,8 @@ UK_foreign_politics = {
 	ENG_can_annex_saf = {
 		icon = generic_operation
 		available = {
+			country_exists = SAF
+			country_exists = CAN
 			SAF = { is_ai = yes }
 		}
 		allowed = {
@@ -45,7 +47,9 @@ UK_foreign_politics = {
 		}
 		cost = 0
 		visible = {
-			SAF= { is_ai = yes }
+			country_exists = SAF
+			country_exists = CAN
+			SAF = { is_ai = yes }
 		}
 		fire_only_once = yes
 		complete_effect = {
@@ -60,6 +64,344 @@ UK_foreign_politics = {
 				annex_country = {
 					target = SAF
 					transfer_troops = yes
+				}
+			}
+		}
+	}
+
+	ENG_annex_free_france = {
+		icon = generic_operation
+		allowed = {
+			tag = ENG
+		}
+		visible = {
+			has_global_flag = fall_of_france
+			country_exists = FRA
+			FRA = { has_country_flag = free_france }
+		}
+		available = {
+			has_global_flag = fall_of_france
+			country_exists = FRA
+			FRA = { has_country_flag = free_france }
+			FRA = {
+				NOT = { has_completed_focus = FRA_appeal_to_the_french_nation }
+			}
+		}
+		cost = 0
+		fire_only_once = yes
+		complete_effect = {
+			FRA = {
+				pow_before_annex = yes
+				transfer_navy = { target = ENG }
+				every_owned_state = {
+					set_state_flag = ENG_annexed_free_france_state
+				}
+			}
+			ENG = {
+				annex_country = {
+					target = FRA
+					transfer_troops = yes
+				}
+				every_owned_state = {
+					limit = {
+						has_state_flag = ENG_annexed_free_france_state
+						is_controlled_by = ENG
+					}
+					add_compliance = 100
+				}
+				set_country_flag = ENG_annexed_free_france
+				activate_mission = ENG_free_france_stage_1
+			}
+			every_state = {
+				limit = {
+					has_state_flag = ENG_annexed_free_france_state
+				}
+				clr_state_flag = ENG_annexed_free_france_state
+			}
+		}
+	}
+
+	ENG_free_france_stage_1 = {
+		icon = generic_operation
+		allowed = {
+			tag = ENG
+		}
+		activation = {
+			always = no
+		}
+		available = {
+			hidden_trigger = { always = no }
+		}
+		visible = {
+			has_country_flag = ENG_annexed_free_france
+		}
+		cancel_if_not_visible = no
+		is_good = yes
+		days_mission_timeout = 70
+		fire_only_once = yes
+		timeout_effect = {
+			set_country_flag = ENG_free_france_70_days_passed
+			custom_effect_tooltip = ENG_free_france_stage_1_tt
+			add_manpower = 100000
+			# West Africa
+			every_state = {
+				limit = {
+					OR = {
+						state = 690
+						state = 691
+						state = 695
+						state = 692
+						state = 480
+						state = 693
+						state = 694
+						state = 264
+						state = 481
+					}
+					is_controlled_by = EFR
+				}
+				ENG = { transfer_state = PREV }
+				add_compliance = 100
+			}
+			# Syria
+			every_state = {
+				limit = {
+					OR = {
+						state = 478
+						state = 599
+						state = 596
+					}
+					is_controlled_by = EFR
+				}
+				ENG = { transfer_state = PREV }
+				add_compliance = 100
+			}
+			# Madagascar
+			if = {
+				limit = {
+					469 = { is_controlled_by = EFR }
+				}
+				ENG = { transfer_state = 469 }
+				469 = {
+					add_compliance = 100
+				}
+				add_resource = {
+					type = steel
+					amount = 30
+					state = 469
+				}
+			}
+			activate_mission = ENG_free_france_stage_2
+		}
+	}
+
+	ENG_free_france_stage_2 = {
+		icon = generic_industry
+		allowed = {
+			tag = ENG
+		}
+		activation = {
+			always = no
+		}
+		available = {
+			hidden_trigger = { always = no }
+		}
+		visible = {
+			has_country_flag = ENG_annexed_free_france
+		}
+		cancel_if_not_visible = no
+		is_good = yes
+		days_mission_timeout = 70
+		fire_only_once = yes
+		timeout_effect = {
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 2000
+				producer = ENG
+			}
+			add_equipment_to_stockpile = {
+				type = anti_air_equipment
+				amount = 1000
+				producer = ENG
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 35000
+				producer = ENG
+			}
+			add_equipment_to_stockpile = {
+				type = motorized_equipment_1
+				amount = 1000
+				producer = ENG
+			}
+			add_equipment_to_stockpile = {
+				type = anti_tank_equipment
+				amount = 1000
+				producer = ENG
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 500
+				producer = ENG
+			}
+			add_equipment_to_stockpile = {
+				type = train_equipment_1
+				amount = 200
+				producer = ENG
+			}
+			add_equipment_to_stockpile = {
+				type = convoy
+				amount = 200
+			}
+			every_state = {
+				limit = {
+					OR = {
+						state = 693
+						state = 691
+						state = 687
+					}
+					is_owned_and_controlled_by = ENG
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+			activate_mission = ENG_free_france_stage_3
+		}
+	}
+
+	ENG_free_france_stage_3 = {
+		icon = generic_construction
+		allowed = {
+			tag = ENG
+		}
+		activation = {
+			always = no
+		}
+		available = {
+			hidden_trigger = { always = no }
+		}
+		visible = {
+			has_country_flag = ENG_annexed_free_france
+		}
+		cancel_if_not_visible = no
+		is_good = yes
+		days_mission_timeout = 70
+		fire_only_once = yes
+		timeout_effect = {
+			every_state = {
+				limit = {
+					OR = {
+						state = 687
+						state = 693
+					}
+					is_owned_and_controlled_by = ENG
+				}
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = industrial_complex
+					level = 4
+					instant_build = yes
+				}
+			}
+			add_resource = {
+				type = steel
+				amount = 300
+				state = 687
+			}
+			add_resource = {
+				type = tungsten
+				amount = 500
+				state = 687
+			}
+		}
+	}
+
+	ENG_free_france_tank_divisions = {
+		icon = generic_tank
+		allowed = {
+			tag = ENG
+		}
+		visible = {
+			has_country_flag = ENG_annexed_free_france
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = ENG_free_france_70_days_passed_tt
+				has_country_flag = ENG_free_france_70_days_passed
+			}
+			has_tech = improved_medium_tank_chassis
+		}
+		cost = 0
+		fire_only_once = yes
+		complete_effect = {
+			custom_effect_tooltip = ENG_free_france_tank_divisions_tt
+			if = {
+				limit = {
+					NOT = { has_template = "Free French Medium Tank" }
+				}
+				division_template = {
+					name = "Free French Medium Tank"
+					regiments = {
+						medium_armor = { x = 0 y = 0 }
+						medium_armor = { x = 0 y = 1 }
+						medium_armor = { x = 0 y = 2 }
+						medium_armor = { x = 0 y = 3 }
+						medium_armor = { x = 1 y = 0 }
+						medium_armor = { x = 1 y = 1 }
+						medium_armor = { x = 1 y = 2 }
+						medium_armor = { x = 1 y = 3 }
+						medium_tank_destroyer_brigade = { x = 2 y = 0 }
+						medium_tank_destroyer_brigade = { x = 2 y = 1 }
+						medium_sp_artillery_brigade = { x = 2 y = 2 }
+						medium_sp_artillery_brigade = { x = 2 y = 3 }
+						mechanized = { x = 3 y = 0 }
+						mechanized = { x = 3 y = 1 }
+						mechanized = { x = 3 y = 2 }
+						mechanized = { x = 3 y = 3 }
+						mechanized = { x = 4 y = 0 }
+						mechanized = { x = 4 y = 1 }
+						mechanized = { x = 4 y = 2 }
+						mechanized = { x = 4 y = 3 }
+					}
+					regimental_support = {
+						medium_sp_artillery = { x = 0 y = 0 }
+						medium_tank_destroyer = { x = 1 y = 0 }
+					}
+					support = {
+						armored_car_recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+						logistics_company = { x = 0 y = 2 }
+						signal_company = { x = 0 y = 3 }
+						maintenance_company = { x = 0 y = 4 }
+					}
+				}
+			}
+			if = {
+				limit = {
+					478 = { is_controlled_by = ENG }
+				}
+				478 = {
+					for_loop_effect = {
+						end = 6
+						create_unit = {
+							division = "name = \"Free French Medium Tank\" division_template = \"Free French Medium Tank\" start_experience_factor = 0.3"
+							owner = ENG
+						}
+					}
+				}
+			}
+			else = {
+				capital_scope = {
+					for_loop_effect = {
+						end = 6
+						create_unit = {
+							division = "name = \"Free French Medium Tank\" division_template = \"Free French Medium Tank\" start_experience_factor = 0.3"
+							owner = ENG
+						}
+					}
 				}
 			}
 		}

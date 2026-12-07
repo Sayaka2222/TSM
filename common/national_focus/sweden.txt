@@ -26,11 +26,22 @@ focus_tree = {
  						modifier = anti_cross_faction_trade
  					}
  				}
+				set_global_flag = scw_vol_events_fired
 				every_country = {
 					limit = {
 						is_scw_minor_country = yes
+						OR = {
+							is_ai = no
+							original_tag = SPR
+						}
 					}
 					country_event = spain.1000
+				}
+				every_country = {
+					limit = {
+						check_variable = { annexed_scw_nations^num > 0 }
+					}
+					tsm_fire_next_annexed_scw_event = yes
 				}
  			}
  			
