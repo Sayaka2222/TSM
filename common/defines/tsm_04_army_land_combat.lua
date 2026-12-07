@@ -78,8 +78,8 @@ NDefines.NMilitary.RELIABILITY_WEATHER = 3.0                     -- how much rel
 NDefines.NMilitary.RELIABILTY_RECOVERY = 0.2                       -- factor affecting how much equipment is returned "from the dead"
 NDefines.NMilitary.USE_MULTIPLICATIVE_ORG_LOSS_WHEN_MOVING = true -- whether to apply org_loss_when_moving modifiers additively or multiplicatively (hardcoded multiplicative pre-2021)
 NDefines.NMilitary.ENEMY_AIR_SUPERIORITY_SPEED_IMPACT = -0.2   --Vanilla 0.3
-NDefines.NMilitary.ARMY_INITIATIVE_REINFORCE_FACTOR = 0.5		-- scales initiative for reinforce chance
-NDefines.NMilitary.REINFORCE_CHANCE = 0.05
+NDefines.NMilitary.ARMY_INITIATIVE_REINFORCE_FACTOR = 0.45		-- scales initiative for reinforce chance
+NDefines.NMilitary.REINFORCE_CHANCE = 0.04
 
 -- ------------------------------------------------------------------------------------------
 -- PLANNING, TACTICS, BATTLEPLANS, FRONTS & AREA DEFENSE
