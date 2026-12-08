@@ -1,0 +1,10 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_tsm_mio_cat_eq_all_tank_destroyers"
+		texturefile = "gfx/interface/military_industrial_organization/department_icons/generic_mio_department_icon_tank_medium_tank_at.dds"
+	}
+	spriteType = {
+		name = "GFX_equipment_group_tsm_mio_cat_eq_all_tank_destroyers"
+		texturefile = "gfx/interface/military_industrial_organization/department_icons/generic_mio_department_icon_tank_medium_tank_at.dds"
+	}
+}

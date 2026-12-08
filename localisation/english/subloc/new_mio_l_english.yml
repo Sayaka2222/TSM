@@ -460,3 +460,6 @@
  TSM_minor_armor_mio_funds_desc:0 "Concentrating national defense contracts and engineering cadres on armored vehicle development allows our Military Industrial Organizations to accumulate operational experience and funds far more rapidly despite a smaller industrial base."
  TSM_italy_armor_mio_funds:0 "Coordinated Armor Procurement"
  TSM_italy_armor_mio_funds_desc:0 "Closer coordination between the Regio Esercito and allied armored design bureaus accelerates the funding and refinement of our Military Industrial Organizations."
+
+ # Custom MIO Equipment Group Localization
+ tsm_mio_cat_eq_all_tank_destroyers:0 "Tank Destroyers"

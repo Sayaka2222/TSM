@@ -44,7 +44,7 @@ mio_cat_eq_all_heavy_tank = {
 	}
 }
 
-mio_cat_eq_all_tank_destroyers = {
+tsm_mio_cat_eq_all_tank_destroyers = {
 	equipment_type = {
 		light_tank_destroyer_chassis
 		medium_tank_destroyer_chassis
