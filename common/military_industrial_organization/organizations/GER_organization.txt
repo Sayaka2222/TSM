@@ -1045,7 +1045,6 @@ GER_daimler_benz_organization = {
 		}
 
 		equipment_bonus = {
-			reliability = 0.05
 			maximum_speed = 0.05
 			hard_attack = 0.08
 			build_cost_ic = 0.075
@@ -1165,6 +1164,7 @@ GER_daimler_benz_organization = {
 			hard_attack = 0.10
 			ap_attack = 0.25
 			soft_attack = -0.15
+			build_cost_ic = 0.05
 		}
 	}
 
