@@ -9,192 +9,780 @@
  #################### 
 
 JAP_osaka_army_arsenal_organization = {
-	include = generic_tank_organization
 	icon = GFX_idea_osaka_army_arsenal
-	allowed = {	
-		or = {
-					original_TAG = JAP
-					original_TAG = SIA
-					original_TAG = MAN
-				}
-		has_dlc = "Arms Against Tyranny"
-	}
-	initial_trait = {
-		limit_to_equipment_type = { medium_tank_chassis } 
-		
-		equipment_bonus = {				
-					
-					reliability = 0.05
-					soft_attack = 0.1
-					hard_attack = 0.1
-					armor_value = 0.1
-					build_cost_ic = 0.05
-			}
-	}
-	add_trait = {
-		name = mio_trait_medium_spaa
-		token = trait1
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_aa
-		position = { x=1 y=0 }
-		limit_to_equipment_type = { medium_tank_aa_chassis  } 
-		equipment_bonus = {		
-					air_attack = 0.1		
+
+	allowed = {
+		OR = {
+			original_TAG = JAP
+			original_TAG = SIA
+			original_TAG = MAN
 		}
-	
 	}
-	add_trait = {
-		name = mio_trait_medium_td
-		token = trait2
+
+	equipment_type = {
+		mio_cat_eq_all_medium_tank
+	}
+
+	research_categories = {
+		mio_cat_tech_medium_armor_and_modules
+		armor
+	}
+
+	tree_header_text = {
+		text = JAP_mio_header_osaka_chassis
+		x = 2
+	}
+
+	tree_header_text = {
+		text = JAP_mio_header_osaka_ordnance
+		x = 5
+	}
+
+	tree_header_text = {
+		text = JAP_mio_header_osaka_variants
+		x = 8
+	}
+
+	initial_trait = {
+		name = JAP_mio_initial_osaka_arsenal
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.10
+		}
+
+		equipment_bonus = {
+			soft_attack = 0.03
+			hard_attack = 0.03
+			armor_value = 0.03
+			reliability = 0.02
+			build_cost_ic = 0.02
+		}
+	}
+
+	# Japanese Medium Tank Tree: Average lands around legacy (+10-11% SA/HA, +10% Armor, +5-6% Rel, +5% IC); 5 core + 3 variants = 8 max traits
+	trait = {
+		token = JAP_osaka_air_cooled_diesel
+		name = JAP_osaka_air_cooled_diesel
+		icon = GFX_generic_mio_department_icon_tank_general_engine
+		position = { x = 2 y = 0 }
+
+		equipment_bonus = {
+			reliability = 0.03
+			armor_value = 0.03
+			build_cost_ic = 0.01
+		}
+	}
+
+	trait = {
+		token = JAP_osaka_welded_surface_hardening
+		name = JAP_osaka_welded_surface_hardening
+		icon = GFX_generic_mio_trait_icon_armor_value
+		position = { x = 1 y = 1 }
+
+		any_parent = { JAP_osaka_air_cooled_diesel }
+		mutually_exclusive = { JAP_osaka_rationalized_riveted_hulls }
+
+		equipment_bonus = {
+			armor_value = 0.08
+			defense = 0.05
+			build_cost_ic = 0.03
+			maximum_speed = -0.03
+		}
+	}
+
+	trait = {
+		token = JAP_osaka_rationalized_riveted_hulls
+		name = JAP_osaka_rationalized_riveted_hulls
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x = 3 y = 1 }
+
+		any_parent = { JAP_osaka_air_cooled_diesel }
+		mutually_exclusive = { JAP_osaka_welded_surface_hardening }
+
+		equipment_bonus = {
+			build_cost_ic = -0.04
+			reliability = 0.04
+			maximum_speed = 0.04
+		}
+	}
+
+	trait = {
+		token = JAP_osaka_type97_type1_ordnance
+		name = JAP_osaka_type97_type1_ordnance
+		icon = GFX_generic_mio_department_icon_tank_general_weapons
+		position = { x = 5 y = 0 }
+
+		limit_to_equipment_type = { medium_tank_chassis }
+
+		equipment_bonus = {
+			soft_attack = 0.03
+			hard_attack = 0.03
+			build_cost_ic = 0.01
+		}
+	}
+
+	trait = {
+		token = JAP_osaka_bell_crank_suspension
+		name = JAP_osaka_bell_crank_suspension
+		icon = GFX_generic_mio_trait_icon_breakthrough
+		position = { x = 5 y = 1 }
+
+		any_parent = { JAP_osaka_type97_type1_ordnance }
+
+		equipment_bonus = {
+			soft_attack = 0.02
+			hard_attack = 0.02
+			breakthrough = 0.03
+			build_cost_ic = 0.01
+		}
+	}
+
+	trait = {
+		token = JAP_osaka_chi_to_long_75mm
+		name = JAP_osaka_chi_to_long_75mm
+		icon = GFX_generic_mio_trait_icon_ap_attack
+		special_trait_background = yes
+		position = { x = 2 y = 2 }
+
+		parent = {
+			traits = {
+				JAP_osaka_welded_surface_hardening
+				JAP_osaka_rationalized_riveted_hulls
+				JAP_osaka_bell_crank_suspension
+			}
+			num_parents_needed = 2
+		}
+		mutually_exclusive = { JAP_osaka_chi_nu_standardized_line }
+
+		limit_to_equipment_type = { medium_tank_chassis }
+
+		equipment_bonus = {
+			soft_attack = 0.04
+			hard_attack = 0.06
+			ap_attack = 0.10
+			reliability = -0.04
+			build_cost_ic = 0.03
+		}
+	}
+
+	trait = {
+		token = JAP_osaka_chi_nu_standardized_line
+		name = JAP_osaka_chi_nu_standardized_line
+		icon = GFX_generic_mio_department_icon_tank_medium_tank
+		special_trait_background = yes
+		position = { x = 4 y = 2 }
+
+		parent = {
+			traits = {
+				JAP_osaka_welded_surface_hardening
+				JAP_osaka_rationalized_riveted_hulls
+				JAP_osaka_bell_crank_suspension
+			}
+			num_parents_needed = 2
+		}
+		mutually_exclusive = { JAP_osaka_chi_to_long_75mm }
+
+		equipment_bonus = {
+			soft_attack = 0.02
+			reliability = 0.02
+			build_cost_ic = -0.02
+		}
+
+		production_bonus = {
+			production_efficiency_gain_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = JAP_osaka_ho_ni_td
+		name = JAP_osaka_ho_ni_td
 		icon = GFX_generic_mio_department_icon_tank_medium_tank_at
-		position = { x=2 y=0 }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis } 
-		equipment_bonus = {		
-					hard_attack = 0.05
-					soft_attack = -0.1	
+		position = { x = 8 y = 0 }
+
+		limit_to_equipment_type = { medium_tank_destroyer_chassis }
+
+		equipment_bonus = {
+			hard_attack = 0.08
+			ap_attack = 0.12
+			soft_attack = -0.10
 		}
 	}
-	add_trait = {
-		name = mio_trait_medium_spg
-		token = trait3
+
+	trait = {
+		token = JAP_osaka_ho_ro_spg
+		name = JAP_osaka_ho_ro_spg
 		icon = GFX_generic_mio_department_icon_tank_medium_tank_spg
-		position = { x=3 y=0 }
-		limit_to_equipment_type = { medium_tank_artillery_chassis } 
-		equipment_bonus = {	
-					soft_attack = 0.05
-					hard_attack = -0.1				
-					
+		position = { x = 8 y = 1 }
+
+		limit_to_equipment_type = {
+			medium_tank_artillery_chassis
+			medium_tank_rocket_chassis
 		}
-	
+
+		equipment_bonus = {
+			soft_attack = 0.08
+			hard_attack = -0.10
+		}
 	}
-} 
+
+	trait = {
+		token = JAP_osaka_ta_se_medium_aa
+		name = JAP_osaka_ta_se_medium_aa
+		icon = GFX_generic_mio_department_icon_tank_medium_tank_aa
+		position = { x = 8 y = 2 }
+
+		limit_to_equipment_type = { medium_tank_aa_chassis }
+
+		equipment_bonus = {
+			air_attack = 0.12
+		}
+	}
+}
+
 JAP_toyota_organization = {
-	include = generic_mobile_tank_organization
 	icon = GFX_idea_toyota_tank
-	allowed = {	
-		or = {
-					original_TAG = JAP
-					original_TAG = SIA
-					original_TAG = MAN
-				}
-		has_dlc = "Arms Against Tyranny"
-	}
-	initial_trait = {
-		limit_to_equipment_type = { light_tank_chassis } 
-		
-		equipment_bonus = {				
-					reliability = 0.05
-					soft_attack = 0.1
-					hard_attack = 0.1
-					build_cost_ic = 0.05
-			}
-	}
-	add_trait = {
-		name = mio_trait_light_spaa
-		token = trait1
-		icon = GFX_generic_mio_department_icon_tank_light_tank_aa
-		position = { x=1 y=0 }
-		limit_to_equipment_type = { light_tank_aa_chassis  } 
-		equipment_bonus = {		
-					air_attack = 0.1		
+
+	allowed = {
+		OR = {
+			original_TAG = JAP
+			original_TAG = SIA
+			original_TAG = MAN
 		}
-	
 	}
-	add_trait = {
-		name = mio_trait_light_spg
-		token = trait2
+
+	equipment_type = {
+		mio_cat_eq_all_light_tank
+	}
+
+	research_categories = {
+		mio_cat_tech_light_armor_and_modules
+	}
+
+	tree_header_text = {
+		text = JAP_mio_header_toyota_hulls
+		x = 1
+	}
+
+	tree_header_text = {
+		text = JAP_mio_header_toyota_turrets
+		x = 5
+	}
+
+	tree_header_text = {
+		text = JAP_mio_header_toyota_variants
+		x = 8
+	}
+
+	initial_trait = {
+		name = JAP_mio_initial_toyota_koromo
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.10
+		}
+
+		equipment_bonus = {
+			soft_attack = 0.03
+			hard_attack = 0.03
+			reliability = 0.02
+			build_cost_ic = 0.02
+		}
+	}
+
+	# Japanese Light & Amphibious Tank Tree: Average lands right on legacy (+10% SA, +10% HA, +5% Rel, +5% IC); 5 core + 3 variants = 8 max traits
+	trait = {
+		token = JAP_toyota_ha_go_diesel_chassis
+		name = JAP_toyota_ha_go_diesel_chassis
+		icon = GFX_generic_mio_department_icon_tank_general_engine
+		position = { x = 3 y = 0 }
+
+		equipment_bonus = {
+			reliability = 0.02
+			maximum_speed = 0.05
+			build_cost_ic = 0.01
+		}
+	}
+
+	trait = {
+		token = JAP_toyota_snlf_ka_mi_pontoons
+		name = JAP_toyota_snlf_ka_mi_pontoons
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x = 0 y = 1 }
+
+		any_parent = { JAP_toyota_ha_go_diesel_chassis }
+		mutually_exclusive = { JAP_toyota_lightweight_china_hulls }
+
+		equipment_bonus = {
+			reliability = 0.04
+			breakthrough = 0.04
+			armor_value = 0.04
+			build_cost_ic = 0.04
+		}
+	}
+
+	trait = {
+		token = JAP_toyota_lightweight_china_hulls
+		name = JAP_toyota_lightweight_china_hulls
+		icon = GFX_generic_mio_trait_icon_maximum_speed
+		position = { x = 2 y = 1 }
+
+		any_parent = { JAP_toyota_ha_go_diesel_chassis }
+		mutually_exclusive = { JAP_toyota_snlf_ka_mi_pontoons }
+
+		equipment_bonus = {
+			build_cost_ic = -0.04
+			maximum_speed = 0.05
+			reliability = -0.02
+			armor_value = -0.04
+		}
+	}
+
+	trait = {
+		token = JAP_toyota_ke_to_high_velocity
+		name = JAP_toyota_ke_to_high_velocity
+		icon = GFX_generic_mio_trait_icon_hard_attack
+		position = { x = 4 y = 1 }
+
+		any_parent = { JAP_toyota_ha_go_diesel_chassis }
+		mutually_exclusive = { JAP_toyota_infantry_close_support }
+
+		limit_to_equipment_type = {
+			light_tank_chassis
+			amphibious_tank_chassis
+			light_tank_amphibious_chassis
+		}
+
+		equipment_bonus = {
+			soft_attack = 0.02
+			hard_attack = 0.06
+			ap_attack = 0.10
+			build_cost_ic = 0.02
+		}
+	}
+
+	trait = {
+		token = JAP_toyota_infantry_close_support
+		name = JAP_toyota_infantry_close_support
+		icon = GFX_generic_mio_trait_icon_soft_attack
+		position = { x = 6 y = 1 }
+
+		any_parent = { JAP_toyota_ha_go_diesel_chassis }
+		mutually_exclusive = { JAP_toyota_ke_to_high_velocity }
+
+		limit_to_equipment_type = {
+			light_tank_chassis
+			amphibious_tank_chassis
+			light_tank_amphibious_chassis
+		}
+
+		equipment_bonus = {
+			soft_attack = 0.06
+			hard_attack = 0.02
+			defense = 0.04
+			build_cost_ic = 0.01
+		}
+	}
+
+	trait = {
+		token = JAP_toyota_ke_ni_welded_glacis
+		name = JAP_toyota_ke_ni_welded_glacis
+		icon = GFX_generic_mio_trait_icon_armor_value
+		special_trait_background = yes
+		position = { x = 0 y = 2 }
+
+		any_parent = {
+			JAP_toyota_snlf_ka_mi_pontoons
+			JAP_toyota_lightweight_china_hulls
+		}
+		mutually_exclusive = { JAP_toyota_koromo_assembly_jigs }
+
+		equipment_bonus = {
+			armor_value = 0.06
+			breakthrough = 0.04
+			reliability = -0.03
+			build_cost_ic = 0.03
+		}
+	}
+
+	trait = {
+		token = JAP_toyota_koromo_assembly_jigs
+		name = JAP_toyota_koromo_assembly_jigs
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		special_trait_background = yes
+		position = { x = 2 y = 2 }
+
+		any_parent = {
+			JAP_toyota_snlf_ka_mi_pontoons
+			JAP_toyota_lightweight_china_hulls
+		}
+		mutually_exclusive = { JAP_toyota_ke_ni_welded_glacis }
+
+		equipment_bonus = {
+			build_cost_ic = -0.03
+			reliability = 0.03
+		}
+
+		production_bonus = {
+			production_efficiency_gain_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = JAP_toyota_ke_ho_late_turret
+		name = JAP_toyota_ke_ho_late_turret
+		icon = GFX_generic_mio_department_icon_tank_general_weapons
+		special_trait_background = yes
+		position = { x = 4 y = 2 }
+
+		any_parent = {
+			JAP_toyota_ke_to_high_velocity
+			JAP_toyota_infantry_close_support
+		}
+		mutually_exclusive = { JAP_toyota_tropical_field_maintenance }
+
+		limit_to_equipment_type = {
+			light_tank_chassis
+			amphibious_tank_chassis
+			light_tank_amphibious_chassis
+		}
+
+		equipment_bonus = {
+			soft_attack = 0.04
+			hard_attack = 0.04
+			reliability = -0.03
+			build_cost_ic = 0.02
+		}
+	}
+
+	trait = {
+		token = JAP_toyota_tropical_field_maintenance
+		name = JAP_toyota_tropical_field_maintenance
+		icon = GFX_generic_mio_department_icon_tank_general_production
+		special_trait_background = yes
+		position = { x = 6 y = 2 }
+
+		any_parent = {
+			JAP_toyota_ke_to_high_velocity
+			JAP_toyota_infantry_close_support
+		}
+		mutually_exclusive = { JAP_toyota_ke_ho_late_turret }
+
+		equipment_bonus = {
+			soft_attack = 0.02
+			hard_attack = 0.02
+			reliability = 0.03
+			build_cost_ic = -0.01
+		}
+	}
+
+	trait = {
+		token = JAP_toyota_light_mech_spg
+		name = JAP_toyota_light_mech_spg
 		icon = GFX_generic_mio_department_icon_tank_light_tank_spg
-		position = { x=2 y=0 }
-		limit_to_equipment_type = { light_tank_artillery_chassis } 
-		equipment_bonus = {		
-					hard_attack = 0.05
-					soft_attack = -0.1	
+		position = { x = 8 y = 0 }
+
+		limit_to_equipment_type = {
+			light_tank_artillery_chassis
+			light_tank_rocket_chassis
+			mechanized_spg_equipment
+			mechanized_assault_gun_equipment
+		}
+
+		equipment_bonus = {
+			soft_attack = 0.10
+			hard_attack = -0.10
 		}
 	}
-	add_trait = {
-		name = mio_trait_light_td
-		token = trait3
+
+	trait = {
+		token = JAP_toyota_light_mech_td
+		name = JAP_toyota_light_mech_td
 		icon = GFX_generic_mio_department_icon_tank_light_tank_at
-		position = { x=3 y=0 }
-		limit_to_equipment_type = { light_tank_destroyer_chassis} 
-		equipment_bonus = {	
-					soft_attack = 0.05
-					hard_attack = -0.1				
-					
+		position = { x = 8 y = 1 }
+
+		limit_to_equipment_type = {
+			light_tank_destroyer_chassis
+			mechanized_td_equipment
 		}
-	
-	}
-	add_trait = {
-		name = mio_trait_mech_spg
-		token = trait4
-		icon = GFX_generic_mio_department_icon_tank_general_spg
-		position = { x=4 y=0 }
-		limit_to_equipment_type = { mechanized_spg_equipment   } 
-		equipment_bonus = {			
-					#ap_attack=0.15
-					soft_attack = 0.1
-		}
-	
-	}
-	add_trait = {
-		name = mio_trait_mech_td
-		token = trait5
-		icon = GFX_generic_mio_department_icon_tank_general_at
-		position = { x=5 y=0 }
-		limit_to_equipment_type = { mechanized_td_equipment } 
-		equipment_bonus = {	
-					ap_attack=0.15
-					hard_attack = 0.1
-					soft_attack = -0.1	
+
+		equipment_bonus = {
+			hard_attack = 0.10
+			ap_attack = 0.15
+			soft_attack = -0.10
 		}
 	}
-	add_trait = {
-		name = mio_trait_mech_spaa
-		token = trait6
-		icon = GFX_generic_mio_department_icon_tank_general_aa
-		position = { x=6 y=0 }
-		limit_to_equipment_type = { mechanized_aa_equipment } 
-		equipment_bonus = {					
-					air_attack = 0.1
-					maximum_speed = 0.05
-					
+
+	trait = {
+		token = JAP_toyota_light_mech_aa
+		name = JAP_toyota_light_mech_aa
+		icon = GFX_generic_mio_department_icon_tank_light_tank_aa
+		position = { x = 8 y = 2 }
+
+		limit_to_equipment_type = {
+			light_tank_aa_chassis
+			mechanized_aa_equipment
 		}
-	
+
+		equipment_bonus = {
+			air_attack = 0.10
+			maximum_speed = 0.05
+		}
 	}
-} 
+}
+
 JAP_isuzu_tank_organization = {
-	include = generic_mobile_tank_organization
 	icon = GFX_idea_isuzu_tank
-	allowed = {	
-		or = {
-					original_TAG = JAP
-					original_TAG = SIA
-					original_TAG = MAN
-				}
-		has_dlc = "Arms Against Tyranny"
-	}
-	initial_trait = {
-		limit_to_equipment_type = { heavy_tank_chassis } 
-		
-		equipment_bonus = {				
-					reliability = 0.05
-					soft_attack = 0.05
-					hard_attack = 0.05
-					armor_value = 0.05
-					build_cost_ic = 0.05
-			}
-	}
-	add_trait = {
-		name = mio_trait_heavy_spaa
-		token = trait1
-		icon = GFX_generic_mio_department_icon_tank_heavy_tank_aa
-		position = { x=1 y=0 }
-		limit_to_equipment_type = { heavy_tank_aa_chassis  } 
-		equipment_bonus = {		
-					air_attack = 0.05		
+
+	allowed = {
+		OR = {
+			original_TAG = JAP
+			original_TAG = SIA
+			original_TAG = MAN
 		}
-	
 	}
-	
+
+	equipment_type = {
+		mio_cat_eq_all_heavy_tank
+	}
+
+	research_categories = {
+		mio_cat_tech_heavy_armor_and_modules
+		armor
+	}
+
+	tree_header_text = {
+		text = JAP_mio_header_isuzu_streamlined
+		x = 1
+	}
+
+	tree_header_text = {
+		text = JAP_mio_header_isuzu_drivetrain
+		x = 3
+	}
+
+	tree_header_text = {
+		text = JAP_mio_header_isuzu_fortress
+		x = 5
+	}
+
+	tree_header_text = {
+		text = JAP_mio_header_isuzu_variants
+		x = 8
+	}
+
+	initial_trait = {
+		name = JAP_mio_initial_isuzu_heavy
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.10
+		}
+
+		equipment_bonus = {
+			soft_attack = 0.02
+			hard_attack = 0.02
+			armor_value = 0.02
+			reliability = 0.02
+			build_cost_ic = 0.02
+		}
+	}
+
+	# Japanese Heavy Tank Tree: Average lands around legacy (+5-6% SA/HA/Armor/Rel/IC); swings between 0% IC reliable heavies and +11% IC O-I Fortress (6 core + 3 variants = 9 max traits)
+	trait = {
+		token = JAP_isuzu_twin_diesel_powerpack
+		name = JAP_isuzu_twin_diesel_powerpack
+		icon = GFX_generic_mio_department_icon_tank_general_engine
+		position = { x = 2 y = 0 }
+
+		equipment_bonus = {
+			reliability = 0.02
+			breakthrough = 0.02
+			build_cost_ic = 0.01
+		}
+	}
+
+	trait = {
+		token = JAP_isuzu_type95_heavy_framing
+		name = JAP_isuzu_type95_heavy_framing
+		icon = GFX_generic_mio_department_icon_tank_general_weapons
+		position = { x = 4 y = 0 }
+
+		equipment_bonus = {
+			armor_value = 0.02
+			soft_attack = 0.01
+			hard_attack = 0.01
+			build_cost_ic = 0.01
+		}
+	}
+
+	trait = {
+		token = JAP_isuzu_streamlined_breakthrough_hull
+		name = JAP_isuzu_streamlined_breakthrough_hull
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x = 1 y = 1 }
+
+		all_parents = {
+			JAP_isuzu_twin_diesel_powerpack
+			JAP_isuzu_type95_heavy_framing
+		}
+		mutually_exclusive = { JAP_isuzu_naval_armor_bolting }
+
+		equipment_bonus = {
+			build_cost_ic = -0.03
+			reliability = 0.03
+			maximum_speed = 0.04
+			armor_value = -0.02
+		}
+	}
+
+	trait = {
+		token = JAP_isuzu_naval_armor_bolting
+		name = JAP_isuzu_naval_armor_bolting
+		icon = GFX_generic_mio_department_icon_tank_heavy_tank_armor
+		position = { x = 5 y = 1 }
+
+		all_parents = {
+			JAP_isuzu_twin_diesel_powerpack
+			JAP_isuzu_type95_heavy_framing
+		}
+		mutually_exclusive = { JAP_isuzu_streamlined_breakthrough_hull }
+
+		equipment_bonus = {
+			armor_value = 0.05
+			hardness = 0.03
+			reliability = -0.02
+			build_cost_ic = 0.03
+		}
+	}
+
+	trait = {
+		token = JAP_isuzu_heavy_bogie_suspension
+		name = JAP_isuzu_heavy_bogie_suspension
+		icon = GFX_generic_mio_trait_icon_defense
+		position = { x = 2 y = 2 }
+
+		any_parent = {
+			JAP_isuzu_streamlined_breakthrough_hull
+			JAP_isuzu_naval_armor_bolting
+		}
+
+		equipment_bonus = {
+			reliability = 0.01
+			defense = 0.03
+			breakthrough = 0.02
+		}
+	}
+
+	trait = {
+		token = JAP_isuzu_heavy_breech_mounts
+		name = JAP_isuzu_heavy_breech_mounts
+		icon = GFX_generic_mio_trait_icon_hard_attack
+		position = { x = 4 y = 2 }
+
+		any_parent = {
+			JAP_isuzu_streamlined_breakthrough_hull
+			JAP_isuzu_naval_armor_bolting
+		}
+
+		limit_to_equipment_type = { heavy_tank_chassis }
+
+		equipment_bonus = {
+			soft_attack = 0.01
+			hard_attack = 0.01
+			build_cost_ic = 0.01
+		}
+	}
+
+	trait = {
+		token = JAP_isuzu_standardized_heavy_workmanship
+		name = JAP_isuzu_standardized_heavy_workmanship
+		icon = GFX_generic_mio_department_icon_tank_general_production
+		special_trait_background = yes
+		position = { x = 2 y = 3 }
+
+		all_parents = {
+			JAP_isuzu_heavy_bogie_suspension
+			JAP_isuzu_heavy_breech_mounts
+		}
+		mutually_exclusive = { JAP_isuzu_oi_105mm_fortress_gun }
+
+		equipment_bonus = {
+			build_cost_ic = -0.02
+			reliability = 0.02
+		}
+
+		production_bonus = {
+			production_efficiency_gain_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = JAP_isuzu_oi_105mm_fortress_gun
+		name = JAP_isuzu_oi_105mm_fortress_gun
+		icon = GFX_generic_mio_trait_icon_ap_attack
+		special_trait_background = yes
+		position = { x = 4 y = 3 }
+
+		all_parents = {
+			JAP_isuzu_heavy_bogie_suspension
+			JAP_isuzu_heavy_breech_mounts
+		}
+		mutually_exclusive = { JAP_isuzu_standardized_heavy_workmanship }
+
+		limit_to_equipment_type = { heavy_tank_chassis }
+
+		equipment_bonus = {
+			soft_attack = 0.04
+			hard_attack = 0.04
+			ap_attack = 0.08
+			armor_value = 0.01
+			reliability = -0.03
+			build_cost_ic = 0.03
+		}
+	}
+
+	trait = {
+		token = JAP_isuzu_heavy_td
+		name = JAP_isuzu_heavy_td
+		icon = GFX_generic_mio_department_icon_tank_heavy_tank_at
+		position = { x = 8 y = 0 }
+
+		limit_to_equipment_type = { heavy_tank_destroyer_chassis }
+
+		equipment_bonus = {
+			hard_attack = 0.08
+			ap_attack = 0.12
+			soft_attack = -0.10
+		}
+	}
+
+	trait = {
+		token = JAP_isuzu_heavy_spg
+		name = JAP_isuzu_heavy_spg
+		icon = GFX_generic_mio_department_icon_tank_heavy_tank_spg
+		position = { x = 8 y = 1 }
+
+		limit_to_equipment_type = {
+			heavy_tank_artillery_chassis
+			heavy_tank_rocket_chassis
+		}
+
+		equipment_bonus = {
+			soft_attack = 0.08
+			hard_attack = -0.10
+		}
+	}
+
+	trait = {
+		token = JAP_isuzu_heavy_aa
+		name = JAP_isuzu_heavy_aa
+		icon = GFX_generic_mio_department_icon_tank_heavy_tank_aa
+		position = { x = 8 y = 2 }
+
+		limit_to_equipment_type = { heavy_tank_aa_chassis }
+
+		equipment_bonus = {
+			air_attack = 0.10
+		}
+	}
 } 
 
 #####################
@@ -359,22 +947,231 @@ JAP_tokyo_arsenal_organization = {
 	}
 } 
 JAP_nissan_organization = {
-	include = generic_motorized_mechanized_organization 
 	icon = GFX_idea_nissan
-	allowed = {	
-		or = {
-					original_TAG = JAP
-					original_TAG = SIA
-					original_TAG = MAN
-				}
-		has_dlc = "Arms Against Tyranny"
+
+	allowed = {
+		OR = {
+			original_TAG = JAP
+			original_TAG = SIA
+			original_TAG = MAN
+		}
 	}
+
+	equipment_type = {
+		motorized_equipment
+		mechanized_equipment
+		motorized_rocket_equipment
+	}
+
+	research_categories = {
+		motorized_equipment
+		mot_rockets
+	}
+
+	tree_header_text = {
+		text = JAP_mio_header_nissan_carriers
+		x = 1
+	}
+
+	tree_header_text = {
+		text = JAP_mio_header_nissan_automotive
+		x = 4
+	}
+
+	tree_header_text = {
+		text = JAP_mio_header_nissan_rockets
+		x = 7
+	}
+
 	initial_trait = {
-		limit_to_equipment_type = { mechanized_equipment } 
-		
-		equipment_bonus = {				
-				build_cost_ic = -0.05
-			}
+		name = JAP_mio_initial_nissan_yokohama
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.15
+		}
+
+		equipment_bonus = {
+			build_cost_ic = -0.05
+			breakthrough = 0.06
+			hardness = 0.04
+		}
+	}
+
+	# Front-Loaded 3-Tier (y=0..2) Mechanized & Rocket Arty Tree: Stronger early punch than Ford, shorter tree (6 core + 2 Rocket = 8 max traits) and lower late-war scaling
+	trait = {
+		token = JAP_nissan_ho_ha_armored_carriers
+		name = JAP_nissan_ho_ha_armored_carriers
+		icon = GFX_generic_mio_trait_icon_breakthrough
+		position = { x = 1 y = 0 }
+
+		limit_to_equipment_type = { mechanized_equipment }
+
+		equipment_bonus = {
+			breakthrough = 0.06
+			defense = 0.06
+			armor_value = 0.08
+		}
+	}
+
+	trait = {
+		token = JAP_nissan_rikusentai_assault_halftracks
+		name = JAP_nissan_rikusentai_assault_halftracks
+		icon = GFX_generic_mio_trait_icon_armor_value
+		position = { x = 0 y = 1 }
+
+		any_parent = { JAP_nissan_ho_ha_armored_carriers }
+		mutually_exclusive = { JAP_nissan_continental_supply_columns }
+
+		limit_to_equipment_type = { mechanized_equipment }
+
+		equipment_bonus = {
+			breakthrough = 0.05
+			hardness = 0.04
+			air_attack = 0.08
+			build_cost_ic = 0.04
+		}
+	}
+
+	trait = {
+		token = JAP_nissan_continental_supply_columns
+		name = JAP_nissan_continental_supply_columns
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x = 2 y = 1 }
+
+		any_parent = { JAP_nissan_ho_ha_armored_carriers }
+		mutually_exclusive = { JAP_nissan_rikusentai_assault_halftracks }
+
+		equipment_bonus = {
+			build_cost_ic = -0.03
+			reliability = 0.04
+		}
+	}
+
+	trait = {
+		token = JAP_nissan_heavy_mg_pintle_shields
+		name = JAP_nissan_heavy_mg_pintle_shields
+		icon = GFX_generic_mio_trait_icon_defense
+		special_trait_background = yes
+		position = { x = 0 y = 2 }
+
+		any_parent = {
+			JAP_nissan_rikusentai_assault_halftracks
+			JAP_nissan_continental_supply_columns
+		}
+		mutually_exclusive = { JAP_nissan_yokohama_wartime_presses }
+
+		limit_to_equipment_type = { mechanized_equipment }
+
+		equipment_bonus = {
+			defense = 0.05
+			armor_value = 0.04
+			build_cost_ic = 0.02
+		}
+	}
+
+	trait = {
+		token = JAP_nissan_yokohama_wartime_presses
+		name = JAP_nissan_yokohama_wartime_presses
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		special_trait_background = yes
+		position = { x = 2 y = 2 }
+
+		any_parent = {
+			JAP_nissan_rikusentai_assault_halftracks
+			JAP_nissan_continental_supply_columns
+		}
+		mutually_exclusive = { JAP_nissan_heavy_mg_pintle_shields }
+
+		equipment_bonus = {
+			build_cost_ic = -0.02
+		}
+
+		production_bonus = {
+			production_efficiency_gain_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = JAP_nissan_type94_six_wheeler_line
+		name = JAP_nissan_type94_six_wheeler_line
+		icon = GFX_generic_mio_department_icon_tank_general_production
+		position = { x = 4 y = 0 }
+
+		equipment_bonus = {
+			build_cost_ic = -0.04
+			reliability = 0.03
+		}
+	}
+
+	trait = {
+		token = JAP_nissan_air_cooled_automotive_engines
+		name = JAP_nissan_air_cooled_automotive_engines
+		icon = GFX_generic_mio_department_icon_tank_general_engine
+		position = { x = 4 y = 1 }
+
+		any_parent = { JAP_nissan_type94_six_wheeler_line }
+
+		limit_to_equipment_type = {
+			motorized_equipment
+			mechanized_equipment
+		}
+
+		equipment_bonus = {
+			maximum_speed = 0.10
+			fuel_consumption = -0.10
+		}
+	}
+
+	trait = {
+		token = JAP_nissan_standardized_leaf_springs
+		name = JAP_nissan_standardized_leaf_springs
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x = 4 y = 2 }
+
+		any_parent = { JAP_nissan_air_cooled_automotive_engines }
+
+		limit_to_equipment_type = {
+			mechanized_equipment
+			motorized_rocket_equipment
+		}
+
+		equipment_bonus = {
+			reliability = 0.05
+			defense = 0.03
+		}
+	}
+
+	trait = {
+		token = JAP_nissan_type4_20cm_rocket_mortars
+		name = JAP_nissan_type4_20cm_rocket_mortars
+		icon = GFX_generic_mio_department_icon_tank_general_spg
+		position = { x = 7 y = 0 }
+
+		limit_to_equipment_type = { motorized_rocket_equipment }
+
+		equipment_bonus = {
+			soft_attack = 0.14
+			breakthrough = 0.06
+		}
+	}
+
+	trait = {
+		token = JAP_nissan_concentrated_barrage_racks
+		name = JAP_nissan_concentrated_barrage_racks
+		icon = GFX_generic_mio_trait_icon_soft_attack
+		special_trait_background = yes
+		position = { x = 7 y = 1 }
+
+		any_parent = { JAP_nissan_type4_20cm_rocket_mortars }
+
+		limit_to_equipment_type = { motorized_rocket_equipment }
+
+		equipment_bonus = {
+			soft_attack = 0.06
+			defense = 0.05
+			reliability = -0.03
+			build_cost_ic = 0.02
+		}
 	}
 } 
 JAP_osaka_army_arsenal_artillery_organization = {

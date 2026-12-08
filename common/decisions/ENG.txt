@@ -109,6 +109,7 @@ UK_foreign_politics = {
 					}
 					add_compliance = 100
 				}
+				set_cosmetic_tag = ENG_british_commonwealth
 				set_country_flag = ENG_annexed_free_france
 				activate_mission = ENG_free_france_stage_1
 			}

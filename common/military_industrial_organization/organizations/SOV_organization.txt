@@ -7,385 +7,1304 @@
    ##    ##     ## ##   ### ##   ##  ##    ## 
    ##    ##     ## ##    ## ##    ##  ######  
 SOV_gaz_organization = {
-	include = generic_mobile_tank_organization
 	icon = GFX_idea_gaz
-	allowed = {	
+
+	allowed = {
 		original_tag = SOV
 	}
-	initial_trait = {
-		limit_to_equipment_type = { light_tank_chassis } 
-		
-		equipment_bonus = {				
-					build_cost_ic = -0.1
-					soft_attack = 0.1
-					reliability = -0.1
-			}
+
+	equipment_type = {
+		mio_cat_eq_all_light_tank
+		motorized_equipment
+		mechanized_equipment
+		motorized_rocket_equipment
 	}
-	add_trait = {
-		name = mio_trait_light_td
-		token = trait1
+
+	research_categories = {
+		mio_cat_tech_light_armor_and_modules
+		motorized_equipment
+		mot_rockets
+	}
+
+	tree_header_text = {
+		text = SOV_mio_header_gaz_drivetrain
+		x = 1
+	}
+
+	tree_header_text = {
+		text = SOV_mio_header_gaz_conveyor
+		x = 4
+	}
+
+	tree_header_text = {
+		text = SOV_mio_header_gaz_light_armor
+		x = 6
+	}
+
+	tree_header_text = {
+		text = SOV_mio_header_gaz_katyusha
+		x = 8
+	}
+
+	initial_trait = {
+		name = SOV_mio_initial_gaz_gorky
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.12
+		}
+
+		equipment_bonus = {
+			build_cost_ic = -0.05
+		}
+	}
+
+	# Extended 5-Tier (y=0..4) Ford-Style Scaling Tree + Light Tank & Katyusha Branches (8 core + 3 Light/Variant + 2 Katyusha = 13 max traits)
+	trait = {
+		token = SOV_gaz_mm_twin_engines
+		name = SOV_gaz_mm_twin_engines
+		icon = GFX_generic_mio_department_icon_tank_general_engine
+		position = { x = 1 y = 0 }
+
+		equipment_bonus = {
+			maximum_speed = 0.05
+			reliability = 0.05
+		}
+	}
+
+	trait = {
+		token = SOV_gaz_cross_country_chassis
+		name = SOV_gaz_cross_country_chassis
+		icon = GFX_generic_mio_trait_icon_maximum_speed
+		position = { x = 1 y = 1 }
+
+		any_parent = { SOV_gaz_mm_twin_engines }
+
+		limit_to_equipment_type = {
+			mio_cat_eq_all_light_tank
+			motorized_equipment
+			mechanized_equipment
+		}
+
+		equipment_bonus = {
+			maximum_speed = 0.05
+			fuel_consumption = -0.10
+		}
+	}
+
+	trait = {
+		token = SOV_gaz_armored_btr_carriers
+		name = SOV_gaz_armored_btr_carriers
+		icon = GFX_generic_mio_trait_icon_armor_value
+		position = { x = 0 y = 2 }
+
+		any_parent = { SOV_gaz_cross_country_chassis }
+		mutually_exclusive = { SOV_gaz_mass_motor_fleet }
+
+		limit_to_equipment_type = {
+			mechanized_equipment
+			mechanized_amphibious_chassis
+		}
+
+		equipment_bonus = {
+			armor_value = 0.12
+			hardness = 0.06
+			defense = 0.05
+			build_cost_ic = 0.05
+		}
+	}
+
+	trait = {
+		token = SOV_gaz_mass_motor_fleet
+		name = SOV_gaz_mass_motor_fleet
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x = 2 y = 2 }
+
+		any_parent = { SOV_gaz_cross_country_chassis }
+		mutually_exclusive = { SOV_gaz_armored_btr_carriers }
+
+		equipment_bonus = {
+			build_cost_ic = -0.05
+			maximum_speed = 0.05
+			reliability = -0.05
+		}
+	}
+
+	trait = {
+		token = SOV_gaz_gorky_stamping
+		name = SOV_gaz_gorky_stamping
+		icon = GFX_generic_mio_department_icon_tank_general_production
+		position = { x = 4 y = 0 }
+
+		equipment_bonus = {
+			build_cost_ic = -0.03
+		}
+
+		production_bonus = {
+			production_efficiency_gain_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = SOV_gaz_wartime_subassemblies
+		name = SOV_gaz_wartime_subassemblies
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		position = { x = 4 y = 1 }
+
+		any_parent = { SOV_gaz_gorky_stamping }
+
+		equipment_bonus = {
+			build_cost_ic = -0.03
+		}
+
+		production_bonus = {
+			production_efficiency_gain_factor = 0.05
+			production_resource_penalty_factor = -0.10
+		}
+	}
+
+	trait = {
+		token = SOV_gaz_dshk_shvak_mounts
+		name = SOV_gaz_dshk_shvak_mounts
+		icon = GFX_generic_mio_trait_icon_defense
+		position = { x = 4 y = 2 }
+
+		any_parent = { SOV_gaz_wartime_subassemblies }
+
+		limit_to_equipment_type = {
+			mio_cat_eq_all_light_tank
+			mechanized_equipment
+		}
+
+		equipment_bonus = {
+			defense = 0.08
+			breakthrough = 0.08
+			air_attack = 0.10
+			build_cost_ic = 0.02
+		}
+	}
+
+	trait = {
+		token = SOV_gaz_narkomat_standardization
+		name = SOV_gaz_narkomat_standardization
+		icon = GFX_generic_mio_trait_icon_efficiency_cap
+		position = { x = 2 y = 3 }
+
+		parent = {
+			traits = {
+				SOV_gaz_armored_btr_carriers
+				SOV_gaz_mass_motor_fleet
+				SOV_gaz_dshk_shvak_mounts
+			}
+			num_parents_needed = 2
+		}
+
+		equipment_bonus = {
+			reliability = 0.05
+		}
+
+		production_bonus = {
+			production_efficiency_cap_factor = 0.025
+		}
+	}
+
+	trait = {
+		token = SOV_gaz_all_union_conveyor
+		name = SOV_gaz_all_union_conveyor
+		icon = GFX_generic_mio_trait_icon_production_capacity
+		special_trait_background = yes
+		position = { x = 1 y = 4 }
+
+		any_parent = { SOV_gaz_narkomat_standardization }
+		mutually_exclusive = { SOV_gaz_guards_mechanized_corps }
+
+		equipment_bonus = {
+			build_cost_ic = -0.03
+		}
+
+		production_bonus = {
+			production_capacity_factor = 0.08
+		}
+	}
+
+	trait = {
+		token = SOV_gaz_guards_mechanized_corps
+		name = SOV_gaz_guards_mechanized_corps
+		icon = GFX_generic_mio_trait_icon_breakthrough
+		special_trait_background = yes
+		position = { x = 3 y = 4 }
+
+		any_parent = { SOV_gaz_narkomat_standardization }
+		mutually_exclusive = { SOV_gaz_all_union_conveyor }
+
+		limit_to_equipment_type = {
+			mio_cat_eq_all_light_tank
+			mechanized_equipment
+		}
+
+		equipment_bonus = {
+			breakthrough = 0.10
+			defense = 0.08
+			hardness = 0.05
+			build_cost_ic = 0.025
+		}
+	}
+
+	trait = {
+		token = SOV_gaz_t60_t70_light_tanks
+		name = SOV_gaz_t60_t70_light_tanks
+		icon = GFX_generic_mio_trait_icon_soft_attack
+		special_trait_background = yes
+		position = { x = 6 y = 0 }
+
+		limit_to_equipment_type = { light_tank_chassis }
+
+		equipment_bonus = {
+			soft_attack = 0.12
+			build_cost_ic = -0.05
+			reliability = -0.10
+		}
+	}
+
+	trait = {
+		token = SOV_gaz_su76_light_mech_td
+		name = SOV_gaz_su76_light_mech_td
 		icon = GFX_generic_mio_department_icon_tank_light_tank_at
-		position = { x=1 y=0 }
-		limit_to_equipment_type = { light_tank_destroyer_chassis  } 
-		equipment_bonus = {		
-					hard_attack = 0.1
-					ap_attack=0.15
-					soft_attack = -0.1
+		position = { x = 6 y = 1 }
+
+		limit_to_equipment_type = {
+			light_tank_destroyer_chassis
+			mechanized_td_equipment
 		}
-	
-	}
-	add_trait = {
-		name = mio_trait_light_spg
-		token = trait2
-		icon = GFX_generic_mio_department_icon_tank_light_tank_spg
-		position = { x=2 y=0 }
-		limit_to_equipment_type = { light_tank_artillery_chassis } 
-		equipment_bonus = {		
-					soft_attack = 0.05
+
+		equipment_bonus = {
+			hard_attack = 0.10
+			ap_attack = 0.15
+			soft_attack = -0.10
 		}
 	}
-	add_trait = {
-		name = mio_trait_light_spaa
-		token = trait3
+
+	trait = {
+		token = SOV_gaz_zsu37_light_mech_support
+		name = SOV_gaz_zsu37_light_mech_support
 		icon = GFX_generic_mio_department_icon_tank_light_tank_aa
-		position = { x=3 y=0 }
-		limit_to_equipment_type = { light_tank_aa_chassis } 
-		equipment_bonus = {	
-					air_attack= 0.1		
-					
+		position = { x = 6 y = 2 }
+
+		limit_to_equipment_type = {
+			light_tank_artillery_chassis
+			light_tank_rocket_chassis
+			light_tank_aa_chassis
+			mechanized_spg_equipment
+			mechanized_assault_gun_equipment
+			mechanized_aa_equipment
 		}
-	
+
+		equipment_bonus = {
+			soft_attack = 0.08
+			air_attack = 0.12
+		}
 	}
-	add_trait = {
-		name = mio_trait_mech_spg
-		token = trait4
+
+	trait = {
+		token = SOV_gaz_bm13_katyusha_rails
+		name = SOV_gaz_bm13_katyusha_rails
 		icon = GFX_generic_mio_department_icon_tank_general_spg
-		position = { x=4 y=0 }
-		limit_to_equipment_type = { mechanized_spg_equipment   } 
-		equipment_bonus = {			
-					#ap_attack=0.15
-					soft_attack = 0.1
-		}
-	
-	}
-	add_trait = {
-		name = mio_trait_mech_td
-		token = trait5
-		icon = GFX_generic_mio_department_icon_tank_general_at
-		position = { x=5 y=0 }
-		limit_to_equipment_type = { mechanized_td_equipment } 
-		equipment_bonus = {	
-					ap_attack=0.15
-					hard_attack = 0.1
-					soft_attack = -0.1	
+		position = { x = 8 y = 0 }
+
+		limit_to_equipment_type = { motorized_rocket_equipment }
+
+		equipment_bonus = {
+			soft_attack = 0.10
+			reliability = 0.05
 		}
 	}
-	add_trait = {
-		name = mio_trait_mech_spaa
-		token = trait6
-		icon = GFX_generic_mio_department_icon_tank_general_aa
-		position = { x=6 y=0 }
-		limit_to_equipment_type = { mechanized_aa_equipment } 
-		equipment_bonus = {					
-					air_attack = 0.1
-					maximum_speed = 0.05
-					
+
+	trait = {
+		token = SOV_gaz_bm31_andryusha_salvos
+		name = SOV_gaz_bm31_andryusha_salvos
+		icon = GFX_generic_mio_trait_icon_soft_attack
+		special_trait_background = yes
+		position = { x = 8 y = 1 }
+
+		any_parent = { SOV_gaz_bm13_katyusha_rails }
+
+		limit_to_equipment_type = { motorized_rocket_equipment }
+
+		equipment_bonus = {
+			soft_attack = 0.15
+			breakthrough = 0.10
+			build_cost_ic = -0.02
 		}
-	
 	}
 }
-SOV_mytishchy_machine_building_plant_organization = {
-	include = generic_medium_tank_organization
-	icon = GFX_idea_SOV_mytishchy_machine_building_plant
-	allowed = {	
-		original_tag = SOV
-	}
-	initial_trait = {
-		limit_to_equipment_type = { medium_tank_chassis } 
-		
-		equipment_bonus = {				
-					
-					maximum_speed = 0.1
-					hard_attack = 0.2
-			}
-	}
-	add_trait = {
-		name = mio_trait_medium_spaa
-		token = trait1
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_aa
-		position = { x=1 y=0 }
-		limit_to_equipment_type = { medium_tank_aa_chassis  } 
-		equipment_bonus = {		
-					air_attack = 0.15
-		}
-	
-	}
-	add_trait = {
-		name = mio_trait_medium_td
-		token = trait2
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_at
-		position = { x=2 y=0 }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis } 
-		equipment_bonus = {		
-					ap_attack = 0.2
-		}
-	}
-	add_trait = {
-		name = mio_trait_medium_spg
-		token = trait3
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_spg
-		position = { x=3 y=0 }
-		limit_to_equipment_type = { medium_tank_artillery_chassis } 
-		equipment_bonus = {	
-					soft_attack = 0.2
-					hard_attack = -0.2				
-					
-		}
-	
-	}
-}
+
 SOV_ordzhonikidze_ural_heavy_machine_building_plant_UZTM_organization = {
-	include = generic_medium_tank_organization
 	icon = GFX_idea_ordzhonikidze_ural_heavy_machine_building_plant_UZTM
-	allowed = {	
+
+	allowed = {
 		original_tag = SOV
 	}
+
+	equipment_type = {
+		mio_cat_eq_all_tank_destroyers
+	}
+
+	research_categories = {
+		mio_cat_tech_light_armor_and_modules
+		mio_cat_tech_medium_armor_and_modules
+		mio_cat_tech_heavy_armor_and_modules
+		cat_anti_tank
+	}
+
+	tree_header_text = {
+		text = SOV_mio_header_uztm_casemates
+		x = 2
+	}
+
+	tree_header_text = {
+		text = SOV_mio_header_uztm_ballistics
+		x = 6
+	}
+
+	tree_header_text = {
+		text = SOV_mio_header_uztm_classes
+		x = 8
+	}
+
 	initial_trait = {
-		limit_to_equipment_type = { medium_tank_destroyer_chassis } 
-		
-		equipment_bonus = {				
-					build_cost_ic = -0.1 
-					hard_attack = 0.1 
-					ap_attack = 0.1 
-					reliability = 0.05
-			}
-	}
-	add_trait = {
-		name = mio_trait_medium_spaa
-		token = trait1
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_aa
-		position = { x=1 y=0 }
-		limit_to_equipment_type = { medium_tank_aa_chassis  } 
-		equipment_bonus = {		
-					air_attack = 0.1
+		name = SOV_mio_initial_uztm_uralmash
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.10
 		}
-	
+
+		equipment_bonus = {
+			build_cost_ic = -0.04
+			hard_attack = 0.04
+			ap_attack = 0.04
+			reliability = 0.02
+		}
 	}
-	add_trait = {
-		name = mio_trait_medium_spg
-		token = trait2
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_spg
-		position = { x=2 y=0 }
-		limit_to_equipment_type = { medium_tank_artillery_chassis } 
-		equipment_bonus = {		
-					soft_attack = 0.1 hard_attack = -0.1
+
+	# Pure Tank Destroyer Tradeoff Tree: Average lands around -10% IC, +10-12% HA/AP, +5% Rel; swings between -18% IC and +20% HA/+25% AP (5 core + 3 class = 8 max traits)
+	trait = {
+		token = SOV_uztm_casemate_simplification
+		name = SOV_uztm_casemate_simplification
+		icon = GFX_generic_mio_department_icon_tank_general_production
+		position = { x = 2 y = 0 }
+
+		equipment_bonus = {
+			build_cost_ic = -0.03
+			reliability = 0.03
+		}
+	}
+
+	trait = {
+		token = SOV_uztm_conveyor_welding
+		name = SOV_uztm_conveyor_welding
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x = 1 y = 1 }
+
+		any_parent = { SOV_uztm_casemate_simplification }
+		mutually_exclusive = { SOV_uztm_sloped_casemate_cheek }
+
+		equipment_bonus = {
+			build_cost_ic = -0.05
+			armor_value = -0.03
+		}
+
+		production_bonus = {
+			production_efficiency_gain_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = SOV_uztm_sloped_casemate_cheek
+		name = SOV_uztm_sloped_casemate_cheek
+		icon = GFX_generic_mio_trait_icon_armor_value
+		position = { x = 3 y = 1 }
+
+		any_parent = { SOV_uztm_casemate_simplification }
+		mutually_exclusive = { SOV_uztm_conveyor_welding }
+
+		equipment_bonus = {
+			armor_value = 0.08
+			defense = 0.05
+			build_cost_ic = 0.02
+		}
+	}
+
+	trait = {
+		token = SOV_uztm_d5s_d10s_mounts
+		name = SOV_uztm_d5s_d10s_mounts
+		icon = GFX_generic_mio_department_icon_tank_general_weapons
+		position = { x = 6 y = 0 }
+
+		equipment_bonus = {
+			hard_attack = 0.03
+			ap_attack = 0.03
+		}
+	}
+
+	trait = {
+		token = SOV_uztm_bs3_high_velocity
+		name = SOV_uztm_bs3_high_velocity
+		icon = GFX_generic_mio_trait_icon_ap_attack
+		position = { x = 5 y = 1 }
+
+		any_parent = { SOV_uztm_d5s_d10s_mounts }
+		mutually_exclusive = { SOV_uztm_standardized_breech }
+
+		equipment_bonus = {
+			hard_attack = 0.07
+			ap_attack = 0.10
+			reliability = -0.05
+			build_cost_ic = 0.03
+		}
+	}
+
+	trait = {
+		token = SOV_uztm_standardized_breech
+		name = SOV_uztm_standardized_breech
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x = 7 y = 1 }
+
+		any_parent = { SOV_uztm_d5s_d10s_mounts }
+		mutually_exclusive = { SOV_uztm_bs3_high_velocity }
+
+		equipment_bonus = {
+			reliability = 0.05
+			build_cost_ic = -0.02
+			hard_attack = 0.01
+			ap_attack = 0.02
+		}
+	}
+
+	trait = {
+		token = SOV_uztm_sverdlovsk_mass_su
+		name = SOV_uztm_sverdlovsk_mass_su
+		icon = GFX_generic_mio_department_icon_tank_general_conversion
+		special_trait_background = yes
+		position = { x = 2 y = 2 }
+
+		parent = {
+			traits = {
+				SOV_uztm_conveyor_welding
+				SOV_uztm_sloped_casemate_cheek
+				SOV_uztm_bs3_high_velocity
+				SOV_uztm_standardized_breech
+			}
+			num_parents_needed = 2
+		}
+		mutually_exclusive = { SOV_uztm_ambush_optics }
+
+		equipment_bonus = {
+			build_cost_ic = -0.04
+			hard_attack = 0.02
+			ap_attack = 0.02
+		}
+
+		production_bonus = {
+			production_conversion_speed_factor = 0.15
+		}
+	}
+
+	trait = {
+		token = SOV_uztm_ambush_optics
+		name = SOV_uztm_ambush_optics
+		icon = GFX_generic_mio_trait_icon_hard_attack
+		special_trait_background = yes
+		position = { x = 5 y = 2 }
+
+		parent = {
+			traits = {
+				SOV_uztm_conveyor_welding
+				SOV_uztm_sloped_casemate_cheek
+				SOV_uztm_bs3_high_velocity
+				SOV_uztm_standardized_breech
+			}
+			num_parents_needed = 2
+		}
+		mutually_exclusive = { SOV_uztm_sverdlovsk_mass_su }
+
+		equipment_bonus = {
+			hard_attack = 0.06
+			ap_attack = 0.08
+			defense = 0.05
+			build_cost_ic = 0.02
+		}
+	}
+
+	trait = {
+		token = SOV_uztm_light_mech_su76
+		name = SOV_uztm_light_mech_su76
+		icon = GFX_generic_mio_department_icon_tank_light_tank_at
+		position = { x = 8 y = 0 }
+
+		limit_to_equipment_type = {
+			light_tank_destroyer_chassis
+			mechanized_td_equipment
+		}
+
+		equipment_bonus = {
+			build_cost_ic = -0.04
+			maximum_speed = 0.05
+		}
+	}
+
+	trait = {
+		token = SOV_uztm_medium_su85_su100
+		name = SOV_uztm_medium_su85_su100
+		icon = GFX_generic_mio_department_icon_tank_medium_tank_at
+		position = { x = 8 y = 1 }
+
+		limit_to_equipment_type = { medium_tank_destroyer_chassis }
+
+		equipment_bonus = {
+			hard_attack = 0.04
+			ap_attack = 0.05
+			soft_attack = -0.10
+		}
+	}
+
+	trait = {
+		token = SOV_uztm_heavy_isu122s
+		name = SOV_uztm_heavy_isu122s
+		icon = GFX_generic_mio_department_icon_tank_heavy_tank_at
+		position = { x = 8 y = 2 }
+
+		limit_to_equipment_type = {
+			heavy_tank_destroyer_chassis
+			super_heavy_tank_destroyer_chassis
+		}
+
+		equipment_bonus = {
+			hard_attack = 0.05
+			armor_value = 0.05
+			soft_attack = -0.10
 		}
 	}
 }
+
 SOV_morozov_design_bureau_organization = {
-	include = generic_medium_tank_organization
 	icon = GFX_idea_morozov_design_bureau
-	allowed = {	
+
+	allowed = {
 		original_tag = SOV
 	}
+
+	equipment_type = {
+		mio_cat_eq_all_medium_tank
+	}
+
+	research_categories = {
+		mio_cat_tech_medium_armor_and_modules
+		armor
+	}
+
+	tree_header_text = {
+		text = SOV_mio_header_morozov_mass
+		x = 1
+	}
+
+	tree_header_text = {
+		text = SOV_mio_header_astrov_rugged
+		x = 3
+	}
+
+	tree_header_text = {
+		text = SOV_mio_header_morozov_chassis
+		x = 5
+	}
+
+	tree_header_text = {
+		text = SOV_mio_header_morozov_variants
+		x = 8
+	}
+
 	initial_trait = {
-		limit_to_equipment_type = { medium_tank_chassis } 
-		
-		equipment_bonus = {				
-					#reliability = 0.05
-					soft_attack = 0.05
-					hard_attack = 0.05
-					build_cost_ic = -0.1
+		name = SOV_mio_initial_morozov_astrov
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.10
+		}
+
+		equipment_bonus = {
+			soft_attack = 0.03
+			hard_attack = 0.03
+			build_cost_ic = -0.03
+		}
+	}
+
+	# 3-Fork Morozov <-> Astrov Spectrum Tree: Pure Morozov = -10% IC, +5% SA/HA; Pure Astrov = 0% IC, +10% SA/HA, +10% Rel, +25% Def; or mix freely (5 core + 3 variants = 8 max traits)
+	trait = {
+		token = SOV_morozov_khpz_stamping
+		name = SOV_morozov_khpz_stamping
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x = 1 y = 0 }
+
+		mutually_exclusive = { SOV_astrov_reinforced_suspension }
+
+		equipment_bonus = {
+			build_cost_ic = -0.03
+			maximum_speed = 0.03
+		}
+	}
+
+	trait = {
+		token = SOV_astrov_reinforced_suspension
+		name = SOV_astrov_reinforced_suspension
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x = 3 y = 0 }
+
+		mutually_exclusive = { SOV_morozov_khpz_stamping }
+
+		equipment_bonus = {
+			reliability = 0.04
+			defense = 0.08
+			build_cost_ic = 0.01
+		}
+	}
+
+	trait = {
+		token = SOV_morozov_rough_cast_turrets
+		name = SOV_morozov_rough_cast_turrets
+		icon = GFX_generic_mio_department_icon_tank_general_production
+		position = { x = 1 y = 1 }
+
+		any_parent = { SOV_morozov_khpz_stamping SOV_astrov_reinforced_suspension }
+		mutually_exclusive = { SOV_astrov_precision_bracing }
+
+		equipment_bonus = {
+			build_cost_ic = -0.02
+		}
+
+		production_bonus = {
+			production_efficiency_gain_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = SOV_astrov_precision_bracing
+		name = SOV_astrov_precision_bracing
+		icon = GFX_generic_mio_trait_icon_defense
+		position = { x = 3 y = 1 }
+
+		any_parent = { SOV_morozov_khpz_stamping SOV_astrov_reinforced_suspension }
+		mutually_exclusive = { SOV_morozov_rough_cast_turrets }
+
+		limit_to_equipment_type = { medium_tank_chassis }
+
+		equipment_bonus = {
+			reliability = 0.03
+			defense = 0.09
+			soft_attack = 0.02
+			hard_attack = 0.02
+			build_cost_ic = 0.01
+		}
+	}
+
+	trait = {
+		token = SOV_morozov_v2_diesel_block
+		name = SOV_morozov_v2_diesel_block
+		icon = GFX_generic_mio_department_icon_tank_general_engine
+		position = { x = 5 y = 0 }
+
+		limit_to_equipment_type = { medium_tank_chassis }
+
+		equipment_bonus = {
+			soft_attack = 0.02
+			hard_attack = 0.02
+			maximum_speed = 0.02
+		}
+	}
+
+	trait = {
+		token = SOV_morozov_sloped_plate_geometry
+		name = SOV_morozov_sloped_plate_geometry
+		icon = GFX_generic_mio_trait_icon_armor_value
+		position = { x = 5 y = 1 }
+
+		any_parent = { SOV_morozov_v2_diesel_block }
+
+		equipment_bonus = {
+			armor_value = 0.04
+		}
+	}
+
+	trait = {
+		token = SOV_morozov_tankograd_output
+		name = SOV_morozov_tankograd_output
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		special_trait_background = yes
+		position = { x = 2 y = 2 }
+
+		parent = {
+			traits = {
+				SOV_morozov_rough_cast_turrets
+				SOV_astrov_precision_bracing
+				SOV_morozov_sloped_plate_geometry
 			}
+			num_parents_needed = 2
+		}
+		mutually_exclusive = { SOV_astrov_defensive_standard }
+
+		equipment_bonus = {
+			build_cost_ic = -0.02
+		}
+
+		production_bonus = {
+			production_efficiency_gain_factor = 0.05
+		}
 	}
-	add_trait = {
-		name = mio_trait_medium_spaa
-		token = trait1
+
+	trait = {
+		token = SOV_astrov_defensive_standard
+		name = SOV_astrov_defensive_standard
+		icon = GFX_generic_mio_department_icon_tank_medium_tank
+		special_trait_background = yes
+		position = { x = 4 y = 2 }
+
+		parent = {
+			traits = {
+				SOV_morozov_rough_cast_turrets
+				SOV_astrov_precision_bracing
+				SOV_morozov_sloped_plate_geometry
+			}
+			num_parents_needed = 2
+		}
+		mutually_exclusive = { SOV_morozov_tankograd_output }
+
+		limit_to_equipment_type = { medium_tank_chassis }
+
+		equipment_bonus = {
+			reliability = 0.03
+			defense = 0.08
+			soft_attack = 0.03
+			hard_attack = 0.03
+			build_cost_ic = 0.01
+		}
+	}
+
+	trait = {
+		token = SOV_morozov_medium_spaa
+		name = SOV_morozov_medium_spaa
 		icon = GFX_generic_mio_department_icon_tank_medium_tank_aa
-		position = { x=1 y=0 }
-		limit_to_equipment_type = { medium_tank_aa_chassis  } 
-		equipment_bonus = {		
-					air_attack = 0.1
+		position = { x = 8 y = 0 }
+
+		limit_to_equipment_type = { medium_tank_aa_chassis }
+
+		equipment_bonus = {
+			air_attack = 0.15
 		}
-	
 	}
-	add_trait = {
-		name = mio_trait_medium_spg
-		token = trait2
+
+	trait = {
+		token = SOV_morozov_medium_spg
+		name = SOV_morozov_medium_spg
 		icon = GFX_generic_mio_department_icon_tank_medium_tank_spg
-		position = { x=2 y=0 }
-		limit_to_equipment_type = { medium_tank_artillery_chassis } 
-		equipment_bonus = {		
-					soft_attack = 0.05
-					hard_attack = -0.05
+		position = { x = 8 y = 1 }
+
+		limit_to_equipment_type = {
+			medium_tank_artillery_chassis
+			medium_tank_rocket_chassis
+		}
+
+		equipment_bonus = {
+			soft_attack = 0.08
+			hard_attack = -0.08
 		}
 	}
-	add_trait = {
-		name = mio_trait_medium_td
-		token = trait3
+
+	trait = {
+		token = SOV_morozov_medium_td
+		name = SOV_morozov_medium_td
 		icon = GFX_generic_mio_department_icon_tank_medium_tank_at
-		position = { x=3 y=0 }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis } 
-		equipment_bonus = {		
-					hard_attack = 0.05
-					ap_attack = 0.1
-					soft_attack = -0.05
+		position = { x = 8 y = 2 }
+
+		limit_to_equipment_type = { medium_tank_destroyer_chassis }
+
+		equipment_bonus = {
+			hard_attack = 0.08
+			ap_attack = 0.15
+			soft_attack = -0.08
 		}
 	}
 }
-SOV_astrov_design_bureau_organization = {
-	include = generic_medium_tank_organization
-	icon = GFX_idea_astrov_design_bureau
-	allowed = {	
-		original_tag = SOV
-	}
-	initial_trait = {
-		limit_to_equipment_type = { medium_tank_chassis } 
-		
-		equipment_bonus = {				
-					defense = 0.25
-					reliability = 0.1
-					hard_attack = 0.1
-					soft_attack = 0.1
-			}
-	}
-	add_trait = {
-		name = mio_trait_medium_spaa
-		token = trait1
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_aa
-		position = { x=1 y=0 }
-		limit_to_equipment_type = { medium_tank_aa_chassis  } 
-		equipment_bonus = {		
-					air_attack = 0.1
-		}
-	
-	}
-	add_trait = {
-		name = mio_trait_medium_spg
-		token = trait2
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_spg
-		position = { x=2 y=0 }
-		limit_to_equipment_type = { medium_tank_artillery_chassis } 
-		equipment_bonus = {		
-					soft_attack = 0.05
-					hard_attack = -0.1
-		}
-	}
-	add_trait = {
-		name = mio_trait_medium_td
-		token = trait3
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_at
-		position = { x=3 y=0 }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis } 
-		equipment_bonus = {		
-					hard_attack = 0.05
-					ap_attack = 0.2
-					soft_attack = -0.1
-		}
-	}
-}
+
 SOV_okmo_organization = {
-	include = generic_medium_tank_organization
 	icon = GFX_idea_okmo
-	allowed = {	
+
+	allowed = {
 		original_tag = SOV
 	}
+
 	available = {
-		SOV = {
+		FROM = {
 			has_completed_focus = SOV_leningrad_designs
 		}
 	}
+
+	equipment_type = {
+		mio_cat_eq_all_medium_tank
+	}
+
+	research_categories = {
+		mio_cat_tech_medium_armor_and_modules
+		armor
+	}
+
+	tree_header_text = {
+		text = SOV_mio_header_okmo_chassis
+		x = 2
+	}
+
+	tree_header_text = {
+		text = SOV_mio_header_okmo_turrets
+		x = 5
+	}
+
+	tree_header_text = {
+		text = SOV_mio_header_okmo_variants
+		x = 8
+	}
+
 	initial_trait = {
-		limit_to_equipment_type = { medium_tank_chassis } 
-		equipment_bonus = {		
-			soft_attack =0.15 hard_attack= 0.15 breakthrough = 0.1	
+		name = SOV_mio_initial_okmo_leningrad
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.12
+			military_industrial_organization_funds_gain = 0.10
+		}
+
+		equipment_bonus = {
+			soft_attack = 0.06
+			hard_attack = 0.06
+			breakthrough = 0.04
 		}
 	}
-	add_trait = {
-		name = mio_trait_medium_td
-		token = trait1
+
+	# Soviet Strong Focus-Unlocked Medium MIO: Buffed over legacy (+15% SA/HA, +10% Brk) with Armor vs. Deep-Battle Mobility and 100mm vs. Guards forks (5 core + 3 variants = 8 max traits)
+	trait = {
+		token = SOV_okmo_transverse_torsion_hull
+		name = SOV_okmo_transverse_torsion_hull
+		icon = GFX_generic_mio_department_icon_tank_general_engine
+		position = { x = 2 y = 0 }
+
+		equipment_bonus = {
+			breakthrough = 0.04
+			reliability = 0.05
+			maximum_speed = 0.05
+			build_cost_ic = 0.01
+		}
+	}
+
+	trait = {
+		token = SOV_okmo_thickened_glacis
+		name = SOV_okmo_thickened_glacis
+		icon = GFX_generic_mio_trait_icon_armor_value
+		position = { x = 1 y = 1 }
+
+		any_parent = { SOV_okmo_transverse_torsion_hull }
+		mutually_exclusive = { SOV_okmo_deep_battle_hulls }
+
+		equipment_bonus = {
+			armor_value = 0.10
+			hardness = 0.05
+			breakthrough = 0.02
+			build_cost_ic = 0.04
+			maximum_speed = -0.05
+		}
+	}
+
+	trait = {
+		token = SOV_okmo_deep_battle_hulls
+		name = SOV_okmo_deep_battle_hulls
+		icon = GFX_generic_mio_trait_icon_maximum_speed
+		position = { x = 3 y = 1 }
+
+		any_parent = { SOV_okmo_transverse_torsion_hull }
+		mutually_exclusive = { SOV_okmo_thickened_glacis }
+
+		equipment_bonus = {
+			build_cost_ic = -0.03
+			maximum_speed = 0.05
+			reliability = 0.05
+			armor_value = -0.04
+		}
+	}
+
+	trait = {
+		token = SOV_okmo_three_man_cupola_turrets
+		name = SOV_okmo_three_man_cupola_turrets
+		icon = GFX_generic_mio_department_icon_tank_general_weapons
+		position = { x = 5 y = 0 }
+
+		limit_to_equipment_type = { medium_tank_chassis }
+
+		equipment_bonus = {
+			soft_attack = 0.04
+			hard_attack = 0.04
+			breakthrough = 0.02
+			build_cost_ic = 0.02
+		}
+	}
+
+	trait = {
+		token = SOV_okmo_85mm_zis_integration
+		name = SOV_okmo_85mm_zis_integration
+		icon = GFX_generic_mio_trait_icon_hard_attack
+		position = { x = 5 y = 1 }
+
+		any_parent = { SOV_okmo_three_man_cupola_turrets }
+
+		limit_to_equipment_type = { medium_tank_chassis }
+
+		equipment_bonus = {
+			soft_attack = 0.04
+			hard_attack = 0.04
+			ap_attack = 0.06
+			build_cost_ic = 0.01
+		}
+	}
+
+	trait = {
+		token = SOV_okmo_100mm_d10t_experimental
+		name = SOV_okmo_100mm_d10t_experimental
+		icon = GFX_generic_mio_trait_icon_ap_attack
+		special_trait_background = yes
+		position = { x = 2 y = 2 }
+
+		parent = {
+			traits = {
+				SOV_okmo_thickened_glacis
+				SOV_okmo_deep_battle_hulls
+				SOV_okmo_85mm_zis_integration
+			}
+			num_parents_needed = 2
+		}
+		mutually_exclusive = { SOV_okmo_guards_operational_standard }
+
+		limit_to_equipment_type = { medium_tank_chassis }
+
+		equipment_bonus = {
+			soft_attack = 0.06
+			hard_attack = 0.08
+			ap_attack = 0.08
+			breakthrough = 0.04
+			reliability = -0.05
+			build_cost_ic = 0.03
+		}
+	}
+
+	trait = {
+		token = SOV_okmo_guards_operational_standard
+		name = SOV_okmo_guards_operational_standard
+		icon = GFX_generic_mio_department_icon_tank_medium_tank
+		special_trait_background = yes
+		position = { x = 4 y = 2 }
+
+		parent = {
+			traits = {
+				SOV_okmo_thickened_glacis
+				SOV_okmo_deep_battle_hulls
+				SOV_okmo_85mm_zis_integration
+			}
+			num_parents_needed = 2
+		}
+		mutually_exclusive = { SOV_okmo_100mm_d10t_experimental }
+
+		limit_to_equipment_type = { medium_tank_chassis }
+
+		equipment_bonus = {
+			soft_attack = 0.03
+			hard_attack = 0.03
+			breakthrough = 0.05
+			defense = 0.05
+		}
+	}
+
+	trait = {
+		token = SOV_okmo_su100m_td
+		name = SOV_okmo_su100m_td
 		icon = GFX_generic_mio_department_icon_tank_medium_tank_at
-		position = { x=1 y=0 }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis  } 
-		equipment_bonus = {	
-			hard_attack= 0.05
+		position = { x = 8 y = 0 }
+
+		limit_to_equipment_type = { medium_tank_destroyer_chassis }
+
+		equipment_bonus = {
+			hard_attack = 0.12
+			ap_attack = 0.20
+			soft_attack = -0.12
 		}
 	}
-	add_trait = {
-		name = mio_trait_medium_spg
-		token = trait2
+
+	trait = {
+		token = SOV_okmo_su122p_spg
+		name = SOV_okmo_su122p_spg
 		icon = GFX_generic_mio_department_icon_tank_medium_tank_spg
-		position = { x=2 y=0 }
-		limit_to_equipment_type = { medium_tank_artillery_chassis } 
-		equipment_bonus = {		
-			soft_attack = 0.05
+		position = { x = 8 y = 1 }
+
+		limit_to_equipment_type = {
+			medium_tank_artillery_chassis
+			medium_tank_rocket_chassis
+		}
+
+		equipment_bonus = {
+			soft_attack = 0.14
+			hard_attack = -0.12
 		}
 	}
-	add_trait = {
-		name = mio_trait_super_heavy_tank
-		token = trait3
-		icon = GFX_generic_mio_department_icon_tank_heavy_tank_armor
-		position = { x=3 y=0 }
-		limit_to_equipment_type = { super_heavy_tank_chassis } 
-		equipment_bonus = {		
-					build_cost_ic = -0.05 
-					reliability = 0.1 
-					soft_attack =0.05 
-					hard_attack= 0.05 
-					armor_value = 0.05
+
+	trait = {
+		token = SOV_okmo_zsu37_2_aa
+		name = SOV_okmo_zsu37_2_aa
+		icon = GFX_generic_mio_department_icon_tank_medium_tank_aa
+		position = { x = 8 y = 2 }
+
+		limit_to_equipment_type = { medium_tank_aa_chassis }
+
+		equipment_bonus = {
+			air_attack = 0.25
 		}
 	}
 }
+
 SOV_kirov_organization = {
-	include = generic_heavy_tank_organization
 	icon = GFX_idea_kharkiv_diesel_factory
-	allowed = {	
+
+	allowed = {
 		original_tag = SOV
 	}
+
+	equipment_type = {
+		mio_cat_eq_all_heavy_tank
+	}
+
+	research_categories = {
+		mio_cat_tech_heavy_armor_and_modules
+		armor
+	}
+
+	tree_header_text = {
+		text = SOV_mio_header_kirov_streamlined
+		x = 1
+	}
+
+	tree_header_text = {
+		text = SOV_mio_header_kirov_tankograd
+		x = 3
+	}
+
+	tree_header_text = {
+		text = SOV_mio_header_kirov_breakthrough
+		x = 5
+	}
+
+	tree_header_text = {
+		text = SOV_mio_header_kirov_variants
+		x = 8
+	}
+
 	initial_trait = {
-		limit_to_equipment_type = { heavy_tank_chassis } 
-		
-		equipment_bonus = {				
-					soft_attack = 0.1
-					hard_attack = 0.1
-					reliability = 0.1
+		name = SOV_mio_initial_kirov_plant
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.10
+		}
+
+		equipment_bonus = {
+			soft_attack = 0.04
+			hard_attack = 0.04
+			armor_value = 0.03
+			reliability = -0.02
+			build_cost_ic = 0.04
 		}
 	}
-	add_trait = {
-		name = mio_trait_heavy_tank_aa
-		token = trait1
-		icon = GFX_generic_mio_department_icon_tank_heavy_tank_aa
-		position = { x=1 y=0 }
-		limit_to_equipment_type = { heavy_tank_chassis  } 
-		equipment_bonus = {		
-					air_attack = 0.1		
+
+	# Mirrors USA Army Ordnance Heavy Tradeoff Funnel at slightly lower stats and IC cost:
+	# Economy (+12% SA/HA, -2% Rel, +7% IC) | Average (+16% SA/HA, +8.5% Armor, -8.5% Rel, +14.5% IC) | IS-3/D-25T Heavy (+20% SA/HA, +11% Armor, -15% Rel, +22% IC) (6 core + 3 variants = 9 max traits)
+	trait = {
+		token = SOV_kirov_v2k_heavy_diesel
+		name = SOV_kirov_v2k_heavy_diesel
+		icon = GFX_generic_mio_department_icon_tank_general_engine
+		position = { x = 2 y = 0 }
+
+		equipment_bonus = {
+			breakthrough = 0.04
+			reliability = -0.01
+			build_cost_ic = 0.02
 		}
-	
 	}
-	add_trait = {
-		name = mio_trait_heavy_td
-		token = trait2
+
+	trait = {
+		token = SOV_kirov_kv_is_turret_rings
+		name = SOV_kirov_kv_is_turret_rings
+		icon = GFX_generic_mio_department_icon_tank_general_weapons
+		position = { x = 4 y = 0 }
+
+		limit_to_equipment_type = { heavy_tank_chassis }
+
+		equipment_bonus = {
+			soft_attack = 0.03
+			hard_attack = 0.03
+			reliability = -0.02
+			build_cost_ic = 0.03
+		}
+	}
+
+	trait = {
+		token = SOV_kirov_kv1s_lightened_hulls
+		name = SOV_kirov_kv1s_lightened_hulls
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x = 1 y = 1 }
+
+		all_parents = { SOV_kirov_v2k_heavy_diesel SOV_kirov_kv_is_turret_rings }
+		mutually_exclusive = { SOV_kirov_is3_pike_nose }
+
+		equipment_bonus = {
+			armor_value = 0.01
+			reliability = 0.02
+			maximum_speed = 0.05
+			build_cost_ic = -0.02
+		}
+	}
+
+	trait = {
+		token = SOV_kirov_is3_pike_nose
+		name = SOV_kirov_is3_pike_nose
+		icon = GFX_generic_mio_department_icon_tank_heavy_tank_armor
+		position = { x = 5 y = 1 }
+
+		all_parents = { SOV_kirov_v2k_heavy_diesel SOV_kirov_kv_is_turret_rings }
+		mutually_exclusive = { SOV_kirov_kv1s_lightened_hulls }
+
+		equipment_bonus = {
+			armor_value = 0.06
+			hardness = 0.04
+			breakthrough = 0.03
+			reliability = -0.04
+			build_cost_ic = 0.06
+		}
+	}
+
+	trait = {
+		token = SOV_kirov_tankograd_forging
+		name = SOV_kirov_tankograd_forging
+		icon = GFX_generic_mio_trait_icon_armor_value
+		position = { x = 2 y = 2 }
+
+		any_parent = { SOV_kirov_kv1s_lightened_hulls SOV_kirov_is3_pike_nose }
+
+		equipment_bonus = {
+			soft_attack = 0.02
+			hard_attack = 0.02
+			armor_value = 0.02
+			reliability = -0.01
+			build_cost_ic = 0.02
+		}
+	}
+
+	trait = {
+		token = SOV_kirov_two_piece_ammunition
+		name = SOV_kirov_two_piece_ammunition
+		icon = GFX_generic_mio_trait_icon_hard_attack
+		position = { x = 4 y = 2 }
+
+		any_parent = { SOV_kirov_kv1s_lightened_hulls SOV_kirov_is3_pike_nose }
+
+		limit_to_equipment_type = { heavy_tank_chassis }
+
+		equipment_bonus = {
+			soft_attack = 0.03
+			hard_attack = 0.03
+			reliability = -0.01
+			build_cost_ic = 0.02
+		}
+	}
+
+	trait = {
+		token = SOV_kirov_chelyabinsk_rationalized
+		name = SOV_kirov_chelyabinsk_rationalized
+		icon = GFX_generic_mio_department_icon_tank_general_production
+		special_trait_background = yes
+		position = { x = 2 y = 3 }
+
+		all_parents = { SOV_kirov_tankograd_forging SOV_kirov_two_piece_ammunition }
+		mutually_exclusive = { SOV_kirov_122mm_d25t_ordnance }
+
+		equipment_bonus = {
+			build_cost_ic = -0.04
+			reliability = 0.03
+		}
+	}
+
+	trait = {
+		token = SOV_kirov_122mm_d25t_ordnance
+		name = SOV_kirov_122mm_d25t_ordnance
+		icon = GFX_generic_mio_trait_icon_ap_attack
+		special_trait_background = yes
+		position = { x = 4 y = 3 }
+
+		all_parents = { SOV_kirov_tankograd_forging SOV_kirov_two_piece_ammunition }
+		mutually_exclusive = { SOV_kirov_chelyabinsk_rationalized }
+
+		limit_to_equipment_type = { heavy_tank_chassis }
+
+		equipment_bonus = {
+			soft_attack = 0.08
+			hard_attack = 0.08
+			ap_attack = 0.12
+			breakthrough = 0.03
+			reliability = -0.04
+			build_cost_ic = 0.03
+		}
+	}
+
+	trait = {
+		token = SOV_kirov_isu122_td
+		name = SOV_kirov_isu122_td
 		icon = GFX_generic_mio_department_icon_tank_heavy_tank_at
-		position = { x=2 y=0 }
-		limit_to_equipment_type = { heavy_tank_destroyer_chassis } 
-		equipment_bonus = {		
-					hard_attack = 0.1 
-					ap_attack = 0.1 
-					soft_attack = -0.1  
+		position = { x = 8 y = 0 }
+
+		limit_to_equipment_type = { heavy_tank_destroyer_chassis }
+
+		equipment_bonus = {
+			hard_attack = 0.12
+			ap_attack = 0.15
+			soft_attack = -0.10
 		}
 	}
-	add_trait = {
-		name = mio_trait_heavy_spg
-		token = trait3
+
+	trait = {
+		token = SOV_kirov_isu152_zveroboy
+		name = SOV_kirov_isu152_zveroboy
 		icon = GFX_generic_mio_department_icon_tank_heavy_tank_spg
-		position = { x=3 y=0 }
-		limit_to_equipment_type = { heavy_tank_artillery_chassis } 
-		equipment_bonus = {	
-					soft_attack = 0.1
-					hard_attack = -0.1				
-					
+		special_trait_background = yes
+		position = { x = 8 y = 1 }
+
+		limit_to_equipment_type = {
+			heavy_tank_artillery_chassis
+			heavy_tank_rocket_chassis
 		}
-	
+
+		equipment_bonus = {
+			soft_attack = 0.15
+			breakthrough = 0.05
+			hard_attack = -0.10
+		}
+	}
+
+	trait = {
+		token = SOV_kirov_heavy_aa
+		name = SOV_kirov_heavy_aa
+		icon = GFX_generic_mio_department_icon_tank_heavy_tank_aa
+		position = { x = 8 y = 2 }
+
+		limit_to_equipment_type = { heavy_tank_aa_chassis }
+
+		equipment_bonus = {
+			air_attack = 0.20
+		}
 	}
 }
 
@@ -528,17 +1447,4 @@ SOV_tula_arms_plant_organization = {
 		original_tag = SOV
 	}
 }
-SOV_gaz_mot_organization = {
-	include = generic_motorized_mechanized_organization
-	icon = GFX_idea_gaz
-	allowed = {	
-		original_tag = SOV
-	}
-initial_trait = {
-		limit_to_equipment_type = { mechanized_equipment } 
-		
-		equipment_bonus = {				
-				build_cost_ic = -0.05
-			}
-	}
-}
+

@@ -2245,9 +2245,16 @@ focus = {
 	relative_position_id = SOV_progress_cult
 	cost = 5
 	completion_reward = {
-		custom_effect_tooltip = available_designer
-		show_ideas_tooltip = okmo
-    	}
+		if = {
+			limit = { has_dlc = "Arms Against Tyranny" }
+			custom_effect_tooltip = available_mio_tt
+			show_mio_tooltip = SOV_okmo_organization
+		}
+		else = {
+			custom_effect_tooltip = available_designer
+			show_ideas_tooltip = okmo
+		}
+	}
     }
 	
 focus = {

@@ -8,60 +8,7 @@
 
  #################### 
 
-
-ITA_fiat_organization = {
-	include = generic_tank_organization
-	icon = GFX_idea_fiat
-	allowed = {	
-		tag = ITA 
-	}
-	initial_trait = {
-		limit_to_equipment_type = { medium_tank_chassis } 
-		
-		equipment_bonus = {				
-					
-					reliability = 0.05
-					soft_attack = 0.1
-					hard_attack = 0.1
-			}
-	}
-	add_trait = {
-		name = mio_trait_medium_spg
-		token = trait1
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_spg
-		position = { x=1 y=0 }
-		limit_to_equipment_type = { medium_tank_artillery_chassis  } 
-		equipment_bonus = {
-					soft_attack = 0.05
-					hard_attack = -0.1				
-		}
-	
-	}
-	add_trait = {
-		name = mio_trait_medium_td
-		token = trait2
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_at
-		position = { x=2 y=0 }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis } 
-		equipment_bonus = {				
-					hard_attack = 0.05
-					soft_attack = -0.1
-		}
-	}
-	add_trait = {
-		name = mio_trait_medium_spaa
-		token = trait3
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_aa
-		position = { x=3 y=0 }
-		limit_to_equipment_type = { medium_tank_aa_chassis } 
-		equipment_bonus = {					
-					
-						air_attack = 0.1
-		}
-	
-	}
-	
-}
+# Italy uses German Tank MIOs (GER_organization.txt); FIAT serves as Motorized/Mechanized & Rocket Artillery MIO below.
 
 
 #####################
@@ -243,20 +190,236 @@ ITA_beretta_organization = {
 	available = {
 	}
 }
-ITA_lancia_organization = {
-	include = generic_motorized_mechanized_organization
-	icon = GFX_idea_lancia
-	allowed = {	 
-		tag = ITA 
+ITA_fiat_organization = {
+	icon = GFX_idea_fiat
+
+	allowed = {
+		tag = ITA
 	}
-	available = {
+
+	equipment_type = {
+		motorized_equipment
+		mechanized_equipment
+		motorized_rocket_equipment
 	}
+
+	research_categories = {
+		motorized_equipment
+		mot_rockets
+	}
+
+	tree_header_text = {
+		text = ITA_mio_header_fiat_carriers
+		x = 1
+	}
+
+	tree_header_text = {
+		text = ITA_mio_header_fiat_lingotto
+		x = 4
+	}
+
+	tree_header_text = {
+		text = ITA_mio_header_fiat_rockets
+		x = 7
+	}
+
 	initial_trait = {
-		limit_to_equipment_type = { mechanized_equipment } 
-		
-		equipment_bonus = {				
-				build_cost_ic = -0.05
+		name = ITA_mio_initial_fiat_lingotto
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.15
+		}
+
+		equipment_bonus = {
+			build_cost_ic = -0.05
+			breakthrough = 0.06
+			hardness = 0.04
+		}
+	}
+
+	# Front-Loaded 3-Tier (y=0..2) Mechanized & Rocket Arty Tree (similar power curve to Japan's Nissan: strong early punch, 6 core + 2 Rocket = 8 max traits, lower late-war scaling than Ford)
+	trait = {
+		token = ITA_fiat_autoprotetto_s37_carriers
+		name = ITA_fiat_autoprotetto_s37_carriers
+		icon = GFX_generic_mio_trait_icon_breakthrough
+		position = { x = 1 y = 0 }
+
+		limit_to_equipment_type = { mechanized_equipment }
+
+		equipment_bonus = {
+			breakthrough = 0.06
+			defense = 0.06
+			armor_value = 0.08
+		}
+	}
+
+	trait = {
+		token = ITA_fiat_sahariana_desert_filters
+		name = ITA_fiat_sahariana_desert_filters
+		icon = GFX_generic_mio_department_icon_tank_general_engine
+		position = { x = 1 y = 1 }
+
+		any_parent = { ITA_fiat_autoprotetto_s37_carriers }
+
+		limit_to_equipment_type = {
+			motorized_equipment
+			mechanized_equipment
+		}
+
+		equipment_bonus = {
+			maximum_speed = 0.10
+			fuel_consumption = -0.10
+		}
+	}
+
+	trait = {
+		token = ITA_fiat_spa_dovunque_suspension
+		name = ITA_fiat_spa_dovunque_suspension
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x = 1 y = 2 }
+
+		any_parent = { ITA_fiat_sahariana_desert_filters }
+
+		limit_to_equipment_type = {
+			mechanized_equipment
+			motorized_rocket_equipment
+		}
+
+		equipment_bonus = {
+			reliability = 0.05
+			defense = 0.03
+		}
+	}
+
+	trait = {
+		token = ITA_fiat_626_unified_cab_line
+		name = ITA_fiat_626_unified_cab_line
+		icon = GFX_generic_mio_department_icon_tank_general_production
+		position = { x = 4 y = 0 }
+
+		equipment_bonus = {
+			build_cost_ic = -0.04
+			reliability = 0.03
+		}
+	}
+
+	trait = {
+		token = ITA_fiat_celere_bersaglieri_mounts
+		name = ITA_fiat_celere_bersaglieri_mounts
+		icon = GFX_generic_mio_trait_icon_armor_value
+		position = { x = 3 y = 1 }
+
+		any_parent = { ITA_fiat_626_unified_cab_line }
+		mutually_exclusive = { ITA_fiat_via_balbia_convoy_trucks }
+
+		limit_to_equipment_type = { mechanized_equipment }
+
+		equipment_bonus = {
+			breakthrough = 0.05
+			hardness = 0.04
+			air_attack = 0.08
+			build_cost_ic = 0.04
+		}
+	}
+
+	trait = {
+		token = ITA_fiat_via_balbia_convoy_trucks
+		name = ITA_fiat_via_balbia_convoy_trucks
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x = 5 y = 1 }
+
+		any_parent = { ITA_fiat_626_unified_cab_line }
+		mutually_exclusive = { ITA_fiat_celere_bersaglieri_mounts }
+
+		equipment_bonus = {
+			build_cost_ic = -0.03
+			reliability = 0.04
+		}
+	}
+
+	trait = {
+		token = ITA_fiat_ansaldo_armored_shields
+		name = ITA_fiat_ansaldo_armored_shields
+		icon = GFX_generic_mio_trait_icon_defense
+		special_trait_background = yes
+		position = { x = 3 y = 2 }
+
+		parent = {
+			traits = {
+				ITA_fiat_sahariana_desert_filters
+				ITA_fiat_celere_bersaglieri_mounts
+				ITA_fiat_via_balbia_convoy_trucks
 			}
+			num_parents_needed = 2
+		}
+		mutually_exclusive = { ITA_fiat_mirafiori_mass_stamping }
+
+		limit_to_equipment_type = { mechanized_equipment }
+
+		equipment_bonus = {
+			defense = 0.05
+			armor_value = 0.04
+			build_cost_ic = 0.02
+		}
+	}
+
+	trait = {
+		token = ITA_fiat_mirafiori_mass_stamping
+		name = ITA_fiat_mirafiori_mass_stamping
+		icon = GFX_generic_mio_trait_icon_efficiency_gain
+		special_trait_background = yes
+		position = { x = 5 y = 2 }
+
+		parent = {
+			traits = {
+				ITA_fiat_sahariana_desert_filters
+				ITA_fiat_celere_bersaglieri_mounts
+				ITA_fiat_via_balbia_convoy_trucks
+			}
+			num_parents_needed = 2
+		}
+		mutually_exclusive = { ITA_fiat_ansaldo_armored_shields }
+
+		equipment_bonus = {
+			build_cost_ic = -0.02
+		}
+
+		production_bonus = {
+			production_efficiency_gain_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = ITA_fiat_autocannone_rocket_racks
+		name = ITA_fiat_autocannone_rocket_racks
+		icon = GFX_generic_mio_department_icon_tank_general_spg
+		position = { x = 7 y = 0 }
+
+		limit_to_equipment_type = { motorized_rocket_equipment }
+
+		equipment_bonus = {
+			soft_attack = 0.14
+			breakthrough = 0.06
+		}
+	}
+
+	trait = {
+		token = ITA_fiat_mobile_saturation_batteries
+		name = ITA_fiat_mobile_saturation_batteries
+		icon = GFX_generic_mio_trait_icon_soft_attack
+		special_trait_background = yes
+		position = { x = 7 y = 1 }
+
+		any_parent = { ITA_fiat_autocannone_rocket_racks }
+
+		limit_to_equipment_type = { motorized_rocket_equipment }
+
+		equipment_bonus = {
+			soft_attack = 0.06
+			defense = 0.05
+			reliability = -0.03
+			build_cost_ic = 0.02
+		}
 	}
 }
 

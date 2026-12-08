@@ -7,397 +7,956 @@
    ##    ##     ## ##   ### ##   ##  ##    ## 
    ##    ##     ## ##    ## ##    ##  ######  
 
-ENG_vauxhall_organization = {
-	include = generic_heavy_tank_organization
-	icon = GFX_idea_vauxhall
-	allowed = {	
-		or = {
-					original_TAG = ENG
-					original_TAG = FRA
-					original_TAG = CAN
-					original_TAG = AST
-					original_TAG = SAF
-					original_TAG = RAJ
-					original_TAG = NZL
-					original_TAG = MEX
-				}
-	
-		has_dlc = "Arms Against Tyranny"
-	}
-	initial_trait = {
-		limit_to_equipment_type = { heavy_tank_chassis } 
-		
-		equipment_bonus = {				
-					hard_attack = 0.1
-					soft_attack = 0.05
-					armor_value = 0.05
-			}
-	}
-	add_trait = {
-		name = mio_trait_heavy_spaa
-		token = trait1
-		icon = GFX_generic_mio_department_icon_tank_heavy_tank_aa
-		position = { x=1 y=0 }
-		limit_to_equipment_type = { heavy_tank_aa_chassis   } 
-		equipment_bonus = {		
-					air_attack = 0.1		
-		}
-	
-	}
-	add_trait = {
-		name = mio_trait_heavy_spg
-		token = trait2
-		icon = GFX_generic_mio_department_icon_tank_heavy_tank_spg
-		position = { x=2 y=0 }
-		limit_to_equipment_type = { heavy_tank_artillery_chassis   } 
-		equipment_bonus = {		
-					soft_attack = 0.1
-					hard_attack = -0.1
-		}
-	
-	}
-	add_trait = {
-		name = mio_trait_heavy_td
-		token = trait3
-		icon = GFX_generic_mio_department_icon_tank_heavy_tank_at
-		position = { x=3 y=0 }
-		limit_to_equipment_type = { heavy_tank_destroyer_chassis   } 
-		equipment_bonus = {		
-					hard_attack = 0.1
-					soft_attack = -0.05
-		}
-	
-	}
-}
-ENG_churchillgrad_eng_organization = {
-	include = generic_medium_tank_organization
-	icon = GFX_idea_churchillgrad
-	
-	
-	allowed = {	
-		or = {
-					original_TAG = ENG
-					original_TAG = FRA
-					original_TAG = CAN
-					original_TAG = AST
-					original_TAG = SAF
-					original_TAG = RAJ
-					original_TAG = NZL
-					original_TAG = MEX
-				}
-	}
-	
-	initial_trait = {
-		limit_to_equipment_type = { medium_tank_chassis } 
-		
-		equipment_bonus = {				
-					build_cost_ic = -0.05
-					soft_attack = 0.05
-					hard_attack = 0.05
-			}
-	}
-	add_trait = {
-		name = mio_trait_medium_spaa
-		token = trait1
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_aa
-		position = { x=1 y=0 }
-		limit_to_equipment_type = { medium_tank_aa_chassis   } 
-		equipment_bonus = {		
-					air_attack = 0.1		
-		}
-	
-	}
-	add_trait = {
-		name = mio_trait_medium_spg
-		token = trait2
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_spg
-		position = { x=2 y=0 }
-		limit_to_equipment_type = { medium_tank_artillery_chassis   } 
-		equipment_bonus = {		
-					soft_attack = 0.05
-					hard_attack = -0.05
-		}
-	
-	}
-	add_trait = {
-		name = mio_trait_medium_td
-		token = trait3
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_at
-		position = { x=3 y=0 }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis   } 
-		equipment_bonus = {		
-					hard_attack = 0.05
-					ap_attack = 0.15
-					soft_attack = -0.05	
-		}
-	
-	}
-}
-ENG_massachusetts_design_bureau_organization  = {
-	include = generic_medium_tank_organization
-	icon = GFX_idea_massachusetts_design_bureau
-	
-	
-	allowed = {	
-		or = {
-					original_TAG = ENG
-					original_TAG = FRA
-					original_TAG = CAN
-					original_TAG = AST
-					original_TAG = SAF
-					original_TAG = RAJ
-					original_TAG = NZL
-					original_TAG = MEX
-				}
-	}
-	initial_trait = {
-		limit_to_equipment_type = { medium_tank_chassis } 
-		
-		equipment_bonus = {				
-					build_cost_ic = -0.1
-			}
-	}
-	add_trait = {
-		name = mio_trait_medium_amphib
-		token = trait1
-		icon = GFX_generic_mio_department_icon_tank_medium_tank
-		position = { x=2 y=0 }
-		limit_to_equipment_type = { medium_tank_amphibious_chassis   } 
-		equipment_bonus = {							
-					build_cost_ic = -0.1	
-		}
-	
-	}
-}
-
-ENG_gloucestershire_diesel_factory_organization  = {
-	include = generic_mobile_tank_organization
+ENG_gloucestershire_diesel_factory_organization = {
 	icon = GFX_idea_gloucestershire_diesel_factory
-	
-	
-	allowed = {	
-		or = {
-					original_TAG = ENG
-					original_TAG = FRA
-					original_TAG = CAN
-					original_TAG = AST
-					original_TAG = SAF
-					original_TAG = RAJ
-					original_TAG = NZL
-					original_TAG = MEX
-				}
+
+	allowed = {
+		OR = {
+			original_TAG = ENG
+			original_TAG = FRA
+			original_TAG = CAN
+			original_TAG = AST
+			original_TAG = SAF
+			original_TAG = RAJ
+			original_TAG = NZL
+			original_TAG = MEX
+		}
 	}
+
+	equipment_type = {
+		mio_cat_eq_all_medium_tank
+	}
+
+	research_categories = {
+		mio_cat_tech_medium_armor_and_modules
+		armor
+	}
+
+	tree_header_text = {
+		text = ENG_mio_header_gloucester_protection
+		x = 1
+	}
+
+	tree_header_text = {
+		text = ENG_mio_header_gloucester_powerpack
+		x = 3
+	}
+
+	tree_header_text = {
+		text = ENG_mio_header_gloucester_ordnance
+		x = 5
+	}
+
+	tree_header_text = {
+		text = ENG_mio_header_gloucester_variants
+		x = 8
+	}
+
 	initial_trait = {
-		limit_to_equipment_type = { medium_tank_chassis } 
-		
-		equipment_bonus = {				
-					build_cost_ic = 0.05
-					hardness = 0.1
-					soft_attack = 0.1
-					hard_attack = 0.1
-			}
-	}
-	add_trait = {
-		name = mio_trait_medium_spaa
-		token = trait1
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_aa
-		position = { x=1 y=0 }
-		limit_to_equipment_type = { medium_tank_aa_chassis  } 
-		equipment_bonus = {					
-					air_attack = 0.2	
+		name = ENG_mio_initial_gloucester_diesel
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.10
 		}
-	
-	}
-	add_trait = {
-		name = mio_trait_medium_spg
-		token = trait2
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_spg
-		position = { x=2 y=0 }
-		limit_to_equipment_type = { medium_tank_artillery_chassis  } 
-		equipment_bonus = {			
-					soft_attack = 0.1	
+
+		equipment_bonus = {
+			reliability = 0.05
+			soft_attack = 0.05
+			hard_attack = 0.05
+			defense = 0.05
+			build_cost_ic = 0.03
 		}
-	
 	}
-	add_trait = {
-		name = mio_trait_medium_td
-		token = trait3
+
+	# Inverted Pyramid / Fan Topology: Central root (3,0) -> (1,1) & (5,1) -> Dual ME Capstones at y=2 (5 max core + 3 variants = 8 max traits)
+	trait = {
+		token = ENG_gloucester_diesel_powerpack
+		name = ENG_gloucester_diesel_powerpack
+		icon = GFX_generic_mio_department_icon_tank_general_engine
+		position = { x = 3 y = 0 }
+
+		equipment_bonus = {
+			reliability = 0.05
+			hardness = 0.05
+			build_cost_ic = 0.02
+		}
+	}
+
+	trait = {
+		token = ENG_gloucester_cast_hull_cheek
+		name = ENG_gloucester_cast_hull_cheek
+		icon = GFX_generic_mio_trait_icon_hardness
+		position = { x = 1 y = 1 }
+
+		any_parent = { ENG_gloucester_diesel_powerpack }
+
+		equipment_bonus = {
+			hardness = 0.05
+			armor_value = 0.06
+			defense = 0.05
+			build_cost_ic = 0.02
+		}
+	}
+
+	trait = {
+		token = ENG_gloucester_stabilized_ordnance
+		name = ENG_gloucester_stabilized_ordnance
+		icon = GFX_generic_mio_department_icon_tank_general_weapons
+		position = { x = 5 y = 1 }
+
+		any_parent = { ENG_gloucester_diesel_powerpack }
+
+		limit_to_equipment_type = { medium_tank_chassis }
+
+		equipment_bonus = {
+			soft_attack = 0.05
+			hard_attack = 0.05
+			breakthrough = 0.05
+			build_cost_ic = 0.02
+		}
+	}
+
+	trait = {
+		token = ENG_gloucester_applique_plates
+		name = ENG_gloucester_applique_plates
+		icon = GFX_generic_mio_trait_icon_armor_value
+		special_trait_background = yes
+		position = { x = 0 y = 2 }
+
+		any_parent = { ENG_gloucester_cast_hull_cheek }
+		mutually_exclusive = { ENG_gloucester_epicyclic_steering }
+
+		equipment_bonus = {
+			armor_value = 0.06
+			defense = 0.10
+			build_cost_ic = 0.01
+		}
+	}
+
+	trait = {
+		token = ENG_gloucester_epicyclic_steering
+		name = ENG_gloucester_epicyclic_steering
+		icon = GFX_generic_mio_trait_icon_maximum_speed
+		special_trait_background = yes
+		position = { x = 2 y = 2 }
+
+		any_parent = { ENG_gloucester_cast_hull_cheek }
+		mutually_exclusive = { ENG_gloucester_applique_plates }
+
+		equipment_bonus = {
+			breakthrough = 0.05
+			maximum_speed = 0.05
+		}
+	}
+
+	trait = {
+		token = ENG_gloucester_17pdr_sabot
+		name = ENG_gloucester_17pdr_sabot
+		icon = GFX_generic_mio_trait_icon_hard_attack
+		special_trait_background = yes
+		position = { x = 4 y = 2 }
+
+		any_parent = { ENG_gloucester_stabilized_ordnance }
+		mutually_exclusive = { ENG_gloucester_95mm_close_support }
+
+		limit_to_equipment_type = { medium_tank_chassis }
+
+		equipment_bonus = {
+			hard_attack = 0.07
+			soft_attack = 0.04
+			ap_attack = 0.10
+			build_cost_ic = 0.01
+		}
+	}
+
+	trait = {
+		token = ENG_gloucester_95mm_close_support
+		name = ENG_gloucester_95mm_close_support
+		icon = GFX_generic_mio_trait_icon_soft_attack
+		special_trait_background = yes
+		position = { x = 6 y = 2 }
+
+		any_parent = { ENG_gloucester_stabilized_ordnance }
+		mutually_exclusive = { ENG_gloucester_17pdr_sabot }
+
+		limit_to_equipment_type = { medium_tank_chassis }
+
+		equipment_bonus = {
+			soft_attack = 0.07
+			hard_attack = 0.04
+			breakthrough = 0.05
+			build_cost_ic = 0.01
+		}
+	}
+
+	trait = {
+		token = ENG_gloucester_firefly_achilles
+		name = ENG_gloucester_firefly_achilles
 		icon = GFX_generic_mio_department_icon_tank_medium_tank_at
-		position = { x=3 y=0 }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis  } 
-		equipment_bonus = {					
-					hard_attack = 0.1
-					ap_attack = 0.2
+		position = { x = 8 y = 0 }
+
+		limit_to_equipment_type = { medium_tank_destroyer_chassis }
+
+		equipment_bonus = {
+			hard_attack = 0.10
+			ap_attack = 0.20
+			soft_attack = -0.12
+			build_cost_ic = 0.03
 		}
-	
+	}
+
+	trait = {
+		token = ENG_gloucester_sexton_bishop
+		name = ENG_gloucester_sexton_bishop
+		icon = GFX_generic_mio_department_icon_tank_medium_tank_spg
+		position = { x = 8 y = 1 }
+
+		limit_to_equipment_type = {
+			medium_tank_artillery_chassis
+			medium_tank_rocket_chassis
+		}
+
+		equipment_bonus = {
+			soft_attack = 0.10
+			hard_attack = -0.12
+			build_cost_ic = 0.03
+		}
+	}
+
+	trait = {
+		token = ENG_gloucester_crusader_centaur_aa
+		name = ENG_gloucester_crusader_centaur_aa
+		icon = GFX_generic_mio_department_icon_tank_medium_tank_aa
+		position = { x = 8 y = 2 }
+
+		limit_to_equipment_type = { medium_tank_aa_chassis }
+
+		equipment_bonus = {
+			air_attack = 0.25
+		}
 	}
 }
 
-ENG_vickers_armstrong_eng_organization  = {
-	include = generic_mobile_tank_organization
-	icon = GFX_idea_generic_tank_manufacturer_2
-	
-	
-	allowed = {	
-		or = {
-					original_TAG = ENG
-					original_TAG = FRA
-					original_TAG = CAN
-					original_TAG = AST
-					original_TAG = SAF
-					original_TAG = RAJ
-					original_TAG = NZL
-					original_TAG = MEX
-					original_TAG = USA
-				}
-	}
-	
-	initial_trait = {
-		limit_to_equipment_type = { light_tank_chassis } 
-		
-		equipment_bonus = {				
-					maximum_speed = 0.1
-					soft_attack = 0.1
-			}
-	}
-	add_trait = {
-		name = mio_trait_light_spaa
-		token = trait1
-		icon = GFX_generic_mio_department_icon_tank_light_tank_aa
-		position = { x=1 y=0 }
-		limit_to_equipment_type = { light_tank_aa_chassis  } 
-		equipment_bonus = {			
-					air_attack = 0.1	
-		}
-	
-	}
-	add_trait = {
-		name = mio_trait_light_td
-		token = trait2
-		icon = GFX_generic_mio_department_icon_tank_light_tank_at
-		position = { x=2 y=0 }
-		limit_to_equipment_type = { light_tank_destroyer_chassis  } 
-		equipment_bonus = {			
-					hard_attack = 0.1
-					soft_attack = -0.1
-		}
-	
-	}
-	add_trait = {
-		name = mio_trait_light_spg
-		token = trait3
-		icon = GFX_generic_mio_department_icon_tank_light_tank_spg
-		position = { x=3 y=0 }
-		limit_to_equipment_type = { light_tank_artillery_chassis  } 
-		equipment_bonus = {				
-					soft_attack = 0.1
-		}
-	
-	}
-	add_trait = {
-		name = mio_trait_mech_spg
-		token = trait4
-		icon = GFX_generic_mio_department_icon_tank_general_spg
-		position = { x=4 y=0 }
-		limit_to_equipment_type = { mechanized_spg_equipment   } 
-		equipment_bonus = {			
-					#ap_attack=0.15
-					soft_attack = 0.1
-		}
-	
-	}
-	add_trait = {
-		name = mio_trait_mech_td
-		token = trait5
-		icon = GFX_generic_mio_department_icon_tank_general_at
-		position = { x=5 y=0 }
-		limit_to_equipment_type = { mechanized_td_equipment } 
-		equipment_bonus = {	
-					ap_attack=0.15
-					hard_attack = 0.1
-					soft_attack = -0.1	
-		}
-	}
-	add_trait = {
-		name = mio_trait_mech_spaa
-		token = trait6
-		icon = GFX_generic_mio_department_icon_tank_general_aa
-		position = { x=6 y=0 }
-		limit_to_equipment_type = { mechanized_aa_equipment } 
-		equipment_bonus = {					
-					air_attack = 0.1
-					maximum_speed = 0.05
-					
-		}
-	
-	}
-}
-
-#Benz has appeared, with no art
 ENG_Leyland_eng_organization = {
-	include = generic_medium_tank_organization
-	icon = GFX_idea_Leyland # TODO change
-	
-	
-	allowed = {	
-		or = {
-					original_TAG = ENG
-					original_TAG = FRA
-					original_TAG = CAN
-					original_TAG = AST
-					original_TAG = SAF
-					original_TAG = RAJ
-					original_TAG = NZL
-					original_TAG = MEX
-				}
-	}
-	initial_trait = {
-		limit_to_equipment_type = { medium_tank_chassis } 
-		
-		equipment_bonus = {			
-					maximum_speed = 0.05
-					soft_attack = 0.1
-					hard_attack = 0.05
-			}
-	}
-	add_trait = {
-		name = mio_trait_medium_spaa
-		token = trait1
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_aa
-		position = { x=1 y=0 }
-		limit_to_equipment_type = { medium_tank_aa_chassis  } 
-		equipment_bonus = {				
-					air_attack = 0.1
+	icon = GFX_idea_Leyland
+
+	allowed = {
+		OR = {
+			original_TAG = ENG
+			original_TAG = FRA
+			original_TAG = CAN
+			original_TAG = AST
+			original_TAG = SAF
+			original_TAG = RAJ
+			original_TAG = NZL
+			original_TAG = MEX
 		}
-	
-	}
-	add_trait = {
-		name = mio_trait_medium_spg
-		token = trait2
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_spg
-		position = { x=2 y=0 }
-		limit_to_equipment_type = { medium_tank_artillery_chassis  } 
-		equipment_bonus = {			
-					soft_attack = 0.1
-					hard_attack = -0.05
-		}
-	
-	}
-	add_trait = {
-		name = mio_trait_medium_td
-		token = trait3
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_at
-		position = { x=3 y=0 }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis  } 
-		equipment_bonus = {				
-					hard_attack = 0.1
-					soft_attack = -0.1
-					ap_attack = 0.15
-		}
-	
 	}
 
-	
+	equipment_type = {
+		mio_cat_eq_all_medium_tank
+	}
+
+	research_categories = {
+		mio_cat_tech_medium_armor_and_modules
+		armor
+	}
+
+	tree_header_text = {
+		text = ENG_mio_header_leyland_mass_line
+		x = 1
+	}
+
+	tree_header_text = {
+		text = ENG_mio_header_leyland_cruiser_line
+		x = 3
+	}
+
+	tree_header_text = {
+		text = ENG_mio_header_leyland_turrets
+		x = 5
+	}
+
+	tree_header_text = {
+		text = ENG_mio_header_leyland_variants
+		x = 8
+	}
+
+	initial_trait = {
+		name = ENG_mio_initial_leyland_consortium
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.10
+		}
+
+		equipment_bonus = {
+			reliability = 0.05
+			soft_attack = 0.04
+			hard_attack = 0.04
+		}
+	}
+
+	# Parallel Philosophy Ladder Topology: Immediate y=0 ME fork between 3-tier Cheap Shadow Factory track (x=1)
+	# and 3-tier Balanced Cruiser track (x=3), bridged into a shared 2-tier Turret track (x=5) (5 max core + 3 variants = 8 max traits)
+	trait = {
+		token = ENG_leyland_shadow_factory_tooling
+		name = ENG_leyland_shadow_factory_tooling
+		icon = GFX_generic_mio_department_icon_tank_general_production
+		position = { x = 1 y = 0 }
+
+		mutually_exclusive = { ENG_leyland_christie_cruiser_chassis }
+
+		equipment_bonus = {
+			build_cost_ic = -0.04
+		}
+
+		production_bonus = {
+			production_efficiency_gain_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = ENG_leyland_simplified_riveted_hulls
+		name = ENG_leyland_simplified_riveted_hulls
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x = 1 y = 1 }
+
+		any_parent = { ENG_leyland_shadow_factory_tooling }
+
+		equipment_bonus = {
+			build_cost_ic = -0.04
+			defense = 0.05
+			maximum_speed = -0.05
+		}
+	}
+
+	trait = {
+		token = ENG_leyland_assembly_standardization
+		name = ENG_leyland_assembly_standardization
+		icon = GFX_generic_mio_trait_icon_production_capacity
+		special_trait_background = yes
+		position = { x = 1 y = 2 }
+
+		any_parent = { ENG_leyland_simplified_riveted_hulls }
+
+		equipment_bonus = {
+			build_cost_ic = -0.02
+		}
+
+		production_bonus = {
+			production_capacity_factor = 0.05
+			production_resource_penalty_factor = -0.10
+		}
+	}
+
+	trait = {
+		token = ENG_leyland_christie_cruiser_chassis
+		name = ENG_leyland_christie_cruiser_chassis
+		icon = GFX_generic_mio_trait_icon_maximum_speed
+		position = { x = 3 y = 0 }
+
+		mutually_exclusive = { ENG_leyland_shadow_factory_tooling }
+
+		equipment_bonus = {
+			maximum_speed = 0.05
+			breakthrough = 0.05
+			build_cost_ic = 0.01
+		}
+	}
+
+	trait = {
+		token = ENG_leyland_meteor_powerplant
+		name = ENG_leyland_meteor_powerplant
+		icon = GFX_generic_mio_department_icon_tank_general_engine
+		position = { x = 3 y = 1 }
+
+		any_parent = { ENG_leyland_christie_cruiser_chassis }
+
+		equipment_bonus = {
+			maximum_speed = 0.05
+			reliability = 0.05
+			armor_value = 0.05
+			build_cost_ic = 0.02
+		}
+	}
+
+	trait = {
+		token = ENG_leyland_centurion_universal_concept
+		name = ENG_leyland_centurion_universal_concept
+		icon = GFX_generic_mio_department_icon_tank_medium_tank
+		special_trait_background = yes
+		position = { x = 3 y = 2 }
+
+		any_parent = { ENG_leyland_meteor_powerplant }
+
+		limit_to_equipment_type = { medium_tank_chassis }
+
+		equipment_bonus = {
+			soft_attack = 0.04
+			hard_attack = 0.04
+			breakthrough = 0.05
+			build_cost_ic = 0.01
+		}
+	}
+
+	trait = {
+		token = ENG_leyland_6pdr_75mm_mounts
+		name = ENG_leyland_6pdr_75mm_mounts
+		icon = GFX_generic_mio_department_icon_tank_general_weapons
+		position = { x = 5 y = 0 }
+
+		limit_to_equipment_type = { medium_tank_chassis }
+
+		equipment_bonus = {
+			soft_attack = 0.03
+			hard_attack = 0.03
+			ap_attack = 0.05
+		}
+	}
+
+	trait = {
+		token = ENG_leyland_besa_coaxial_fire_control
+		name = ENG_leyland_besa_coaxial_fire_control
+		icon = GFX_generic_mio_trait_icon_defense
+		position = { x = 5 y = 2 }
+
+		parent = {
+			traits = {
+				ENG_leyland_6pdr_75mm_mounts
+				ENG_leyland_simplified_riveted_hulls
+				ENG_leyland_meteor_powerplant
+			}
+			num_parents_needed = 2
+		}
+
+		limit_to_equipment_type = { medium_tank_chassis }
+
+		equipment_bonus = {
+			soft_attack = 0.03
+			hard_attack = 0.03
+			defense = 0.05
+		}
+	}
+
+	trait = {
+		token = ENG_leyland_archer_avenger_td
+		name = ENG_leyland_archer_avenger_td
+		icon = GFX_generic_mio_department_icon_tank_medium_tank_at
+		position = { x = 8 y = 0 }
+
+		limit_to_equipment_type = { medium_tank_destroyer_chassis }
+
+		equipment_bonus = {
+			hard_attack = 0.08
+			ap_attack = 0.15
+			soft_attack = -0.08
+		}
+	}
+
+	trait = {
+		token = ENG_leyland_ram_sexton_spg
+		name = ENG_leyland_ram_sexton_spg
+		icon = GFX_generic_mio_department_icon_tank_medium_tank_spg
+		position = { x = 8 y = 1 }
+
+		limit_to_equipment_type = {
+			medium_tank_artillery_chassis
+			medium_tank_rocket_chassis
+		}
+
+		equipment_bonus = {
+			soft_attack = 0.08
+			hard_attack = -0.08
+		}
+	}
+
+	trait = {
+		token = ENG_leyland_skink_aa
+		name = ENG_leyland_skink_aa
+		icon = GFX_generic_mio_department_icon_tank_medium_tank_aa
+		position = { x = 8 y = 2 }
+
+		limit_to_equipment_type = { medium_tank_aa_chassis }
+
+		equipment_bonus = {
+			air_attack = 0.15
+		}
+	}
+}
+
+ENG_vauxhall_organization = {
+	icon = GFX_idea_vauxhall
+
+	allowed = {
+		OR = {
+			original_TAG = ENG
+			original_TAG = FRA
+			original_TAG = CAN
+			original_TAG = AST
+			original_TAG = SAF
+			original_TAG = RAJ
+			original_TAG = NZL
+			original_TAG = MEX
+		}
+	}
+
+	equipment_type = {
+		mio_cat_eq_all_heavy_tank
+	}
+
+	research_categories = {
+		mio_cat_tech_heavy_armor_and_modules
+		armor
+	}
+
+	tree_header_text = {
+		text = ENG_mio_header_vauxhall_suspension
+		x = 1
+	}
+
+	tree_header_text = {
+		text = ENG_mio_header_vauxhall_casting
+		x = 3
+	}
+
+	tree_header_text = {
+		text = ENG_mio_header_vauxhall_turrets
+		x = 5
+	}
+
+	tree_header_text = {
+		text = ENG_mio_header_vauxhall_variants
+		x = 8
+	}
+
+	initial_trait = {
+		name = ENG_mio_initial_vauxhall_luton
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.10
+		}
+
+		equipment_bonus = {
+			reliability = 0.05
+			armor_value = 0.05
+			hard_attack = 0.04
+			soft_attack = 0.04
+		}
+	}
+
+	# 3-Column Interlocking Stepper Topology: (1,0) & (5,0) feed (1,1), (3,1), (5,1), which all lock into Dual ME Capstones (6 max core + 3 variants = 9 max traits)
+	trait = {
+		token = ENG_vauxhall_bedford_twin_six
+		name = ENG_vauxhall_bedford_twin_six
+		icon = GFX_generic_mio_department_icon_tank_general_engine
+		position = { x = 1 y = 0 }
+
+		equipment_bonus = {
+			reliability = 0.05
+			defense = 0.05
+		}
+	}
+
+	trait = {
+		token = ENG_vauxhall_all_round_cast_turret
+		name = ENG_vauxhall_all_round_cast_turret
+		icon = GFX_generic_mio_department_icon_tank_general_weapons
+		position = { x = 5 y = 0 }
+
+		limit_to_equipment_type = { heavy_tank_chassis }
+
+		equipment_bonus = {
+			soft_attack = 0.04
+			hard_attack = 0.04
+			build_cost_ic = 0.01
+		}
+	}
+
+	trait = {
+		token = ENG_vauxhall_long_track_bogies
+		name = ENG_vauxhall_long_track_bogies
+		icon = GFX_generic_mio_trait_icon_breakthrough
+		position = { x = 1 y = 1 }
+
+		any_parent = { ENG_vauxhall_bedford_twin_six }
+
+		equipment_bonus = {
+			breakthrough = 0.05
+			defense = 0.05
+		}
+	}
+
+	trait = {
+		token = ENG_vauxhall_heavy_frontal_casting
+		name = ENG_vauxhall_heavy_frontal_casting
+		icon = GFX_generic_mio_department_icon_tank_heavy_tank_armor
+		position = { x = 3 y = 1 }
+
+		any_parent = { ENG_vauxhall_bedford_twin_six ENG_vauxhall_all_round_cast_turret }
+
+		equipment_bonus = {
+			armor_value = 0.07
+			hardness = 0.04
+			build_cost_ic = 0.01
+		}
+	}
+
+	trait = {
+		token = ENG_vauxhall_ordnance_qf_75_17pdr
+		name = ENG_vauxhall_ordnance_qf_75_17pdr
+		icon = GFX_generic_mio_trait_icon_ap_attack
+		position = { x = 5 y = 1 }
+
+		any_parent = { ENG_vauxhall_all_round_cast_turret }
+
+		limit_to_equipment_type = { heavy_tank_chassis }
+
+		equipment_bonus = {
+			hard_attack = 0.04
+			soft_attack = 0.03
+			ap_attack = 0.08
+			build_cost_ic = 0.01
+		}
+	}
+
+	trait = {
+		token = ENG_vauxhall_churchill_rework_program
+		name = ENG_vauxhall_churchill_rework_program
+		icon = GFX_generic_mio_department_icon_tank_general_production
+		special_trait_background = yes
+		position = { x = 2 y = 2 }
+
+		all_parents = {
+			ENG_vauxhall_long_track_bogies
+			ENG_vauxhall_heavy_frontal_casting
+			ENG_vauxhall_ordnance_qf_75_17pdr
+		}
+		mutually_exclusive = { ENG_vauxhall_black_prince_program }
+
+		equipment_bonus = {
+			build_cost_ic = -0.03
+			soft_attack = 0.03
+			breakthrough = 0.05
+		}
+	}
+
+	trait = {
+		token = ENG_vauxhall_black_prince_program
+		name = ENG_vauxhall_black_prince_program
+		icon = GFX_generic_mio_trait_icon_hard_attack
+		special_trait_background = yes
+		position = { x = 4 y = 2 }
+
+		all_parents = {
+			ENG_vauxhall_long_track_bogies
+			ENG_vauxhall_heavy_frontal_casting
+			ENG_vauxhall_ordnance_qf_75_17pdr
+		}
+		mutually_exclusive = { ENG_vauxhall_churchill_rework_program }
+
+		equipment_bonus = {
+			hard_attack = 0.04
+			armor_value = 0.03
+			breakthrough = 0.05
+			ap_attack = 0.05
+		}
+	}
+
+	trait = {
+		token = ENG_vauxhall_tortoise_at
+		name = ENG_vauxhall_tortoise_at
+		icon = GFX_generic_mio_department_icon_tank_heavy_tank_at
+		special_trait_background = yes
+		position = { x = 8 y = 0 }
+
+		limit_to_equipment_type = { heavy_tank_destroyer_chassis }
+
+		equipment_bonus = {
+			hard_attack = 0.10
+			ap_attack = 0.15
+			soft_attack = -0.10
+		}
+	}
+
+	trait = {
+		token = ENG_vauxhall_churchill_avre
+		name = ENG_vauxhall_churchill_avre
+		icon = GFX_generic_mio_department_icon_tank_heavy_tank_spg
+		position = { x = 8 y = 1 }
+
+		limit_to_equipment_type = {
+			heavy_tank_artillery_chassis
+			heavy_tank_rocket_chassis
+		}
+
+		equipment_bonus = {
+			soft_attack = 0.12
+			breakthrough = 0.05
+			hard_attack = -0.10
+		}
+	}
+
+	trait = {
+		token = ENG_vauxhall_heavy_aa
+		name = ENG_vauxhall_heavy_aa
+		icon = GFX_generic_mio_department_icon_tank_heavy_tank_aa
+		position = { x = 8 y = 2 }
+
+		limit_to_equipment_type = { heavy_tank_aa_chassis }
+
+		equipment_bonus = {
+			air_attack = 0.20
+		}
+	}
+}
+
+ENG_vickers_armstrong_eng_organization = {
+	icon = GFX_idea_generic_tank_manufacturer_2
+
+	allowed = {
+		OR = {
+			original_TAG = ENG
+			original_TAG = FRA
+			original_TAG = CAN
+			original_TAG = AST
+			original_TAG = SAF
+			original_TAG = RAJ
+			original_TAG = NZL
+			original_TAG = MEX
+		}
+	}
+
+	equipment_type = {
+		mio_cat_eq_all_light_tank
+		mechanized_equipment
+	}
+
+	research_categories = {
+		mio_cat_tech_light_armor_and_modules
+		motorized_equipment
+	}
+
+	tree_header_text = {
+		text = ENG_mio_header_vickers_chassis
+		x = 1
+	}
+
+	tree_header_text = {
+		text = ENG_mio_header_vickers_light_variants
+		x = 5
+	}
+
+	tree_header_text = {
+		text = ENG_mio_header_vickers_carrier_variants
+		x = 8
+	}
+
+	initial_trait = {
+		name = ENG_mio_initial_vickers_vauxhall_motors
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.10
+		}
+
+		production_bonus = {
+			production_conversion_speed_factor = 0.15
+		}
+
+		equipment_bonus = {
+			build_cost_ic = -0.05
+			maximum_speed = 0.05
+		}
+	}
+
+	# Double-Diamond / Hourglass Topology: (0,0)|(2,0) ME -> (1,1) Hub -> (0,2)|(2,2) ME (3 max core + 3 light + 3 mech = 9 max traits)
+	trait = {
+		token = ENG_vickers_standardized_drivetrains
+		name = ENG_vickers_standardized_drivetrains
+		icon = GFX_generic_mio_department_icon_tank_general_production
+		position = { x = 0 y = 0 }
+
+		mutually_exclusive = { ENG_vickers_horstmann_bogies }
+
+		equipment_bonus = {
+			build_cost_ic = -0.03
+			reliability = 0.05
+		}
+
+		production_bonus = {
+			production_efficiency_gain_factor = 0.10
+		}
+	}
+
+	trait = {
+		token = ENG_vickers_horstmann_bogies
+		name = ENG_vickers_horstmann_bogies
+		icon = GFX_generic_mio_trait_icon_maximum_speed
+		position = { x = 2 y = 0 }
+
+		mutually_exclusive = { ENG_vickers_standardized_drivetrains }
+
+		equipment_bonus = {
+			maximum_speed = 0.08
+			reliability = 0.05
+		}
+	}
+
+	trait = {
+		token = ENG_vickers_modular_hull_jigs
+		name = ENG_vickers_modular_hull_jigs
+		icon = GFX_generic_mio_department_icon_tank_general_conversion
+		position = { x = 1 y = 1 }
+
+		any_parent = { ENG_vickers_standardized_drivetrains ENG_vickers_horstmann_bogies }
+
+		equipment_bonus = {
+			build_cost_ic = -0.02
+		}
+
+		production_bonus = {
+			production_conversion_speed_factor = 0.20
+		}
+	}
+
+	trait = {
+		token = ENG_vickers_kangaroo_carriers
+		name = ENG_vickers_kangaroo_carriers
+		icon = GFX_generic_mio_trait_icon_defense
+		special_trait_background = yes
+		position = { x = 0 y = 2 }
+
+		any_parent = { ENG_vickers_modular_hull_jigs }
+		mutually_exclusive = { ENG_vickers_tetrarch_recon_doctrine }
+
+		limit_to_equipment_type = {
+			mechanized_equipment
+			mechanized_amphibious_chassis
+		}
+
+		equipment_bonus = {
+			defense = 0.10
+			armor_value = 0.10
+			hardness = 0.05
+			build_cost_ic = 0.075
+		}
+	}
+
+	trait = {
+		token = ENG_vickers_tetrarch_recon_doctrine
+		name = ENG_vickers_tetrarch_recon_doctrine
+		icon = GFX_generic_mio_trait_icon_soft_attack
+		special_trait_background = yes
+		position = { x = 2 y = 2 }
+
+		any_parent = { ENG_vickers_modular_hull_jigs }
+		mutually_exclusive = { ENG_vickers_kangaroo_carriers }
+
+		limit_to_equipment_type = {
+			light_tank_chassis
+			light_tank_artillery_chassis
+			light_tank_destroyer_chassis
+			light_tank_aa_chassis
+			light_tank_amphibious_chassis
+			light_tank_flame_chassis
+			light_tank_rocket_chassis
+			amphibious_tank_chassis
+		}
+
+		equipment_bonus = {
+			soft_attack = 0.12
+			breakthrough = 0.06
+		}
+	}
+
+	trait = {
+		token = ENG_vickers_light_spg
+		name = ENG_vickers_light_spg
+		icon = GFX_generic_mio_department_icon_tank_light_tank_spg
+		position = { x = 5 y = 0 }
+
+		limit_to_equipment_type = {
+			light_tank_artillery_chassis
+			light_tank_rocket_chassis
+		}
+
+		equipment_bonus = {
+			soft_attack = 0.10
+		}
+	}
+
+	trait = {
+		token = ENG_vickers_light_td
+		name = ENG_vickers_light_td
+		icon = GFX_generic_mio_department_icon_tank_light_tank_at
+		position = { x = 5 y = 1 }
+
+		limit_to_equipment_type = { light_tank_destroyer_chassis }
+
+		equipment_bonus = {
+			hard_attack = 0.10
+			ap_attack = 0.15
+			soft_attack = -0.10
+		}
+	}
+
+	trait = {
+		token = ENG_vickers_light_spaa
+		name = ENG_vickers_light_spaa
+		icon = GFX_generic_mio_department_icon_tank_light_tank_aa
+		position = { x = 5 y = 2 }
+
+		limit_to_equipment_type = { light_tank_aa_chassis }
+
+		equipment_bonus = {
+			air_attack = 0.15
+			maximum_speed = 0.05
+		}
+	}
+
+	trait = {
+		token = ENG_vickers_mech_spg
+		name = ENG_vickers_mech_spg
+		icon = GFX_generic_mio_department_icon_tank_general_spg
+		position = { x = 8 y = 0 }
+
+		limit_to_equipment_type = {
+			mechanized_spg_equipment
+			mechanized_assault_gun_equipment
+		}
+
+		equipment_bonus = {
+			soft_attack = 0.10
+		}
+	}
+
+	trait = {
+		token = ENG_vickers_mech_td
+		name = ENG_vickers_mech_td
+		icon = GFX_generic_mio_department_icon_tank_general_at
+		position = { x = 8 y = 1 }
+
+		limit_to_equipment_type = { mechanized_td_equipment }
+
+		equipment_bonus = {
+			hard_attack = 0.10
+			ap_attack = 0.15
+			soft_attack = -0.10
+		}
+	}
+
+	trait = {
+		token = ENG_vickers_mech_spaa
+		name = ENG_vickers_mech_spaa
+		icon = GFX_generic_mio_department_icon_tank_general_aa
+		position = { x = 8 y = 2 }
+
+		limit_to_equipment_type = { mechanized_aa_equipment }
+
+		equipment_bonus = {
+			air_attack = 0.15
+			maximum_speed = 0.05
+		}
+	}
 }
 
 
@@ -567,28 +1126,4 @@ ENG_royal_arsenal_organization = {
 		has_dlc = "Arms Against Tyranny"
 	}
 }
-ENG_vauxhall_mot_organization = {
-	include = generic_motorized_mechanized_organization
-	icon = GFX_idea_vauxhall
-	allowed = {	
-		or = {
-					original_TAG = ENG
-					original_TAG = FRA
-					original_TAG = CAN
-					original_TAG = AST
-					original_TAG = SAF
-					original_TAG = RAJ
-					original_TAG = NZL
-					original_TAG = MEX
-				}
-	
-		has_dlc = "Arms Against Tyranny"
-	}
-	initial_trait = {
-		limit_to_equipment_type = { mechanized_equipment } 
-		
-		equipment_bonus = {				
-				build_cost_ic = -0.05
-		}
-	}
-}	
+

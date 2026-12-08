@@ -1417,6 +1417,18 @@ focus = {
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		completion_reward = {
 		    add_timed_idea = {idea=GER_panther_program days=60}
+			if = {
+				limit = { has_dlc = "Arms Against Tyranny" }
+				custom_effect_tooltip = available_mio_tt
+				show_mio_tooltip = GER_man_organization
+				mio:GER_man_organization = {
+					add_mio_size = 3
+				}
+			}
+			else = {
+				custom_effect_tooltip = available_designer
+				show_ideas_tooltip = GER_MAN
+			}
 		}
 	}
 	focus = {
@@ -1958,6 +1970,18 @@ focus = {
 			}
 			annex_country = { target = AUS transfer_troops = yes }
 			set_country_flag = AUS_annexed
+			if = {
+				limit = { has_dlc = "Arms Against Tyranny" }
+				custom_effect_tooltip = available_mio_tt
+				show_mio_tooltip = GER_nibelungenwerke_organization
+				mio:GER_nibelungenwerke_organization = {
+					add_mio_size = 1
+				}
+			}
+			else = {
+				custom_effect_tooltip = available_designer
+				show_ideas_tooltip = nibelungenwerke
+			}
 			USA = {
 				set_country_flag = { flag = USA_anschluss_window days = 60 value = 1 }
 			}

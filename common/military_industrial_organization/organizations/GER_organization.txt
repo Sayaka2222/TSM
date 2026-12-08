@@ -12,551 +12,1425 @@
 
 
 GER_krupp_organization = {
-	include = generic_medium_tank_organization 
 	icon = GFX_idea_krupp_tank
-	
-	
-	allowed = {	
-		or = {
-					original_TAG = GER
-					original_TAG = ITA
-					original_TAG = SPR
-					original_TAG = BUL
-					original_TAG = ROM
-					original_TAG = MAN
-					original_TAG = HUN
-					original_TAG = SIA
-					original_TAG = JAP
-					original_TAG = YUG		
-				}
-	}
-	
-	visible={FROM={OR={NOT={original_tag=JAP} has_completed_focus=JAP_armored_divisions}}}
-	initial_trait = {
-		limit_to_equipment_type = { medium_tank_chassis } 
-		
-		equipment_bonus = {
-				
-					reliability = 0.1
-					soft_attack = 0.15
-					hard_attack = 0.15
-					armor_value = 0.05
-					hardness = 0.05
-					build_cost_ic = 0.1	
-			}
-	}
-	add_trait = {
-		name = mio_trait_medium_spaa
-		token = trait1
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_aa
-		position = { x=1 y=0 }
-		limit_to_equipment_type = { medium_tank_aa_chassis  } 
-		equipment_bonus = {
-					air_attack = 0.2
+
+	allowed = {
+		OR = {
+			original_TAG = GER
+			original_TAG = ITA
+			original_TAG = SPR
+			original_TAG = BUL
+			original_TAG = ROM
+			original_TAG = MAN
+			original_TAG = HUN
+			original_TAG = SIA
+			original_TAG = JAP
+			original_TAG = YUG
 		}
-	
 	}
-	add_trait = {
-		name = mio_trait_medium_td
-		token = trait2
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_at
-		position = { x=2 y=0 }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis } 
+
+	visible = {
+		FROM = {
+			OR = {
+				NOT = { original_tag = JAP }
+				has_completed_focus = JAP_armored_divisions
+			}
+		}
 	}
-	add_trait = {
-		name = mio_trait_medium_spaa
-		token = trait3
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_aa
-		position = { x=3 y=0 }
-		limit_to_equipment_type = { medium_tank_aa_chassis } 
-	
+
+	equipment_type = {
+		mio_cat_eq_all_light_tank
+		mio_cat_eq_all_medium_tank
+		mio_cat_eq_all_heavy_tank
+	}
+
+	research_categories = {
+		mio_cat_tech_light_armor_and_modules
+		mio_cat_tech_medium_armor_and_modules
+		mio_cat_tech_heavy_armor_and_modules
+		armor
+	}
+
+	tree_header_text = {
+		text = GER_mio_header_chassis_and_production
+		x = 1
+	}
+
+	tree_header_text = {
+		text = GER_mio_header_ordnance_and_metallurgy
+		x = 5
+	}
+
+	tree_header_text = {
+		text = GER_mio_header_variant_conversions
+		x = 8
+	}
+
+	initial_trait = {
+		name = GER_mio_initial_krupp_steel_ordnance
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.10
+		}
+
+		equipment_bonus = {
+			reliability = 0.05
+			soft_attack = 0.05
+			hard_attack = 0.05
+			armor_value = 0.05
+		}
+	}
+
+	trait = {
+		token = GER_krupp_standardized_casting
+		name = GER_krupp_standardized_casting
+		icon = GFX_generic_mio_department_icon_tank_general_production
+		position = { x = 1 y = 0 }
+
+		equipment_bonus = {
+			reliability = 0.05
+		}
+
+		production_bonus = {
+			production_efficiency_gain_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = GER_krupp_mass_production_jigs
+		name = GER_krupp_mass_production_jigs
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
+		position = { x = 0 y = 1 }
+
+		any_parent = { GER_krupp_standardized_casting }
+		mutually_exclusive = { GER_krupp_cemented_steel }
+
+		equipment_bonus = {
+			build_cost_ic = -0.02
+		}
+
+		production_bonus = {
+			production_resource_penalty_factor = -0.10
+		}
+	}
+
+	trait = {
+		token = GER_krupp_cemented_steel
+		name = GER_krupp_cemented_steel
+		icon = GFX_generic_mio_trait_icon_armor_value
+		position = { x = 2 y = 1 }
+
+		any_parent = { GER_krupp_standardized_casting }
+		mutually_exclusive = { GER_krupp_mass_production_jigs }
+
+		equipment_bonus = {
+			armor_value = 0.05
+			hardness = 0.05
+			build_cost_ic = 0.03
+		}
+	}
+
+	trait = {
+		token = GER_krupp_reinforced_drive_gears
+		name = GER_krupp_reinforced_drive_gears
+		icon = GFX_generic_mio_department_icon_tank_general_engine
+		position = { x = 1 y = 2 }
+
+		any_parent = { GER_krupp_mass_production_jigs GER_krupp_cemented_steel }
+
+		equipment_bonus = {
+			breakthrough = 0.03
+			maximum_speed = 0.05
+		}
+	}
+
+	trait = {
+		token = GER_krupp_gunner_sights
+		name = GER_krupp_gunner_sights
+		icon = GFX_generic_mio_department_icon_tank_general_weapons
+		position = { x = 5 y = 0 }
+
+		limit_to_equipment_type = {
+			light_tank_chassis
+			medium_tank_chassis
+			heavy_tank_chassis
+		}
+
+		equipment_bonus = {
+			soft_attack = 0.04
+			hard_attack = 0.04
+			build_cost_ic = 0.02
+		}
+	}
+
+	trait = {
+		token = GER_krupp_universal_kwk_breech
+		name = GER_krupp_universal_kwk_breech
+		icon = GFX_generic_mio_trait_icon_ap_attack
+		position = { x = 5 y = 2 }
+
+		any_parent = { GER_krupp_gunner_sights }
+
+		limit_to_equipment_type = {
+			light_tank_chassis
+			medium_tank_chassis
+			heavy_tank_chassis
+		}
+
+		equipment_bonus = {
+			soft_attack = 0.05
+			hard_attack = 0.05
+			ap_attack = 0.10
+		}
+	}
+
+	trait = {
+		token = GER_krupp_essen_industrial_complex
+		name = GER_krupp_essen_industrial_complex
+		icon = GFX_generic_mio_trait_icon_production_capacity
+		special_trait_background = yes
+		position = { x = 3 y = 3 }
+
+		all_parents = { GER_krupp_reinforced_drive_gears GER_krupp_universal_kwk_breech }
+
+		equipment_bonus = {
+			breakthrough = 0.03
+		}
+
+		production_bonus = {
+			production_capacity_factor = 0.05
+		}
+	}
+
+	trait = {
+		token = GER_krupp_pak_on_chassis
+		name = GER_krupp_pak_on_chassis
+		icon = GFX_generic_mio_department_icon_tank_general_at
+		position = { x = 8 y = 0 }
+
+		limit_to_equipment_type = {
+			light_tank_destroyer_chassis
+			medium_tank_destroyer_chassis
+			heavy_tank_destroyer_chassis
+		}
+
+		equipment_bonus = {
+			hard_attack = 0.08
+			ap_attack = 0.15
+			soft_attack = -0.10
+		}
+	}
+
+	trait = {
+		token = GER_krupp_stug_howitzers
+		name = GER_krupp_stug_howitzers
+		icon = GFX_generic_mio_department_icon_tank_general_spg
+		position = { x = 8 y = 1 }
+
+		limit_to_equipment_type = {
+			light_tank_artillery_chassis
+			medium_tank_artillery_chassis
+			heavy_tank_artillery_chassis
+			light_tank_rocket_chassis
+			medium_tank_rocket_chassis
+			heavy_tank_rocket_chassis
+		}
+
+		equipment_bonus = {
+			soft_attack = 0.10
+			hard_attack = -0.10
+		}
+	}
+
+	trait = {
+		token = GER_krupp_flakpanzer_mounts
+		name = GER_krupp_flakpanzer_mounts
+		icon = GFX_generic_mio_department_icon_tank_general_aa
+		position = { x = 8 y = 2 }
+
+		limit_to_equipment_type = {
+			light_tank_aa_chassis
+			medium_tank_aa_chassis
+			heavy_tank_aa_chassis
+		}
+
+		equipment_bonus = {
+			air_attack = 0.20
+		}
 	}
 }
 
 GER_nibelungenwerke_organization = {
-	include = generic_medium_tank_organization 
 	icon = GFX_idea_nibelungenwerke
-	
-	allowed = {	
-		or = {
-					original_TAG = GER
-					original_TAG = ITA
-					original_TAG = SPR
-					original_TAG = BUL
-					original_TAG = ROM
-					original_TAG = MAN
-					original_TAG = HUN
-					original_TAG = SIA
-					original_TAG = JAP
-					original_TAG = YUG
-				}
+
+	allowed = {
+		OR = {
+			original_TAG = GER
+			original_TAG = ITA
+			original_TAG = SPR
+			original_TAG = BUL
+			original_TAG = ROM
+			original_TAG = MAN
+			original_TAG = HUN
+			original_TAG = SIA
+			original_TAG = JAP
+			original_TAG = YUG
+		}
 	}
-	visible={FROM={OR={NOT={original_tag=JAP} has_completed_focus=JAP_armored_divisions}}}
-	initial_trait = {
-		limit_to_equipment_type = { medium_tank_chassis } 
-		
-		equipment_bonus = {				
-					reliability = 0.1
-					defense = 0.25
-					hard_attack = 0.2
-					soft_attack = 0.2
-					build_cost_ic = 0.15		
+
+	visible = {
+		FROM = {
+			OR = {
+				NOT = { original_tag = JAP }
+				has_completed_focus = JAP_armored_divisions
 			}
-	}
-	add_trait = {
-		name = mio_trait_medium_spg
-		token = trait1
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_spg
-		position = { x=1 y=0 }
-		limit_to_equipment_type = { medium_tank_artillery_chassis  } 
-		equipment_bonus = {					
-					soft_attack = 0.1
-					hard_attack = -0.2
 		}
-	
 	}
-	add_trait = {
-		name = mio_trait_medium_td
-		token = trait2
+
+	available = {
+		IF = {
+			limit = { FROM = { original_tag = GER } }
+			FROM = { has_completed_focus = GER_anschluss }
+		}
+		ELSE = {
+			GER = { has_completed_focus = GER_anschluss }
+		}
+	}
+
+	equipment_type = {
+		mio_cat_eq_all_medium_tank
+	}
+
+	research_categories = {
+		mio_cat_tech_medium_armor_and_modules
+		armor
+	}
+
+	tree_header_text = {
+		text = GER_mio_header_hull_and_protection
+		x = 1
+	}
+
+	tree_header_text = {
+		text = GER_mio_header_turret_and_fire_control
+		x = 5
+	}
+
+	tree_header_text = {
+		text = GER_mio_header_medium_variants
+		x = 8
+	}
+
+	initial_trait = {
+		name = GER_mio_initial_nibelungen_st_valentin
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.10
+		}
+
+		equipment_bonus = {
+			reliability = 0.05
+			soft_attack = 0.08
+			hard_attack = 0.08
+			defense = 0.10
+			build_cost_ic = 0.05
+		}
+	}
+
+	trait = {
+		token = GER_nibelungen_precision_final_drives
+		name = GER_nibelungen_precision_final_drives
+		icon = GFX_generic_mio_trait_icon_reliability
+		position = { x = 1 y = 0 }
+
+		equipment_bonus = {
+			reliability = 0.05
+			maximum_speed = 0.05
+		}
+	}
+
+	trait = {
+		token = GER_nibelungen_zusatzpanzerung
+		name = GER_nibelungen_zusatzpanzerung
+		icon = GFX_generic_mio_trait_icon_armor_value
+		position = { x = 0 y = 1 }
+
+		any_parent = { GER_nibelungen_precision_final_drives }
+		mutually_exclusive = { GER_nibelungen_schuerzen }
+
+		equipment_bonus = {
+			armor_value = 0.08
+			defense = 0.10
+			build_cost_ic = 0.04
+		}
+	}
+
+	trait = {
+		token = GER_nibelungen_schuerzen
+		name = GER_nibelungen_schuerzen
+		icon = GFX_generic_mio_trait_icon_hardness
+		position = { x = 2 y = 1 }
+
+		any_parent = { GER_nibelungen_precision_final_drives }
+		mutually_exclusive = { GER_nibelungen_zusatzpanzerung }
+
+		equipment_bonus = {
+			hardness = 0.05
+			breakthrough = 0.08
+			build_cost_ic = 0.03
+		}
+	}
+
+	trait = {
+		token = GER_nibelungen_zeiss_optics
+		name = GER_nibelungen_zeiss_optics
+		icon = GFX_generic_mio_trait_icon_defense
+		position = { x = 5 y = 0 }
+
+		limit_to_equipment_type = { medium_tank_chassis }
+
+		equipment_bonus = {
+			soft_attack = 0.05
+			hard_attack = 0.05
+			defense = 0.10
+			build_cost_ic = 0.03
+		}
+	}
+
+	trait = {
+		token = GER_nibelungen_kwk_40_l48
+		name = GER_nibelungen_kwk_40_l48
+		icon = GFX_generic_mio_trait_icon_hard_attack
+		position = { x = 4 y = 1 }
+
+		any_parent = { GER_nibelungen_zeiss_optics }
+		mutually_exclusive = { GER_nibelungen_sprenggranaten }
+
+		limit_to_equipment_type = { medium_tank_chassis }
+
+		equipment_bonus = {
+			hard_attack = 0.07
+			soft_attack = 0.05
+			ap_attack = 0.10
+			build_cost_ic = 0.03
+		}
+	}
+
+	trait = {
+		token = GER_nibelungen_sprenggranaten
+		name = GER_nibelungen_sprenggranaten
+		icon = GFX_generic_mio_trait_icon_soft_attack
+		position = { x = 6 y = 1 }
+
+		any_parent = { GER_nibelungen_zeiss_optics }
+		mutually_exclusive = { GER_nibelungen_kwk_40_l48 }
+
+		limit_to_equipment_type = { medium_tank_chassis }
+
+		equipment_bonus = {
+			soft_attack = 0.07
+			hard_attack = 0.05
+			defense = 0.05
+			build_cost_ic = 0.03
+		}
+	}
+
+	trait = {
+		token = GER_nibelungen_panzerwaffe_backbone
+		name = GER_nibelungen_panzerwaffe_backbone
+		icon = GFX_generic_mio_department_icon_tank_medium_tank
+		special_trait_background = yes
+		position = { x = 3 y = 2 }
+
+		parent = {
+			traits = {
+				GER_nibelungen_zusatzpanzerung
+				GER_nibelungen_schuerzen
+				GER_nibelungen_kwk_40_l48
+				GER_nibelungen_sprenggranaten
+			}
+			num_parents_needed = 2
+		}
+
+		limit_to_equipment_type = { medium_tank_chassis }
+
+		equipment_bonus = {
+			breakthrough = 0.10
+			soft_attack = 0.02
+			hard_attack = 0.02
+		}
+	}
+
+	trait = {
+		token = GER_nibelungen_jagdpanzer_nashorn
+		name = GER_nibelungen_jagdpanzer_nashorn
 		icon = GFX_generic_mio_department_icon_tank_medium_tank_at
-		position = { x=2 y=0 }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis } 
-		equipment_bonus = {					
-					hard_attack = 0.1
-					ap_attack = 0.2
-					soft_attack = -0.2
+		position = { x = 8 y = 0 }
+
+		limit_to_equipment_type = { medium_tank_destroyer_chassis }
+
+		equipment_bonus = {
+			hard_attack = 0.10
+			ap_attack = 0.20
+			soft_attack = -0.15
+			build_cost_ic = 0.05
 		}
 	}
-	add_trait = {
-		name = mio_trait_medium_spaa
-		token = trait3
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_aa
-		position = { x=3 y=0 }
-		limit_to_equipment_type = { medium_tank_aa_chassis } 
-		equipment_bonus = {					
-					air_attack = 0.3
+
+	trait = {
+		token = GER_nibelungen_brummbaer_hummel
+		name = GER_nibelungen_brummbaer_hummel
+		icon = GFX_generic_mio_department_icon_tank_medium_tank_spg
+		position = { x = 8 y = 1 }
+
+		limit_to_equipment_type = {
+			medium_tank_artillery_chassis
+			medium_tank_rocket_chassis
 		}
-	
+
+		equipment_bonus = {
+			soft_attack = 0.12
+			hard_attack = -0.15
+			build_cost_ic = 0.05
+		}
+	}
+
+	trait = {
+		token = GER_nibelungen_wirbelwind_ostwind
+		name = GER_nibelungen_wirbelwind_ostwind
+		icon = GFX_generic_mio_department_icon_tank_medium_tank_aa
+		position = { x = 8 y = 2 }
+
+		limit_to_equipment_type = { medium_tank_aa_chassis }
+
+		equipment_bonus = {
+			air_attack = 0.30
+		}
 	}
 }
-GER_daimler_benz_organization = {
-	include = generic_medium_tank_organization 
-	icon = GFX_idea_daimler_Benz_AG 
-	
-	allowed = {	
-		or = {
-					original_TAG = GER
-					original_TAG = ITA
-					original_TAG = SPR
-					original_TAG = BUL
-					original_TAG = ROM
-					original_TAG = MAN
-					original_TAG = HUN
-					original_TAG = SIA
-					original_TAG = JAP
-					original_TAG = YUG
-				}
-	}
-	visible={FROM={OR={NOT={original_tag=JAP} has_completed_focus=JAP_armored_divisions}}}
-	initial_trait = {
-		limit_to_equipment_type = { medium_tank_chassis } 
-		
-		equipment_bonus = {				
-					reliability = 0.1
-					maximum_speed = 0.1
-					hard_attack = 0.25
-					build_cost_ic = 0.05	
-			}
-	}
-	add_trait = {
-		name = mio_trait_medium_spg
-		token = trait1
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_spg
-		position = { x=1 y=0 }
-		limit_to_equipment_type = { medium_tank_artillery_chassis  } 
-		equipment_bonus = {				
-					soft_attack = 0.25
-					hard_attack = -0.25
-		}
-	
-	}
-	add_trait = {
-		name = mio_trait_medium_td
-		token = trait2
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_at
-		position = { x=2 y=0 }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis } 
-		equipment_bonus = {				
-					ap_attack = 0.25
-		}
-	}
-	add_trait = {
-		name = mio_trait_medium_spaa
-		token = trait3
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_aa
-		position = { x=3 y=0 }
-		limit_to_equipment_type = { medium_tank_aa_chassis } 
-		equipment_bonus = {					
-					
-					air_attack = 0.2
-					soft_attack = 0.1
-					hard_attack = -0.15
-		}
-	
-	}
-	
-	
-}
+
 GER_man_organization = {
-	include = generic_medium_tank_organization
 	icon = GFX_idea_GER_MAN
-	
-	allowed = {	
-		or = {
-					original_TAG = GER
-					original_TAG = ITA
-					original_TAG = SPR
-					original_TAG = BUL
-					original_TAG = ROM
-					original_TAG = MAN
-					original_TAG = HUN
-					original_TAG = SIA
-					original_TAG = JAP
-					original_TAG = YUG
-				}
+
+	allowed = {
+		OR = {
+			original_TAG = GER
+			original_TAG = ITA
+			original_TAG = SPR
+			original_TAG = BUL
+			original_TAG = ROM
+			original_TAG = MAN
+			original_TAG = HUN
+			original_TAG = SIA
+			original_TAG = JAP
+			original_TAG = YUG
+		}
 	}
-	visible={FROM={OR={NOT={original_tag=JAP} has_completed_focus=JAP_armored_divisions}}}
-	initial_trait = {
-		limit_to_equipment_type = { medium_tank_chassis } 
-		
-		equipment_bonus = {				
-					
-					hard_attack = 0.1 soft_attack = 0.1  reliability = 0.05 hardness = -0.05 build_cost_ic = -0.025	
+
+	visible = {
+		FROM = {
+			OR = {
+				NOT = { original_tag = JAP }
+				has_completed_focus = JAP_armored_divisions
 			}
-	}
-	add_trait = {
-		name = mio_trait_medium_spg
-		token = trait1
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_spg
-		position = { x=1 y=0 }
-		limit_to_equipment_type = { medium_tank_artillery_chassis  } 
-		equipment_bonus = {				
 		}
-	
 	}
-	add_trait = {
-		name = mio_trait_medium_td
-		token = trait2
+
+	available = {
+		IF = {
+			limit = { FROM = { original_tag = GER } }
+			FROM = { has_completed_focus = GER_king_tiger }
+		}
+		ELSE = {
+			GER = { has_completed_focus = GER_king_tiger }
+		}
+	}
+
+	equipment_type = {
+		mio_cat_eq_all_medium_tank
+	}
+
+	research_categories = {
+		mio_cat_tech_medium_armor_and_modules
+		armor
+	}
+
+	tree_header_text = {
+		text = GER_mio_header_sloped_glacis_and_suspension
+		x = 1
+	}
+
+	tree_header_text = {
+		text = GER_mio_header_kwk_42_and_optics
+		x = 5
+	}
+
+	tree_header_text = {
+		text = GER_mio_header_panther_variants
+		x = 8
+	}
+
+	initial_trait = {
+		name = GER_mio_initial_man_pantherwerk
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.15
+			military_industrial_organization_funds_gain = 0.15
+			military_industrial_organization_design_team_change_cost = -0.50
+		}
+
+		production_bonus = {
+			production_capacity_factor = 0.05
+		}
+
+		equipment_bonus = {
+			reliability = 0.08
+			armor_value = 0.05
+			soft_attack = 0.08
+			hard_attack = 0.10
+			breakthrough = 0.05
+			build_cost_ic = 0.025
+		}
+	}
+
+	trait = {
+		token = GER_man_double_torsion_bar
+		name = GER_man_double_torsion_bar
+		icon = GFX_generic_mio_trait_icon_maximum_speed
+		position = { x = 1 y = 0 }
+
+		equipment_bonus = {
+			reliability = 0.07
+			maximum_speed = 0.10
+		}
+	}
+
+	trait = {
+		token = GER_man_sloped_glacis
+		name = GER_man_sloped_glacis
+		icon = GFX_generic_mio_trait_icon_armor_value
+		position = { x = 1 y = 1 }
+
+		any_parent = { GER_man_double_torsion_bar }
+
+		equipment_bonus = {
+			armor_value = 0.07
+			breakthrough = 0.05
+			build_cost_ic = 0.025
+		}
+	}
+
+	trait = {
+		token = GER_man_kwk_42_l70
+		name = GER_man_kwk_42_l70
+		icon = GFX_generic_mio_trait_icon_ap_attack
+		position = { x = 5 y = 0 }
+
+		limit_to_equipment_type = { medium_tank_chassis }
+
+		equipment_bonus = {
+			hard_attack = 0.06
+			soft_attack = 0.06
+			ap_attack = 0.12
+		}
+	}
+
+	trait = {
+		token = GER_man_turret_drive_cupola
+		name = GER_man_turret_drive_cupola
+		icon = GFX_generic_mio_department_icon_tank_general_weapons
+		position = { x = 5 y = 1 }
+
+		any_parent = { GER_man_kwk_42_l70 }
+
+		limit_to_equipment_type = { medium_tank_chassis }
+
+		equipment_bonus = {
+			soft_attack = 0.06
+			hard_attack = 0.06
+			defense = 0.10
+		}
+	}
+
+	trait = {
+		token = GER_man_speer_ringtausch
+		name = GER_man_speer_ringtausch
+		icon = GFX_generic_mio_department_icon_tank_general_production
+		special_trait_background = yes
+		position = { x = 2 y = 2 }
+
+		all_parents = { GER_man_sloped_glacis GER_man_turret_drive_cupola }
+		mutually_exclusive = { GER_man_ausf_g_final_drive }
+
+		equipment_bonus = {
+			build_cost_ic = -0.025
+		}
+
+		production_bonus = {
+			production_efficiency_cap_factor = 0.025
+			production_efficiency_gain_factor = 0.10
+		}
+	}
+
+	trait = {
+		token = GER_man_ausf_g_final_drive
+		name = GER_man_ausf_g_final_drive
+		icon = GFX_generic_mio_trait_icon_breakthrough
+		special_trait_background = yes
+		position = { x = 4 y = 2 }
+
+		all_parents = { GER_man_sloped_glacis GER_man_turret_drive_cupola }
+		mutually_exclusive = { GER_man_speer_ringtausch }
+
+		equipment_bonus = {
+			reliability = 0.05
+			breakthrough = 0.05
+			defense = 0.05
+		}
+	}
+
+	trait = {
+		token = GER_man_jagdpanther
+		name = GER_man_jagdpanther
 		icon = GFX_generic_mio_department_icon_tank_medium_tank_at
-		position = { x=2 y=0 }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis } 
-		equipment_bonus = {				
-					ap_attack = 0.05
+		special_trait_background = yes
+		position = { x = 8 y = 0 }
+
+		limit_to_equipment_type = { medium_tank_destroyer_chassis }
+
+		equipment_bonus = {
+			hard_attack = 0.12
+			ap_attack = 0.20
+			soft_attack = -0.15
 		}
 	}
-	add_trait = {
-		name = mio_trait_medium_spaa
-		token = trait3
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_aa
-		position = { x=3 y=0 }
-		limit_to_equipment_type = { medium_tank_aa_chassis } 
-		equipment_bonus = {					
-					
-					air_attack = 0.10
+
+	trait = {
+		token = GER_man_grille_panther_spg
+		name = GER_man_grille_panther_spg
+		icon = GFX_generic_mio_department_icon_tank_medium_tank_spg
+		position = { x = 8 y = 1 }
+
+		limit_to_equipment_type = {
+			medium_tank_artillery_chassis
+			medium_tank_rocket_chassis
 		}
-	
+
+		equipment_bonus = {
+			soft_attack = 0.12
+			hard_attack = -0.15
+		}
+	}
+
+	trait = {
+		token = GER_man_flakpanzer_coelian
+		name = GER_man_flakpanzer_coelian
+		icon = GFX_generic_mio_department_icon_tank_medium_tank_aa
+		position = { x = 8 y = 2 }
+
+		limit_to_equipment_type = { medium_tank_aa_chassis }
+
+		equipment_bonus = {
+			air_attack = 0.30
+			armor_value = 0.05
+		}
 	}
 }
 
-#Benz has appeared, with no art
-
-GER_porsche_organization = {
-	include = generic_heavy_tank_organization
-	icon = GFX_idea_porsche
-	
-	allowed = {	
-		or = {
-					original_TAG = GER
-					original_TAG = ITA
-					original_TAG = SPR
-					original_TAG = BUL
-					original_TAG = ROM
-					original_TAG = MAN
-					original_TAG = HUN
-					original_TAG = SIA
-					original_TAG = JAP
-					original_TAG = YUG
-				}
-	}
-	visible={FROM={OR={NOT={original_tag=JAP} has_completed_focus=JAP_armored_divisions}}}
-	initial_trait = {
-		limit_to_equipment_type = { heavy_tank_chassis } 
-		
-		equipment_bonus = {				
-					
-					build_cost_ic = -0.075
-					reliability = 0.1 
-					soft_attack =0.05 
-					hard_attack= 0.05 
-					armor_value = 0.05
-			}
-	}
-	add_trait = {
-		name = mio_trait_medium_spg
-		token = trait1
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_spg
-		position = { x=1 y=0 }
-		limit_to_equipment_type = { medium_tank_artillery_chassis  } 
-		equipment_bonus = {				
-		}
-	
-	}
-	add_trait = {
-		name = mio_trait_medium_td
-		token = trait2
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_at
-		position = { x=2 y=0 }
-		limit_to_equipment_type = { medium_tank_destroyer_chassis } 
-		equipment_bonus = {				
-		}
-	}
-	add_trait = {
-		name = mio_trait_medium_spaa
-		token = trait3
-		icon = GFX_generic_mio_department_icon_tank_medium_tank_aa
-		position = { x=3 y=0 }
-		limit_to_equipment_type = { medium_tank_aa_chassis } 
-		equipment_bonus = {					
-					
-		}
-	
-	}
-}
 GER_henschel_organization = {
-	include = generic_heavy_tank_organization
 	icon = GFX_idea_henschel
-	
-	allowed = {	
-		or = {
-					original_TAG = GER
-					original_TAG = ITA
-					original_TAG = SPR
-					original_TAG = BUL
-					original_TAG = ROM
-					original_TAG = MAN
-					original_TAG = HUN
-					original_TAG = SIA
-					original_TAG = JAP
-					original_TAG = YUG
-				}
-	}
-	visible={FROM={OR={NOT={original_tag=JAP} has_completed_focus=JAP_armored_divisions}}}
-	initial_trait = {
-		limit_to_equipment_type = { heavy_tank_chassis } 
-		
-		equipment_bonus = {				
-					armor_value = 0.05
-					hard_attack = 0.2
-					soft_attack = 0.2
-					reliability = -0.05
-					build_cost_ic = 0.20
-					hardness= 0.05
-			}
-	}
-	add_trait = {
-		name = mio_trait_heavy_spg
-		token = trait1
-		icon = GFX_generic_mio_department_icon_tank_heavy_tank_spg
-		position = { x=1 y=0 }
-		limit_to_equipment_type = { heavy_tank_artillery_chassis  } 
-		equipment_bonus = {			
-					soft_attack = 0.1
-					hard_attack = -0.2	
+
+	allowed = {
+		OR = {
+			original_TAG = GER
+			original_TAG = ITA
+			original_TAG = SPR
+			original_TAG = BUL
+			original_TAG = ROM
+			original_TAG = MAN
+			original_TAG = HUN
+			original_TAG = SIA
+			original_TAG = JAP
+			original_TAG = YUG
 		}
-	
 	}
-	add_trait = {
-		name = mio_trait_heavy_td
-		token = trait2
+
+	visible = {
+		FROM = {
+			OR = {
+				NOT = { original_tag = JAP }
+				has_completed_focus = JAP_armored_divisions
+			}
+		}
+	}
+
+	equipment_type = {
+		mio_cat_eq_all_heavy_tank
+	}
+
+	research_categories = {
+		mio_cat_tech_heavy_armor_and_modules
+		armor
+	}
+
+	tree_header_text = {
+		text = GER_mio_header_schachtellaufwerk_hulls
+		x = 1
+	}
+
+	tree_header_text = {
+		text = GER_mio_header_heavy_turrets_kwk
+		x = 5
+	}
+
+	tree_header_text = {
+		text = GER_mio_header_heavy_casemates
+		x = 8
+	}
+
+	initial_trait = {
+		name = GER_mio_initial_henschel_kassel
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.10
+		}
+
+		equipment_bonus = {
+			reliability = 0.05
+			armor_value = 0.05
+			hard_attack = 0.05
+			breakthrough = 0.05
+		}
+	}
+
+	trait = {
+		token = GER_henschel_maybach_drivetrain
+		name = GER_henschel_maybach_drivetrain
+		icon = GFX_generic_mio_department_icon_tank_general_engine
+		position = { x = 1 y = 0 }
+
+		equipment_bonus = {
+			reliability = 0.05
+			maximum_speed = 0.05
+		}
+	}
+
+	trait = {
+		token = GER_henschel_interleaved_roadwheels
+		name = GER_henschel_interleaved_roadwheels
+		icon = GFX_generic_mio_trait_icon_breakthrough
+		position = { x = 0 y = 1 }
+
+		any_parent = { GER_henschel_maybach_drivetrain }
+		mutually_exclusive = { GER_henschel_koenigstiger_plate }
+
+		equipment_bonus = {
+			breakthrough = 0.08
+			hardness = 0.025
+			build_cost_ic = 0.02
+		}
+	}
+
+	trait = {
+		token = GER_henschel_koenigstiger_plate
+		name = GER_henschel_koenigstiger_plate
+		icon = GFX_generic_mio_department_icon_tank_heavy_tank_armor
+		position = { x = 2 y = 1 }
+
+		any_parent = { GER_henschel_maybach_drivetrain }
+		mutually_exclusive = { GER_henschel_interleaved_roadwheels }
+
+		equipment_bonus = {
+			armor_value = 0.10
+			hardness = 0.05
+			build_cost_ic = 0.04
+		}
+	}
+
+	trait = {
+		token = GER_henschel_kassel_assembly_line
+		name = GER_henschel_kassel_assembly_line
+		icon = GFX_generic_mio_department_icon_tank_general_production
+		position = { x = 1 y = 2 }
+
+		any_parent = { GER_henschel_interleaved_roadwheels GER_henschel_koenigstiger_plate }
+
+		production_bonus = {
+			production_capacity_factor = 0.05
+			production_resource_penalty_factor = -0.15
+		}
+	}
+
+	trait = {
+		token = GER_henschel_hydraulic_traverse
+		name = GER_henschel_hydraulic_traverse
+		icon = GFX_generic_mio_department_icon_tank_general_weapons
+		position = { x = 5 y = 0 }
+
+		limit_to_equipment_type = { heavy_tank_chassis }
+
+		equipment_bonus = {
+			soft_attack = 0.06
+			hard_attack = 0.06
+			armor_value = 0.05
+			build_cost_ic = 0.02
+		}
+	}
+
+	trait = {
+		token = GER_henschel_schwere_panzerabteilung
+		name = GER_henschel_schwere_panzerabteilung
+		icon = GFX_generic_mio_trait_icon_soft_attack
+		position = { x = 4 y = 1 }
+
+		any_parent = { GER_henschel_hydraulic_traverse }
+		mutually_exclusive = { GER_henschel_kwk_43_at }
+
+		limit_to_equipment_type = { heavy_tank_chassis }
+
+		equipment_bonus = {
+			soft_attack = 0.08
+			hard_attack = 0.05
+			breakthrough = 0.05
+			build_cost_ic = 0.02
+		}
+	}
+
+	trait = {
+		token = GER_henschel_kwk_43_at
+		name = GER_henschel_kwk_43_at
+		icon = GFX_generic_mio_trait_icon_hard_attack
+		position = { x = 6 y = 1 }
+
+		any_parent = { GER_henschel_hydraulic_traverse }
+		mutually_exclusive = { GER_henschel_schwere_panzerabteilung }
+
+		limit_to_equipment_type = { heavy_tank_chassis }
+
+		equipment_bonus = {
+			hard_attack = 0.09
+			soft_attack = 0.04
+			ap_attack = 0.12
+			build_cost_ic = 0.02
+		}
+	}
+
+	trait = {
+		token = GER_henschel_tiger_standard
+		name = GER_henschel_tiger_standard
+		icon = GFX_generic_mio_department_icon_tank_heavy_tank_armor
+		special_trait_background = yes
+		position = { x = 3 y = 3 }
+
+		parent = {
+			traits = {
+				GER_henschel_kassel_assembly_line
+				GER_henschel_schwere_panzerabteilung
+				GER_henschel_kwk_43_at
+			}
+			num_parents_needed = 2
+		}
+
+		equipment_bonus = {
+			armor_value = 0.05
+			soft_attack = 0.02
+			hard_attack = 0.02
+		}
+	}
+
+	trait = {
+		token = GER_henschel_jagdtiger
+		name = GER_henschel_jagdtiger
 		icon = GFX_generic_mio_department_icon_tank_heavy_tank_at
-		position = { x=2 y=0 }
-		limit_to_equipment_type = { heavy_tank_destroyer_chassis } 
-		equipment_bonus = {	
-					hard_attack = 0.05
-					ap_attack = 0.2
-					soft_attack = -0.2			
+		special_trait_background = yes
+		position = { x = 8 y = 0 }
+
+		limit_to_equipment_type = { heavy_tank_destroyer_chassis }
+
+		equipment_bonus = {
+			hard_attack = 0.12
+			ap_attack = 0.20
+			soft_attack = -0.15
 		}
 	}
-	add_trait = {
-		name = mio_trait_medium_spaa
-		token = trait3
+
+	trait = {
+		token = GER_henschel_sturmtiger
+		name = GER_henschel_sturmtiger
+		icon = GFX_generic_mio_department_icon_tank_heavy_tank_spg
+		position = { x = 8 y = 1 }
+
+		limit_to_equipment_type = {
+			heavy_tank_artillery_chassis
+			heavy_tank_rocket_chassis
+		}
+
+		equipment_bonus = {
+			soft_attack = 0.15
+			breakthrough = 0.05
+			hard_attack = -0.15
+		}
+	}
+
+	trait = {
+		token = GER_henschel_heavy_flakpanzer
+		name = GER_henschel_heavy_flakpanzer
+		icon = GFX_generic_mio_department_icon_tank_heavy_tank_aa
+		position = { x = 8 y = 2 }
+
+		limit_to_equipment_type = { heavy_tank_aa_chassis }
+
+		equipment_bonus = {
+			air_attack = 0.25
+		}
+	}
+}
+
+GER_daimler_benz_organization = {
+	icon = GFX_idea_daimler_Benz_AG
+
+	allowed = {
+		OR = {
+			original_TAG = GER
+			original_TAG = ITA
+			original_TAG = SPR
+			original_TAG = BUL
+			original_TAG = ROM
+			original_TAG = MAN
+			original_TAG = HUN
+			original_TAG = SIA
+			original_TAG = JAP
+			original_TAG = YUG
+		}
+	}
+
+	visible = {
+		FROM = {
+			OR = {
+				NOT = { original_tag = JAP }
+				has_completed_focus = JAP_armored_divisions
+			}
+		}
+	}
+
+	equipment_type = {
+		mio_cat_eq_all_medium_tank
+	}
+
+	research_categories = {
+		mio_cat_tech_medium_armor_and_modules
+		armor
+	}
+
+	tree_header_text = {
+		text = GER_mio_header_benz_mobility
+		x = 1
+	}
+
+	tree_header_text = {
+		text = GER_mio_header_benz_anti_armor
+		x = 5
+	}
+
+	tree_header_text = {
+		text = GER_mio_header_benz_variants
+		x = 8
+	}
+
+	initial_trait = {
+		name = GER_mio_initial_benz_untertuerkheim
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.10
+		}
+
+		equipment_bonus = {
+			reliability = 0.05
+			maximum_speed = 0.05
+			hard_attack = 0.08
+			build_cost_ic = 0.075
+		}
+	}
+
+	trait = {
+		token = GER_benz_mb507_engine
+		name = GER_benz_mb507_engine
+		icon = GFX_generic_mio_department_icon_tank_general_engine
+		position = { x = 1 y = 0 }
+
+		equipment_bonus = {
+			reliability = 0.05
+			maximum_speed = 0.05
+		}
+	}
+
+	trait = {
+		token = GER_benz_lightweight_welded_hull
+		name = GER_benz_lightweight_welded_hull
+		icon = GFX_generic_mio_trait_icon_maximum_speed
+		position = { x = 0 y = 1 }
+
+		any_parent = { GER_benz_mb507_engine }
+		mutually_exclusive = { GER_benz_reinforced_mantlet }
+
+		equipment_bonus = {
+			maximum_speed = 0.05
+			armor_value = -0.05
+			reliability = -0.10
+			build_cost_ic = -0.02
+		}
+	}
+
+	trait = {
+		token = GER_benz_reinforced_mantlet
+		name = GER_benz_reinforced_mantlet
+		icon = GFX_generic_mio_trait_icon_armor_value
+		position = { x = 2 y = 1 }
+
+		any_parent = { GER_benz_mb507_engine }
+		mutually_exclusive = { GER_benz_lightweight_welded_hull }
+
+		equipment_bonus = {
+			breakthrough = 0.05
+			armor_value = 0.05
+			build_cost_ic = 0.03
+		}
+	}
+
+	trait = {
+		token = GER_benz_high_velocity_stabilization
+		name = GER_benz_high_velocity_stabilization
+		icon = GFX_generic_mio_trait_icon_hard_attack
+		position = { x = 5 y = 0 }
+
+		limit_to_equipment_type = { medium_tank_chassis }
+
+		equipment_bonus = {
+			hard_attack = 0.06
+			ap_attack = 0.10
+			build_cost_ic = 0.01
+		}
+	}
+
+	trait = {
+		token = GER_benz_pzgr40_calibration
+		name = GER_benz_pzgr40_calibration
+		icon = GFX_generic_mio_trait_icon_ap_attack
+		position = { x = 5 y = 1 }
+
+		any_parent = { GER_benz_high_velocity_stabilization }
+
+		limit_to_equipment_type = { medium_tank_chassis }
+
+		equipment_bonus = {
+			hard_attack = 0.06
+			ap_attack = 0.10
+			build_cost_ic = 0.02
+		}
+	}
+
+	trait = {
+		token = GER_benz_tank_killer_doctrine
+		name = GER_benz_tank_killer_doctrine
+		icon = GFX_generic_mio_department_icon_tank_medium_tank
+		special_trait_background = yes
+		position = { x = 3 y = 2 }
+
+		parent = {
+			traits = {
+				GER_benz_lightweight_welded_hull
+				GER_benz_reinforced_mantlet
+				GER_benz_pzgr40_calibration
+			}
+			num_parents_needed = 2
+		}
+
+		limit_to_equipment_type = { medium_tank_chassis }
+
+		equipment_bonus = {
+			hard_attack = 0.05
+			breakthrough = 0.05
+		}
+	}
+
+	trait = {
+		token = GER_benz_hv_td
+		name = GER_benz_hv_td
+		icon = GFX_generic_mio_department_icon_tank_medium_tank_at
+		position = { x = 8 y = 0 }
+
+		limit_to_equipment_type = { medium_tank_destroyer_chassis }
+
+		equipment_bonus = {
+			hard_attack = 0.10
+			ap_attack = 0.25
+			soft_attack = -0.15
+		}
+	}
+
+	trait = {
+		token = GER_benz_mobile_spg
+		name = GER_benz_mobile_spg
+		icon = GFX_generic_mio_department_icon_tank_medium_tank_spg
+		position = { x = 8 y = 1 }
+
+		limit_to_equipment_type = {
+			medium_tank_artillery_chassis
+			medium_tank_rocket_chassis
+		}
+
+		equipment_bonus = {
+			soft_attack = 0.20
+			hard_attack = -0.20
+		}
+	}
+
+	trait = {
+		token = GER_benz_mobile_flakpanzer
+		name = GER_benz_mobile_flakpanzer
 		icon = GFX_generic_mio_department_icon_tank_medium_tank_aa
-		position = { x=3 y=0 }
-		limit_to_equipment_type = { medium_tank_aa_chassis } 
-		equipment_bonus = {					
-					
+		position = { x = 8 y = 2 }
+
+		limit_to_equipment_type = { medium_tank_aa_chassis }
+
+		equipment_bonus = {
+			air_attack = 0.20
+			maximum_speed = 0.05
 		}
-	
 	}
 }
+
 GER_alkett_organization = {
-	include = generic_mobile_tank_organization
 	icon = GFX_idea_Alkett
-	
-	allowed = {	
-		or = {
-					original_TAG = GER
-					original_TAG = ITA
-					original_TAG = SPR
-					original_TAG = BUL
-					original_TAG = ROM
-					original_TAG = MAN
-					original_TAG = HUN
-					original_TAG = SIA
-					original_TAG = JAP
-					original_TAG = YUG
-				}
+
+	allowed = {
+		OR = {
+			original_TAG = GER
+			original_TAG = ITA
+			original_TAG = SPR
+			original_TAG = BUL
+			original_TAG = ROM
+			original_TAG = MAN
+			original_TAG = HUN
+			original_TAG = SIA
+			original_TAG = JAP
+			original_TAG = YUG
+		}
 	}
-	visible={FROM={OR={NOT={original_tag=JAP} has_completed_focus=JAP_armored_divisions}}}
-	initial_trait = {
-		limit_to_equipment_type = { light_tank_chassis } 
-		
-		equipment_bonus = {				
-					build_cost_ic = -0.05
-					soft_attack = 0.1
+
+	visible = {
+		FROM = {
+			OR = {
+				NOT = { original_tag = JAP }
+				has_completed_focus = JAP_armored_divisions
 			}
+		}
 	}
-	add_trait = {
-		name = mio_trait_light_spg
-		token = trait1
+
+	equipment_type = {
+		mio_cat_eq_all_light_tank
+		mechanized_equipment
+	}
+
+	research_categories = {
+		mio_cat_tech_light_armor_and_modules
+		motorized_equipment
+	}
+
+	tree_header_text = {
+		text = GER_mio_header_light_chassis_conversion
+		x = 1
+	}
+
+	tree_header_text = {
+		text = GER_mio_header_light_support_variants
+		x = 5
+	}
+
+	tree_header_text = {
+		text = GER_mio_header_mechanized_variants
+		x = 8
+	}
+
+	initial_trait = {
+		name = GER_mio_initial_alkett_spandau
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.10
+		}
+
+		production_bonus = {
+			production_conversion_speed_factor = 0.20
+		}
+
+		equipment_bonus = {
+			build_cost_ic = -0.05
+			reliability = 0.05
+		}
+	}
+
+	trait = {
+		token = GER_alkett_rapid_refit_bays
+		name = GER_alkett_rapid_refit_bays
+		icon = GFX_generic_mio_department_icon_tank_general_conversion
+		position = { x = 1 y = 0 }
+
+		equipment_bonus = {
+			build_cost_ic = -0.05
+		}
+
+		production_bonus = {
+			production_conversion_speed_factor = 0.15
+			production_efficiency_gain_factor = 0.10
+		}
+	}
+
+	trait = {
+		token = GER_alkett_recon_suspension
+		name = GER_alkett_recon_suspension
+		icon = GFX_generic_mio_trait_icon_maximum_speed
+		position = { x = 1 y = 1 }
+
+		any_parent = { GER_alkett_rapid_refit_bays }
+
+		equipment_bonus = {
+			maximum_speed = 0.10
+			reliability = 0.05
+		}
+	}
+
+	trait = {
+		token = GER_alkett_mechanized_infantry_carriers
+		name = GER_alkett_mechanized_infantry_carriers
+		icon = GFX_generic_mio_trait_icon_defense
+		special_trait_background = yes
+		position = { x = 0 y = 2 }
+
+		any_parent = { GER_alkett_recon_suspension }
+		mutually_exclusive = { GER_alkett_close_support_doctrines }
+
+		limit_to_equipment_type = {
+			mechanized_equipment
+			mechanized_amphibious_chassis
+		}
+
+		equipment_bonus = {
+			defense = 0.10
+			armor_value = 0.10
+			hardness = 0.05
+			build_cost_ic = 0.075
+		}
+	}
+
+	trait = {
+		token = GER_alkett_close_support_doctrines
+		name = GER_alkett_close_support_doctrines
+		icon = GFX_generic_mio_trait_icon_soft_attack
+		special_trait_background = yes
+		position = { x = 2 y = 2 }
+
+		any_parent = { GER_alkett_recon_suspension }
+		mutually_exclusive = { GER_alkett_mechanized_infantry_carriers }
+
+		limit_to_equipment_type = {
+			mio_cat_eq_all_light_tank
+			light_tank_rocket_chassis
+		}
+
+		equipment_bonus = {
+			soft_attack = 0.12
+			breakthrough = 0.08
+		}
+	}
+
+	trait = {
+		token = GER_alkett_light_spg
+		name = GER_alkett_light_spg
 		icon = GFX_generic_mio_department_icon_tank_light_tank_spg
-		position = { x=1 y=0 }
-		limit_to_equipment_type = { light_tank_artillery_chassis   } 
-		equipment_bonus = {			
-					#ap_attack=0.15
-					soft_attack = 0.1
+		position = { x = 5 y = 0 }
+
+		limit_to_equipment_type = {
+			light_tank_artillery_chassis
+			light_tank_rocket_chassis
 		}
-	
+
+		equipment_bonus = {
+			soft_attack = 0.10
+		}
 	}
-	add_trait = {
-		name = mio_trait_light_td
-		token = trait2
+
+	trait = {
+		token = GER_alkett_light_td
+		name = GER_alkett_light_td
 		icon = GFX_generic_mio_department_icon_tank_light_tank_at
-		position = { x=2 y=0 }
-		limit_to_equipment_type = { light_tank_destroyer_chassis } 
-		equipment_bonus = {	
-					ap_attack=0.15
-					hard_attack = 0.1
-					soft_attack = -0.1	
+		position = { x = 5 y = 1 }
+
+		limit_to_equipment_type = { light_tank_destroyer_chassis }
+
+		equipment_bonus = {
+			hard_attack = 0.10
+			ap_attack = 0.15
+			soft_attack = -0.10
 		}
 	}
-	add_trait = {
-		name = mio_trait_light_spaa
-		token = trait3
+
+	trait = {
+		token = GER_alkett_light_spaa
+		name = GER_alkett_light_spaa
 		icon = GFX_generic_mio_department_icon_tank_light_tank_aa
-		position = { x=3 y=0 }
-		limit_to_equipment_type = { light_tank_aa_chassis } 
-		equipment_bonus = {					
-					air_attack = 0.1
-					maximum_speed = 0.05
-					
+		position = { x = 5 y = 2 }
+
+		limit_to_equipment_type = { light_tank_aa_chassis }
+
+		equipment_bonus = {
+			air_attack = 0.15
+			maximum_speed = 0.05
 		}
-	
 	}
-	add_trait = {
-		name = mio_trait_mech_spg
-		token = trait4
+
+	trait = {
+		token = GER_alkett_mech_spg
+		name = GER_alkett_mech_spg
 		icon = GFX_generic_mio_department_icon_tank_general_spg
-		position = { x=4 y=0 }
-		limit_to_equipment_type = { mechanized_spg_equipment   } 
-		equipment_bonus = {			
-					#ap_attack=0.15
-					soft_attack = 0.1
+		position = { x = 8 y = 0 }
+
+		limit_to_equipment_type = {
+			mechanized_spg_equipment
+			mechanized_assault_gun_equipment
 		}
-	
+
+		equipment_bonus = {
+			soft_attack = 0.10
+		}
 	}
-	add_trait = {
-		name = mio_trait_mech_td
-		token = trait5
+
+	trait = {
+		token = GER_alkett_mech_td
+		name = GER_alkett_mech_td
 		icon = GFX_generic_mio_department_icon_tank_general_at
-		position = { x=5 y=0 }
-		limit_to_equipment_type = { mechanized_td_equipment } 
-		equipment_bonus = {	
-					ap_attack=0.15
-					hard_attack = 0.1
-					soft_attack = -0.1	
+		position = { x = 8 y = 1 }
+
+		limit_to_equipment_type = { mechanized_td_equipment }
+
+		equipment_bonus = {
+			hard_attack = 0.10
+			ap_attack = 0.15
+			soft_attack = -0.10
 		}
 	}
-	add_trait = {
-		name = mio_trait_mech_spaa
-		token = trait6
+
+	trait = {
+		token = GER_alkett_mech_spaa
+		name = GER_alkett_mech_spaa
 		icon = GFX_generic_mio_department_icon_tank_general_aa
-		position = { x=6 y=0 }
-		limit_to_equipment_type = { mechanized_aa_equipment } 
-		equipment_bonus = {					
-					air_attack = 0.1
-					maximum_speed = 0.05
-					
+		position = { x = 8 y = 2 }
+
+		limit_to_equipment_type = { mechanized_aa_equipment }
+
+		equipment_bonus = {
+			air_attack = 0.15
+			maximum_speed = 0.05
 		}
-	
-	}
-}
-GER_ckd_organization = {
-	include = generic_mobile_tank_organization
-	icon = GFX_idea_GER_ckd
-	
-	allowed = {	
-		or = {
-					original_TAG = GER
-					original_TAG = ITA
-					original_TAG = SPR
-					original_TAG = BUL
-					original_TAG = ROM
-					original_TAG = MAN
-					original_TAG = HUN
-					original_TAG = SIA
-					original_TAG = JAP
-					original_TAG = YUG
-				}
-	}
-	visible={FROM={OR={NOT={original_tag=JAP} has_completed_focus=JAP_armored_divisions}}}
-	initial_trait = {
-		limit_to_equipment_type = { light_tank_chassis } 
-		
-		equipment_bonus = {				
-					build_cost_ic = -0.05
-					soft_attack = 0.1
-			}
-	}
-	add_trait = {
-		name = mio_trait_light_spg
-		token = trait1
-		icon = GFX_generic_mio_department_icon_tank_light_tank_spg
-		position = { x=1 y=0 }
-		limit_to_equipment_type = { light_tank_artillery_chassis   } 
-		equipment_bonus = {			
-		}
-	
-	}
-	add_trait = {
-		name = mio_trait_light_td
-		token = trait2
-		icon = GFX_generic_mio_department_icon_tank_light_tank_at
-		position = { x=2 y=0 }
-		limit_to_equipment_type = { light_tank_destroyer_chassis } 
-		equipment_bonus = {	
-		}
-	}
-	add_trait = {
-		name = mio_trait_light_spaa
-		token = trait3
-		icon = GFX_generic_mio_department_icon_tank_light_tank_aa
-		position = { x=3 y=0 }
-		limit_to_equipment_type = { light_tank_aa_chassis } 
-		equipment_bonus = {					
-					
-		}
-	
 	}
 }
 #####################
@@ -704,25 +1578,4 @@ GER_mauser_organization = {
 	}
 }
 
-GER_opel_organization = {
-	include = generic_motorized_mechanized_organization
-	icon = GFX_idea_opel
-	
-	allowed = {	
-		or = {
-					original_TAG = GER
-					original_TAG = SPR
-					original_TAG = BUL
-					original_TAG = ROM
-					original_TAG = HUN
-					original_TAG = YUG
-				}
-	}
-	initial_trait = {
-		limit_to_equipment_type = { mechanized_equipment } 
-		
-		equipment_bonus = {				
-				build_cost_ic = -0.05
-			}
-	}
-}
+

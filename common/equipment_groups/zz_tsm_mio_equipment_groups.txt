@@ -1,0 +1,55 @@
+# TSM Equipment Group Overrides for MIOs
+# Extends vanilla MIO equipment groups to include TSM custom Assault Gun (rocket)
+# and Mechanized variant chassis without adding '?' placeholder icons in the MIO list.
+
+mio_cat_eq_all_light_tank = {
+	equipment_type = {
+		light_tank_chassis
+		light_tank_destroyer_chassis
+		light_tank_artillery_chassis
+		light_tank_aa_chassis
+		light_tank_amphibious_chassis
+		light_tank_flame_chassis
+		light_tank_rocket_chassis
+		amphibious_tank_chassis
+		mechanized_amphibious_chassis
+		mechanized_spg_equipment
+		mechanized_td_equipment
+		mechanized_aa_equipment
+		mechanized_assault_gun_equipment
+	}
+}
+
+mio_cat_eq_all_medium_tank = {
+	equipment_type = {
+		medium_tank_chassis
+		medium_tank_destroyer_chassis
+		medium_tank_artillery_chassis
+		medium_tank_aa_chassis
+		medium_tank_amphibious_chassis
+		medium_tank_flame_chassis
+		medium_tank_rocket_chassis
+	}
+}
+
+mio_cat_eq_all_heavy_tank = {
+	equipment_type = {
+		heavy_tank_chassis
+		heavy_tank_destroyer_chassis
+		heavy_tank_artillery_chassis
+		heavy_tank_aa_chassis
+		heavy_tank_amphibious_chassis
+		heavy_tank_flame_chassis
+		heavy_tank_rocket_chassis
+	}
+}
+
+mio_cat_eq_all_tank_destroyers = {
+	equipment_type = {
+		light_tank_destroyer_chassis
+		medium_tank_destroyer_chassis
+		heavy_tank_destroyer_chassis
+		super_heavy_tank_destroyer_chassis
+		mechanized_td_equipment
+	}
+}

@@ -984,6 +984,7 @@ ideas = {
 				}
 			}
 			available = {
+				GER = { has_completed_focus = GER_anschluss }
 			}
 			modifier = { tank_manufacturer_cost_factor = -1 }
 			equipment_bonus = {
@@ -1057,6 +1058,9 @@ ideas = {
 					original_TAG = BUL
 					original_TAG = ROM
 				}
+			}
+			available = {
+				GER = { has_completed_focus = GER_king_tiger }
 			}
 			modifier = { tank_manufacturer_cost_factor = -1 }
 			equipment_bonus = {
