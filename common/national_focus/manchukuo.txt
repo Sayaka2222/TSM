@@ -2574,6 +2574,7 @@ completion_reward = {
 		available_if_capitulated = yes
 		
 		completion_reward = {
+			add_ideas = TSM_minor_armor_mio_funds
 			add_tech_bonus = {
 				name = doc_bonus
 				bonus = 0.50

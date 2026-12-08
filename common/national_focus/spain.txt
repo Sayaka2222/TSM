@@ -364,6 +364,7 @@ focus_tree = {
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_RESEARCH}
 		completion_reward = {
+			add_ideas = TSM_minor_armor_mio_funds
 			add_tech_bonus = {
 				name = SPA_an_armored_corps
 				bonus = 1.2

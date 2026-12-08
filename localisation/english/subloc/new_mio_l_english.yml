@@ -454,3 +454,9 @@
  ITA_fiat_mirafiori_mass_stamping:0 "Mirafiori Continuous Stamping Halls"
  ITA_fiat_autocannone_rocket_racks:0 "Autocannone Multi-Tube Rocket Racks"
  ITA_fiat_mobile_saturation_batteries:0 "Mobile Saturation Rocket Batteries"
+
+ # Tank Minor & Italy MIO Funds Gain Spirits
+ TSM_minor_armor_mio_funds:0 "Focused Armored Procurement"
+ TSM_minor_armor_mio_funds_desc:0 "Concentrating national defense contracts and engineering cadres on armored vehicle development allows our Military Industrial Organizations to accumulate operational experience and funds far more rapidly despite a smaller industrial base."
+ TSM_italy_armor_mio_funds:0 "Coordinated Armor Procurement"
+ TSM_italy_armor_mio_funds_desc:0 "Closer coordination between the Regio Esercito and allied armored design bureaus accelerates the funding and refinement of our Military Industrial Organizations."

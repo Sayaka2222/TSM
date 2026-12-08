@@ -1,0 +1,39 @@
+ideas = {
+	country = {
+		TSM_minor_armor_mio_funds = {
+			picture = generic_acquire_tanks
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				military_industrial_organization_funds_gain = 1.5
+			}
+		}
+
+		TSM_italy_armor_mio_funds = {
+			picture = generic_acquire_tanks
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				military_industrial_organization_funds_gain = 0.75
+			}
+		}
+	}
+}

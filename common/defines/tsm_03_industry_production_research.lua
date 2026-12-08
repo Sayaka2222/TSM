@@ -113,7 +113,7 @@ NDefines.NProject.BASIC_RESEARCH_TECHNOLOGY_BONUS_DIMINISHING_RETURN_FACTOR = 0.
 -- MILITARY INDUSTRIAL ORGANIZATIONS (MIO FUND GAIN)
 -- Tags: MIO, Military Industrial Organization, Funds, Size Up, Designer, Manufacturer
 -- ------------------------------------------------------------------------------------------
-NDefines.NIndustrialOrganisation.FUNDS_FROM_MANUFACTURER_PER_IC_PER_DAY = 0.025 -- Vanilla 0.1; tuned for TSM factory scale (~150 MIL lines)
-NDefines.NIndustrialOrganisation.MAX_FUNDS_FROM_MANUFACTURER_PER_DAY = 30       -- Vanilla 100; prevents 150+ MIL majors from maxing MIOs in ~2 months
+NDefines.NIndustrialOrganisation.FUNDS_FROM_MANUFACTURER_PER_IC_PER_DAY = 0.015 -- Vanilla 0.1; tuned for TSM major factory scale (minors get MIO funds spirit)
+NDefines.NIndustrialOrganisation.MAX_FUNDS_FROM_MANUFACTURER_PER_DAY = 0        -- Vanilla 100; 0 = unlimited (per-line cap is bypassable by splitting lines)
 
 

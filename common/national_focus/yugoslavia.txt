@@ -1133,6 +1133,7 @@ focus_tree = {
  		complete_tooltip = {
  		}
  		completion_reward = {
+ 			add_ideas = TSM_minor_armor_mio_funds
  			add_tech_bonus = {
  				name = YUG_modern_tanks
  				bonus = 1.0

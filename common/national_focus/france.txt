@@ -549,6 +549,7 @@ focus_tree = {
 		cost = 5
 		available_if_capitulated = yes
 		completion_reward = {	
+			add_ideas = TSM_minor_armor_mio_funds
 			army_experience = 100
 			add_tech_bonus = {
 				name = FRA_light_medium_armor
