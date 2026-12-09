@@ -758,7 +758,7 @@ ENG_vickers_armstrong_eng_organization = {
 		}
 
 		production_bonus = {
-			production_conversion_speed_factor = 0.15
+			production_efficiency_gain_factor = 0.05
 		}
 
 		equipment_bonus = {
@@ -813,7 +813,7 @@ ENG_vickers_armstrong_eng_organization = {
 		}
 
 		production_bonus = {
-			production_conversion_speed_factor = 0.20
+			production_efficiency_gain_factor = 0.05
 		}
 	}
 
