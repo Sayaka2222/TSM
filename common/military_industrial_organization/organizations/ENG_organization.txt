@@ -333,18 +333,17 @@ ENG_Leyland_eng_organization = {
 	trait = {
 		token = ENG_leyland_assembly_standardization
 		name = ENG_leyland_assembly_standardization
-		icon = GFX_generic_mio_trait_icon_production_capacity
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
 		special_trait_background = yes
 		position = { x = 1 y = 2 }
 
 		any_parent = { ENG_leyland_simplified_riveted_hulls }
 
 		equipment_bonus = {
-			build_cost_ic = -0.02
+			build_cost_ic = -0.04
 		}
 
 		production_bonus = {
-			production_capacity_factor = 0.05
 			production_resource_penalty_factor = -0.10
 		}
 	}

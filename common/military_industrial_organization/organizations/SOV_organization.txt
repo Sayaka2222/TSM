@@ -990,7 +990,6 @@ SOV_okmo_organization = {
 			hard_attack = 0.08
 			ap_attack = 0.08
 			breakthrough = 0.04
-			reliability = -0.05
 			build_cost_ic = 0.03
 		}
 	}

@@ -187,7 +187,7 @@ GER_krupp_organization = {
 	trait = {
 		token = GER_krupp_essen_industrial_complex
 		name = GER_krupp_essen_industrial_complex
-		icon = GFX_generic_mio_trait_icon_production_capacity
+		icon = GFX_generic_mio_trait_icon_build_cost_ic
 		special_trait_background = yes
 		position = { x = 3 y = 3 }
 
@@ -195,10 +195,7 @@ GER_krupp_organization = {
 
 		equipment_bonus = {
 			breakthrough = 0.03
-		}
-
-		production_bonus = {
-			production_capacity_factor = 0.05
+			build_cost_ic = -0.02
 		}
 	}
 
