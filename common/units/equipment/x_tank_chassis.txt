@@ -267,7 +267,7 @@ equipments = {
 		parent = gw_tank_equipment
 		priority = 10
 		visual_level = 0
-		is_convertable = no
+		is_convertable = yes
 
 		#Misc Abilities
 		maximum_speed = 10
@@ -304,7 +304,7 @@ equipments = {
 		parent = light_tank_equipment_1
 		priority = 10
 		visual_level = 1
-		is_convertable = no
+		is_convertable = yes
 
 		#Misc Abilities
 		maximum_speed = 12
@@ -334,7 +334,7 @@ equipments = {
 		parent = light_tank_equipment_2
 		priority = 10
 		visual_level = 2
-		is_convertable = no
+		is_convertable = yes
 
 		#Misc Abilities
 		maximum_speed = 14
@@ -690,7 +690,7 @@ equipments = {
 		archetype = medium_tank_chassis
 		priority = 50
 		visual_level = 0
-		is_convertable = no
+		is_convertable = yes
 		upgrades = {
 			tank_reliability_upgrade
 			tank_engine_upgrade
@@ -734,7 +734,7 @@ equipments = {
 		parent = medium_tank_equipment_1
 		priority = 50
 		visual_level = 1
-		is_convertable = no
+		is_convertable = yes
 						
 		#Misc Abilities
 		maximum_speed = 9
@@ -766,7 +766,7 @@ equipments = {
 		parent = medium_tank_equipment_2
 		priority = 50
 		visual_level = 2
-		is_convertable = no
+		is_convertable = yes
 		
 		#Misc Abilities
 		maximum_speed = 10
@@ -1135,7 +1135,7 @@ equipments = {
 		archetype = heavy_tank_chassis
 		priority = 90
 		visual_level = 0
-		is_convertable = no
+		is_convertable = yes
 
 		#Misc Abilities
 		maximum_speed = 5
@@ -1181,7 +1181,7 @@ equipments = {
 		parent = heavy_tank_equipment_1
 		priority = 90
 		visual_level = 1
-		is_convertable = no
+		is_convertable = yes
 		
 		#Misc Abilities
 		maximum_speed = 6
@@ -1212,7 +1212,7 @@ equipments = {
 		parent = heavy_tank_equipment_2
 		priority = 90
 		visual_level = 2
-		is_convertable = no
+		is_convertable = yes
 
 		#Misc Abilities
 		maximum_speed = 6
@@ -1572,7 +1572,7 @@ equipments = {
 		archetype = modern_tank_chassis
 		priority = 170
 		visual_level = 0
-		is_convertable = no
+		is_convertable = yes
 
 		#Misc Abilities
 		maximum_speed = 10
@@ -1738,7 +1738,7 @@ equipments = {
 		archetype = super_heavy_tank_chassis
 		priority = 130
 		visual_level = 0
-		is_convertable = no
+		is_convertable = yes
 
 		#Misc Abilities
 		maximum_speed = 4
@@ -1900,7 +1900,7 @@ equipments = {
 		archetype = amphibious_tank_chassis
 		priority = 10
 		visual_level = 0
-		is_convertable = no
+		is_convertable = yes
 		can_convert_from = { 
 			light_tank_equipment_2
 		}
@@ -1946,7 +1946,7 @@ equipments = {
 		parent = amphibious_tank_equipment_1
 		priority = 10
 		visual_level = 1
-		is_convertable = no
+		is_convertable = yes
 		can_convert_from = { 
 			medium_tank_equipment_1 
 		}

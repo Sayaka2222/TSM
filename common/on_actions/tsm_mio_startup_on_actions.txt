@@ -1,0 +1,27 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			every_country = {
+				every_military_industrial_organization = {
+					limit = {
+						has_mio_size < 13
+					}
+					add_mio_size = 13
+				}
+			}
+		}
+	}
+
+	on_monthly = {
+		effect = {
+			every_country = {
+				every_military_industrial_organization = {
+					limit = {
+						has_mio_size < 13
+					}
+					add_mio_size = 13
+				}
+			}
+		}
+	}
+}

@@ -178,8 +178,8 @@ GER_krupp_organization = {
 		}
 
 		equipment_bonus = {
-			soft_attack = 0.05
-			hard_attack = 0.05
+			soft_attack = 0.03
+			hard_attack = 0.02
 			ap_attack = 0.10
 		}
 	}
@@ -212,7 +212,7 @@ GER_krupp_organization = {
 		}
 
 		equipment_bonus = {
-			hard_attack = 0.08
+			hard_attack = 0.05
 			ap_attack = 0.15
 			soft_attack = -0.10
 		}
@@ -586,7 +586,7 @@ GER_man_organization = {
 			soft_attack = 0.08
 			hard_attack = 0.10
 			breakthrough = 0.05
-			build_cost_ic = 0.025
+			build_cost_ic = 0.10
 		}
 	}
 
@@ -1042,6 +1042,7 @@ GER_daimler_benz_organization = {
 		}
 
 		equipment_bonus = {
+			reliability = 0.05
 			maximum_speed = 0.05
 			hard_attack = 0.08
 			build_cost_ic = 0.075
@@ -1072,7 +1073,7 @@ GER_daimler_benz_organization = {
 		equipment_bonus = {
 			maximum_speed = 0.05
 			armor_value = -0.05
-			reliability = -0.10
+			reliability = -0.05
 			build_cost_ic = -0.02
 		}
 	}
@@ -1161,7 +1162,7 @@ GER_daimler_benz_organization = {
 			hard_attack = 0.10
 			ap_attack = 0.25
 			soft_attack = -0.15
-			build_cost_ic = 0.05
+			build_cost_ic = 0.025
 		}
 	}
 
@@ -1257,7 +1258,7 @@ GER_alkett_organization = {
 		}
 
 		production_bonus = {
-			production_efficiency_gain_factor = 0.05
+			production_conversion_speed_factor = 0.20
 		}
 
 		equipment_bonus = {
@@ -1277,6 +1278,7 @@ GER_alkett_organization = {
 		}
 
 		production_bonus = {
+			production_conversion_speed_factor = 0.15
 			production_efficiency_gain_factor = 0.10
 		}
 	}
@@ -1477,6 +1479,10 @@ GER_messerschmitt_organization = {
 	
 	initial_trait = {
 		limit_to_equipment_type = { small_plane_airframe } 
+
+		production_bonus = {
+			production_conversion_speed_factor = 31.0
+		}
 		
 		equipment_bonus = {				
 					air_agility = 0.1
@@ -1494,6 +1500,10 @@ GER_junkers_organization = {
 		}
 	initial_trait = {
 		limit_to_equipment_type = { cv_small_plane_cas_airframe } 
+
+		production_bonus = {
+			production_conversion_speed_factor = 31.0
+		}
 		
 		equipment_bonus = {									
 					air_ground_attack = 0.1 
@@ -1511,6 +1521,10 @@ GER_focke_wulf_organization = {
 		}
 	initial_trait = {
 		limit_to_equipment_type = { medium_plane_airframe} 
+
+		production_bonus = {
+			production_conversion_speed_factor = 31.0
+		}
 		
 		equipment_bonus = {				
 				reliability = 0.2

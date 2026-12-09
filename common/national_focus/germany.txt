@@ -1421,8 +1421,13 @@ focus = {
 				limit = { has_dlc = "Arms Against Tyranny" }
 				custom_effect_tooltip = available_mio_tt
 				show_mio_tooltip = GER_man_organization
-				mio:GER_man_organization = {
-					add_mio_size = 3
+				hidden_effect = {
+					every_country = {
+						every_military_industrial_organization = {
+							limit = { has_mio_size < 13 }
+							add_mio_size = 13
+						}
+					}
 				}
 			}
 			else = {
@@ -1974,8 +1979,13 @@ focus = {
 				limit = { has_dlc = "Arms Against Tyranny" }
 				custom_effect_tooltip = available_mio_tt
 				show_mio_tooltip = GER_nibelungenwerke_organization
-				mio:GER_nibelungenwerke_organization = {
-					add_mio_size = 1
+				hidden_effect = {
+					every_country = {
+						every_military_industrial_organization = {
+							limit = { has_mio_size < 13 }
+							add_mio_size = 13
+						}
+					}
 				}
 			}
 			else = {

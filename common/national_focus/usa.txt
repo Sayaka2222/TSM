@@ -1137,6 +1137,12 @@ focus = {
 				limit = { has_dlc = "Arms Against Tyranny" }
 				custom_effect_tooltip = available_mio_tt
 				show_mio_tooltip = USA_tank_destroyer_board_organization
+				hidden_effect = {
+					every_military_industrial_organization = {
+						limit = { has_mio_size < 13 }
+						add_mio_size = 13
+					}
+				}
 			}
 			else = {
 				custom_effect_tooltip = available_designer
@@ -1201,6 +1207,12 @@ focus = {
 				limit = { has_dlc = "Arms Against Tyranny" }
 				custom_effect_tooltip = available_mio_tt
 				show_mio_tooltip = USA_detroit_arsenal_organization
+				hidden_effect = {
+					every_military_industrial_organization = {
+						limit = { has_mio_size < 13 }
+						add_mio_size = 13
+					}
+				}
 			}
 			else = {
 				custom_effect_tooltip = available_designer

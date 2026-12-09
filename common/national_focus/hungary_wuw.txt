@@ -2591,7 +2591,7 @@ focus_tree = {
 		available_if_capitulated = no
 
 		completion_reward = {
-			add_ideas = TSM_minor_armor_mio_funds
+			#add_ideas = TSM_minor_armor_mio_funds
 
 			add_tech_bonus = {
 				name = wuw_HUN_form_the_gyorshadtest

@@ -27,9 +27,9 @@ NDefines.NProduction.CAPITAL_SHIP_MAX_NAV_FACTORIES_PER_LINE = 50
 -- EQUIPMENT CONVERSION, SHIP REFITTING & DESIGNER MODULE XP COSTS
 -- Tags: Conversion, Umrüstung, Refit, Land Conversion, Naval Conversion, Equipment Designer, Module Add/Replace/Convert/Remove XP
 -- ------------------------------------------------------------------------------------------
-NDefines.NProduction.MIN_LAND_EQUIPMENT_CONVERSION_IC_COST_FACTOR = 0.9      -- Fraction of the chassis industry cost which is always included in the conversion cost.
-NDefines.NProduction.CONVERSION_SPEED_BONUS = 3
-NDefines.NProduction.BASE_LAND_EQUIPMENT_CONVERSION_IC_COST_FACTOR=0.1
+NDefines.NProduction.MIN_LAND_EQUIPMENT_CONVERSION_IC_COST_FACTOR = 7.2      -- 8x old 0.9; makes tank conversion uneconomical (cancelled out by +3100% Air MIO conversion speed)
+NDefines.NProduction.CONVERSION_SPEED_BONUS = 0                              -- Vanilla 0 (was 3); Air MIOs carry compensating conversion speed
+NDefines.NProduction.BASE_LAND_EQUIPMENT_CONVERSION_IC_COST_FACTOR = 0.8     -- 8x old 0.1; cancelled out by +3100% Air MIO conversion speed
 NDefines.NProduction.MIN_LAND_EQUIPMENT_CONVERSION_RESOURCE_COST_FACTOR = 1
 NDefines.NProduction.MIN_NAVAL_EQUIPMENT_CONVERSION_IC_COST_FACTOR = 0.05		-- Minimum fraction of an equipment type's base industry capacity cost to use when converting a naval equipment, such as through ship refitting.
 NDefines.NProduction.MIN_NAVAL_EQUIPMENT_CONVERSION_RESOURCE_COST_FACTOR = 0.2	-- Minimum fraction of an equipment type's base strategic resource cost to use when converting a naval equipment, such as through ship refitting.
