@@ -8,7 +8,7 @@ special_forces_quantity = {
         always = yes
     }
 
-    xp_cost = 60
+    xp_cost = 0
     xp_type = army
 
     ai_will_do = {
@@ -34,7 +34,7 @@ special_forces_quantity = {
 
     milestones = {
         {
-            rangers_special_forces_contribution_factor = -0.10
+            rangers_special_forces_contribution_factor = -0.05
             category_special_forces = {
                 soft_attack = 0.05
                 default_morale = 0.05
@@ -54,7 +54,7 @@ special_forces_quantity = {
             }
         }
         {
-            rangers_special_forces_contribution_factor = -0.10
+            rangers_special_forces_contribution_factor = -0.05
             category_special_forces = {
                 max_organisation = 5
             }
@@ -73,7 +73,7 @@ special_forces_quantity = {
             }
         }
         {
-            rangers_special_forces_contribution_factor = -0.10
+            rangers_special_forces_contribution_factor = -0.05
             category_special_forces = {
                 defense = 0.05
                 default_morale = 0.05
@@ -93,7 +93,7 @@ special_forces_quantity = {
             }
         }
         {
-            rangers_special_forces_contribution_factor = -0.10
+            rangers_special_forces_contribution_factor = -0.05
             category_special_forces = {
                 breakthrough = 0.05
                 max_organisation = 5
@@ -113,7 +113,7 @@ special_forces_quantity = {
             }
         }
         {
-            rangers_special_forces_contribution_factor = -0.10
+            rangers_special_forces_contribution_factor = -0.05
             category_special_forces = {
                 soft_attack = 0.05
                 max_organisation = 5
@@ -145,7 +145,7 @@ special_forces_quality = {
         always = yes
     }
 
-    xp_cost = 60
+    xp_cost = 0
     xp_type = army
 
     ai_will_do = {
@@ -175,7 +175,6 @@ special_forces_quality = {
                 soft_attack = 0.05
                 breakthrough = 0.05
             }
-            rangers_special_forces_contribution_factor = -0.05
             effect = {
                 if = {
                     limit = {
@@ -197,7 +196,6 @@ special_forces_quality = {
                 soft_attack = 0.05
                 defense = 0.05
             }
-            rangers_special_forces_contribution_factor = -0.05
             effect = {
                 if = {
                     limit = {
@@ -219,7 +217,6 @@ special_forces_quality = {
                 hard_attack = 0.05
                 breakthrough = 0.05
             }
-            rangers_special_forces_contribution_factor = -0.05
             effect = {
                 if = {
                     limit = {
@@ -240,7 +237,6 @@ special_forces_quality = {
                 soft_attack = 0.05
                 defense = 0.05
             }
-            rangers_special_forces_contribution_factor = -0.05
             effect = {
                 if = {
                     limit = {
@@ -261,7 +257,6 @@ special_forces_quality = {
                 breakthrough = 0.05
                 defense = 0.05
             }
-            rangers_special_forces_contribution_factor = -0.05
             effect = {
                 if = {
                     limit = {

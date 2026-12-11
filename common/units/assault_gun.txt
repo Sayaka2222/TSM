@@ -531,11 +531,11 @@ sub_units = {
 		supply_consumption = 0.12
 		fuel_capacity = 10
 
-		defense = -0.7
-		soft_attack = -0.55
-		hard_attack = -0.55
-		breakthrough = -0.4
-		armor_value = -0.65
+		defense = -0.95
+		soft_attack = -0.95
+		hard_attack = -0.95
+		breakthrough = -0.95
+		armor_value = -0.95
 	}
 
 	light_assault_gun_support_inf = {
@@ -580,11 +580,11 @@ sub_units = {
 		supply_consumption = 0.15
 		fuel_capacity = 10
 
-		defense = -0.7
-		soft_attack = -0.55
-		hard_attack = -0.55
-		breakthrough = -0.4
-		armor_value = -0.65
+		defense = -0.95
+		soft_attack = -0.95
+		hard_attack = -0.95
+		breakthrough = -0.95
+		armor_value = -0.95
 	}
 
 	medium_assault_gun_support_inf = {
@@ -629,11 +629,11 @@ sub_units = {
 		supply_consumption = 0.18
 		fuel_capacity = 10
 
-		defense = -0.7
-		soft_attack = -0.55
-		hard_attack = -0.55
-		breakthrough = -0.4
-		armor_value = -0.65
+		defense = -0.95
+		soft_attack = -0.95
+		hard_attack = -0.95
+		breakthrough = -0.95
+		armor_value = -0.95
 	}
 
 	heavy_assault_gun_support_inf = {
@@ -678,10 +678,10 @@ sub_units = {
 		supply_consumption = 0.22
 		fuel_capacity = 10
 
-		defense = -0.7
-		soft_attack = -0.55
-		hard_attack = -0.55
-		breakthrough = -0.4
-		armor_value = -0.65
+		defense = -0.95
+		soft_attack = -0.95
+		hard_attack = -0.95
+		breakthrough = -0.95
+		armor_value = -0.95
 	}
 }

@@ -4,7 +4,7 @@ mountaineers_1 = {
     description = SUBDOCTRINE_MOUNTAINEERS_1_DESC
     icon = GFX_ski_troops_medium
 
-    xp_cost = 60
+    xp_cost = 100
     xp_type = army
 
     mastery = {
@@ -27,6 +27,7 @@ mountaineers_1 = {
 
     # EFFECTS ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â Cold Weather & Snow (Maxed Vanilla Ski Troops: Snow +15/15/15%, Cold Acclim +35%)
     acclimatization_cold_climate_gain_factor = 0.10
+    rangers_special_forces_contribution_factor = -0.05
     effect = {
         unlock_subunit = rangers_support
         custom_effect_tooltip = TSM_SF_SNOW_BASE_TT
@@ -83,7 +84,7 @@ mountaineers_2 = {
     description = SUBDOCTRINE_MOUNTAINEERS_2_DESC
     icon = GFX_special_forces_mountaineers_medium
 
-    xp_cost = 60
+    xp_cost = 100
     xp_type = army
 
     mastery = {
@@ -105,6 +106,7 @@ mountaineers_2 = {
     }
 
     # EFFECTS ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â Mountains & Hills (Maxed Vanilla Mountaineers: Mtn +45/20/35%, Hills +20/5/15%)
+    rangers_special_forces_contribution_factor = -0.05
     effect = {
         unlock_subunit = rangers_support
         custom_effect_tooltip = TSM_SF_MTN_BASE_TT
@@ -156,7 +158,7 @@ marines_1 = {
     description = SUBDOCTRINE_MARINES_1_DESC
     icon = GFX_marines_commandoes_medium
 
-    xp_cost = 60
+    xp_cost = 100
     xp_type = army
 
     mastery = {
@@ -178,6 +180,7 @@ marines_1 = {
     }
 
     # EFFECTS ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â River & Marsh (Maxed Vanilla Marines: River Atk +30%, Marsh Atk +30%)
+    rangers_special_forces_contribution_factor = -0.05
     effect = {
         unlock_subunit = pioneer_support
         custom_effect_tooltip = TSM_SF_RIVMARSH_BASE_TT
@@ -229,7 +232,7 @@ marines_2 = {
     description = SUBDOCTRINE_MARINES_2_DESC
     icon = GFX_marines_expeditionary_medium
 
-    xp_cost = 60
+    xp_cost = 100
     xp_type = army
 
     mastery = {
@@ -251,6 +254,7 @@ marines_2 = {
     }
 
     # EFFECTS ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â Amphibious (Maxed Vanilla Marines: Amphibious +65/15/15%)
+    rangers_special_forces_contribution_factor = -0.05
     effect = {
         unlock_subunit = pioneer_support
         custom_effect_tooltip = TSM_SF_AMPHIB_BASE_TT
@@ -307,7 +311,7 @@ rangers_1 = {
     description = SUBDOCTRINE_RANGERS_1_DESC
     icon = GFX_rangers_jaegers_training_medium
 
-    xp_cost = 60
+    xp_cost = 100
     xp_type = army
 
     mastery = {
@@ -329,6 +333,7 @@ rangers_1 = {
     }
 
     # EFFECTS ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â Forest (Maxed Vanilla Forest Rangers: Forest +20/20/20%)
+    rangers_special_forces_contribution_factor = -0.05
     effect = {
         unlock_subunit = rangers_support
         custom_effect_tooltip = TSM_SF_FOREST_BASE_TT
@@ -380,7 +385,7 @@ rangers_2 = {
     description = SUBDOCTRINE_RANGERS_2_DESC
     icon = GFX_rangers_jungle_training_medium
 
-    xp_cost = 60
+    xp_cost = 100
     xp_type = army
 
     mastery = {
@@ -403,6 +408,7 @@ rangers_2 = {
 
     # EFFECTS ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â Jungle (Maxed Vanilla Jungle Rangers: Jungle +35/25/25%, Hot Acclim +35%)
     acclimatization_hot_climate_gain_factor = 0.10
+    rangers_special_forces_contribution_factor = -0.05
     effect = {
         unlock_subunit = rangers_support
         custom_effect_tooltip = TSM_SF_JUNGLE_BASE_TT

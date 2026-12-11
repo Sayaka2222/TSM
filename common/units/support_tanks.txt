@@ -325,28 +325,18 @@ sub_units = {
 		fuel_capacity = 10
 		can_be_parachuted = yes
 
-		# Support nerfs to combat abilities
+		# Support nerfs to combat abilities (full potential unlocked by Grand Battleplan Support milestone)
 		armor_value = -0.99
 
-		ap_attack = -0.4
-		air_attack = -0.5
-		soft_attack = -0.5
-		hard_attack = -0.5
-		defense = -0.7
-		breakthrough = -0.7
+		ap_attack = -0.90
+		air_attack = -0.90
+		soft_attack = -0.95
+		hard_attack = -0.95
+		defense = -0.95
+		breakthrough = -0.95
 
 		need = {
 			heavy_tank_chassis = 20
-		}
-		battalion_mult = {
-			category = category_tanks
-			breakthrough = 0.05
-			#add = yes
-		}
-		battalion_mult = {
-			category = category_light_infantry
-			breakthrough = 0.1
-			#add = yes
 		}
 		same_support_type = light_flame_tank
 	}

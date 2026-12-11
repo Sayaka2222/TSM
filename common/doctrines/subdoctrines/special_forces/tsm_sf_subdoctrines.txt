@@ -8,7 +8,7 @@ tsm_long_range_commandos = {
     description = SUBDOCTRINE_TSM_LONG_RANGE_COMMANDOS_DESC
     icon = GFX_tsm_desert_commandos_medium
 
-    xp_cost = 60
+    xp_cost = 100
     xp_type = army
 
     mastery = {
@@ -24,6 +24,7 @@ tsm_long_range_commandos = {
 
     # EFFECTS ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â Desert & Hot Weather (Mirrors Maxed Vanilla Ski Troops: Desert +15/15/15%, Hot Acclim +35%)
     acclimatization_hot_climate_gain_factor = 0.15
+    rangers_special_forces_contribution_factor = -0.05
     effect = {
         custom_effect_tooltip = TSM_SF_DESERT_BASE_TT
         hidden_effect = { set_technology = { tsm_sf_desert_0 = 1 popup = no } }
@@ -79,7 +80,7 @@ tsm_urban_storm_pioneers = {
     description = SUBDOCTRINE_TSM_URBAN_STORM_PIONEERS_DESC
     icon = GFX_rangers_urban_combat_medium
 
-    xp_cost = 60
+    xp_cost = 100
     xp_type = army
 
     mastery = {
@@ -94,6 +95,7 @@ tsm_urban_storm_pioneers = {
     ai_will_do = { base = 1 }
 
     # EFFECTS ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â Urban & Forts (Vanilla-Matched: Urban +15/15/10%, Fort Atk +25%)
+    rangers_special_forces_contribution_factor = -0.05
     effect = {
         custom_effect_tooltip = TSM_SF_URBAN_BASE_TT
         hidden_effect = { set_technology = { tsm_sf_urban_0 = 1 popup = no } }

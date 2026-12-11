@@ -41,6 +41,20 @@ new_mobile_warfare = {
                 max_organisation = 5
 				}
 
+    effect = {
+        custom_effect_tooltip = MW_SUPPORT_MILESTONE_TT
+        hidden_effect = {
+            set_technology = {
+                mw_inf_assault_gun_support_tech = 1
+                sf_inf_spg_support_tech = 0
+                ma_inf_katyusha_support_tech = 0
+                gbp_inf_heavy_tank_detachment_tech = 0
+                popup = no
+            }
+            clr_country_flag = gbp_inf_heavy_tank_detachment_flag
+        }
+    }
+
     milestones = {
         {
             #Infantry
@@ -125,11 +139,35 @@ new_mobile_warfare = {
         }
         {
             #support
+            light_assault_gun_support_inf = {
+                defense = 0.25
+                soft_attack = 0.40
+                hard_attack = 0.40
+                breakthrough = 0.55
+                armor_value = 0.30
+            }
+            medium_assault_gun_support_inf = {
+                defense = 0.25
+                soft_attack = 0.40
+                hard_attack = 0.40
+                breakthrough = 0.55
+                armor_value = 0.30
+            }
+            heavy_assault_gun_support_inf = {
+                defense = 0.25
+                soft_attack = 0.40
+                hard_attack = 0.40
+                breakthrough = 0.55
+                armor_value = 0.30
+            }
+            mech_assault_gun_support_inf = {
+                defense = 0.25
+                soft_attack = 0.40
+                hard_attack = 0.40
+                breakthrough = 0.55
+                armor_value = 0.30
+            }
             effect = {
-                custom_effect_tooltip = MW_SUPPORT_MILESTONE_TT
-                hidden_effect = {
-                    set_technology = { mw_inf_assault_gun_support_tech = 1 popup = no }
-                }
                 if = {
                     limit = {
                         NOT = {
@@ -209,6 +247,20 @@ superior_firepower = {
         hard_attack = 0.025
         air_attack = 0.05
         max_organisation = 5
+    }
+
+    effect = {
+        custom_effect_tooltip = SF_SUPPORT_MILESTONE_TT
+        hidden_effect = {
+            set_technology = {
+                sf_inf_spg_support_tech = 1
+                mw_inf_assault_gun_support_tech = 0
+                ma_inf_katyusha_support_tech = 0
+                gbp_inf_heavy_tank_detachment_tech = 0
+                popup = no
+            }
+            clr_country_flag = gbp_inf_heavy_tank_detachment_flag
+        }
     }
     
     milestones = {
@@ -294,11 +346,39 @@ superior_firepower = {
         }
         {
             #support
+            light_sp_artillery_inf = {
+                ap_attack = 0.50
+                defense = 0.05
+                soft_attack = 0.35
+                hard_attack = 0.35
+                breakthrough = 0.35
+                armor_value = 0.25
+            }
+            medium_sp_artillery_inf = {
+                ap_attack = 0.50
+                defense = 0.05
+                soft_attack = 0.35
+                hard_attack = 0.35
+                breakthrough = 0.35
+                armor_value = 0.25
+            }
+            heavy_sp_artillery_inf = {
+                ap_attack = 0.50
+                defense = 0.05
+                soft_attack = 0.35
+                hard_attack = 0.35
+                breakthrough = 0.35
+                armor_value = 0.25
+            }
+            mech_sp_artillery_support_inf = {
+                ap_attack = 0.50
+                defense = 0.05
+                soft_attack = 0.35
+                hard_attack = 0.35
+                breakthrough = 0.35
+                armor_value = 0.25
+            }
             effect = {
-                custom_effect_tooltip = SF_SUPPORT_MILESTONE_TT
-                hidden_effect = {
-                    set_technology = { sf_inf_spg_support_tech = 1 popup = no }
-                }
                 if = {
                     limit = {
                         NOT = {
@@ -377,6 +457,24 @@ grand_battleplan = {
     category_army = { 
                 max_organisation = 10
 				}
+    effect = {
+        custom_effect_tooltip = GBP_SUPPORT_MILESTONE_TT
+        hidden_effect = {
+            set_technology = {
+                mw_inf_assault_gun_support_tech = 0
+                sf_inf_spg_support_tech = 0
+                ma_inf_katyusha_support_tech = 0
+                popup = no
+            }
+            set_country_flag = gbp_inf_heavy_tank_detachment_flag
+            if = {
+                limit = {
+                    has_tech = basic_heavy_tank_chassis
+                }
+                set_technology = { gbp_inf_heavy_tank_detachment_tech = 1 popup = no }
+            }
+        }
+    }
     milestones = {
         {
             #Infantry 
@@ -465,17 +563,23 @@ grand_battleplan = {
         }
         {
             #support
-            effect = {
-                custom_effect_tooltip = GBP_SUPPORT_MILESTONE_TT
-                hidden_effect = {
-                    set_country_flag = gbp_inf_heavy_tank_detachment_flag
-                    if = {
-                        limit = {
-                            has_tech = basic_heavy_tank_chassis
-                        }
-                        set_technology = { gbp_inf_heavy_tank_detachment_tech = 1 popup = no }
-                    }
+            heavy_tank_detachment_inf = {
+                ap_attack = 0.50
+                air_attack = 0.40
+                soft_attack = 0.45
+                hard_attack = 0.45
+                defense = 0.25
+                breakthrough = 0.25
+                battalion_mult = {
+                    category = category_tanks
+                    breakthrough = 0.05
                 }
+                battalion_mult = {
+                    category = category_light_infantry
+                    breakthrough = 0.1
+                }
+            }
+            effect = {
                 if = {
                     limit = {
                         NOT = {
@@ -579,6 +683,17 @@ mass_assault = {
     effect = {
             custom_effect_tooltip = "Artillery Batallion needs 4 less and each Anti-Tank and Anti-Air Batallion 4 less Equipment"
             custom_effect_tooltip = "Each Infantry Batallion requires 15 less Infantry Equipment and each special Forces Battalion requires 5 less support equipment"
+            custom_effect_tooltip = MA_SUPPORT_MILESTONE_TT
+            hidden_effect = {
+                set_technology = {
+                    ma_inf_katyusha_support_tech = 1
+                    mw_inf_assault_gun_support_tech = 0
+                    sf_inf_spg_support_tech = 0
+                    gbp_inf_heavy_tank_detachment_tech = 0
+                    popup = no
+                }
+                clr_country_flag = gbp_inf_heavy_tank_detachment_flag
+            }
                 }
     milestones = {
         {
@@ -667,11 +782,12 @@ mass_assault = {
         }
         {
             #support
+            motorized_rocket_artillery_inf = {
+                soft_attack = 4.40
+                hard_attack = 3.90
+                breakthrough = 2.40
+            }
             effect = {
-                custom_effect_tooltip = MA_SUPPORT_MILESTONE_TT
-                hidden_effect = {
-                    set_technology = { ma_inf_katyusha_support_tech = 1 popup = no }
-                }
                 if = {
                     limit = {
                         NOT = {
