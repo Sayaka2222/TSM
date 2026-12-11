@@ -812,7 +812,6 @@ equipments = {
 					fighter_weapon
 					cas_weapon
 					special_bombs
-					tank_buster_weapon
 					nav_bomber_weapon
 				}
 			}
@@ -821,7 +820,6 @@ equipments = {
 				allowed_module_categories = {
 					cas_weapon
 					special_bombs
-					tank_buster_weapon
                     plane_special_module_defense_turret
 					fighter_weapon_secondary
 				}
@@ -1059,7 +1057,6 @@ equipments = {
 					fighter_weapon
 					cas_weapon
 					special_bombs
-					tank_buster_weapon
 					nav_bomber_weapon
 					mine_warfare_offense
 				}
@@ -1178,7 +1175,6 @@ equipments = {
 					fighter_weapon
 					cas_weapon
 					special_bombs
-					tank_buster_weapon
 					nav_bomber_weapon
 					mine_warfare_offense
 				}
@@ -1188,7 +1184,6 @@ equipments = {
 				allowed_module_categories = {
 					cas_weapon
 					special_bombs
-					tank_buster_weapon
 					nav_bomber_weapon
 					tac_weapon
 					fighter_weapon_secondary
@@ -1311,7 +1306,6 @@ equipments = {
 					tac_weapon
 					cas_weapon
 					special_bombs
-					tank_buster_weapon
 					nav_bomber_weapon
 					mine_warfare_offense
 				}
@@ -1324,7 +1318,6 @@ equipments = {
 					tac_weapon
 					cas_weapon
 					special_bombs
-					tank_buster_weapon
 					nav_bomber_weapon
 					mine_warfare_offense
 				}
@@ -1446,7 +1439,6 @@ equipments = {
 					fighter_weapon
 					cas_weapon
 					special_bombs
-					tank_buster_weapon
 					nav_bomber_weapon
 					tac_weapon
 					mine_warfare_offense
@@ -1457,7 +1449,6 @@ equipments = {
 				allowed_module_categories = {
 					cas_weapon
 					special_bombs
-					tank_buster_weapon
 					recon_camera
 					fighter_weapon
 					nav_bomber_weapon
