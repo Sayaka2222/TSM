@@ -155,7 +155,7 @@ recruit_character = CAN_adrien_arcand
 recruit_character = CAN_tim_buck
 recruit_character = CAN_j_s_woodsworth
 
-1936.1.2 = {
+1936.1.1.13 = {
 	# No Asia scenario: Canada starts with South Africa already annexed on the map
 	set_convoys = 300
 	add_equipment_to_stockpile = {

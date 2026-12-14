@@ -22,9 +22,10 @@ state={
  		victory_points = {
  			6780 10
  		}
-		1936.1.2 = {
+		1936.1.1.13 = {
 			owner = TUR
 			controller = TUR
+			add_core_of = TUR
 			buildings = {
 				infrastructure = 0
 				arms_factory = 0

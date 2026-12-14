@@ -67,7 +67,7 @@ capital = 270
  set_stability = 0.1 #baseline, THE EMPEROR PROTECTS
  set_war_support = 0.25
  if = {
- 	limit = { has_start_date < 1936.01.02 }
+ 	limit = { has_start_date < 1936.1.1.13 }
  	set_country_flag=fuel_system_enabled
  }
  set_research_slots = 5
@@ -99,7 +99,7 @@ set_variable = { global.ISLHOP_GEACPS_LOCATIONS = 4 }
 set_variable = { global.MALAY_BARRIER_GEACPS_LOCATIONS = 0 }
 
 if = {
-	limit = { has_start_date < 1936.01.02 }
+	limit = { has_start_date < 1936.1.1.13 }
 	create_faction_from_template = faction_template_geacps_faction
 	add_to_faction = MAN
 	add_to_faction = SIA
@@ -336,7 +336,7 @@ if = {
  }
 
  if = {
- 	limit = { has_start_date < 1936.01.02 }
+ 	limit = { has_start_date < 1936.1.1.13 }
  	if = {
  		limit = {
  			has_dlc = "Together for Victory"

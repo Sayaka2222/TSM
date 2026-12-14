@@ -376,6 +376,6 @@ recruit_character = SOV_provisional_government
 
 create_faction_from_template = faction_template_comintern
 if = {
-	limit = { has_start_date < 1936.01.02 }
+	limit = { has_start_date < 1936.1.1.13 }
 	add_to_faction = MON
 }

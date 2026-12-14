@@ -20,50 +20,70 @@ on_actions = {
 						value = JAP.id
 					}
 				}
-				# Prevent rebellions, strip resources/slots, and set population to 1 on all non-core states annexed to TUR
+				# Ensure TUR cores every state it owns (full resources, zero garrisons/resistance)
+				# and set population to 1 + wasteland on all non-homeland states for performance
 				TUR = {
 					every_owned_state = {
-						limit = {
-							NOT = { is_core_of = TUR }
+						if = {
+							limit = { NOT = { is_core_of = TUR } }
+							add_core_of = TUR
 						}
-						add_compliance = 100
-						set_state_category = wasteland
-						add_state_modifier = {
-							modifier = {
-								local_resources = -2.0
+						if = {
+							limit = {
+								NOT = {
+									state = 49
+									state = 306
+									state = 307
+									state = 308
+									state = 309
+									state = 310
+									state = 311
+									state = 312
+									state = 313
+									state = 314
+									state = 315
+									state = 316
+									state = 317
+									state = 319
+									state = 320
+									state = 321
+									state = 322
+									state = 323
+								}
 							}
-						}
-						while_loop_effect = {
-							limit = { check_variable = { state_population_k > 1000 } }
-							add_manpower = -1000000
-						}
-						while_loop_effect = {
-							limit = { check_variable = { state_population_k > 100 } }
-							add_manpower = -100000
-						}
-						while_loop_effect = {
-							limit = { check_variable = { state_population_k > 10 } }
-							add_manpower = -10000
-						}
-						while_loop_effect = {
-							limit = { check_variable = { state_population_k > 1 } }
-							add_manpower = -1000
-						}
-						while_loop_effect = {
-							limit = { check_variable = { state_population > 100 } }
-							add_manpower = -100
-						}
-						while_loop_effect = {
-							limit = { check_variable = { state_population > 10 } }
-							add_manpower = -10
-						}
-						while_loop_effect = {
-							limit = { check_variable = { state_population > 1 } }
-							add_manpower = -1
+							set_state_category = wasteland
+							while_loop_effect = {
+								limit = { check_variable = { state_population_k > 1000 } }
+								add_manpower = -1000000
+							}
+							while_loop_effect = {
+								limit = { check_variable = { state_population_k > 100 } }
+								add_manpower = -100000
+							}
+							while_loop_effect = {
+								limit = { check_variable = { state_population_k > 10 } }
+								add_manpower = -10000
+							}
+							while_loop_effect = {
+								limit = { check_variable = { state_population_k > 1 } }
+								add_manpower = -1000
+							}
+							while_loop_effect = {
+								limit = { check_variable = { state_population > 100 } }
+								add_manpower = -100
+							}
+							while_loop_effect = {
+								limit = { check_variable = { state_population > 10 } }
+								add_manpower = -10
+							}
+							while_loop_effect = {
+								limit = { check_variable = { state_population > 1 } }
+								add_manpower = -1
+							}
 						}
 					}
 				}
-				# SAF is already annexed & cored by CAN on the 1936.1.2 map; transfer SAF's SCW volunteers to CAN
+				# SAF is already annexed & cored by CAN on the 1936.1.1.13 map; transfer SAF's SCW volunteers to CAN
 				# (will automatically chain-transfer to ENG below if CAN is AI)
 				if = {
 					limit = {

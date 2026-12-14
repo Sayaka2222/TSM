@@ -28,9 +28,10 @@ state={
  				set_province_controller = 10004
  			}
  		}
-		1936.1.2 = {
+		1936.1.1.13 = {
 			owner = TUR
 			controller = TUR
+			add_core_of = TUR
 			buildings = {
 				infrastructure = 0
 				industrial_complex = 0

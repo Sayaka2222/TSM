@@ -10,9 +10,10 @@ state={
  			infrastructure = 1
  		}
  		add_core_of = AST
-		1936.1.2 = {
+		1936.1.1.13 = {
 			owner = TUR
 			controller = TUR
+			add_core_of = TUR
 			buildings = {
 				infrastructure = 0
 			}

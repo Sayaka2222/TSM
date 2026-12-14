@@ -6,9 +6,10 @@ state={
  	history = {
  	owner = MON
 	add_core_of = MON
-		1936.1.2 = {
+		1936.1.1.13 = {
 			owner = TUR
 			controller = TUR
+			add_core_of = TUR
 		}
 	}
  	provinces={
