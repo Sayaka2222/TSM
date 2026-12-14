@@ -1,0 +1,43 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = { has_game_rule = { rule = casino_minigames_rule option = ENABLED } }
+				pk_init_table_if_needed = yes
+			}
+		}
+	}
+
+	# 10-day AFK Auto-Kick: ticks once per day only on the country whose turn it currently is
+	on_daily = {
+		effect = {
+			if = {
+				limit = {
+					has_game_rule = { rule = casino_minigames_rule option = ENABLED }
+					check_variable = { global.pk_phase > 0 }
+					check_variable = { global.pk_phase < 5 }
+					check_variable = { global.pk_runout_active = 0 }
+					check_variable = { global.pk_turn_is_bot = 0 }
+					check_variable = { pk_my_seat > 0 }
+					check_variable = { pk_my_seat = global.pk_turn_seat }
+				}
+				pk_afk_daily_tick = yes
+			}
+		}
+	}
+
+	# Safety cleanup if a seated country gets annexed
+	on_annex = {
+		effect = {
+			if = {
+				limit = { has_game_rule = { rule = casino_minigames_rule option = ENABLED } }
+				FROM = {
+					if = {
+						limit = { check_variable = { pk_my_seat > 0 } }
+						pk_stand_up = yes
+					}
+				}
+			}
+		}
+	}
+}

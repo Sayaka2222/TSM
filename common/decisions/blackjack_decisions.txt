@@ -1,0 +1,78 @@
+blackjack_casino_category = {
+
+	blackjack_open_table_decision = {
+		icon = GFX_decision_blackjack
+		cost = 0
+		fire_only_once = no
+
+		visible = {
+			NOT = { has_country_flag = blackjack_table_open }
+		}
+
+		available = {
+			always = yes
+		}
+
+		complete_effect = {
+			blackjack_init_if_needed = yes
+			set_country_flag = blackjack_table_open
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}
+
+blackjack_casino_table_category = {
+
+	blackjack_close_table_decision = {
+		icon = GFX_decision_blackjack
+		cost = 0
+		fire_only_once = no
+
+		visible = {
+			has_country_flag = blackjack_table_open
+		}
+
+		available = {
+			always = yes
+		}
+
+		complete_effect = {
+			clr_country_flag = blackjack_table_open
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	blackjack_refill_credits_decision = {
+		icon = GFX_decision_blackjack
+		cost = 0
+		fire_only_once = no
+
+		visible = {
+			has_country_flag = blackjack_table_open
+			OR = {
+				check_variable = { bj_phase = 0 }
+				check_variable = { bj_phase = 2 }
+			}
+			check_variable = { bj_credits < 10 }
+			check_variable = { bj_bet = 0 }
+		}
+
+		available = {
+			always = yes
+		}
+
+		complete_effect = {
+			bj_refill_credits = yes
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}

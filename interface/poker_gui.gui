@@ -1,0 +1,307 @@
+guiTypes = {
+
+	containerWindowType = {
+		name = "poker_main_window"
+		position = { x = -410 y = -280 }
+		size = { width = 820 height = 560 }
+		Orientation = CENTER
+		moveable = yes
+		click_to_front = yes
+
+		background = {
+			name = "Background"
+			spriteType = "GFX_poker_table_bg"
+		}
+
+		# ── TOP HEADER BAR ──
+		instantTextBoxType = {
+			name = "pk_title_text"
+			position = { x = 42 y = 16 }
+			font = "hoi_20bs"
+			text = "PK_TITLE"
+			maxWidth = 300
+			maxHeight = 24
+			format = left
+		}
+
+		instantTextBoxType = {
+			name = "pk_blinds_text"
+			position = { x = 315 y = 18 }
+			font = "hoi_16mbs"
+			text = "PK_BLINDS_LABEL"
+			maxWidth = 140
+			maxHeight = 20
+			format = center
+		}
+
+		buttonType = {
+			name = "pk_btn_add_bot"
+			spriteType = "GFX_poker_btn_hdr_gold"
+			position = { x = 468 y = 13 }
+			buttonFont = "hoi_16mbs"
+			buttonText = "PK_BTN_ADD_BOT"
+			clicksound = click_default
+			pdx_tooltip = "PK_BTN_ADD_BOT_TT"
+		}
+		buttonType = {
+			name = "pk_btn_rem_bots"
+			spriteType = "GFX_poker_btn_hdr_red"
+			position = { x = 566 y = 13 }
+			buttonFont = "hoi_16mbs"
+			buttonText = "PK_BTN_REM_BOTS"
+			clicksound = click_default
+			pdx_tooltip = "PK_BTN_REM_BOTS_TT"
+		}
+		buttonType = {
+			name = "pk_btn_leave"
+			spriteType = "GFX_poker_btn_hdr_red"
+			position = { x = 664 y = 13 }
+			buttonFont = "hoi_16mbs"
+			buttonText = "PK_BTN_LEAVE"
+			clicksound = click_default
+			pdx_tooltip = "PK_BTN_LEAVE_TT"
+		}
+		buttonType = {
+			name = "pk_close_btn"
+			spriteType = "GFX_blackjack_btn_close"
+			position = { x = 774 y = 13 }
+			clicksound = click_close
+			pdx_tooltip = "PK_CLOSE_TT"
+		}
+
+		# ── CENTER TABLE: POT, 5 COMMUNITY CARDS, STATUS BANNER ──
+		instantTextBoxType = {
+			name = "pk_pot_text"
+			position = { x = 290 y = 152 }
+			font = "hoi_18mbs"
+			text = "PK_POT_LINE"
+			maxWidth = 240
+			maxHeight = 22
+			format = center
+		}
+
+		iconType = { name = "pk_comm_1_icon" spriteType = "GFX_blackjack_cards" position = { x = 213 y = 180 } frame = 53 }
+		iconType = { name = "pk_comm_2_icon" spriteType = "GFX_blackjack_cards" position = { x = 293 y = 180 } frame = 53 }
+		iconType = { name = "pk_comm_3_icon" spriteType = "GFX_blackjack_cards" position = { x = 373 y = 180 } frame = 53 }
+		iconType = { name = "pk_comm_4_icon" spriteType = "GFX_blackjack_cards" position = { x = 453 y = 180 } frame = 53 }
+		iconType = { name = "pk_comm_5_icon" spriteType = "GFX_blackjack_cards" position = { x = 533 y = 180 } frame = 53 }
+
+		instantTextBoxType = {
+			name = "pk_center_banner"
+			position = { x = 220 y = 300 }
+			font = "hoi_18mbs"
+			text = "[PK_GetCenterBanner]"
+			maxWidth = 380
+			maxHeight = 24
+			format = center
+		}
+
+		# ── SEAT 1 (BOTTOM CENTER: 318, 382) ──
+		iconType = { name = "pk_s1_bg" spriteType = "GFX_poker_seat_bg" position = { x = 318 y = 382 } }
+		iconType = { name = "pk_s1_bg_active" spriteType = "GFX_poker_seat_active" position = { x = 318 y = 382 } }
+		iconType = { name = "pk_s1_bg_winner" spriteType = "GFX_poker_seat_winner" position = { x = 318 y = 382 } }
+		buttonType = { name = "pk_s1_sit_btn" spriteType = "GFX_poker_btn_sit" position = { x = 352 y = 410 } buttonFont = "hoi_16mbs" buttonText = "PK_BTN_SIT" clicksound = click_ok pdx_tooltip = "PK_BTN_SIT_TT" }
+		iconType = { name = "pk_s1_c1_face" spriteType = "GFX_poker_cards_sm" position = { x = 325 y = 395 } frame = 53 }
+		iconType = { name = "pk_s1_c2_face" spriteType = "GFX_poker_cards_sm" position = { x = 355 y = 395 } frame = 53 }
+		iconType = { name = "pk_s1_c1_back" spriteType = "GFX_poker_cards_sm" position = { x = 325 y = 395 } frame = 53 }
+		iconType = { name = "pk_s1_c2_back" spriteType = "GFX_poker_cards_sm" position = { x = 355 y = 395 } frame = 53 }
+		instantTextBoxType = { name = "pk_s1_name" position = { x = 402 y = 388 } font = "hoi_16mbs" text = "[PK_GetSeat1Name]" maxWidth = 96 maxHeight = 18 fixedsize = yes format = left }
+		instantTextBoxType = { name = "pk_s1_stack" position = { x = 402 y = 407 } font = "hoi_16mbs" text = "PK_S1_STACK" maxWidth = 96 maxHeight = 18 format = left }
+		instantTextBoxType = { name = "pk_s1_bet" position = { x = 402 y = 426 } font = "hoi_16mbs" text = "PK_S1_BET" maxWidth = 96 maxHeight = 18 format = left }
+		instantTextBoxType = { name = "pk_s1_status" position = { x = 402 y = 445 } font = "hoi_16mbs" text = "[PK_GetSeat1Status]" maxWidth = 96 maxHeight = 18 format = left }
+		iconType = { name = "pk_s1_dealer" spriteType = "GFX_poker_dealer_btn" position = { x = 484 y = 376 } }
+
+		# ── SEAT 2 (BOTTOM LEFT: 20, 322) ──
+		iconType = { name = "pk_s2_bg" spriteType = "GFX_poker_seat_bg" position = { x = 20 y = 322 } }
+		iconType = { name = "pk_s2_bg_active" spriteType = "GFX_poker_seat_active" position = { x = 20 y = 322 } }
+		iconType = { name = "pk_s2_bg_winner" spriteType = "GFX_poker_seat_winner" position = { x = 20 y = 322 } }
+		buttonType = { name = "pk_s2_sit_btn" spriteType = "GFX_poker_btn_sit" position = { x = 54 y = 350 } buttonFont = "hoi_16mbs" buttonText = "PK_BTN_SIT" clicksound = click_ok pdx_tooltip = "PK_BTN_SIT_TT" }
+		iconType = { name = "pk_s2_c1_face" spriteType = "GFX_poker_cards_sm" position = { x = 27 y = 335 } frame = 53 }
+		iconType = { name = "pk_s2_c2_face" spriteType = "GFX_poker_cards_sm" position = { x = 57 y = 335 } frame = 53 }
+		iconType = { name = "pk_s2_c1_back" spriteType = "GFX_poker_cards_sm" position = { x = 27 y = 335 } frame = 53 }
+		iconType = { name = "pk_s2_c2_back" spriteType = "GFX_poker_cards_sm" position = { x = 57 y = 335 } frame = 53 }
+		instantTextBoxType = { name = "pk_s2_name" position = { x = 104 y = 328 } font = "hoi_16mbs" text = "[PK_GetSeat2Name]" maxWidth = 96 maxHeight = 18 fixedsize = yes format = left }
+		instantTextBoxType = { name = "pk_s2_stack" position = { x = 104 y = 347 } font = "hoi_16mbs" text = "PK_S2_STACK" maxWidth = 96 maxHeight = 18 format = left }
+		instantTextBoxType = { name = "pk_s2_bet" position = { x = 104 y = 366 } font = "hoi_16mbs" text = "PK_S2_BET" maxWidth = 96 maxHeight = 18 format = left }
+		instantTextBoxType = { name = "pk_s2_status" position = { x = 104 y = 385 } font = "hoi_16mbs" text = "[PK_GetSeat2Status]" maxWidth = 96 maxHeight = 18 format = left }
+		iconType = { name = "pk_s2_dealer" spriteType = "GFX_poker_dealer_btn" position = { x = 186 y = 316 } }
+
+		# ── SEAT 3 (TOP LEFT: 20, 62) ──
+		iconType = { name = "pk_s3_bg" spriteType = "GFX_poker_seat_bg" position = { x = 20 y = 62 } }
+		iconType = { name = "pk_s3_bg_active" spriteType = "GFX_poker_seat_active" position = { x = 20 y = 62 } }
+		iconType = { name = "pk_s3_bg_winner" spriteType = "GFX_poker_seat_winner" position = { x = 20 y = 62 } }
+		buttonType = { name = "pk_s3_sit_btn" spriteType = "GFX_poker_btn_sit" position = { x = 54 y = 90 } buttonFont = "hoi_16mbs" buttonText = "PK_BTN_SIT" clicksound = click_ok pdx_tooltip = "PK_BTN_SIT_TT" }
+		iconType = { name = "pk_s3_c1_face" spriteType = "GFX_poker_cards_sm" position = { x = 27 y = 75 } frame = 53 }
+		iconType = { name = "pk_s3_c2_face" spriteType = "GFX_poker_cards_sm" position = { x = 57 y = 75 } frame = 53 }
+		iconType = { name = "pk_s3_c1_back" spriteType = "GFX_poker_cards_sm" position = { x = 27 y = 75 } frame = 53 }
+		iconType = { name = "pk_s3_c2_back" spriteType = "GFX_poker_cards_sm" position = { x = 57 y = 75 } frame = 53 }
+		instantTextBoxType = { name = "pk_s3_name" position = { x = 104 y = 68 } font = "hoi_16mbs" text = "[PK_GetSeat3Name]" maxWidth = 96 maxHeight = 18 fixedsize = yes format = left }
+		instantTextBoxType = { name = "pk_s3_stack" position = { x = 104 y = 87 } font = "hoi_16mbs" text = "PK_S3_STACK" maxWidth = 96 maxHeight = 18 format = left }
+		instantTextBoxType = { name = "pk_s3_bet" position = { x = 104 y = 106 } font = "hoi_16mbs" text = "PK_S3_BET" maxWidth = 96 maxHeight = 18 format = left }
+		instantTextBoxType = { name = "pk_s3_status" position = { x = 104 y = 125 } font = "hoi_16mbs" text = "[PK_GetSeat3Status]" maxWidth = 96 maxHeight = 18 format = left }
+		iconType = { name = "pk_s3_dealer" spriteType = "GFX_poker_dealer_btn" position = { x = 186 y = 56 } }
+
+		# ── SEAT 4 (TOP CENTER: 318, 50) ──
+		iconType = { name = "pk_s4_bg" spriteType = "GFX_poker_seat_bg" position = { x = 318 y = 50 } }
+		iconType = { name = "pk_s4_bg_active" spriteType = "GFX_poker_seat_active" position = { x = 318 y = 50 } }
+		iconType = { name = "pk_s4_bg_winner" spriteType = "GFX_poker_seat_winner" position = { x = 318 y = 50 } }
+		buttonType = { name = "pk_s4_sit_btn" spriteType = "GFX_poker_btn_sit" position = { x = 352 y = 78 } buttonFont = "hoi_16mbs" buttonText = "PK_BTN_SIT" clicksound = click_ok pdx_tooltip = "PK_BTN_SIT_TT" }
+		iconType = { name = "pk_s4_c1_face" spriteType = "GFX_poker_cards_sm" position = { x = 325 y = 63 } frame = 53 }
+		iconType = { name = "pk_s4_c2_face" spriteType = "GFX_poker_cards_sm" position = { x = 355 y = 63 } frame = 53 }
+		iconType = { name = "pk_s4_c1_back" spriteType = "GFX_poker_cards_sm" position = { x = 325 y = 63 } frame = 53 }
+		iconType = { name = "pk_s4_c2_back" spriteType = "GFX_poker_cards_sm" position = { x = 355 y = 63 } frame = 53 }
+		instantTextBoxType = { name = "pk_s4_name" position = { x = 402 y = 56 } font = "hoi_16mbs" text = "[PK_GetSeat4Name]" maxWidth = 96 maxHeight = 18 fixedsize = yes format = left }
+		instantTextBoxType = { name = "pk_s4_stack" position = { x = 402 y = 75 } font = "hoi_16mbs" text = "PK_S4_STACK" maxWidth = 96 maxHeight = 18 format = left }
+		instantTextBoxType = { name = "pk_s4_bet" position = { x = 402 y = 94 } font = "hoi_16mbs" text = "PK_S4_BET" maxWidth = 96 maxHeight = 18 format = left }
+		instantTextBoxType = { name = "pk_s4_status" position = { x = 402 y = 113 } font = "hoi_16mbs" text = "[PK_GetSeat4Status]" maxWidth = 96 maxHeight = 18 format = left }
+		iconType = { name = "pk_s4_dealer" spriteType = "GFX_poker_dealer_btn" position = { x = 484 y = 44 } }
+
+		# ── SEAT 5 (TOP RIGHT: 616, 62) ──
+		iconType = { name = "pk_s5_bg" spriteType = "GFX_poker_seat_bg" position = { x = 616 y = 62 } }
+		iconType = { name = "pk_s5_bg_active" spriteType = "GFX_poker_seat_active" position = { x = 616 y = 62 } }
+		iconType = { name = "pk_s5_bg_winner" spriteType = "GFX_poker_seat_winner" position = { x = 616 y = 62 } }
+		buttonType = { name = "pk_s5_sit_btn" spriteType = "GFX_poker_btn_sit" position = { x = 650 y = 90 } buttonFont = "hoi_16mbs" buttonText = "PK_BTN_SIT" clicksound = click_ok pdx_tooltip = "PK_BTN_SIT_TT" }
+		iconType = { name = "pk_s5_c1_face" spriteType = "GFX_poker_cards_sm" position = { x = 623 y = 75 } frame = 53 }
+		iconType = { name = "pk_s5_c2_face" spriteType = "GFX_poker_cards_sm" position = { x = 653 y = 75 } frame = 53 }
+		iconType = { name = "pk_s5_c1_back" spriteType = "GFX_poker_cards_sm" position = { x = 623 y = 75 } frame = 53 }
+		iconType = { name = "pk_s5_c2_back" spriteType = "GFX_poker_cards_sm" position = { x = 653 y = 75 } frame = 53 }
+		instantTextBoxType = { name = "pk_s5_name" position = { x = 700 y = 68 } font = "hoi_16mbs" text = "[PK_GetSeat5Name]" maxWidth = 96 maxHeight = 18 fixedsize = yes format = left }
+		instantTextBoxType = { name = "pk_s5_stack" position = { x = 700 y = 87 } font = "hoi_16mbs" text = "PK_S5_STACK" maxWidth = 96 maxHeight = 18 format = left }
+		instantTextBoxType = { name = "pk_s5_bet" position = { x = 700 y = 106 } font = "hoi_16mbs" text = "PK_S5_BET" maxWidth = 96 maxHeight = 18 format = left }
+		instantTextBoxType = { name = "pk_s5_status" position = { x = 700 y = 125 } font = "hoi_16mbs" text = "[PK_GetSeat5Status]" maxWidth = 96 maxHeight = 18 format = left }
+		iconType = { name = "pk_s5_dealer" spriteType = "GFX_poker_dealer_btn" position = { x = 782 y = 56 } }
+
+		# ── SEAT 6 (BOTTOM RIGHT: 616, 322) ──
+		iconType = { name = "pk_s6_bg" spriteType = "GFX_poker_seat_bg" position = { x = 616 y = 322 } }
+		iconType = { name = "pk_s6_bg_active" spriteType = "GFX_poker_seat_active" position = { x = 616 y = 322 } }
+		iconType = { name = "pk_s6_bg_winner" spriteType = "GFX_poker_seat_winner" position = { x = 616 y = 322 } }
+		buttonType = { name = "pk_s6_sit_btn" spriteType = "GFX_poker_btn_sit" position = { x = 650 y = 350 } buttonFont = "hoi_16mbs" buttonText = "PK_BTN_SIT" clicksound = click_ok pdx_tooltip = "PK_BTN_SIT_TT" }
+		iconType = { name = "pk_s6_c1_face" spriteType = "GFX_poker_cards_sm" position = { x = 623 y = 335 } frame = 53 }
+		iconType = { name = "pk_s6_c2_face" spriteType = "GFX_poker_cards_sm" position = { x = 653 y = 335 } frame = 53 }
+		iconType = { name = "pk_s6_c1_back" spriteType = "GFX_poker_cards_sm" position = { x = 623 y = 335 } frame = 53 }
+		iconType = { name = "pk_s6_c2_back" spriteType = "GFX_poker_cards_sm" position = { x = 653 y = 335 } frame = 53 }
+		instantTextBoxType = { name = "pk_s6_name" position = { x = 700 y = 328 } font = "hoi_16mbs" text = "[PK_GetSeat6Name]" maxWidth = 96 maxHeight = 18 fixedsize = yes format = left }
+		instantTextBoxType = { name = "pk_s6_stack" position = { x = 700 y = 347 } font = "hoi_16mbs" text = "PK_S6_STACK" maxWidth = 96 maxHeight = 18 format = left }
+		instantTextBoxType = { name = "pk_s6_bet" position = { x = 700 y = 366 } font = "hoi_16mbs" text = "PK_S6_BET" maxWidth = 96 maxHeight = 18 format = left }
+		instantTextBoxType = { name = "pk_s6_status" position = { x = 700 y = 385 } font = "hoi_16mbs" text = "[PK_GetSeat6Status]" maxWidth = 96 maxHeight = 18 format = left }
+		iconType = { name = "pk_s6_dealer" spriteType = "GFX_poker_dealer_btn" position = { x = 782 y = 316 } }
+
+		# ── BOTTOM CONTROL BAR (y = 482..550) ──
+
+		# Lobby / Showdown controls
+		instantTextBoxType = {
+			name = "pk_lobby_hint"
+			position = { x = 24 y = 507 }
+			font = "hoi_16mbs"
+			text = "PK_LOBBY_HINT"
+			maxWidth = 310
+			maxHeight = 24
+			format = left
+		}
+		buttonType = {
+			name = "pk_btn_start_hand"
+			spriteType = "GFX_poker_btn_call"
+			position = { x = 344 y = 498 }
+			buttonFont = "hoi_18mbs"
+			buttonText = "PK_BTN_START"
+			clicksound = click_ok
+			pdx_tooltip = "PK_BTN_START_TT"
+		}
+		buttonType = {
+			name = "pk_btn_rebuy"
+			spriteType = "GFX_blackjack_btn_gold"
+			position = { x = 496 y = 498 }
+			buttonFont = "hoi_18mbs"
+			buttonText = "PK_BTN_REBUY"
+			clicksound = click_ok
+			pdx_tooltip = "PK_BTN_REBUY_TT"
+		}
+
+		# Active Human Turn Controls (6 crisp buttons across bar)
+		buttonType = {
+			name = "pk_btn_fold"
+			spriteType = "GFX_blackjack_btn_sm_red"
+			position = { x = 52 y = 498 }
+			buttonFont = "hoi_18mbs"
+			buttonText = "PK_BTN_FOLD"
+			clicksound = click_default
+			pdx_tooltip = "PK_BTN_FOLD_TT"
+		}
+		buttonType = {
+			name = "pk_btn_call"
+			spriteType = "GFX_poker_btn_call"
+			position = { x = 166 y = 498 }
+			buttonFont = "hoi_18mbs"
+			buttonText = "[PK_GetCheckCallLabel]"
+			clicksound = click_ok
+			pdx_tooltip = "PK_BTN_CALL_TT"
+		}
+		buttonType = {
+			name = "pk_btn_r40"
+			spriteType = "GFX_blackjack_btn_sm_gold"
+			position = { x = 308 y = 498 }
+			buttonFont = "hoi_18mbs"
+			buttonText = "PK_BTN_R40"
+			clicksound = click_default
+			pdx_tooltip = "PK_BTN_R40_TT"
+		}
+		buttonType = {
+			name = "pk_btn_r100"
+			spriteType = "GFX_blackjack_btn_sm_gold"
+			position = { x = 422 y = 498 }
+			buttonFont = "hoi_18mbs"
+			buttonText = "PK_BTN_R100"
+			clicksound = click_default
+			pdx_tooltip = "PK_BTN_R100_TT"
+		}
+		buttonType = {
+			name = "pk_btn_r250"
+			spriteType = "GFX_blackjack_btn_sm_purple"
+			position = { x = 536 y = 498 }
+			buttonFont = "hoi_18mbs"
+			buttonText = "PK_BTN_R250"
+			clicksound = click_default
+			pdx_tooltip = "PK_BTN_R250_TT"
+		}
+		buttonType = {
+			name = "pk_btn_allin"
+			spriteType = "GFX_blackjack_btn_sm_red"
+			position = { x = 650 y = 498 }
+			buttonFont = "hoi_18mbs"
+			buttonText = "PK_BTN_ALLIN"
+			clicksound = click_ok
+			pdx_tooltip = "PK_BTN_ALLIN_TT"
+		}
+
+		# Bot / All-In Runout manual advance (auto-plays if unpaused!)
+		instantTextBoxType = {
+			name = "pk_auto_hint"
+			position = { x = 24 y = 507 }
+			font = "hoi_16mbs"
+			text = "PK_AUTO_HINT"
+			maxWidth = 315
+			maxHeight = 24
+			format = left
+		}
+		buttonType = {
+			name = "pk_btn_auto_next"
+			spriteType = "GFX_blackjack_btn_gold"
+			position = { x = 352 y = 498 }
+			buttonFont = "hoi_18mbs"
+			buttonText = "[PK_GetAutoBtnLabel]"
+			clicksound = click_default
+			pdx_tooltip = "PK_BTN_AUTO_NEXT_TT"
+		}
+
+		# Waiting for another human MP player
+		instantTextBoxType = {
+			name = "pk_waiting_human_text"
+			position = { x = 160 y = 505 }
+			font = "hoi_20bs"
+			text = "PK_WAITING_HUMAN"
+			maxWidth = 500
+			maxHeight = 26
+			format = center
+		}
+	}
+}

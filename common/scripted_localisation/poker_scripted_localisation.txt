@@ -1,0 +1,286 @@
+defined_text = {
+	name = PK_GetSeat1Name
+	text = { trigger = { check_variable = { global.pk_s1_type = 1 } } localization_key = PK_SEAT_1_HUMAN }
+	text = { trigger = { check_variable = { global.pk_s1_type = 2 } } localization_key = PK_SEAT_1_BOT }
+	text = { localization_key = PK_EMPTY }
+}
+defined_text = {
+	name = PK_GetSeat2Name
+	text = { trigger = { check_variable = { global.pk_s2_type = 1 } } localization_key = PK_SEAT_2_HUMAN }
+	text = { trigger = { check_variable = { global.pk_s2_type = 2 } } localization_key = PK_SEAT_2_BOT }
+	text = { localization_key = PK_EMPTY }
+}
+defined_text = {
+	name = PK_GetSeat3Name
+	text = { trigger = { check_variable = { global.pk_s3_type = 1 } } localization_key = PK_SEAT_3_HUMAN }
+	text = { trigger = { check_variable = { global.pk_s3_type = 2 } } localization_key = PK_SEAT_3_BOT }
+	text = { localization_key = PK_EMPTY }
+}
+defined_text = {
+	name = PK_GetSeat4Name
+	text = { trigger = { check_variable = { global.pk_s4_type = 1 } } localization_key = PK_SEAT_4_HUMAN }
+	text = { trigger = { check_variable = { global.pk_s4_type = 2 } } localization_key = PK_SEAT_4_BOT }
+	text = { localization_key = PK_EMPTY }
+}
+defined_text = {
+	name = PK_GetSeat5Name
+	text = { trigger = { check_variable = { global.pk_s5_type = 1 } } localization_key = PK_SEAT_5_HUMAN }
+	text = { trigger = { check_variable = { global.pk_s5_type = 2 } } localization_key = PK_SEAT_5_BOT }
+	text = { localization_key = PK_EMPTY }
+}
+defined_text = {
+	name = PK_GetSeat6Name
+	text = { trigger = { check_variable = { global.pk_s6_type = 1 } } localization_key = PK_SEAT_6_HUMAN }
+	text = { trigger = { check_variable = { global.pk_s6_type = 2 } } localization_key = PK_SEAT_6_BOT }
+	text = { localization_key = PK_EMPTY }
+}
+
+# Seat status / action / showdown hand badges
+defined_text = {
+	name = PK_GetSeat1Status
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s1_in_hand = 1 } check_variable = { global.pk_s1_tier = 8 } check_variable = { global.pk_s1_tb = 14 } } localization_key = PK_HAND_ROYAL }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s1_in_hand = 1 } check_variable = { global.pk_s1_tier = 8 } } localization_key = PK_HAND_SF }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s1_in_hand = 1 } check_variable = { global.pk_s1_tier = 7 } } localization_key = PK_HAND_QUADS }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s1_in_hand = 1 } check_variable = { global.pk_s1_tier = 6 } } localization_key = PK_HAND_FH }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s1_in_hand = 1 } check_variable = { global.pk_s1_tier = 5 } } localization_key = PK_HAND_FLUSH }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s1_in_hand = 1 } check_variable = { global.pk_s1_tier = 4 } } localization_key = PK_HAND_STRAIGHT }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s1_in_hand = 1 } check_variable = { global.pk_s1_tier = 3 } } localization_key = PK_HAND_TRIPS }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s1_in_hand = 1 } check_variable = { global.pk_s1_tier = 2 } } localization_key = PK_HAND_TWOPAIR }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s1_in_hand = 1 } check_variable = { global.pk_s1_tier = 1 } } localization_key = PK_HAND_PAIR }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s1_in_hand = 1 } } localization_key = PK_HAND_HIGH }
+	text = { trigger = { check_variable = { global.pk_s1_action = 1 } } localization_key = PK_ACT_SB }
+	text = { trigger = { check_variable = { global.pk_s1_action = 2 } } localization_key = PK_ACT_BB }
+	text = { trigger = { check_variable = { global.pk_s1_action = 3 } } localization_key = PK_ACT_CHECK }
+	text = { trigger = { check_variable = { global.pk_s1_action = 4 } } localization_key = PK_ACT_CALL }
+	text = { trigger = { check_variable = { global.pk_s1_action = 5 } } localization_key = PK_ACT_RAISE }
+	text = { trigger = { check_variable = { global.pk_s1_action = 6 } } localization_key = PK_ACT_ALLIN }
+	text = { trigger = { check_variable = { global.pk_s1_action = 7 } } localization_key = PK_ACT_FOLD }
+	text = { trigger = { check_variable = { global.pk_s1_action = 8 } } localization_key = PK_ACT_WIN }
+	text = { localization_key = PK_ACT_READY }
+}
+defined_text = {
+	name = PK_GetSeat2Status
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s2_in_hand = 1 } check_variable = { global.pk_s2_tier = 8 } check_variable = { global.pk_s2_tb = 14 } } localization_key = PK_HAND_ROYAL }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s2_in_hand = 1 } check_variable = { global.pk_s2_tier = 8 } } localization_key = PK_HAND_SF }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s2_in_hand = 1 } check_variable = { global.pk_s2_tier = 7 } } localization_key = PK_HAND_QUADS }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s2_in_hand = 1 } check_variable = { global.pk_s2_tier = 6 } } localization_key = PK_HAND_FH }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s2_in_hand = 1 } check_variable = { global.pk_s2_tier = 5 } } localization_key = PK_HAND_FLUSH }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s2_in_hand = 1 } check_variable = { global.pk_s2_tier = 4 } } localization_key = PK_HAND_STRAIGHT }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s2_in_hand = 1 } check_variable = { global.pk_s2_tier = 3 } } localization_key = PK_HAND_TRIPS }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s2_in_hand = 1 } check_variable = { global.pk_s2_tier = 2 } } localization_key = PK_HAND_TWOPAIR }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s2_in_hand = 1 } check_variable = { global.pk_s2_tier = 1 } } localization_key = PK_HAND_PAIR }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s2_in_hand = 1 } } localization_key = PK_HAND_HIGH }
+	text = { trigger = { check_variable = { global.pk_s2_action = 1 } } localization_key = PK_ACT_SB }
+	text = { trigger = { check_variable = { global.pk_s2_action = 2 } } localization_key = PK_ACT_BB }
+	text = { trigger = { check_variable = { global.pk_s2_action = 3 } } localization_key = PK_ACT_CHECK }
+	text = { trigger = { check_variable = { global.pk_s2_action = 4 } } localization_key = PK_ACT_CALL }
+	text = { trigger = { check_variable = { global.pk_s2_action = 5 } } localization_key = PK_ACT_RAISE }
+	text = { trigger = { check_variable = { global.pk_s2_action = 6 } } localization_key = PK_ACT_ALLIN }
+	text = { trigger = { check_variable = { global.pk_s2_action = 7 } } localization_key = PK_ACT_FOLD }
+	text = { trigger = { check_variable = { global.pk_s2_action = 8 } } localization_key = PK_ACT_WIN }
+	text = { localization_key = PK_ACT_READY }
+}
+defined_text = {
+	name = PK_GetSeat3Status
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s3_in_hand = 1 } check_variable = { global.pk_s3_tier = 8 } check_variable = { global.pk_s3_tb = 14 } } localization_key = PK_HAND_ROYAL }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s3_in_hand = 1 } check_variable = { global.pk_s3_tier = 8 } } localization_key = PK_HAND_SF }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s3_in_hand = 1 } check_variable = { global.pk_s3_tier = 7 } } localization_key = PK_HAND_QUADS }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s3_in_hand = 1 } check_variable = { global.pk_s3_tier = 6 } } localization_key = PK_HAND_FH }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s3_in_hand = 1 } check_variable = { global.pk_s3_tier = 5 } } localization_key = PK_HAND_FLUSH }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s3_in_hand = 1 } check_variable = { global.pk_s3_tier = 4 } } localization_key = PK_HAND_STRAIGHT }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s3_in_hand = 1 } check_variable = { global.pk_s3_tier = 3 } } localization_key = PK_HAND_TRIPS }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s3_in_hand = 1 } check_variable = { global.pk_s3_tier = 2 } } localization_key = PK_HAND_TWOPAIR }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s3_in_hand = 1 } check_variable = { global.pk_s3_tier = 1 } } localization_key = PK_HAND_PAIR }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s3_in_hand = 1 } } localization_key = PK_HAND_HIGH }
+	text = { trigger = { check_variable = { global.pk_s3_action = 1 } } localization_key = PK_ACT_SB }
+	text = { trigger = { check_variable = { global.pk_s3_action = 2 } } localization_key = PK_ACT_BB }
+	text = { trigger = { check_variable = { global.pk_s3_action = 3 } } localization_key = PK_ACT_CHECK }
+	text = { trigger = { check_variable = { global.pk_s3_action = 4 } } localization_key = PK_ACT_CALL }
+	text = { trigger = { check_variable = { global.pk_s3_action = 5 } } localization_key = PK_ACT_RAISE }
+	text = { trigger = { check_variable = { global.pk_s3_action = 6 } } localization_key = PK_ACT_ALLIN }
+	text = { trigger = { check_variable = { global.pk_s3_action = 7 } } localization_key = PK_ACT_FOLD }
+	text = { trigger = { check_variable = { global.pk_s3_action = 8 } } localization_key = PK_ACT_WIN }
+	text = { localization_key = PK_ACT_READY }
+}
+defined_text = {
+	name = PK_GetSeat4Status
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s4_in_hand = 1 } check_variable = { global.pk_s4_tier = 8 } check_variable = { global.pk_s4_tb = 14 } } localization_key = PK_HAND_ROYAL }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s4_in_hand = 1 } check_variable = { global.pk_s4_tier = 8 } } localization_key = PK_HAND_SF }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s4_in_hand = 1 } check_variable = { global.pk_s4_tier = 7 } } localization_key = PK_HAND_QUADS }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s4_in_hand = 1 } check_variable = { global.pk_s4_tier = 6 } } localization_key = PK_HAND_FH }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s4_in_hand = 1 } check_variable = { global.pk_s4_tier = 5 } } localization_key = PK_HAND_FLUSH }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s4_in_hand = 1 } check_variable = { global.pk_s4_tier = 4 } } localization_key = PK_HAND_STRAIGHT }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s4_in_hand = 1 } check_variable = { global.pk_s4_tier = 3 } } localization_key = PK_HAND_TRIPS }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s4_in_hand = 1 } check_variable = { global.pk_s4_tier = 2 } } localization_key = PK_HAND_TWOPAIR }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s4_in_hand = 1 } check_variable = { global.pk_s4_tier = 1 } } localization_key = PK_HAND_PAIR }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s4_in_hand = 1 } } localization_key = PK_HAND_HIGH }
+	text = { trigger = { check_variable = { global.pk_s4_action = 1 } } localization_key = PK_ACT_SB }
+	text = { trigger = { check_variable = { global.pk_s4_action = 2 } } localization_key = PK_ACT_BB }
+	text = { trigger = { check_variable = { global.pk_s4_action = 3 } } localization_key = PK_ACT_CHECK }
+	text = { trigger = { check_variable = { global.pk_s4_action = 4 } } localization_key = PK_ACT_CALL }
+	text = { trigger = { check_variable = { global.pk_s4_action = 5 } } localization_key = PK_ACT_RAISE }
+	text = { trigger = { check_variable = { global.pk_s4_action = 6 } } localization_key = PK_ACT_ALLIN }
+	text = { trigger = { check_variable = { global.pk_s4_action = 7 } } localization_key = PK_ACT_FOLD }
+	text = { trigger = { check_variable = { global.pk_s4_action = 8 } } localization_key = PK_ACT_WIN }
+	text = { localization_key = PK_ACT_READY }
+}
+defined_text = {
+	name = PK_GetSeat5Status
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s5_in_hand = 1 } check_variable = { global.pk_s5_tier = 8 } check_variable = { global.pk_s5_tb = 14 } } localization_key = PK_HAND_ROYAL }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s5_in_hand = 1 } check_variable = { global.pk_s5_tier = 8 } } localization_key = PK_HAND_SF }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s5_in_hand = 1 } check_variable = { global.pk_s5_tier = 7 } } localization_key = PK_HAND_QUADS }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s5_in_hand = 1 } check_variable = { global.pk_s5_tier = 6 } } localization_key = PK_HAND_FH }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s5_in_hand = 1 } check_variable = { global.pk_s5_tier = 5 } } localization_key = PK_HAND_FLUSH }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s5_in_hand = 1 } check_variable = { global.pk_s5_tier = 4 } } localization_key = PK_HAND_STRAIGHT }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s5_in_hand = 1 } check_variable = { global.pk_s5_tier = 3 } } localization_key = PK_HAND_TRIPS }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s5_in_hand = 1 } check_variable = { global.pk_s5_tier = 2 } } localization_key = PK_HAND_TWOPAIR }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s5_in_hand = 1 } check_variable = { global.pk_s5_tier = 1 } } localization_key = PK_HAND_PAIR }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s5_in_hand = 1 } } localization_key = PK_HAND_HIGH }
+	text = { trigger = { check_variable = { global.pk_s5_action = 1 } } localization_key = PK_ACT_SB }
+	text = { trigger = { check_variable = { global.pk_s5_action = 2 } } localization_key = PK_ACT_BB }
+	text = { trigger = { check_variable = { global.pk_s5_action = 3 } } localization_key = PK_ACT_CHECK }
+	text = { trigger = { check_variable = { global.pk_s5_action = 4 } } localization_key = PK_ACT_CALL }
+	text = { trigger = { check_variable = { global.pk_s5_action = 5 } } localization_key = PK_ACT_RAISE }
+	text = { trigger = { check_variable = { global.pk_s5_action = 6 } } localization_key = PK_ACT_ALLIN }
+	text = { trigger = { check_variable = { global.pk_s5_action = 7 } } localization_key = PK_ACT_FOLD }
+	text = { trigger = { check_variable = { global.pk_s5_action = 8 } } localization_key = PK_ACT_WIN }
+	text = { localization_key = PK_ACT_READY }
+}
+defined_text = {
+	name = PK_GetSeat6Status
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s6_in_hand = 1 } check_variable = { global.pk_s6_tier = 8 } check_variable = { global.pk_s6_tb = 14 } } localization_key = PK_HAND_ROYAL }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s6_in_hand = 1 } check_variable = { global.pk_s6_tier = 8 } } localization_key = PK_HAND_SF }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s6_in_hand = 1 } check_variable = { global.pk_s6_tier = 7 } } localization_key = PK_HAND_QUADS }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s6_in_hand = 1 } check_variable = { global.pk_s6_tier = 6 } } localization_key = PK_HAND_FH }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s6_in_hand = 1 } check_variable = { global.pk_s6_tier = 5 } } localization_key = PK_HAND_FLUSH }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s6_in_hand = 1 } check_variable = { global.pk_s6_tier = 4 } } localization_key = PK_HAND_STRAIGHT }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s6_in_hand = 1 } check_variable = { global.pk_s6_tier = 3 } } localization_key = PK_HAND_TRIPS }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s6_in_hand = 1 } check_variable = { global.pk_s6_tier = 2 } } localization_key = PK_HAND_TWOPAIR }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s6_in_hand = 1 } check_variable = { global.pk_s6_tier = 1 } } localization_key = PK_HAND_PAIR }
+	text = { trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } check_variable = { global.pk_s6_in_hand = 1 } } localization_key = PK_HAND_HIGH }
+	text = { trigger = { check_variable = { global.pk_s6_action = 1 } } localization_key = PK_ACT_SB }
+	text = { trigger = { check_variable = { global.pk_s6_action = 2 } } localization_key = PK_ACT_BB }
+	text = { trigger = { check_variable = { global.pk_s6_action = 3 } } localization_key = PK_ACT_CHECK }
+	text = { trigger = { check_variable = { global.pk_s6_action = 4 } } localization_key = PK_ACT_CALL }
+	text = { trigger = { check_variable = { global.pk_s6_action = 5 } } localization_key = PK_ACT_RAISE }
+	text = { trigger = { check_variable = { global.pk_s6_action = 6 } } localization_key = PK_ACT_ALLIN }
+	text = { trigger = { check_variable = { global.pk_s6_action = 7 } } localization_key = PK_ACT_FOLD }
+	text = { trigger = { check_variable = { global.pk_s6_action = 8 } } localization_key = PK_ACT_WIN }
+	text = { localization_key = PK_ACT_READY }
+}
+
+defined_text = {
+	name = PK_GetWinnerName
+	text = { trigger = { check_variable = { global.pk_winner_seat = 1 } check_variable = { global.pk_s1_type = 1 } } localization_key = PK_SEAT_1_HUMAN }
+	text = { trigger = { check_variable = { global.pk_winner_seat = 1 } } localization_key = PK_SEAT_1_BOT }
+	text = { trigger = { check_variable = { global.pk_winner_seat = 2 } check_variable = { global.pk_s2_type = 1 } } localization_key = PK_SEAT_2_HUMAN }
+	text = { trigger = { check_variable = { global.pk_winner_seat = 2 } } localization_key = PK_SEAT_2_BOT }
+	text = { trigger = { check_variable = { global.pk_winner_seat = 3 } check_variable = { global.pk_s3_type = 1 } } localization_key = PK_SEAT_3_HUMAN }
+	text = { trigger = { check_variable = { global.pk_winner_seat = 3 } } localization_key = PK_SEAT_3_BOT }
+	text = { trigger = { check_variable = { global.pk_winner_seat = 4 } check_variable = { global.pk_s4_type = 1 } } localization_key = PK_SEAT_4_HUMAN }
+	text = { trigger = { check_variable = { global.pk_winner_seat = 4 } } localization_key = PK_SEAT_4_BOT }
+	text = { trigger = { check_variable = { global.pk_winner_seat = 5 } check_variable = { global.pk_s5_type = 1 } } localization_key = PK_SEAT_5_HUMAN }
+	text = { trigger = { check_variable = { global.pk_winner_seat = 5 } } localization_key = PK_SEAT_5_BOT }
+	text = { trigger = { check_variable = { global.pk_winner_seat = 6 } check_variable = { global.pk_s6_type = 1 } } localization_key = PK_SEAT_6_HUMAN }
+	text = { localization_key = PK_SEAT_6_BOT }
+}
+
+defined_text = {
+	name = PK_GetWinnerHand
+	text = { trigger = { check_variable = { global.pk_winner_tier = 8 } check_variable = { global.pk_winner_tb = 14 } } localization_key = PK_HAND_ROYAL }
+	text = { trigger = { check_variable = { global.pk_winner_tier = 8 } } localization_key = PK_HAND_SF }
+	text = { trigger = { check_variable = { global.pk_winner_tier = 7 } } localization_key = PK_HAND_QUADS }
+	text = { trigger = { check_variable = { global.pk_winner_tier = 6 } } localization_key = PK_HAND_FH }
+	text = { trigger = { check_variable = { global.pk_winner_tier = 5 } } localization_key = PK_HAND_FLUSH }
+	text = { trigger = { check_variable = { global.pk_winner_tier = 4 } } localization_key = PK_HAND_STRAIGHT }
+	text = { trigger = { check_variable = { global.pk_winner_tier = 3 } } localization_key = PK_HAND_TRIPS }
+	text = { trigger = { check_variable = { global.pk_winner_tier = 2 } } localization_key = PK_HAND_TWOPAIR }
+	text = { trigger = { check_variable = { global.pk_winner_tier = 1 } } localization_key = PK_HAND_PAIR }
+	text = { localization_key = PK_HAND_HIGH }
+}
+
+defined_text = {
+	name = PK_GetTurnPlayerName
+	text = { trigger = { check_variable = { global.pk_turn_seat = 1 } check_variable = { global.pk_s1_type = 1 } } localization_key = PK_SEAT_1_HUMAN }
+	text = { trigger = { check_variable = { global.pk_turn_seat = 1 } } localization_key = PK_SEAT_1_BOT }
+	text = { trigger = { check_variable = { global.pk_turn_seat = 2 } check_variable = { global.pk_s2_type = 1 } } localization_key = PK_SEAT_2_HUMAN }
+	text = { trigger = { check_variable = { global.pk_turn_seat = 2 } } localization_key = PK_SEAT_2_BOT }
+	text = { trigger = { check_variable = { global.pk_turn_seat = 3 } check_variable = { global.pk_s3_type = 1 } } localization_key = PK_SEAT_3_HUMAN }
+	text = { trigger = { check_variable = { global.pk_turn_seat = 3 } } localization_key = PK_SEAT_3_BOT }
+	text = { trigger = { check_variable = { global.pk_turn_seat = 4 } check_variable = { global.pk_s4_type = 1 } } localization_key = PK_SEAT_4_HUMAN }
+	text = { trigger = { check_variable = { global.pk_turn_seat = 4 } } localization_key = PK_SEAT_4_BOT }
+	text = { trigger = { check_variable = { global.pk_turn_seat = 5 } check_variable = { global.pk_s5_type = 1 } } localization_key = PK_SEAT_5_HUMAN }
+	text = { trigger = { check_variable = { global.pk_turn_seat = 5 } } localization_key = PK_SEAT_5_BOT }
+	text = { trigger = { check_variable = { global.pk_turn_seat = 6 } check_variable = { global.pk_s6_type = 1 } } localization_key = PK_SEAT_6_HUMAN }
+	text = { localization_key = PK_SEAT_6_BOT }
+}
+
+defined_text = {
+	name = PK_GetCenterBanner
+	text = {
+		trigger = { check_variable = { global.pk_phase = 0 } check_variable = { global.pk_ready_count < 2 } }
+		localization_key = PK_BANNER_LOBBY_WAIT
+	}
+	text = {
+		trigger = { check_variable = { global.pk_phase = 0 } }
+		localization_key = PK_BANNER_LOBBY_READY
+	}
+	text = {
+		trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 1 } }
+		localization_key = PK_BANNER_FOLD_WIN
+	}
+	text = {
+		trigger = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_winner_count > 1 } }
+		localization_key = PK_BANNER_SPLIT_POT
+	}
+	text = {
+		trigger = { check_variable = { global.pk_phase = 5 } }
+		localization_key = PK_BANNER_SHOWDOWN_WIN
+	}
+	text = {
+		trigger = { check_variable = { global.pk_runout_active = 1 } }
+		localization_key = PK_BANNER_ALLIN_RUNOUT
+	}
+	text = {
+		trigger = { check_variable = { global.pk_turn_is_bot = 1 } }
+		localization_key = PK_BANNER_BOT_TURN
+	}
+	text = {
+		trigger = { check_variable = { ROOT.pk_my_seat > 0 } check_variable = { ROOT.pk_my_seat = global.pk_turn_seat } }
+		localization_key = PK_BANNER_YOUR_TURN
+	}
+	text = {
+		localization_key = PK_BANNER_OTHER_TURN
+	}
+}
+
+defined_text = {
+	name = PK_GetCheckCallLabel
+	text = {
+		trigger = {
+			OR = {
+				AND = { check_variable = { ROOT.pk_my_seat = 1 } check_variable = { global.pk_s1_bet < global.pk_current_bet } }
+				AND = { check_variable = { ROOT.pk_my_seat = 2 } check_variable = { global.pk_s2_bet < global.pk_current_bet } }
+				AND = { check_variable = { ROOT.pk_my_seat = 3 } check_variable = { global.pk_s3_bet < global.pk_current_bet } }
+				AND = { check_variable = { ROOT.pk_my_seat = 4 } check_variable = { global.pk_s4_bet < global.pk_current_bet } }
+				AND = { check_variable = { ROOT.pk_my_seat = 5 } check_variable = { global.pk_s5_bet < global.pk_current_bet } }
+				AND = { check_variable = { ROOT.pk_my_seat = 6 } check_variable = { global.pk_s6_bet < global.pk_current_bet } }
+			}
+		}
+		localization_key = PK_BTN_CALL
+	}
+	text = {
+		localization_key = PK_BTN_CHECK
+	}
+}
+
+defined_text = {
+	name = PK_GetAutoBtnLabel
+	text = {
+		trigger = { check_variable = { global.pk_runout_active = 1 } }
+		localization_key = PK_BTN_NEXT_CARD
+	}
+	text = {
+		localization_key = PK_BTN_BOT_ACT
+	}
+}

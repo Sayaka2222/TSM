@@ -1,0 +1,13 @@
+poker_casino_category = {
+	icon = GFX_decision_category_blackjack
+	priority = 94
+
+	allowed = {
+		always = yes
+	}
+
+	visible = {
+		has_game_rule = { rule = casino_minigames_rule option = ENABLED }
+		is_ai = no
+	}
+}

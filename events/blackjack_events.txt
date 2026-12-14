@@ -1,0 +1,18 @@
+add_namespace = blackjack_events
+
+# Hidden step-by-step Dealer reveal & draw timer event
+country_event = {
+	id = blackjack_events.1
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		clr_country_flag = bj_event_in_flight
+		if = {
+			limit = {
+				check_variable = { bj_phase = 3 }
+			}
+			bj_dealer_step_advance = yes
+		}
+	}
+}

@@ -1,0 +1,17 @@
+casino_minigames_rule = {
+	name = "RULE_CASINO_MINIGAMES"
+	group = "HFU Rules"
+	icon = "GFX_decision_category_blackjack"
+
+	default = {
+		name = DISABLED
+		text = "RULE_OPTION_CASINO_DISABLED"
+		desc = "RULE_CASINO_DISABLED_DESC"
+	}
+
+	option = {
+		name = ENABLED
+		text = "RULE_OPTION_CASINO_ENABLED"
+		desc = "RULE_CASINO_ENABLED_DESC"
+	}
+}

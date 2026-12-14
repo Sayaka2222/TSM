@@ -1,0 +1,57 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_poker_table_bg"
+		texturefile = "gfx/interface/poker/poker_table_bg.dds"
+	}
+
+	spriteType = {
+		name = "GFX_poker_cards_sm"
+		texturefile = "gfx/interface/poker/poker_cards_sm.dds"
+		noOfFrames = 53
+	}
+
+	spriteType = {
+		name = "GFX_poker_seat_bg"
+		texturefile = "gfx/interface/poker/poker_seat_bg.dds"
+	}
+
+	spriteType = {
+		name = "GFX_poker_seat_active"
+		texturefile = "gfx/interface/poker/poker_seat_active.dds"
+	}
+
+	spriteType = {
+		name = "GFX_poker_seat_winner"
+		texturefile = "gfx/interface/poker/poker_seat_winner.dds"
+	}
+
+	spriteType = {
+		name = "GFX_poker_dealer_btn"
+		texturefile = "gfx/interface/poker/poker_dealer_btn.dds"
+	}
+
+	spriteType = {
+		name = "GFX_poker_btn_hdr_gold"
+		texturefile = "gfx/interface/poker/poker_btn_hdr_gold.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+
+	spriteType = {
+		name = "GFX_poker_btn_hdr_red"
+		texturefile = "gfx/interface/poker/poker_btn_hdr_red.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+
+	spriteType = {
+		name = "GFX_poker_btn_sit"
+		texturefile = "gfx/interface/poker/poker_btn_sit.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+
+	spriteType = {
+		name = "GFX_poker_btn_call"
+		texturefile = "gfx/interface/poker/poker_btn_call.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+}

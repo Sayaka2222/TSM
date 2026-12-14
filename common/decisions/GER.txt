@@ -849,8 +849,21 @@ operations = {
 			Date > 1940.1.1
 		}
 		available = {
-			AND={EFR = { has_war_with = ENG }
-				date > 1942.3.1}
+			EFR = { exists = yes }
+			date > 1942.3.1
+			OR = {
+				EFR = { has_war = yes }
+				ITA = {
+					any_core_state = {
+						controller = {
+							OR = {
+								tag = ENG
+								is_in_faction_with = ENG
+							}
+						}
+					}
+				}
+			}
 		}
 		days_remove = 30
 		remove_effect = {

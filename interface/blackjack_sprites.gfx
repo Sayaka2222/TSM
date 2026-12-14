@@ -1,0 +1,106 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_decision_category_blackjack"
+		texturefile = "gfx/interface/blackjack/blackjack_category_icon.dds"
+	}
+
+	spriteType = {
+		name = "GFX_decision_blackjack"
+		texturefile = "gfx/interface/blackjack/blackjack_decision_icon.dds"
+	}
+
+	spriteType = {
+		name = "GFX_blackjack_table_bg"
+		texturefile = "gfx/interface/blackjack/blackjack_table_bg.dds"
+	}
+
+	spriteType = {
+		name = "GFX_blackjack_cards"
+		texturefile = "gfx/interface/blackjack/blackjack_cards.dds"
+		noOfFrames = 53
+	}
+
+	spriteType = {
+		name = "GFX_blackjack_split_frame"
+		texturefile = "gfx/interface/blackjack/blackjack_split_frame.dds"
+	}
+
+	spriteType = {
+		name = "GFX_blackjack_btn_green"
+		texturefile = "gfx/interface/blackjack/blackjack_btn_green.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+
+	spriteType = {
+		name = "GFX_blackjack_btn_red"
+		texturefile = "gfx/interface/blackjack/blackjack_btn_red.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+
+	spriteType = {
+		name = "GFX_blackjack_btn_gold"
+		texturefile = "gfx/interface/blackjack/blackjack_btn_gold.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+
+	spriteType = {
+		name = "GFX_blackjack_btn_sm_green"
+		texturefile = "gfx/interface/blackjack/blackjack_btn_sm_green.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+
+	spriteType = {
+		name = "GFX_blackjack_btn_sm_red"
+		texturefile = "gfx/interface/blackjack/blackjack_btn_sm_red.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+
+	spriteType = {
+		name = "GFX_blackjack_btn_sm_gold"
+		texturefile = "gfx/interface/blackjack/blackjack_btn_sm_gold.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+
+	spriteType = {
+		name = "GFX_blackjack_btn_sm_purple"
+		texturefile = "gfx/interface/blackjack/blackjack_btn_sm_purple.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+
+	spriteType = {
+		name = "GFX_blackjack_btn_close"
+		texturefile = "gfx/interface/blackjack/blackjack_btn_close.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+
+	spriteType = {
+		name = "GFX_blackjack_chip_10"
+		texturefile = "gfx/interface/blackjack/blackjack_chip_10.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+
+	spriteType = {
+		name = "GFX_blackjack_chip_25"
+		texturefile = "gfx/interface/blackjack/blackjack_chip_25.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+
+	spriteType = {
+		name = "GFX_blackjack_chip_100"
+		texturefile = "gfx/interface/blackjack/blackjack_chip_100.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+
+	spriteType = {
+		name = "GFX_blackjack_chip_500"
+		texturefile = "gfx/interface/blackjack/blackjack_chip_500.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+
+	spriteType = {
+		name = "GFX_blackjack_chip_all"
+		texturefile = "gfx/interface/blackjack/blackjack_chip_all.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+}

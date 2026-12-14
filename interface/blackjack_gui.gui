@@ -1,0 +1,470 @@
+guiTypes = {
+
+	containerWindowType = {
+		name = "blackjack_decision_ui_window"
+		position = { x = 0 y = 0 }
+		size = { width = 100% height = 528 }
+
+		# Luxury Casino Table Background (490 x 520)
+		iconType = {
+			name = "bj_table_bg"
+			spriteType = "GFX_blackjack_table_bg"
+			position = { x = 2 y = 4 }
+		}
+
+		# ── TOP HEADER BAR ──
+		instantTextBoxType = {
+			name = "bj_title_text"
+			position = { x = 38 y = 14 }
+			font = "hoi_20bs"
+			text = "BJ_TITLE"
+			maxWidth = 188
+			maxHeight = 24
+			format = left
+		}
+
+		instantTextBoxType = {
+			name = "bj_stats_text"
+			position = { x = 18 y = 37 }
+			font = "hoi_16mbs"
+			text = "BJ_STATS_LINE"
+			maxWidth = 208
+			maxHeight = 20
+			format = left
+		}
+
+		instantTextBoxType = {
+			name = "bj_credits_text"
+			position = { x = 258 y = 24 }
+			font = "hoi_20bs"
+			text = "BJ_CREDITS_VALUE"
+			maxWidth = 180
+			maxHeight = 26
+			format = center
+		}
+
+		buttonType = {
+			name = "bj_close_btn"
+			spriteType = "GFX_blackjack_btn_close"
+			position = { x = 452 y = 21 }
+			clicksound = click_close
+			pdx_tooltip = "BJ_CLOSE_TT"
+		}
+
+		# ── DEALER ZONE ──
+		instantTextBoxType = {
+			name = "bj_dealer_label"
+			position = { x = 20 y = 94 }
+			font = "hoi_16mbs"
+			text = "BJ_DEALER_LABEL"
+			maxWidth = 66
+			maxHeight = 20
+			format = center
+		}
+
+		instantTextBoxType = {
+			name = "bj_dealer_score_text"
+			position = { x = 20 y = 128 }
+			font = "hoi_30header"
+			text = "[BJ_GetDealerScore]"
+			maxWidth = 66
+			maxHeight = 36
+			format = center
+		}
+
+		iconType = {
+			name = "bj_d_card_1_icon"
+			spriteType = "GFX_blackjack_cards"
+			position = { x = 98 y = 83 }
+			frame = 53
+		}
+		iconType = {
+			name = "bj_d_card_2_icon"
+			spriteType = "GFX_blackjack_cards"
+			position = { x = 150 y = 83 }
+			frame = 53
+		}
+		iconType = {
+			name = "bj_d_card_3_icon"
+			spriteType = "GFX_blackjack_cards"
+			position = { x = 202 y = 83 }
+			frame = 53
+		}
+		iconType = {
+			name = "bj_d_card_4_icon"
+			spriteType = "GFX_blackjack_cards"
+			position = { x = 254 y = 83 }
+			frame = 53
+		}
+		iconType = {
+			name = "bj_d_card_5_icon"
+			spriteType = "GFX_blackjack_cards"
+			position = { x = 306 y = 83 }
+			frame = 53
+		}
+		iconType = {
+			name = "bj_d_card_6_icon"
+			spriteType = "GFX_blackjack_cards"
+			position = { x = 358 y = 83 }
+			frame = 53
+		}
+		iconType = {
+			name = "bj_d_card_7_icon"
+			spriteType = "GFX_blackjack_cards"
+			position = { x = 410 y = 83 }
+			frame = 53
+		}
+
+		# ── CENTER STATUS / RESULT BANNER ──
+		instantTextBoxType = {
+			name = "bj_status_banner"
+			position = { x = 24 y = 223 }
+			font = "hoi_20bs"
+			text = "[BJ_GetStatusBanner]"
+			maxWidth = 446
+			maxHeight = 28
+			format = center
+		}
+
+		# ── PLAYER ZONE ──
+		instantTextBoxType = {
+			name = "bj_player_label"
+			position = { x = 20 y = 284 }
+			font = "hoi_16mbs"
+			text = "BJ_PLAYER_LABEL"
+			maxWidth = 66
+			maxHeight = 20
+			format = center
+		}
+
+		# Single-hand big score
+		instantTextBoxType = {
+			name = "bj_player_score_text"
+			position = { x = 20 y = 318 }
+			font = "hoi_30header"
+			text = "[BJ_GetPlayerScore]"
+			maxWidth = 66
+			maxHeight = 36
+			format = center
+		}
+
+		# Split-mode dual scores inside left plaque
+		instantTextBoxType = {
+			name = "bj_split_score_1"
+			position = { x = 18 y = 311 }
+			font = "hoi_18mbs"
+			text = "[BJ_GetSplitScore1]"
+			maxWidth = 70
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "bj_split_score_2"
+			position = { x = 18 y = 339 }
+			font = "hoi_18mbs"
+			text = "[BJ_GetSplitScore2]"
+			maxWidth = 70
+			maxHeight = 24
+			format = center
+		}
+
+		# Glowing golden frame behind whichever Split hand is active
+		iconType = {
+			name = "bj_split_frame_1"
+			spriteType = "GFX_blackjack_split_frame"
+			position = { x = 96 y = 268 }
+		}
+		iconType = {
+			name = "bj_split_frame_2"
+			spriteType = "GFX_blackjack_split_frame"
+			position = { x = 290 y = 268 }
+		}
+
+		# Single-hand Player cards (wide fan)
+		iconType = {
+			name = "bj_p_card_1_icon"
+			spriteType = "GFX_blackjack_cards"
+			position = { x = 98 y = 273 }
+			frame = 53
+		}
+		iconType = {
+			name = "bj_p_card_2_icon"
+			spriteType = "GFX_blackjack_cards"
+			position = { x = 150 y = 273 }
+			frame = 53
+		}
+		iconType = {
+			name = "bj_p_card_3_icon"
+			spriteType = "GFX_blackjack_cards"
+			position = { x = 202 y = 273 }
+			frame = 53
+		}
+		iconType = {
+			name = "bj_p_card_4_icon"
+			spriteType = "GFX_blackjack_cards"
+			position = { x = 254 y = 273 }
+			frame = 53
+		}
+		iconType = {
+			name = "bj_p_card_5_icon"
+			spriteType = "GFX_blackjack_cards"
+			position = { x = 306 y = 273 }
+			frame = 53
+		}
+		iconType = {
+			name = "bj_p_card_6_icon"
+			spriteType = "GFX_blackjack_cards"
+			position = { x = 358 y = 273 }
+			frame = 53
+		}
+		iconType = {
+			name = "bj_p_card_7_icon"
+			spriteType = "GFX_blackjack_cards"
+			position = { x = 410 y = 273 }
+			frame = 53
+		}
+
+		# Split Hand 1 cards (left half, compact fan)
+		iconType = {
+			name = "bj_ps1_card_1_icon"
+			spriteType = "GFX_blackjack_cards"
+			position = { x = 100 y = 273 }
+			frame = 53
+		}
+		iconType = {
+			name = "bj_ps1_card_2_icon"
+			spriteType = "GFX_blackjack_cards"
+			position = { x = 126 y = 273 }
+			frame = 53
+		}
+		iconType = {
+			name = "bj_ps1_card_3_icon"
+			spriteType = "GFX_blackjack_cards"
+			position = { x = 152 y = 273 }
+			frame = 53
+		}
+		iconType = {
+			name = "bj_ps1_card_4_icon"
+			spriteType = "GFX_blackjack_cards"
+			position = { x = 178 y = 273 }
+			frame = 53
+		}
+		iconType = {
+			name = "bj_ps1_card_5_icon"
+			spriteType = "GFX_blackjack_cards"
+			position = { x = 204 y = 273 }
+			frame = 53
+		}
+
+		# Split Hand 2 cards (right half, compact fan)
+		iconType = {
+			name = "bj_ps2_card_1_icon"
+			spriteType = "GFX_blackjack_cards"
+			position = { x = 294 y = 273 }
+			frame = 53
+		}
+		iconType = {
+			name = "bj_ps2_card_2_icon"
+			spriteType = "GFX_blackjack_cards"
+			position = { x = 320 y = 273 }
+			frame = 53
+		}
+		iconType = {
+			name = "bj_ps2_card_3_icon"
+			spriteType = "GFX_blackjack_cards"
+			position = { x = 346 y = 273 }
+			frame = 53
+		}
+		iconType = {
+			name = "bj_ps2_card_4_icon"
+			spriteType = "GFX_blackjack_cards"
+			position = { x = 372 y = 273 }
+			frame = 53
+		}
+		iconType = {
+			name = "bj_ps2_card_5_icon"
+			spriteType = "GFX_blackjack_cards"
+			position = { x = 398 y = 273 }
+			frame = 53
+		}
+
+		# ── BOTTOM CONTROL RAIL ──
+		instantTextBoxType = {
+			name = "bj_bet_display"
+			position = { x = 22 y = 420 }
+			font = "hoi_18mbs"
+			text = "[BJ_GetBetDisplay]"
+			maxWidth = 142
+			maxHeight = 24
+			format = center
+		}
+
+		# Poker Chips (Betting & Round Over)
+		buttonType = {
+			name = "bj_chip_10"
+			spriteType = "GFX_blackjack_chip_10"
+			position = { x = 177 y = 404 }
+			clicksound = click_default
+			pdx_tooltip = "BJ_CHIP_10_TT"
+		}
+		buttonType = {
+			name = "bj_chip_25"
+			spriteType = "GFX_blackjack_chip_25"
+			position = { x = 237 y = 404 }
+			clicksound = click_default
+			pdx_tooltip = "BJ_CHIP_25_TT"
+		}
+		buttonType = {
+			name = "bj_chip_100"
+			spriteType = "GFX_blackjack_chip_100"
+			position = { x = 297 y = 404 }
+			clicksound = click_default
+			pdx_tooltip = "BJ_CHIP_100_TT"
+		}
+		buttonType = {
+			name = "bj_chip_500"
+			spriteType = "GFX_blackjack_chip_500"
+			position = { x = 357 y = 404 }
+			clicksound = click_default
+			pdx_tooltip = "BJ_CHIP_500_TT"
+		}
+		buttonType = {
+			name = "bj_chip_all"
+			spriteType = "GFX_blackjack_chip_all"
+			position = { x = 417 y = 404 }
+			clicksound = click_default
+			pdx_tooltip = "BJ_CHIP_ALL_TT"
+		}
+
+		# Active hand / Dealer turn hints in chip zone
+		instantTextBoxType = {
+			name = "bj_active_hand_hint"
+			position = { x = 177 y = 420 }
+			font = "hoi_18mbs"
+			text = "BJ_ACTIVE_HAND_HINT"
+			maxWidth = 294
+			maxHeight = 24
+			format = center
+		}
+		instantTextBoxType = {
+			name = "bj_dealer_turn_hint"
+			position = { x = 175 y = 420 }
+			font = "hoi_16mbs"
+			text = "BJ_DEALER_TURN_HINT"
+			maxWidth = 300
+			maxHeight = 24
+			format = center
+		}
+
+		# ── ACTION BUTTONS (y = 468) ──
+
+		# Phase 0 (Betting): CLEAR / DEAL / LAST BET
+		buttonType = {
+			name = "bj_btn_clear"
+			spriteType = "GFX_blackjack_btn_red"
+			position = { x = 47 y = 468 }
+			buttonFont = "hoi_18mbs"
+			buttonText = "BJ_BTN_CLEAR"
+			clicksound = click_default
+			pdx_tooltip = "BJ_BTN_CLEAR_TT"
+		}
+		buttonType = {
+			name = "bj_btn_deal"
+			spriteType = "GFX_blackjack_btn_green"
+			position = { x = 189 y = 468 }
+			buttonFont = "hoi_18mbs"
+			buttonText = "BJ_BTN_DEAL"
+			clicksound = click_ok
+			pdx_tooltip = "BJ_BTN_DEAL_TT"
+		}
+		buttonType = {
+			name = "bj_btn_rebet"
+			spriteType = "GFX_blackjack_btn_gold"
+			position = { x = 331 y = 468 }
+			buttonFont = "hoi_18mbs"
+			buttonText = "BJ_BTN_REBET"
+			clicksound = click_default
+			pdx_tooltip = "BJ_BTN_REBET_TT"
+		}
+
+		# Phase 1 (Player Turn): HIT / STAND / DOUBLE / SPLIT (4 x 104px)
+		buttonType = {
+			name = "bj_btn_hit"
+			spriteType = "GFX_blackjack_btn_sm_green"
+			position = { x = 22 y = 468 }
+			buttonFont = "hoi_18mbs"
+			buttonText = "BJ_BTN_HIT"
+			clicksound = click_default
+			pdx_tooltip = "BJ_BTN_HIT_TT"
+		}
+		buttonType = {
+			name = "bj_btn_stand"
+			spriteType = "GFX_blackjack_btn_sm_red"
+			position = { x = 136 y = 468 }
+			buttonFont = "hoi_18mbs"
+			buttonText = "BJ_BTN_STAND"
+			clicksound = click_ok
+			pdx_tooltip = "BJ_BTN_STAND_TT"
+		}
+		buttonType = {
+			name = "bj_btn_double"
+			spriteType = "GFX_blackjack_btn_sm_gold"
+			position = { x = 250 y = 468 }
+			buttonFont = "hoi_18mbs"
+			buttonText = "BJ_BTN_DOUBLE"
+			clicksound = click_ok
+			pdx_tooltip = "BJ_BTN_DOUBLE_TT"
+		}
+		buttonType = {
+			name = "bj_btn_split"
+			spriteType = "GFX_blackjack_btn_sm_purple"
+			position = { x = 364 y = 468 }
+			buttonFont = "hoi_18mbs"
+			buttonText = "BJ_BTN_SPLIT"
+			clicksound = click_ok
+			pdx_tooltip = "BJ_BTN_SPLIT_TT"
+		}
+
+		# Phase 3 (Delayed Dealer Turn): Centered Flip/Next Card button (also auto-plays if unpaused!)
+		buttonType = {
+			name = "bj_btn_dealer_next"
+			spriteType = "GFX_blackjack_btn_gold"
+			position = { x = 189 y = 468 }
+			buttonFont = "hoi_18mbs"
+			buttonText = "[BJ_GetDealerNextBtn]"
+			clicksound = click_default
+			pdx_tooltip = "BJ_BTN_DEALER_NEXT_TT"
+		}
+
+		# Phase 2 (Round Over): NEW BET / DEAL AGAIN
+		buttonType = {
+			name = "bj_btn_new_bet"
+			spriteType = "GFX_blackjack_btn_red"
+			position = { x = 47 y = 468 }
+			buttonFont = "hoi_18mbs"
+			buttonText = "BJ_BTN_NEW_BET"
+			clicksound = click_default
+			pdx_tooltip = "BJ_BTN_NEW_BET_TT"
+		}
+		buttonType = {
+			name = "bj_btn_deal_again"
+			spriteType = "GFX_blackjack_btn_green"
+			position = { x = 189 y = 468 }
+			buttonFont = "hoi_18mbs"
+			buttonText = "BJ_BTN_DEAL_AGAIN"
+			clicksound = click_ok
+			pdx_tooltip = "BJ_BTN_DEAL_AGAIN_TT"
+		}
+
+		# Out of Credits: REFILL +1000
+		buttonType = {
+			name = "bj_btn_refill"
+			spriteType = "GFX_blackjack_btn_gold"
+			position = { x = 331 y = 468 }
+			buttonFont = "hoi_18mbs"
+			buttonText = "BJ_BTN_REFILL"
+			clicksound = click_ok
+			pdx_tooltip = "BJ_BTN_REFILL_TT"
+		}
+	}
+}

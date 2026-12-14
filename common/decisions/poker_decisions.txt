@@ -1,0 +1,47 @@
+poker_casino_category = {
+
+	poker_open_table_decision = {
+		icon = GFX_decision_blackjack
+		cost = 0
+		fire_only_once = no
+
+		visible = {
+			NOT = { has_country_flag = poker_window_open }
+		}
+
+		available = {
+			always = yes
+		}
+
+		complete_effect = {
+			pk_init_table_if_needed = yes
+			set_country_flag = poker_window_open
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	poker_close_table_decision = {
+		icon = GFX_decision_blackjack
+		cost = 0
+		fire_only_once = no
+
+		visible = {
+			has_country_flag = poker_window_open
+		}
+
+		available = {
+			always = yes
+		}
+
+		complete_effect = {
+			clr_country_flag = poker_window_open
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}

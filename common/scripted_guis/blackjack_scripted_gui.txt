@@ -1,0 +1,292 @@
+scripted_gui = {
+
+	blackjack_decision_ui = {
+		context_type = decision_category
+		window_name = "blackjack_decision_ui_window"
+
+		visible = {
+			has_country_flag = blackjack_table_open
+		}
+
+		effects = {
+			bj_close_btn_click = {
+				clr_country_flag = blackjack_table_open
+			}
+
+			# Chip betting buttons
+			bj_chip_10_click = {
+				set_temp_variable = { bj_chip_amt = 10 }
+				bj_add_chip_bet = yes
+			}
+			bj_chip_25_click = {
+				set_temp_variable = { bj_chip_amt = 25 }
+				bj_add_chip_bet = yes
+			}
+			bj_chip_100_click = {
+				set_temp_variable = { bj_chip_amt = 100 }
+				bj_add_chip_bet = yes
+			}
+			bj_chip_500_click = {
+				set_temp_variable = { bj_chip_amt = 500 }
+				bj_add_chip_bet = yes
+			}
+			bj_chip_all_click = {
+				set_temp_variable = { bj_chip_amt = bj_credits }
+				bj_add_chip_bet = yes
+			}
+
+			# Phase 0: Betting action buttons
+			bj_btn_clear_click = {
+				bj_clear_bet = yes
+			}
+			bj_btn_deal_click = {
+				bj_deal_hand = yes
+			}
+			bj_btn_rebet_click = {
+				if = {
+					limit = {
+						check_variable = { bj_phase = 0 }
+						check_variable = { bj_bet = 0 }
+						check_variable = { bj_credits > 0 }
+					}
+					set_temp_variable = { bj_chip_amt = bj_last_bet }
+					if = {
+						limit = { check_variable = { bj_chip_amt < 10 } }
+						set_temp_variable = { bj_chip_amt = 10 }
+					}
+					if = {
+						limit = { check_variable = { bj_chip_amt > bj_credits } }
+						set_temp_variable = { bj_chip_amt = bj_credits }
+					}
+					bj_add_chip_bet = yes
+				}
+			}
+
+			# Phase 1: Player turn action buttons
+			bj_btn_hit_click = {
+				bj_player_hit = yes
+			}
+			bj_btn_stand_click = {
+				bj_player_stand = yes
+			}
+			bj_btn_double_click = {
+				bj_player_double = yes
+			}
+			bj_btn_split_click = {
+				bj_player_split = yes
+			}
+
+			# Phase 3: Manual step button during Dealer turn (useful while paused)
+			bj_btn_dealer_next_click = {
+				bj_dealer_step_advance = yes
+			}
+
+			# Phase 2: Round-over action buttons
+			bj_btn_new_bet_click = {
+				bj_prepare_new_bet = yes
+			}
+			bj_btn_deal_again_click = {
+				bj_rebet_and_deal = yes
+			}
+
+			# Free credit refill when broke
+			bj_btn_refill_click = {
+				bj_refill_credits = yes
+			}
+		}
+
+		triggers = {
+			# Dealer card slot visibility (up to 7 cards)
+			bj_d_card_1_icon_visible = { check_variable = { bj_d_count > 0 } }
+			bj_d_card_2_icon_visible = { check_variable = { bj_d_count > 1 } }
+			bj_d_card_3_icon_visible = { check_variable = { bj_d_count > 2 } }
+			bj_d_card_4_icon_visible = { check_variable = { bj_d_count > 3 } }
+			bj_d_card_5_icon_visible = { check_variable = { bj_d_count > 4 } }
+			bj_d_card_6_icon_visible = { check_variable = { bj_d_count > 5 } }
+			bj_d_card_7_icon_visible = { check_variable = { bj_d_count > 6 } }
+
+			# Single-hand Player score & cards (only when NOT split)
+			bj_player_score_text_visible = { check_variable = { bj_split_active = 0 } }
+			bj_p_card_1_icon_visible = { check_variable = { bj_split_active = 0 } check_variable = { bj_p_count > 0 } }
+			bj_p_card_2_icon_visible = { check_variable = { bj_split_active = 0 } check_variable = { bj_p_count > 1 } }
+			bj_p_card_3_icon_visible = { check_variable = { bj_split_active = 0 } check_variable = { bj_p_count > 2 } }
+			bj_p_card_4_icon_visible = { check_variable = { bj_split_active = 0 } check_variable = { bj_p_count > 3 } }
+			bj_p_card_5_icon_visible = { check_variable = { bj_split_active = 0 } check_variable = { bj_p_count > 4 } }
+			bj_p_card_6_icon_visible = { check_variable = { bj_split_active = 0 } check_variable = { bj_p_count > 5 } }
+			bj_p_card_7_icon_visible = { check_variable = { bj_split_active = 0 } check_variable = { bj_p_count > 6 } }
+
+			# Split-mode scores, glowing active-hand frame, and twin card trays
+			bj_split_score_1_visible = { check_variable = { bj_split_active = 1 } }
+			bj_split_score_2_visible = { check_variable = { bj_split_active = 1 } }
+			bj_split_frame_1_visible = {
+				check_variable = { bj_split_active = 1 }
+				check_variable = { bj_phase = 1 }
+				check_variable = { bj_active_hand = 1 }
+			}
+			bj_split_frame_2_visible = {
+				check_variable = { bj_split_active = 1 }
+				check_variable = { bj_phase = 1 }
+				check_variable = { bj_active_hand = 2 }
+			}
+
+			bj_ps1_card_1_icon_visible = { check_variable = { bj_split_active = 1 } check_variable = { bj_p_count > 0 } }
+			bj_ps1_card_2_icon_visible = { check_variable = { bj_split_active = 1 } check_variable = { bj_p_count > 1 } }
+			bj_ps1_card_3_icon_visible = { check_variable = { bj_split_active = 1 } check_variable = { bj_p_count > 2 } }
+			bj_ps1_card_4_icon_visible = { check_variable = { bj_split_active = 1 } check_variable = { bj_p_count > 3 } }
+			bj_ps1_card_5_icon_visible = { check_variable = { bj_split_active = 1 } check_variable = { bj_p_count > 4 } }
+
+			bj_ps2_card_1_icon_visible = { check_variable = { bj_split_active = 1 } check_variable = { bj_p2_count > 0 } }
+			bj_ps2_card_2_icon_visible = { check_variable = { bj_split_active = 1 } check_variable = { bj_p2_count > 1 } }
+			bj_ps2_card_3_icon_visible = { check_variable = { bj_split_active = 1 } check_variable = { bj_p2_count > 2 } }
+			bj_ps2_card_4_icon_visible = { check_variable = { bj_split_active = 1 } check_variable = { bj_p2_count > 3 } }
+			bj_ps2_card_5_icon_visible = { check_variable = { bj_split_active = 1 } check_variable = { bj_p2_count > 4 } }
+
+			# Chips visible only during Betting (0) or Round Over (2)
+			bj_chip_10_visible = {
+				OR = { check_variable = { bj_phase = 0 } check_variable = { bj_phase = 2 } }
+			}
+			bj_chip_25_visible = {
+				OR = { check_variable = { bj_phase = 0 } check_variable = { bj_phase = 2 } }
+			}
+			bj_chip_100_visible = {
+				OR = { check_variable = { bj_phase = 0 } check_variable = { bj_phase = 2 } }
+			}
+			bj_chip_500_visible = {
+				OR = { check_variable = { bj_phase = 0 } check_variable = { bj_phase = 2 } }
+			}
+			bj_chip_all_visible = {
+				OR = { check_variable = { bj_phase = 0 } check_variable = { bj_phase = 2 } }
+			}
+
+			bj_chip_10_click_enabled = { NOT = { check_variable = { bj_credits < 10 } } }
+			bj_chip_25_click_enabled = { NOT = { check_variable = { bj_credits < 25 } } }
+			bj_chip_100_click_enabled = { NOT = { check_variable = { bj_credits < 100 } } }
+			bj_chip_500_click_enabled = { NOT = { check_variable = { bj_credits < 500 } } }
+			bj_chip_all_click_enabled = { check_variable = { bj_credits > 0 } }
+
+			# Hints in chip zone during Player Turn (1) or Dealer Turn (3)
+			bj_active_hand_hint_visible = { check_variable = { bj_phase = 1 } }
+			bj_dealer_turn_hint_visible = { check_variable = { bj_phase = 3 } }
+
+			# Phase 0: Betting controls
+			bj_btn_clear_visible = { check_variable = { bj_phase = 0 } }
+			bj_btn_clear_click_enabled = { check_variable = { bj_bet > 0 } }
+
+			bj_btn_deal_visible = { check_variable = { bj_phase = 0 } }
+			bj_btn_deal_click_enabled = { check_variable = { bj_bet > 0 } }
+
+			bj_btn_rebet_visible = {
+				check_variable = { bj_phase = 0 }
+				NOT = {
+					AND = {
+						check_variable = { bj_credits < 10 }
+						check_variable = { bj_bet = 0 }
+					}
+				}
+			}
+			bj_btn_rebet_click_enabled = {
+				check_variable = { bj_bet = 0 }
+				check_variable = { bj_credits > 0 }
+			}
+
+			# Phase 1: Player turn controls (4 buttons: HIT / STAND / DOUBLE / SPLIT)
+			bj_btn_hit_visible = { check_variable = { bj_phase = 1 } }
+			bj_btn_hit_click_enabled = {
+				OR = {
+					AND = {
+						check_variable = { bj_split_active = 0 }
+						check_variable = { bj_p_count < 7 }
+					}
+					AND = {
+						check_variable = { bj_split_active = 1 }
+						check_variable = { bj_active_hand = 1 }
+						check_variable = { bj_p_count < 5 }
+					}
+					AND = {
+						check_variable = { bj_split_active = 1 }
+						check_variable = { bj_active_hand = 2 }
+						check_variable = { bj_p2_count < 5 }
+					}
+				}
+			}
+
+			bj_btn_stand_visible = { check_variable = { bj_phase = 1 } }
+
+			bj_btn_double_visible = { check_variable = { bj_phase = 1 } }
+			bj_btn_double_click_enabled = {
+				OR = {
+					AND = {
+						check_variable = { bj_split_active = 0 }
+						check_variable = { bj_p_count = 2 }
+						NOT = { check_variable = { bj_credits < bj_bet } }
+					}
+					AND = {
+						check_variable = { bj_split_active = 1 }
+						check_variable = { bj_active_hand = 1 }
+						check_variable = { bj_p_count = 2 }
+						NOT = { check_variable = { bj_credits < bj_bet } }
+					}
+					AND = {
+						check_variable = { bj_split_active = 1 }
+						check_variable = { bj_active_hand = 2 }
+						check_variable = { bj_p2_count = 2 }
+						NOT = { check_variable = { bj_credits < bj_bet_2 } }
+					}
+				}
+			}
+
+			bj_btn_split_visible = { check_variable = { bj_phase = 1 } }
+			bj_btn_split_click_enabled = {
+				check_variable = { bj_split_active = 0 }
+				check_variable = { bj_p_count = 2 }
+				check_variable = { bj_can_split = 1 }
+				NOT = { check_variable = { bj_credits < bj_bet } }
+			}
+
+			# Phase 3: Delayed Dealer Turn button (auto-advances when unpaused, clickable when paused)
+			bj_btn_dealer_next_visible = { check_variable = { bj_phase = 3 } }
+
+			# Phase 2: Round over controls
+			bj_btn_new_bet_visible = { check_variable = { bj_phase = 2 } }
+			bj_btn_deal_again_visible = { check_variable = { bj_phase = 2 } }
+			bj_btn_deal_again_click_enabled = { check_variable = { bj_credits > 0 } }
+
+			# Refill button (when out of credits and not mid-hand)
+			bj_btn_refill_visible = {
+				OR = { check_variable = { bj_phase = 0 } check_variable = { bj_phase = 2 } }
+				check_variable = { bj_credits < 10 }
+				check_variable = { bj_bet = 0 }
+			}
+		}
+
+		properties = {
+			bj_d_card_1_icon = { frame = bj_d_card_1 }
+			bj_d_card_2_icon = { frame = bj_d_card_2 }
+			bj_d_card_3_icon = { frame = bj_d_card_3 }
+			bj_d_card_4_icon = { frame = bj_d_card_4 }
+			bj_d_card_5_icon = { frame = bj_d_card_5 }
+			bj_d_card_6_icon = { frame = bj_d_card_6 }
+			bj_d_card_7_icon = { frame = bj_d_card_7 }
+
+			bj_p_card_1_icon = { frame = bj_p_card_1 }
+			bj_p_card_2_icon = { frame = bj_p_card_2 }
+			bj_p_card_3_icon = { frame = bj_p_card_3 }
+			bj_p_card_4_icon = { frame = bj_p_card_4 }
+			bj_p_card_5_icon = { frame = bj_p_card_5 }
+			bj_p_card_6_icon = { frame = bj_p_card_6 }
+			bj_p_card_7_icon = { frame = bj_p_card_7 }
+
+			bj_ps1_card_1_icon = { frame = bj_p_card_1 }
+			bj_ps1_card_2_icon = { frame = bj_p_card_2 }
+			bj_ps1_card_3_icon = { frame = bj_p_card_3 }
+			bj_ps1_card_4_icon = { frame = bj_p_card_4 }
+			bj_ps1_card_5_icon = { frame = bj_p_card_5 }
+
+			bj_ps2_card_1_icon = { frame = bj_p2_card_1 }
+			bj_ps2_card_2_icon = { frame = bj_p2_card_2 }
+			bj_ps2_card_3_icon = { frame = bj_p2_card_3 }
+			bj_ps2_card_4_icon = { frame = bj_p2_card_4 }
+			bj_ps2_card_5_icon = { frame = bj_p2_card_5 }
+		}
+	}
+}

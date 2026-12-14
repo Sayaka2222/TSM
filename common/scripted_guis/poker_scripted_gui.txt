@@ -1,0 +1,285 @@
+scripted_gui = {
+
+	poker_table_ui = {
+		context_type = player_context
+		window_name = "poker_main_window"
+
+		visible = {
+			has_game_rule = { rule = casino_minigames_rule option = ENABLED }
+			has_country_flag = poker_window_open
+		}
+
+		effects = {
+			pk_close_btn_click = {
+				clr_country_flag = poker_window_open
+			}
+			pk_btn_add_bot_click = {
+				pk_add_bot = yes
+			}
+			pk_btn_rem_bots_click = {
+				pk_remove_bots = yes
+			}
+			pk_btn_leave_click = {
+				pk_stand_up = yes
+			}
+
+			# Sit down on Seats 1..6
+			pk_s1_sit_btn_click = { set_temp_variable = { pk_t_seat = 1 } pk_sit_down = yes }
+			pk_s2_sit_btn_click = { set_temp_variable = { pk_t_seat = 2 } pk_sit_down = yes }
+			pk_s3_sit_btn_click = { set_temp_variable = { pk_t_seat = 3 } pk_sit_down = yes }
+			pk_s4_sit_btn_click = { set_temp_variable = { pk_t_seat = 4 } pk_sit_down = yes }
+			pk_s5_sit_btn_click = { set_temp_variable = { pk_t_seat = 5 } pk_sit_down = yes }
+			pk_s6_sit_btn_click = { set_temp_variable = { pk_t_seat = 6 } pk_sit_down = yes }
+
+			# Start / Deal Next Hand & Rebuy
+			pk_btn_start_hand_click = {
+				pk_start_hand = yes
+			}
+			pk_btn_rebuy_click = {
+				pk_rebuy_my_seat = yes
+			}
+
+			# Active turn player actions (only clickable by active seat!)
+			pk_btn_fold_click = {
+				if = {
+					limit = { check_variable = { ROOT.pk_my_seat > 0 } check_variable = { ROOT.pk_my_seat = global.pk_turn_seat } }
+					pk_exec_fold = yes
+				}
+			}
+			pk_btn_call_click = {
+				if = {
+					limit = { check_variable = { ROOT.pk_my_seat > 0 } check_variable = { ROOT.pk_my_seat = global.pk_turn_seat } }
+					pk_exec_check_call = yes
+				}
+			}
+			pk_btn_r40_click = {
+				if = {
+					limit = { check_variable = { ROOT.pk_my_seat > 0 } check_variable = { ROOT.pk_my_seat = global.pk_turn_seat } }
+					set_temp_variable = { pk_raise_inc = 40 }
+					pk_exec_raise = yes
+				}
+			}
+			pk_btn_r100_click = {
+				if = {
+					limit = { check_variable = { ROOT.pk_my_seat > 0 } check_variable = { ROOT.pk_my_seat = global.pk_turn_seat } }
+					set_temp_variable = { pk_raise_inc = 100 }
+					pk_exec_raise = yes
+				}
+			}
+			pk_btn_r250_click = {
+				if = {
+					limit = { check_variable = { ROOT.pk_my_seat > 0 } check_variable = { ROOT.pk_my_seat = global.pk_turn_seat } }
+					set_temp_variable = { pk_raise_inc = 250 }
+					pk_exec_raise = yes
+				}
+			}
+			pk_btn_allin_click = {
+				if = {
+					limit = { check_variable = { ROOT.pk_my_seat > 0 } check_variable = { ROOT.pk_my_seat = global.pk_turn_seat } }
+					pk_exec_allin = yes
+				}
+			}
+
+			# Manual advance for Bot turn or All-In runout while paused
+			pk_btn_auto_next_click = {
+				pk_auto_step_advance = yes
+			}
+		}
+
+		triggers = {
+			# Header utility buttons
+			pk_btn_add_bot_click_enabled = {
+				OR = { check_variable = { global.pk_phase = 0 } check_variable = { global.pk_phase = 5 } }
+				OR = {
+					check_variable = { global.pk_s1_type = 0 }
+					check_variable = { global.pk_s2_type = 0 }
+					check_variable = { global.pk_s3_type = 0 }
+					check_variable = { global.pk_s4_type = 0 }
+					check_variable = { global.pk_s5_type = 0 }
+					check_variable = { global.pk_s6_type = 0 }
+				}
+			}
+			pk_btn_rem_bots_click_enabled = {
+				OR = { check_variable = { global.pk_phase = 0 } check_variable = { global.pk_phase = 5 } }
+				check_variable = { global.pk_bot_count > 0 }
+			}
+			pk_btn_leave_click_enabled = {
+				check_variable = { ROOT.pk_my_seat > 0 }
+			}
+
+			# Community Cards visibility (Flop=2, Turn=3, River=4, Showdown=5)
+			pk_comm_1_icon_visible = { check_variable = { global.pk_phase > 1 } }
+			pk_comm_2_icon_visible = { check_variable = { global.pk_phase > 1 } }
+			pk_comm_3_icon_visible = { check_variable = { global.pk_phase > 1 } }
+			pk_comm_4_icon_visible = { check_variable = { global.pk_phase > 2 } }
+			pk_comm_5_icon_visible = { check_variable = { global.pk_phase > 3 } }
+
+			# ── SEAT 1 VISIBILITY ──
+			pk_s1_bg_active_visible = { check_variable = { global.pk_turn_seat = 1 } }
+			pk_s1_bg_winner_visible = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_s1_won = 1 } }
+			pk_s1_sit_btn_visible = { check_variable = { global.pk_s1_type = 0 } check_variable = { ROOT.pk_my_seat < 1 } }
+			pk_s1_name_visible = { check_variable = { global.pk_s1_type > 0 } }
+			pk_s1_stack_visible = { check_variable = { global.pk_s1_type > 0 } }
+			pk_s1_bet_visible = { check_variable = { global.pk_s1_type > 0 } }
+			pk_s1_status_visible = { check_variable = { global.pk_s1_type > 0 } }
+			pk_s1_dealer_visible = { check_variable = { global.pk_dealer_seat = 1 } check_variable = { global.pk_phase > 0 } }
+			pk_s1_c1_face_visible = { check_variable = { global.pk_s1_in_hand = 1 } OR = { check_variable = { ROOT.pk_my_seat = 1 } AND = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } } } }
+			pk_s1_c2_face_visible = { check_variable = { global.pk_s1_in_hand = 1 } OR = { check_variable = { ROOT.pk_my_seat = 1 } AND = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } } } }
+			pk_s1_c1_back_visible = { check_variable = { global.pk_s1_in_hand = 1 } NOT = { check_variable = { ROOT.pk_my_seat = 1 } } NOT = { AND = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } } } }
+			pk_s1_c2_back_visible = { check_variable = { global.pk_s1_in_hand = 1 } NOT = { check_variable = { ROOT.pk_my_seat = 1 } } NOT = { AND = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } } } }
+
+			# ── SEAT 2 VISIBILITY ──
+			pk_s2_bg_active_visible = { check_variable = { global.pk_turn_seat = 2 } }
+			pk_s2_bg_winner_visible = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_s2_won = 1 } }
+			pk_s2_sit_btn_visible = { check_variable = { global.pk_s2_type = 0 } check_variable = { ROOT.pk_my_seat < 1 } }
+			pk_s2_name_visible = { check_variable = { global.pk_s2_type > 0 } }
+			pk_s2_stack_visible = { check_variable = { global.pk_s2_type > 0 } }
+			pk_s2_bet_visible = { check_variable = { global.pk_s2_type > 0 } }
+			pk_s2_status_visible = { check_variable = { global.pk_s2_type > 0 } }
+			pk_s2_dealer_visible = { check_variable = { global.pk_dealer_seat = 2 } check_variable = { global.pk_phase > 0 } }
+			pk_s2_c1_face_visible = { check_variable = { global.pk_s2_in_hand = 1 } OR = { check_variable = { ROOT.pk_my_seat = 2 } AND = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } } } }
+			pk_s2_c2_face_visible = { check_variable = { global.pk_s2_in_hand = 1 } OR = { check_variable = { ROOT.pk_my_seat = 2 } AND = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } } } }
+			pk_s2_c1_back_visible = { check_variable = { global.pk_s2_in_hand = 1 } NOT = { check_variable = { ROOT.pk_my_seat = 2 } } NOT = { AND = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } } } }
+			pk_s2_c2_back_visible = { check_variable = { global.pk_s2_in_hand = 1 } NOT = { check_variable = { ROOT.pk_my_seat = 2 } } NOT = { AND = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } } } }
+
+			# ── SEAT 3 VISIBILITY ──
+			pk_s3_bg_active_visible = { check_variable = { global.pk_turn_seat = 3 } }
+			pk_s3_bg_winner_visible = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_s3_won = 1 } }
+			pk_s3_sit_btn_visible = { check_variable = { global.pk_s3_type = 0 } check_variable = { ROOT.pk_my_seat < 1 } }
+			pk_s3_name_visible = { check_variable = { global.pk_s3_type > 0 } }
+			pk_s3_stack_visible = { check_variable = { global.pk_s3_type > 0 } }
+			pk_s3_bet_visible = { check_variable = { global.pk_s3_type > 0 } }
+			pk_s3_status_visible = { check_variable = { global.pk_s3_type > 0 } }
+			pk_s3_dealer_visible = { check_variable = { global.pk_dealer_seat = 3 } check_variable = { global.pk_phase > 0 } }
+			pk_s3_c1_face_visible = { check_variable = { global.pk_s3_in_hand = 1 } OR = { check_variable = { ROOT.pk_my_seat = 3 } AND = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } } } }
+			pk_s3_c2_face_visible = { check_variable = { global.pk_s3_in_hand = 1 } OR = { check_variable = { ROOT.pk_my_seat = 3 } AND = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } } } }
+			pk_s3_c1_back_visible = { check_variable = { global.pk_s3_in_hand = 1 } NOT = { check_variable = { ROOT.pk_my_seat = 3 } } NOT = { AND = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } } } }
+			pk_s3_c2_back_visible = { check_variable = { global.pk_s3_in_hand = 1 } NOT = { check_variable = { ROOT.pk_my_seat = 3 } } NOT = { AND = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } } } }
+
+			# ── SEAT 4 VISIBILITY ──
+			pk_s4_bg_active_visible = { check_variable = { global.pk_turn_seat = 4 } }
+			pk_s4_bg_winner_visible = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_s4_won = 1 } }
+			pk_s4_sit_btn_visible = { check_variable = { global.pk_s4_type = 0 } check_variable = { ROOT.pk_my_seat < 1 } }
+			pk_s4_name_visible = { check_variable = { global.pk_s4_type > 0 } }
+			pk_s4_stack_visible = { check_variable = { global.pk_s4_type > 0 } }
+			pk_s4_bet_visible = { check_variable = { global.pk_s4_type > 0 } }
+			pk_s4_status_visible = { check_variable = { global.pk_s4_type > 0 } }
+			pk_s4_dealer_visible = { check_variable = { global.pk_dealer_seat = 4 } check_variable = { global.pk_phase > 0 } }
+			pk_s4_c1_face_visible = { check_variable = { global.pk_s4_in_hand = 1 } OR = { check_variable = { ROOT.pk_my_seat = 4 } AND = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } } } }
+			pk_s4_c2_face_visible = { check_variable = { global.pk_s4_in_hand = 1 } OR = { check_variable = { ROOT.pk_my_seat = 4 } AND = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } } } }
+			pk_s4_c1_back_visible = { check_variable = { global.pk_s4_in_hand = 1 } NOT = { check_variable = { ROOT.pk_my_seat = 4 } } NOT = { AND = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } } } }
+			pk_s4_c2_back_visible = { check_variable = { global.pk_s4_in_hand = 1 } NOT = { check_variable = { ROOT.pk_my_seat = 4 } } NOT = { AND = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } } } }
+
+			# ── SEAT 5 VISIBILITY ──
+			pk_s5_bg_active_visible = { check_variable = { global.pk_turn_seat = 5 } }
+			pk_s5_bg_winner_visible = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_s5_won = 1 } }
+			pk_s5_sit_btn_visible = { check_variable = { global.pk_s5_type = 0 } check_variable = { ROOT.pk_my_seat < 1 } }
+			pk_s5_name_visible = { check_variable = { global.pk_s5_type > 0 } }
+			pk_s5_stack_visible = { check_variable = { global.pk_s5_type > 0 } }
+			pk_s5_bet_visible = { check_variable = { global.pk_s5_type > 0 } }
+			pk_s5_status_visible = { check_variable = { global.pk_s5_type > 0 } }
+			pk_s5_dealer_visible = { check_variable = { global.pk_dealer_seat = 5 } check_variable = { global.pk_phase > 0 } }
+			pk_s5_c1_face_visible = { check_variable = { global.pk_s5_in_hand = 1 } OR = { check_variable = { ROOT.pk_my_seat = 5 } AND = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } } } }
+			pk_s5_c2_face_visible = { check_variable = { global.pk_s5_in_hand = 1 } OR = { check_variable = { ROOT.pk_my_seat = 5 } AND = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } } } }
+			pk_s5_c1_back_visible = { check_variable = { global.pk_s5_in_hand = 1 } NOT = { check_variable = { ROOT.pk_my_seat = 5 } } NOT = { AND = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } } } }
+			pk_s5_c2_back_visible = { check_variable = { global.pk_s5_in_hand = 1 } NOT = { check_variable = { ROOT.pk_my_seat = 5 } } NOT = { AND = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } } } }
+
+			# ── SEAT 6 VISIBILITY ──
+			pk_s6_bg_active_visible = { check_variable = { global.pk_turn_seat = 6 } }
+			pk_s6_bg_winner_visible = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_s6_won = 1 } }
+			pk_s6_sit_btn_visible = { check_variable = { global.pk_s6_type = 0 } check_variable = { ROOT.pk_my_seat < 1 } }
+			pk_s6_name_visible = { check_variable = { global.pk_s6_type > 0 } }
+			pk_s6_stack_visible = { check_variable = { global.pk_s6_type > 0 } }
+			pk_s6_bet_visible = { check_variable = { global.pk_s6_type > 0 } }
+			pk_s6_status_visible = { check_variable = { global.pk_s6_type > 0 } }
+			pk_s6_dealer_visible = { check_variable = { global.pk_dealer_seat = 6 } check_variable = { global.pk_phase > 0 } }
+			pk_s6_c1_face_visible = { check_variable = { global.pk_s6_in_hand = 1 } OR = { check_variable = { ROOT.pk_my_seat = 6 } AND = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } } } }
+			pk_s6_c2_face_visible = { check_variable = { global.pk_s6_in_hand = 1 } OR = { check_variable = { ROOT.pk_my_seat = 6 } AND = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } } } }
+			pk_s6_c1_back_visible = { check_variable = { global.pk_s6_in_hand = 1 } NOT = { check_variable = { ROOT.pk_my_seat = 6 } } NOT = { AND = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } } } }
+			pk_s6_c2_back_visible = { check_variable = { global.pk_s6_in_hand = 1 } NOT = { check_variable = { ROOT.pk_my_seat = 6 } } NOT = { AND = { check_variable = { global.pk_phase = 5 } check_variable = { global.pk_fold_win = 0 } } } }
+
+			# ── BOTTOM BAR CONTROLS ──
+			pk_btn_start_hand_visible = {
+				OR = { check_variable = { global.pk_phase = 0 } check_variable = { global.pk_phase = 5 } }
+			}
+			pk_btn_start_hand_click_enabled = {
+				check_variable = { global.pk_ready_count > 1 }
+			}
+			pk_lobby_hint_visible = {
+				OR = { check_variable = { global.pk_phase = 0 } check_variable = { global.pk_phase = 5 } }
+			}
+			pk_btn_rebuy_visible = {
+				OR = { check_variable = { global.pk_phase = 0 } check_variable = { global.pk_phase = 5 } }
+				OR = {
+					AND = { check_variable = { ROOT.pk_my_seat = 1 } check_variable = { global.pk_s1_stack < 40 } }
+					AND = { check_variable = { ROOT.pk_my_seat = 2 } check_variable = { global.pk_s2_stack < 40 } }
+					AND = { check_variable = { ROOT.pk_my_seat = 3 } check_variable = { global.pk_s3_stack < 40 } }
+					AND = { check_variable = { ROOT.pk_my_seat = 4 } check_variable = { global.pk_s4_stack < 40 } }
+					AND = { check_variable = { ROOT.pk_my_seat = 5 } check_variable = { global.pk_s5_stack < 40 } }
+					AND = { check_variable = { ROOT.pk_my_seat = 6 } check_variable = { global.pk_s6_stack < 40 } }
+				}
+			}
+
+			# Active human turn buttons
+			pk_btn_fold_visible = { check_variable = { global.pk_phase > 0 } check_variable = { global.pk_phase < 5 } check_variable = { global.pk_runout_active = 0 } check_variable = { ROOT.pk_my_seat > 0 } check_variable = { ROOT.pk_my_seat = global.pk_turn_seat } }
+			pk_btn_call_visible = { check_variable = { global.pk_phase > 0 } check_variable = { global.pk_phase < 5 } check_variable = { global.pk_runout_active = 0 } check_variable = { ROOT.pk_my_seat > 0 } check_variable = { ROOT.pk_my_seat = global.pk_turn_seat } }
+			pk_btn_r40_visible = { check_variable = { global.pk_phase > 0 } check_variable = { global.pk_phase < 5 } check_variable = { global.pk_runout_active = 0 } check_variable = { ROOT.pk_my_seat > 0 } check_variable = { ROOT.pk_my_seat = global.pk_turn_seat } }
+			pk_btn_r100_visible = { check_variable = { global.pk_phase > 0 } check_variable = { global.pk_phase < 5 } check_variable = { global.pk_runout_active = 0 } check_variable = { ROOT.pk_my_seat > 0 } check_variable = { ROOT.pk_my_seat = global.pk_turn_seat } }
+			pk_btn_r250_visible = { check_variable = { global.pk_phase > 0 } check_variable = { global.pk_phase < 5 } check_variable = { global.pk_runout_active = 0 } check_variable = { ROOT.pk_my_seat > 0 } check_variable = { ROOT.pk_my_seat = global.pk_turn_seat } }
+			pk_btn_allin_visible = { check_variable = { global.pk_phase > 0 } check_variable = { global.pk_phase < 5 } check_variable = { global.pk_runout_active = 0 } check_variable = { ROOT.pk_my_seat > 0 } check_variable = { ROOT.pk_my_seat = global.pk_turn_seat } }
+
+			# Bot thinking / All-In runout manual step button
+			pk_btn_auto_next_visible = {
+				check_variable = { global.pk_phase > 0 }
+				check_variable = { global.pk_phase < 5 }
+				OR = {
+					check_variable = { global.pk_turn_is_bot = 1 }
+					check_variable = { global.pk_runout_active = 1 }
+				}
+			}
+			pk_auto_hint_visible = {
+				check_variable = { global.pk_phase > 0 }
+				check_variable = { global.pk_phase < 5 }
+				OR = {
+					check_variable = { global.pk_turn_is_bot = 1 }
+					check_variable = { global.pk_runout_active = 1 }
+				}
+			}
+
+			# Waiting for another human MP player
+			pk_waiting_human_text_visible = {
+				check_variable = { global.pk_phase > 0 }
+				check_variable = { global.pk_phase < 5 }
+				check_variable = { global.pk_runout_active = 0 }
+				check_variable = { global.pk_turn_is_bot = 0 }
+				NOT = {
+					AND = {
+						check_variable = { ROOT.pk_my_seat > 0 }
+						check_variable = { ROOT.pk_my_seat = global.pk_turn_seat }
+					}
+				}
+			}
+		}
+
+		properties = {
+			pk_comm_1_icon = { frame = global.pk_comm_1 }
+			pk_comm_2_icon = { frame = global.pk_comm_2 }
+			pk_comm_3_icon = { frame = global.pk_comm_3 }
+			pk_comm_4_icon = { frame = global.pk_comm_4 }
+			pk_comm_5_icon = { frame = global.pk_comm_5 }
+
+			pk_s1_c1_face = { frame = global.pk_s1_c1 }
+			pk_s1_c2_face = { frame = global.pk_s1_c2 }
+			pk_s2_c1_face = { frame = global.pk_s2_c1 }
+			pk_s2_c2_face = { frame = global.pk_s2_c2 }
+			pk_s3_c1_face = { frame = global.pk_s3_c1 }
+			pk_s3_c2_face = { frame = global.pk_s3_c2 }
+			pk_s4_c1_face = { frame = global.pk_s4_c1 }
+			pk_s4_c2_face = { frame = global.pk_s4_c2 }
+			pk_s5_c1_face = { frame = global.pk_s5_c1 }
+			pk_s5_c2_face = { frame = global.pk_s5_c2 }
+			pk_s6_c1_face = { frame = global.pk_s6_c1 }
+			pk_s6_c2_face = { frame = global.pk_s6_c2 }
+		}
+	}
+}

@@ -1,0 +1,334 @@
+#################################################################
+# TEXAS HOLD'EM 5-TO-7 CARD HAND EVALUATOR
+# Input temp vars: pk_ec1..pk_ec7 (1..52, or 0 if unused)
+# Output temp vars:
+#   pk_eval_tier (0=High Card, 1=Pair, 2=Two Pair, 3=Trips,
+#                 4=Straight, 5=Flush, 6=Full House, 7=Quads,
+#                 8=Straight Flush [tb=14 -> Royal Flush])
+#   pk_eval_tb   (exact tiebreaker, max 755,500 < 2,147,483)
+#################################################################
+
+pk_eval_decode_card = {
+	# Input: pk_ec (1..52) -> Output: pk_dr (2..14), pk_ds (0..3)
+	set_temp_variable = { pk_tmp_x = pk_ec }
+	subtract_from_temp_variable = { pk_tmp_x = 1 }
+	set_temp_variable = { pk_ds = 0 }
+	while_loop_effect = {
+		limit = { NOT = { check_variable = { pk_tmp_x < 13 } } }
+		subtract_from_temp_variable = { pk_tmp_x = 13 }
+		add_to_temp_variable = { pk_ds = 1 }
+	}
+	if = {
+		limit = { check_variable = { pk_tmp_x = 0 } }
+		set_temp_variable = { pk_dr = 14 }
+	}
+	else = {
+		set_temp_variable = { pk_dr = pk_tmp_x }
+		add_to_temp_variable = { pk_dr = 1 }
+	}
+}
+
+pk_eval_count_one = {
+	if = {
+		limit = { check_variable = { pk_ec > 0 } check_variable = { pk_ec < 53 } }
+		pk_eval_decode_card = yes
+
+		if = { limit = { check_variable = { pk_ds = 0 } } add_to_temp_variable = { sc_0 = 1 } }
+		else_if = { limit = { check_variable = { pk_ds = 1 } } add_to_temp_variable = { sc_1 = 1 } }
+		else_if = { limit = { check_variable = { pk_ds = 2 } } add_to_temp_variable = { sc_2 = 1 } }
+		else = { add_to_temp_variable = { sc_3 = 1 } }
+
+		if = { limit = { check_variable = { pk_dr = 2 } } add_to_temp_variable = { rc_2 = 1 } }
+		else_if = { limit = { check_variable = { pk_dr = 3 } } add_to_temp_variable = { rc_3 = 1 } }
+		else_if = { limit = { check_variable = { pk_dr = 4 } } add_to_temp_variable = { rc_4 = 1 } }
+		else_if = { limit = { check_variable = { pk_dr = 5 } } add_to_temp_variable = { rc_5 = 1 } }
+		else_if = { limit = { check_variable = { pk_dr = 6 } } add_to_temp_variable = { rc_6 = 1 } }
+		else_if = { limit = { check_variable = { pk_dr = 7 } } add_to_temp_variable = { rc_7 = 1 } }
+		else_if = { limit = { check_variable = { pk_dr = 8 } } add_to_temp_variable = { rc_8 = 1 } }
+		else_if = { limit = { check_variable = { pk_dr = 9 } } add_to_temp_variable = { rc_9 = 1 } }
+		else_if = { limit = { check_variable = { pk_dr = 10 } } add_to_temp_variable = { rc_10 = 1 } }
+		else_if = { limit = { check_variable = { pk_dr = 11 } } add_to_temp_variable = { rc_11 = 1 } }
+		else_if = { limit = { check_variable = { pk_dr = 12 } } add_to_temp_variable = { rc_12 = 1 } }
+		else_if = { limit = { check_variable = { pk_dr = 13 } } add_to_temp_variable = { rc_13 = 1 } }
+		else = { add_to_temp_variable = { rc_14 = 1 } }
+	}
+}
+
+pk_eval_mark_flush_one = {
+	if = {
+		limit = { check_variable = { pk_ec > 0 } check_variable = { pk_ec < 53 } }
+		pk_eval_decode_card = yes
+		if = {
+			limit = { check_variable = { pk_ds = pk_fsuit } }
+			if = { limit = { check_variable = { pk_dr = 2 } } set_temp_variable = { fc_2 = 1 } }
+			else_if = { limit = { check_variable = { pk_dr = 3 } } set_temp_variable = { fc_3 = 1 } }
+			else_if = { limit = { check_variable = { pk_dr = 4 } } set_temp_variable = { fc_4 = 1 } }
+			else_if = { limit = { check_variable = { pk_dr = 5 } } set_temp_variable = { fc_5 = 1 } }
+			else_if = { limit = { check_variable = { pk_dr = 6 } } set_temp_variable = { fc_6 = 1 } }
+			else_if = { limit = { check_variable = { pk_dr = 7 } } set_temp_variable = { fc_7 = 1 } }
+			else_if = { limit = { check_variable = { pk_dr = 8 } } set_temp_variable = { fc_8 = 1 } }
+			else_if = { limit = { check_variable = { pk_dr = 9 } } set_temp_variable = { fc_9 = 1 } }
+			else_if = { limit = { check_variable = { pk_dr = 10 } } set_temp_variable = { fc_10 = 1 } }
+			else_if = { limit = { check_variable = { pk_dr = 11 } } set_temp_variable = { fc_11 = 1 } }
+			else_if = { limit = { check_variable = { pk_dr = 12 } } set_temp_variable = { fc_12 = 1 } }
+			else_if = { limit = { check_variable = { pk_dr = 13 } } set_temp_variable = { fc_13 = 1 } }
+			else = { set_temp_variable = { fc_14 = 1 } }
+		}
+	}
+}
+
+# Helper: push rank pk_cand into pk_k1..pk_k5 (up to pk_k_need kickers, skipping pk_ex1 & pk_ex2)
+pk_eval_try_kicker = {
+	if = {
+		limit = {
+			check_variable = { pk_k_got < pk_k_need }
+			check_variable = { pk_cand_cnt > 0 }
+			NOT = { check_variable = { pk_cand = pk_ex1 } }
+			NOT = { check_variable = { pk_cand = pk_ex2 } }
+		}
+		multiply_temp_variable = { pk_k_pack = 15 }
+		add_to_temp_variable = { pk_k_pack = pk_cand }
+		add_to_temp_variable = { pk_k_got = 1 }
+	}
+}
+
+# Packs top pk_k_need ranks from rc_14..rc_2 (excluding pk_ex1, pk_ex2) into pk_k_pack
+pk_eval_pack_rc_kickers = {
+	set_temp_variable = { pk_k_got = 0 }
+	set_temp_variable = { pk_k_pack = 0 }
+
+	set_temp_variable = { pk_cand = 14 } set_temp_variable = { pk_cand_cnt = rc_14 } pk_eval_try_kicker = yes
+	set_temp_variable = { pk_cand = 13 } set_temp_variable = { pk_cand_cnt = rc_13 } pk_eval_try_kicker = yes
+	set_temp_variable = { pk_cand = 12 } set_temp_variable = { pk_cand_cnt = rc_12 } pk_eval_try_kicker = yes
+	set_temp_variable = { pk_cand = 11 } set_temp_variable = { pk_cand_cnt = rc_11 } pk_eval_try_kicker = yes
+	set_temp_variable = { pk_cand = 10 } set_temp_variable = { pk_cand_cnt = rc_10 } pk_eval_try_kicker = yes
+	set_temp_variable = { pk_cand = 9 } set_temp_variable = { pk_cand_cnt = rc_9 } pk_eval_try_kicker = yes
+	set_temp_variable = { pk_cand = 8 } set_temp_variable = { pk_cand_cnt = rc_8 } pk_eval_try_kicker = yes
+	set_temp_variable = { pk_cand = 7 } set_temp_variable = { pk_cand_cnt = rc_7 } pk_eval_try_kicker = yes
+	set_temp_variable = { pk_cand = 6 } set_temp_variable = { pk_cand_cnt = rc_6 } pk_eval_try_kicker = yes
+	set_temp_variable = { pk_cand = 5 } set_temp_variable = { pk_cand_cnt = rc_5 } pk_eval_try_kicker = yes
+	set_temp_variable = { pk_cand = 4 } set_temp_variable = { pk_cand_cnt = rc_4 } pk_eval_try_kicker = yes
+	set_temp_variable = { pk_cand = 3 } set_temp_variable = { pk_cand_cnt = rc_3 } pk_eval_try_kicker = yes
+	set_temp_variable = { pk_cand = 2 } set_temp_variable = { pk_cand_cnt = rc_2 } pk_eval_try_kicker = yes
+}
+
+pk_eval_pack_fc_top5 = {
+	set_temp_variable = { pk_k_got = 0 }
+	set_temp_variable = { pk_k_pack = 0 }
+	set_temp_variable = { pk_k_need = 5 }
+	set_temp_variable = { pk_ex1 = 0 }
+	set_temp_variable = { pk_ex2 = 0 }
+
+	set_temp_variable = { pk_cand = 14 } set_temp_variable = { pk_cand_cnt = fc_14 } pk_eval_try_kicker = yes
+	set_temp_variable = { pk_cand = 13 } set_temp_variable = { pk_cand_cnt = fc_13 } pk_eval_try_kicker = yes
+	set_temp_variable = { pk_cand = 12 } set_temp_variable = { pk_cand_cnt = fc_12 } pk_eval_try_kicker = yes
+	set_temp_variable = { pk_cand = 11 } set_temp_variable = { pk_cand_cnt = fc_11 } pk_eval_try_kicker = yes
+	set_temp_variable = { pk_cand = 10 } set_temp_variable = { pk_cand_cnt = fc_10 } pk_eval_try_kicker = yes
+	set_temp_variable = { pk_cand = 9 } set_temp_variable = { pk_cand_cnt = fc_9 } pk_eval_try_kicker = yes
+	set_temp_variable = { pk_cand = 8 } set_temp_variable = { pk_cand_cnt = fc_8 } pk_eval_try_kicker = yes
+	set_temp_variable = { pk_cand = 7 } set_temp_variable = { pk_cand_cnt = fc_7 } pk_eval_try_kicker = yes
+	set_temp_variable = { pk_cand = 6 } set_temp_variable = { pk_cand_cnt = fc_6 } pk_eval_try_kicker = yes
+	set_temp_variable = { pk_cand = 5 } set_temp_variable = { pk_cand_cnt = fc_5 } pk_eval_try_kicker = yes
+	set_temp_variable = { pk_cand = 4 } set_temp_variable = { pk_cand_cnt = fc_4 } pk_eval_try_kicker = yes
+	set_temp_variable = { pk_cand = 3 } set_temp_variable = { pk_cand_cnt = fc_3 } pk_eval_try_kicker = yes
+	set_temp_variable = { pk_cand = 2 } set_temp_variable = { pk_cand_cnt = fc_2 } pk_eval_try_kicker = yes
+}
+
+pk_eval_classify_rank = {
+	# Input: pk_cand (14..2), pk_cand_cnt
+	if = {
+		limit = { check_variable = { pk_cand_cnt = 4 } check_variable = { pk_quad = 0 } }
+		set_temp_variable = { pk_quad = pk_cand }
+	}
+	else_if = {
+		limit = { check_variable = { pk_cand_cnt = 3 } }
+		if = {
+			limit = { check_variable = { pk_trip = 0 } }
+			set_temp_variable = { pk_trip = pk_cand }
+		}
+		else_if = {
+			limit = { check_variable = { pk_pair1 = 0 } }
+			# Second three-of-a-kind acts as the Full House pair!
+			set_temp_variable = { pk_pair1 = pk_cand }
+		}
+	}
+	else_if = {
+		limit = { check_variable = { pk_cand_cnt = 2 } }
+		if = {
+			limit = { check_variable = { pk_pair1 = 0 } }
+			set_temp_variable = { pk_pair1 = pk_cand }
+		}
+		else_if = {
+			limit = { check_variable = { pk_pair2 = 0 } }
+			set_temp_variable = { pk_pair2 = pk_cand }
+		}
+	}
+}
+
+pk_eval_7cards = {
+	# Reset counters
+	set_temp_variable = { sc_0 = 0 } set_temp_variable = { sc_1 = 0 }
+	set_temp_variable = { sc_2 = 0 } set_temp_variable = { sc_3 = 0 }
+	set_temp_variable = { rc_2 = 0 } set_temp_variable = { rc_3 = 0 } set_temp_variable = { rc_4 = 0 }
+	set_temp_variable = { rc_5 = 0 } set_temp_variable = { rc_6 = 0 } set_temp_variable = { rc_7 = 0 }
+	set_temp_variable = { rc_8 = 0 } set_temp_variable = { rc_9 = 0 } set_temp_variable = { rc_10 = 0 }
+	set_temp_variable = { rc_11 = 0 } set_temp_variable = { rc_12 = 0 } set_temp_variable = { rc_13 = 0 }
+	set_temp_variable = { rc_14 = 0 }
+	set_temp_variable = { fc_2 = 0 } set_temp_variable = { fc_3 = 0 } set_temp_variable = { fc_4 = 0 }
+	set_temp_variable = { fc_5 = 0 } set_temp_variable = { fc_6 = 0 } set_temp_variable = { fc_7 = 0 }
+	set_temp_variable = { fc_8 = 0 } set_temp_variable = { fc_9 = 0 } set_temp_variable = { fc_10 = 0 }
+	set_temp_variable = { fc_11 = 0 } set_temp_variable = { fc_12 = 0 } set_temp_variable = { fc_13 = 0 }
+	set_temp_variable = { fc_14 = 0 }
+
+	# Count all 7 cards
+	set_temp_variable = { pk_ec = pk_ec1 } pk_eval_count_one = yes
+	set_temp_variable = { pk_ec = pk_ec2 } pk_eval_count_one = yes
+	set_temp_variable = { pk_ec = pk_ec3 } pk_eval_count_one = yes
+	set_temp_variable = { pk_ec = pk_ec4 } pk_eval_count_one = yes
+	set_temp_variable = { pk_ec = pk_ec5 } pk_eval_count_one = yes
+	set_temp_variable = { pk_ec = pk_ec6 } pk_eval_count_one = yes
+	set_temp_variable = { pk_ec = pk_ec7 } pk_eval_count_one = yes
+
+	# Detect Flush suit (-1 if none)
+	set_temp_variable = { pk_fsuit = -1 }
+	if = { limit = { check_variable = { sc_0 > 4 } } set_temp_variable = { pk_fsuit = 0 } }
+	else_if = { limit = { check_variable = { sc_1 > 4 } } set_temp_variable = { pk_fsuit = 1 } }
+	else_if = { limit = { check_variable = { sc_2 > 4 } } set_temp_variable = { pk_fsuit = 2 } }
+	else_if = { limit = { check_variable = { sc_3 > 4 } } set_temp_variable = { pk_fsuit = 3 } }
+
+	# Detect Straight Flush if Flush exists
+	set_temp_variable = { pk_sf_high = 0 }
+	if = {
+		limit = { check_variable = { pk_fsuit > -1 } }
+		set_temp_variable = { pk_ec = pk_ec1 } pk_eval_mark_flush_one = yes
+		set_temp_variable = { pk_ec = pk_ec2 } pk_eval_mark_flush_one = yes
+		set_temp_variable = { pk_ec = pk_ec3 } pk_eval_mark_flush_one = yes
+		set_temp_variable = { pk_ec = pk_ec4 } pk_eval_mark_flush_one = yes
+		set_temp_variable = { pk_ec = pk_ec5 } pk_eval_mark_flush_one = yes
+		set_temp_variable = { pk_ec = pk_ec6 } pk_eval_mark_flush_one = yes
+		set_temp_variable = { pk_ec = pk_ec7 } pk_eval_mark_flush_one = yes
+
+		if = { limit = { check_variable = { fc_14 > 0 } check_variable = { fc_13 > 0 } check_variable = { fc_12 > 0 } check_variable = { fc_11 > 0 } check_variable = { fc_10 > 0 } } set_temp_variable = { pk_sf_high = 14 } }
+		else_if = { limit = { check_variable = { fc_13 > 0 } check_variable = { fc_12 > 0 } check_variable = { fc_11 > 0 } check_variable = { fc_10 > 0 } check_variable = { fc_9 > 0 } } set_temp_variable = { pk_sf_high = 13 } }
+		else_if = { limit = { check_variable = { fc_12 > 0 } check_variable = { fc_11 > 0 } check_variable = { fc_10 > 0 } check_variable = { fc_9 > 0 } check_variable = { fc_8 > 0 } } set_temp_variable = { pk_sf_high = 12 } }
+		else_if = { limit = { check_variable = { fc_11 > 0 } check_variable = { fc_10 > 0 } check_variable = { fc_9 > 0 } check_variable = { fc_8 > 0 } check_variable = { fc_7 > 0 } } set_temp_variable = { pk_sf_high = 11 } }
+		else_if = { limit = { check_variable = { fc_10 > 0 } check_variable = { fc_9 > 0 } check_variable = { fc_8 > 0 } check_variable = { fc_7 > 0 } check_variable = { fc_6 > 0 } } set_temp_variable = { pk_sf_high = 10 } }
+		else_if = { limit = { check_variable = { fc_9 > 0 } check_variable = { fc_8 > 0 } check_variable = { fc_7 > 0 } check_variable = { fc_6 > 0 } check_variable = { fc_5 > 0 } } set_temp_variable = { pk_sf_high = 9 } }
+		else_if = { limit = { check_variable = { fc_8 > 0 } check_variable = { fc_7 > 0 } check_variable = { fc_6 > 0 } check_variable = { fc_5 > 0 } check_variable = { fc_4 > 0 } } set_temp_variable = { pk_sf_high = 8 } }
+		else_if = { limit = { check_variable = { fc_7 > 0 } check_variable = { fc_6 > 0 } check_variable = { fc_5 > 0 } check_variable = { fc_4 > 0 } check_variable = { fc_3 > 0 } } set_temp_variable = { pk_sf_high = 7 } }
+		else_if = { limit = { check_variable = { fc_6 > 0 } check_variable = { fc_5 > 0 } check_variable = { fc_4 > 0 } check_variable = { fc_3 > 0 } check_variable = { fc_2 > 0 } } set_temp_variable = { pk_sf_high = 6 } }
+		else_if = { limit = { check_variable = { fc_5 > 0 } check_variable = { fc_4 > 0 } check_variable = { fc_3 > 0 } check_variable = { fc_2 > 0 } check_variable = { fc_14 > 0 } } set_temp_variable = { pk_sf_high = 5 } }
+	}
+
+	# Detect Straight
+	set_temp_variable = { pk_st_high = 0 }
+	if = { limit = { check_variable = { rc_14 > 0 } check_variable = { rc_13 > 0 } check_variable = { rc_12 > 0 } check_variable = { rc_11 > 0 } check_variable = { rc_10 > 0 } } set_temp_variable = { pk_st_high = 14 } }
+	else_if = { limit = { check_variable = { rc_13 > 0 } check_variable = { rc_12 > 0 } check_variable = { rc_11 > 0 } check_variable = { rc_10 > 0 } check_variable = { rc_9 > 0 } } set_temp_variable = { pk_st_high = 13 } }
+	else_if = { limit = { check_variable = { rc_12 > 0 } check_variable = { rc_11 > 0 } check_variable = { rc_10 > 0 } check_variable = { rc_9 > 0 } check_variable = { rc_8 > 0 } } set_temp_variable = { pk_st_high = 12 } }
+	else_if = { limit = { check_variable = { rc_11 > 0 } check_variable = { rc_10 > 0 } check_variable = { rc_9 > 0 } check_variable = { rc_8 > 0 } check_variable = { rc_7 > 0 } } set_temp_variable = { pk_st_high = 11 } }
+	else_if = { limit = { check_variable = { rc_10 > 0 } check_variable = { rc_9 > 0 } check_variable = { rc_8 > 0 } check_variable = { rc_7 > 0 } check_variable = { rc_6 > 0 } } set_temp_variable = { pk_st_high = 10 } }
+	else_if = { limit = { check_variable = { rc_9 > 0 } check_variable = { rc_8 > 0 } check_variable = { rc_7 > 0 } check_variable = { rc_6 > 0 } check_variable = { rc_5 > 0 } } set_temp_variable = { pk_st_high = 9 } }
+	else_if = { limit = { check_variable = { rc_8 > 0 } check_variable = { rc_7 > 0 } check_variable = { rc_6 > 0 } check_variable = { rc_5 > 0 } check_variable = { rc_4 > 0 } } set_temp_variable = { pk_st_high = 8 } }
+	else_if = { limit = { check_variable = { rc_7 > 0 } check_variable = { rc_6 > 0 } check_variable = { rc_5 > 0 } check_variable = { rc_4 > 0 } check_variable = { rc_3 > 0 } } set_temp_variable = { pk_st_high = 7 } }
+	else_if = { limit = { check_variable = { rc_6 > 0 } check_variable = { rc_5 > 0 } check_variable = { rc_4 > 0 } check_variable = { rc_3 > 0 } check_variable = { rc_2 > 0 } } set_temp_variable = { pk_st_high = 6 } }
+	else_if = { limit = { check_variable = { rc_5 > 0 } check_variable = { rc_4 > 0 } check_variable = { rc_3 > 0 } check_variable = { rc_2 > 0 } check_variable = { rc_14 > 0 } } set_temp_variable = { pk_st_high = 5 } }
+
+	# Classify quads, trips, pairs (descending 14 -> 2)
+	set_temp_variable = { pk_quad = 0 }
+	set_temp_variable = { pk_trip = 0 }
+	set_temp_variable = { pk_pair1 = 0 }
+	set_temp_variable = { pk_pair2 = 0 }
+
+	set_temp_variable = { pk_cand = 14 } set_temp_variable = { pk_cand_cnt = rc_14 } pk_eval_classify_rank = yes
+	set_temp_variable = { pk_cand = 13 } set_temp_variable = { pk_cand_cnt = rc_13 } pk_eval_classify_rank = yes
+	set_temp_variable = { pk_cand = 12 } set_temp_variable = { pk_cand_cnt = rc_12 } pk_eval_classify_rank = yes
+	set_temp_variable = { pk_cand = 11 } set_temp_variable = { pk_cand_cnt = rc_11 } pk_eval_classify_rank = yes
+	set_temp_variable = { pk_cand = 10 } set_temp_variable = { pk_cand_cnt = rc_10 } pk_eval_classify_rank = yes
+	set_temp_variable = { pk_cand = 9 } set_temp_variable = { pk_cand_cnt = rc_9 } pk_eval_classify_rank = yes
+	set_temp_variable = { pk_cand = 8 } set_temp_variable = { pk_cand_cnt = rc_8 } pk_eval_classify_rank = yes
+	set_temp_variable = { pk_cand = 7 } set_temp_variable = { pk_cand_cnt = rc_7 } pk_eval_classify_rank = yes
+	set_temp_variable = { pk_cand = 6 } set_temp_variable = { pk_cand_cnt = rc_6 } pk_eval_classify_rank = yes
+	set_temp_variable = { pk_cand = 5 } set_temp_variable = { pk_cand_cnt = rc_5 } pk_eval_classify_rank = yes
+	set_temp_variable = { pk_cand = 4 } set_temp_variable = { pk_cand_cnt = rc_4 } pk_eval_classify_rank = yes
+	set_temp_variable = { pk_cand = 3 } set_temp_variable = { pk_cand_cnt = rc_3 } pk_eval_classify_rank = yes
+	set_temp_variable = { pk_cand = 2 } set_temp_variable = { pk_cand_cnt = rc_2 } pk_eval_classify_rank = yes
+
+	# Assign final Tier (0..8) & Tiebreaker
+	if = {
+		limit = { check_variable = { pk_sf_high > 0 } }
+		set_temp_variable = { pk_eval_tier = 8 }
+		set_temp_variable = { pk_eval_tb = pk_sf_high }
+	}
+	else_if = {
+		limit = { check_variable = { pk_quad > 0 } }
+		set_temp_variable = { pk_eval_tier = 7 }
+		set_temp_variable = { pk_k_need = 1 }
+		set_temp_variable = { pk_ex1 = pk_quad }
+		set_temp_variable = { pk_ex2 = 0 }
+		pk_eval_pack_rc_kickers = yes
+		set_temp_variable = { pk_eval_tb = pk_quad }
+		multiply_temp_variable = { pk_eval_tb = 15 }
+		add_to_temp_variable = { pk_eval_tb = pk_k_pack }
+	}
+	else_if = {
+		limit = { check_variable = { pk_trip > 0 } check_variable = { pk_pair1 > 0 } }
+		set_temp_variable = { pk_eval_tier = 6 }
+		set_temp_variable = { pk_eval_tb = pk_trip }
+		multiply_temp_variable = { pk_eval_tb = 15 }
+		add_to_temp_variable = { pk_eval_tb = pk_pair1 }
+	}
+	else_if = {
+		limit = { check_variable = { pk_fsuit > -1 } }
+		set_temp_variable = { pk_eval_tier = 5 }
+		pk_eval_pack_fc_top5 = yes
+		set_temp_variable = { pk_eval_tb = pk_k_pack }
+	}
+	else_if = {
+		limit = { check_variable = { pk_st_high > 0 } }
+		set_temp_variable = { pk_eval_tier = 4 }
+		set_temp_variable = { pk_eval_tb = pk_st_high }
+	}
+	else_if = {
+		limit = { check_variable = { pk_trip > 0 } }
+		set_temp_variable = { pk_eval_tier = 3 }
+		set_temp_variable = { pk_k_need = 2 }
+		set_temp_variable = { pk_ex1 = pk_trip }
+		set_temp_variable = { pk_ex2 = 0 }
+		pk_eval_pack_rc_kickers = yes
+		set_temp_variable = { pk_eval_tb = pk_trip }
+		multiply_temp_variable = { pk_eval_tb = 225 }
+		add_to_temp_variable = { pk_eval_tb = pk_k_pack }
+	}
+	else_if = {
+		limit = { check_variable = { pk_pair1 > 0 } check_variable = { pk_pair2 > 0 } }
+		set_temp_variable = { pk_eval_tier = 2 }
+		set_temp_variable = { pk_k_need = 1 }
+		set_temp_variable = { pk_ex1 = pk_pair1 }
+		set_temp_variable = { pk_ex2 = pk_pair2 }
+		pk_eval_pack_rc_kickers = yes
+		set_temp_variable = { pk_eval_tb = pk_pair1 }
+		multiply_temp_variable = { pk_eval_tb = 15 }
+		add_to_temp_variable = { pk_eval_tb = pk_pair2 }
+		multiply_temp_variable = { pk_eval_tb = 15 }
+		add_to_temp_variable = { pk_eval_tb = pk_k_pack }
+	}
+	else_if = {
+		limit = { check_variable = { pk_pair1 > 0 } }
+		set_temp_variable = { pk_eval_tier = 1 }
+		set_temp_variable = { pk_k_need = 3 }
+		set_temp_variable = { pk_ex1 = pk_pair1 }
+		set_temp_variable = { pk_ex2 = 0 }
+		pk_eval_pack_rc_kickers = yes
+		set_temp_variable = { pk_eval_tb = pk_pair1 }
+		multiply_temp_variable = { pk_eval_tb = 3375 }
+		add_to_temp_variable = { pk_eval_tb = pk_k_pack }
+	}
+	else = {
+		set_temp_variable = { pk_eval_tier = 0 }
+		set_temp_variable = { pk_k_need = 5 }
+		set_temp_variable = { pk_ex1 = 0 }
+		set_temp_variable = { pk_ex2 = 0 }
+		pk_eval_pack_rc_kickers = yes
+		set_temp_variable = { pk_eval_tb = pk_k_pack }
+	}
+}

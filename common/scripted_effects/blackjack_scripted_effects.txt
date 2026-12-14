@@ -1,0 +1,943 @@
+#################################################################
+# BLACKJACK MINIGAME — SCRIPTED EFFECTS
+# Features:
+# - Authentic 52-card shoe (no duplicates, cut-card reshuffle)
+# - Soft Aces (multiple Aces handled cleanly)
+# - Natural Blackjack pays 3:2
+# - Double Down (single & on split hands)
+# - Full Split logic (Hand 1 & Hand 2 independent play & payout)
+# - Suspenseful step-by-step delayed Dealer reveal & draw
+# - Pause-safe PRNG + manual Next button while paused
+#################################################################
+
+blackjack_init_if_needed = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = bj_initialized }
+		}
+		set_country_flag = bj_initialized
+		set_variable = { bj_credits = 1000 }
+		set_variable = { bj_best_credits = 1000 }
+		set_variable = { bj_bet = 0 }
+		set_variable = { bj_bet_2 = 0 }
+		set_variable = { bj_last_bet = 50 }
+		set_variable = { bj_last_payout = 0 }
+		set_variable = { bj_phase = 0 }
+		set_variable = { bj_result = 0 }
+		set_variable = { bj_wins = 0 }
+		set_variable = { bj_losses = 0 }
+		set_variable = { bj_streak = 0 }
+
+		# Seed PRNG with varied initial entropy (0..2047)
+		random_list = {
+			1 = { set_variable = { bj_rng_seed = 137 } }
+			1 = { set_variable = { bj_rng_seed = 419 } }
+			1 = { set_variable = { bj_rng_seed = 683 } }
+			1 = { set_variable = { bj_rng_seed = 947 } }
+			1 = { set_variable = { bj_rng_seed = 1213 } }
+			1 = { set_variable = { bj_rng_seed = 1489 } }
+			1 = { set_variable = { bj_rng_seed = 1753 } }
+			1 = { set_variable = { bj_rng_seed = 1997 } }
+		}
+
+		bj_clear_table_cards = yes
+		bj_shuffle_deck = yes
+	}
+}
+
+bj_clear_table_cards = {
+	set_variable = { bj_p_count = 0 }
+	set_variable = { bj_p_score = 0 }
+	set_variable = { bj_p_aces = 0 }
+	set_variable = { bj_p_card_1_val = 0 }
+	set_variable = { bj_p_card_2_val = 0 }
+
+	set_variable = { bj_split_active = 0 }
+	set_variable = { bj_active_hand = 1 }
+	set_variable = { bj_can_split = 0 }
+	set_variable = { bj_bet_2 = 0 }
+	set_variable = { bj_p2_count = 0 }
+	set_variable = { bj_p2_score = 0 }
+	set_variable = { bj_p2_aces = 0 }
+
+	set_variable = { bj_d_count = 0 }
+	set_variable = { bj_d_score = 0 }
+	set_variable = { bj_d_up_score = 0 }
+	set_variable = { bj_d_aces = 0 }
+	set_variable = { bj_d_hole_card = 53 }
+	set_variable = { bj_dealer_revealed = 0 }
+
+	# Keep all card frame vars in valid 1..53 range even when hidden
+	set_variable = { bj_p_card_1 = 53 }
+	set_variable = { bj_p_card_2 = 53 }
+	set_variable = { bj_p_card_3 = 53 }
+	set_variable = { bj_p_card_4 = 53 }
+	set_variable = { bj_p_card_5 = 53 }
+	set_variable = { bj_p_card_6 = 53 }
+	set_variable = { bj_p_card_7 = 53 }
+
+	set_variable = { bj_p2_card_1 = 53 }
+	set_variable = { bj_p2_card_2 = 53 }
+	set_variable = { bj_p2_card_3 = 53 }
+	set_variable = { bj_p2_card_4 = 53 }
+	set_variable = { bj_p2_card_5 = 53 }
+
+	set_variable = { bj_d_card_1 = 53 }
+	set_variable = { bj_d_card_2 = 53 }
+	set_variable = { bj_d_card_3 = 53 }
+	set_variable = { bj_d_card_4 = 53 }
+	set_variable = { bj_d_card_5 = 53 }
+	set_variable = { bj_d_card_6 = 53 }
+	set_variable = { bj_d_card_7 = 53 }
+}
+
+bj_shuffle_deck = {
+	clear_array = bj_deck
+	set_temp_variable = { bj_init_c = 1 }
+	while_loop_effect = {
+		limit = {
+			check_variable = { bj_init_c < 53 }
+		}
+		add_to_array = { bj_deck = bj_init_c }
+		add_to_temp_variable = { bj_init_c = 1 }
+	}
+	set_variable = { bj_deck_cards = bj_deck^num }
+}
+
+# Draws one random card from bj_deck without replacement into temp var bj_drawn (1..52)
+bj_draw_card_to_temp = {
+	if = {
+		limit = {
+			check_variable = { bj_deck^num < 1 }
+		}
+		bj_shuffle_deck = yes
+	}
+	if = {
+		limit = {
+			check_variable = { bj_rng_seed < 1 }
+		}
+		set_variable = { bj_rng_seed = 739 }
+	}
+	while_loop_effect = {
+		limit = { NOT = { check_variable = { bj_rng_seed < 2048 } } }
+		subtract_from_variable = { bj_rng_seed = 2048 }
+	}
+
+	# Mix engine RNG salt + Hull-Dobell full-period LCG (mod 2048: a=29, c=433, max ~59,800)
+	random_list = {
+		1 = { add_to_variable = { bj_rng_seed = 3 } }
+		1 = { add_to_variable = { bj_rng_seed = 11 } }
+		1 = { add_to_variable = { bj_rng_seed = 23 } }
+		1 = { add_to_variable = { bj_rng_seed = 41 } }
+		1 = { add_to_variable = { bj_rng_seed = 67 } }
+		1 = { add_to_variable = { bj_rng_seed = 101 } }
+		1 = { add_to_variable = { bj_rng_seed = 149 } }
+		1 = { add_to_variable = { bj_rng_seed = 199 } }
+	}
+	while_loop_effect = {
+		limit = { NOT = { check_variable = { bj_rng_seed < 2048 } } }
+		subtract_from_variable = { bj_rng_seed = 2048 }
+	}
+	multiply_variable = { bj_rng_seed = 29 }
+	add_to_variable = { bj_rng_seed = 433 }
+	while_loop_effect = {
+		limit = { NOT = { check_variable = { bj_rng_seed < 2048 } } }
+		subtract_from_variable = { bj_rng_seed = 2048 }
+	}
+
+	# Upper bits of LCG (0..256) reduced mod deck size via integer subtraction
+	set_temp_variable = { bj_idx = bj_rng_seed }
+	divide_temp_variable = { bj_idx = 8 }
+	round_temp_variable = bj_idx
+	set_temp_variable = { bj_deck_len = bj_deck^num }
+	while_loop_effect = {
+		limit = { NOT = { check_variable = { bj_idx < bj_deck_len } } }
+		subtract_from_temp_variable = { bj_idx = bj_deck_len }
+	}
+
+	# Extract element at index bj_idx
+	set_temp_variable = { bj_drawn = 1 }
+	for_each_loop = {
+		array = bj_deck
+		if = {
+			limit = { check_variable = { i = bj_idx } }
+			set_temp_variable = { bj_drawn = v }
+			set_temp_variable = { break = 1 }
+		}
+	}
+	remove_from_array = {
+		array = bj_deck
+		value = bj_drawn
+	}
+	set_variable = { bj_deck_cards = bj_deck^num }
+}
+
+# Evaluates temp var bj_drawn (1..52) -> temp vars bj_val (2..11), bj_is_ace (0/1)
+bj_eval_drawn_card = {
+	set_temp_variable = { bj_rank0 = bj_drawn }
+	subtract_from_temp_variable = { bj_rank0 = 1 }
+	while_loop_effect = {
+		limit = { NOT = { check_variable = { bj_rank0 < 13 } } }
+		subtract_from_temp_variable = { bj_rank0 = 13 }
+	}
+	set_temp_variable = { bj_is_ace = 0 }
+	if = {
+		limit = {
+			check_variable = { bj_rank0 = 0 }
+		}
+		set_temp_variable = { bj_val = 11 }
+		set_temp_variable = { bj_is_ace = 1 }
+	}
+	else_if = {
+		limit = {
+			check_variable = { bj_rank0 > 8 }
+		}
+		set_temp_variable = { bj_val = 10 }
+	}
+	else = {
+		set_temp_variable = { bj_val = bj_rank0 }
+		add_to_temp_variable = { bj_val = 1 }
+	}
+}
+
+bj_give_player_card = {
+	bj_draw_card_to_temp = yes
+	bj_eval_drawn_card = yes
+	add_to_variable = { bj_p_count = 1 }
+
+	if = {
+		limit = { check_variable = { bj_p_count = 1 } }
+		set_variable = { bj_p_card_1 = bj_drawn }
+		set_variable = { bj_p_card_1_val = bj_val }
+	}
+	else_if = {
+		limit = { check_variable = { bj_p_count = 2 } }
+		set_variable = { bj_p_card_2 = bj_drawn }
+		set_variable = { bj_p_card_2_val = bj_val }
+	}
+	else_if = {
+		limit = { check_variable = { bj_p_count = 3 } }
+		set_variable = { bj_p_card_3 = bj_drawn }
+	}
+	else_if = {
+		limit = { check_variable = { bj_p_count = 4 } }
+		set_variable = { bj_p_card_4 = bj_drawn }
+	}
+	else_if = {
+		limit = { check_variable = { bj_p_count = 5 } }
+		set_variable = { bj_p_card_5 = bj_drawn }
+	}
+	else_if = {
+		limit = { check_variable = { bj_p_count = 6 } }
+		set_variable = { bj_p_card_6 = bj_drawn }
+	}
+	else = {
+		set_variable = { bj_p_card_7 = bj_drawn }
+	}
+
+	add_to_variable = { bj_p_score = bj_val }
+	add_to_variable = { bj_p_aces = bj_is_ace }
+
+	while_loop_effect = {
+		limit = {
+			check_variable = { bj_p_score > 21 }
+			check_variable = { bj_p_aces > 0 }
+		}
+		subtract_from_variable = { bj_p_score = 10 }
+		subtract_from_variable = { bj_p_aces = 1 }
+	}
+}
+
+bj_give_player_hand2_card = {
+	bj_draw_card_to_temp = yes
+	bj_eval_drawn_card = yes
+	add_to_variable = { bj_p2_count = 1 }
+
+	if = {
+		limit = { check_variable = { bj_p2_count = 1 } }
+		set_variable = { bj_p2_card_1 = bj_drawn }
+	}
+	else_if = {
+		limit = { check_variable = { bj_p2_count = 2 } }
+		set_variable = { bj_p2_card_2 = bj_drawn }
+	}
+	else_if = {
+		limit = { check_variable = { bj_p2_count = 3 } }
+		set_variable = { bj_p2_card_3 = bj_drawn }
+	}
+	else_if = {
+		limit = { check_variable = { bj_p2_count = 4 } }
+		set_variable = { bj_p2_card_4 = bj_drawn }
+	}
+	else = {
+		set_variable = { bj_p2_card_5 = bj_drawn }
+	}
+
+	add_to_variable = { bj_p2_score = bj_val }
+	add_to_variable = { bj_p2_aces = bj_is_ace }
+
+	while_loop_effect = {
+		limit = {
+			check_variable = { bj_p2_score > 21 }
+			check_variable = { bj_p2_aces > 0 }
+		}
+		subtract_from_variable = { bj_p2_score = 10 }
+		subtract_from_variable = { bj_p2_aces = 1 }
+	}
+}
+
+bj_give_dealer_card = {
+	bj_draw_card_to_temp = yes
+	bj_eval_drawn_card = yes
+	add_to_variable = { bj_d_count = 1 }
+
+	if = {
+		limit = { check_variable = { bj_d_count = 1 } }
+		set_variable = { bj_d_card_1 = bj_drawn }
+		set_variable = { bj_d_up_score = bj_val }
+	}
+	else_if = {
+		limit = { check_variable = { bj_d_count = 2 } }
+		set_variable = { bj_d_hole_card = bj_drawn }
+		set_variable = { bj_d_card_2 = 53 } # Face-down card back until reveal
+	}
+	else_if = {
+		limit = { check_variable = { bj_d_count = 3 } }
+		set_variable = { bj_d_card_3 = bj_drawn }
+	}
+	else_if = {
+		limit = { check_variable = { bj_d_count = 4 } }
+		set_variable = { bj_d_card_4 = bj_drawn }
+	}
+	else_if = {
+		limit = { check_variable = { bj_d_count = 5 } }
+		set_variable = { bj_d_card_5 = bj_drawn }
+	}
+	else_if = {
+		limit = { check_variable = { bj_d_count = 6 } }
+		set_variable = { bj_d_card_6 = bj_drawn }
+	}
+	else = {
+		set_variable = { bj_d_card_7 = bj_drawn }
+	}
+
+	add_to_variable = { bj_d_score = bj_val }
+	add_to_variable = { bj_d_aces = bj_is_ace }
+
+	while_loop_effect = {
+		limit = {
+			check_variable = { bj_d_score > 21 }
+			check_variable = { bj_d_aces > 0 }
+		}
+		subtract_from_variable = { bj_d_score = 10 }
+		subtract_from_variable = { bj_d_aces = 1 }
+	}
+}
+
+bj_update_best_credits = {
+	if = {
+		limit = {
+			check_variable = { bj_credits > bj_best_credits }
+		}
+		set_variable = { bj_best_credits = bj_credits }
+	}
+}
+
+# Helper: Add chip amount (temp var bj_chip_amt) to current bet
+bj_add_chip_bet = {
+	blackjack_init_if_needed = yes
+	if = {
+		limit = {
+			OR = {
+				check_variable = { bj_phase = 0 }
+				check_variable = { bj_phase = 2 }
+			}
+			NOT = { check_variable = { bj_credits < bj_chip_amt } }
+			check_variable = { bj_chip_amt > 0 }
+		}
+		if = {
+			limit = { check_variable = { bj_phase = 2 } }
+			bj_clear_table_cards = yes
+			set_variable = { bj_phase = 0 }
+			set_variable = { bj_result = 0 }
+			set_variable = { bj_bet = 0 }
+		}
+		subtract_from_variable = { bj_credits = bj_chip_amt }
+		add_to_variable = { bj_bet = bj_chip_amt }
+		set_variable = { bj_result = 0 }
+	}
+}
+
+bj_clear_bet = {
+	if = {
+		limit = {
+			check_variable = { bj_phase = 0 }
+			check_variable = { bj_bet > 0 }
+		}
+		add_to_variable = { bj_credits = bj_bet }
+		set_variable = { bj_bet = 0 }
+		set_variable = { bj_result = 0 }
+	}
+}
+
+bj_prepare_new_bet = {
+	if = {
+		limit = { check_variable = { bj_phase = 2 } }
+		bj_clear_table_cards = yes
+		set_variable = { bj_phase = 0 }
+		set_variable = { bj_bet = 0 }
+		set_variable = { bj_bet_2 = 0 }
+		if = {
+			limit = { check_variable = { bj_credits < 10 } }
+			set_variable = { bj_result = 6 }
+		}
+		else = {
+			set_variable = { bj_result = 0 }
+		}
+	}
+}
+
+bj_deal_hand = {
+	blackjack_init_if_needed = yes
+	if = {
+		limit = {
+			check_variable = { bj_phase = 0 }
+			check_variable = { bj_bet > 0 }
+		}
+		set_variable = { bj_last_bet = bj_bet }
+		bj_clear_table_cards = yes
+
+		# Casino cut card: reshuffle when fewer than 15 cards remain
+		if = {
+			limit = { check_variable = { bj_deck^num < 15 } }
+			bj_shuffle_deck = yes
+		}
+
+		# Deal P1, D1 (up), P2, D2 (hole)
+		bj_give_player_card = yes
+		bj_give_dealer_card = yes
+		bj_give_player_card = yes
+		bj_give_dealer_card = yes
+
+		# Check if pair (same Blackjack value -> Split eligible)
+		if = {
+			limit = { check_variable = { bj_p_card_1_val = bj_p_card_2_val } }
+			set_variable = { bj_can_split = 1 }
+		}
+		else = {
+			set_variable = { bj_can_split = 0 }
+		}
+
+		# Check Natural Blackjacks immediately
+		if = {
+			limit = {
+				check_variable = { bj_p_score = 21 }
+				check_variable = { bj_d_score = 21 }
+			}
+			# Both natural Blackjack -> Push
+			set_variable = { bj_d_card_2 = bj_d_hole_card }
+			set_variable = { bj_dealer_revealed = 1 }
+			add_to_variable = { bj_credits = bj_bet }
+			set_variable = { bj_last_payout = 0 }
+			set_variable = { bj_bet = 0 }
+			set_variable = { bj_result = 3 }
+			set_variable = { bj_phase = 2 }
+		}
+		else_if = {
+			limit = { check_variable = { bj_p_score = 21 } }
+			# Player Natural Blackjack! Pays 3:2
+			set_variable = { bj_d_card_2 = bj_d_hole_card }
+			set_variable = { bj_dealer_revealed = 1 }
+			set_temp_variable = { bj_profit = bj_bet }
+			multiply_temp_variable = { bj_profit = 1.5 }
+			round_temp_variable = bj_profit
+			set_variable = { bj_last_payout = bj_profit }
+			add_to_variable = { bj_credits = bj_bet }
+			add_to_variable = { bj_credits = bj_profit }
+			set_variable = { bj_bet = 0 }
+			add_to_variable = { bj_wins = 1 }
+			add_to_variable = { bj_streak = 1 }
+			bj_update_best_credits = yes
+			set_variable = { bj_result = 1 }
+			set_variable = { bj_phase = 2 }
+		}
+		else_if = {
+			limit = { check_variable = { bj_d_score = 21 } }
+			# Dealer Natural Blackjack
+			set_variable = { bj_d_card_2 = bj_d_hole_card }
+			set_variable = { bj_dealer_revealed = 1 }
+			set_variable = { bj_last_payout = bj_bet }
+			set_variable = { bj_bet = 0 }
+			add_to_variable = { bj_losses = 1 }
+			set_variable = { bj_streak = 0 }
+			set_variable = { bj_result = 5 }
+			set_variable = { bj_phase = 2 }
+		}
+		else = {
+			set_variable = { bj_phase = 1 }
+			set_variable = { bj_result = 7 }
+		}
+	}
+}
+
+# One-click Deal Again after round ends
+bj_rebet_and_deal = {
+	blackjack_init_if_needed = yes
+	if = {
+		limit = {
+			check_variable = { bj_phase = 2 }
+			check_variable = { bj_credits > 0 }
+		}
+		set_temp_variable = { bj_rebet = bj_last_bet }
+		if = {
+			limit = { check_variable = { bj_rebet < 10 } }
+			set_temp_variable = { bj_rebet = 10 }
+		}
+		if = {
+			limit = { check_variable = { bj_rebet > bj_credits } }
+			set_temp_variable = { bj_rebet = bj_credits }
+		}
+		subtract_from_variable = { bj_credits = bj_rebet }
+		set_variable = { bj_bet = bj_rebet }
+		set_variable = { bj_phase = 0 }
+		bj_deal_hand = yes
+	}
+}
+
+#################################################################
+# SPLIT LOGIC
+#################################################################
+
+bj_player_split = {
+	if = {
+		limit = {
+			check_variable = { bj_phase = 1 }
+			check_variable = { bj_split_active = 0 }
+			check_variable = { bj_p_count = 2 }
+			check_variable = { bj_can_split = 1 }
+			NOT = { check_variable = { bj_credits < bj_bet } }
+		}
+		subtract_from_variable = { bj_credits = bj_bet }
+		set_variable = { bj_bet_2 = bj_bet }
+		set_variable = { bj_split_active = 1 }
+		set_variable = { bj_active_hand = 1 }
+		set_variable = { bj_can_split = 0 }
+
+		# Move original Card 2 to Hand 2 Card 1
+		set_variable = { bj_p2_card_1 = bj_p_card_2 }
+		set_variable = { bj_p_card_2 = 53 }
+		set_variable = { bj_p_count = 1 }
+		set_variable = { bj_p2_count = 1 }
+
+		# Re-evaluate Hand 1 Card 1
+		set_temp_variable = { bj_drawn = bj_p_card_1 }
+		bj_eval_drawn_card = yes
+		set_variable = { bj_p_score = bj_val }
+		set_variable = { bj_p_aces = bj_is_ace }
+
+		# Re-evaluate Hand 2 Card 1
+		set_temp_variable = { bj_drawn = bj_p2_card_1 }
+		bj_eval_drawn_card = yes
+		set_variable = { bj_p2_score = bj_val }
+		set_variable = { bj_p2_aces = bj_is_ace }
+
+		# Deal 2nd card to both split hands
+		bj_give_player_card = yes
+		bj_give_player_hand2_card = yes
+
+		# If Hand 1 already hit 21, jump straight to Hand 2
+		if = {
+			limit = { check_variable = { bj_p_score = 21 } }
+			bj_advance_split_hand = yes
+		}
+		else = {
+			set_variable = { bj_result = 7 }
+		}
+	}
+}
+
+bj_advance_split_hand = {
+	set_variable = { bj_active_hand = 2 }
+	if = {
+		limit = { check_variable = { bj_p2_score = 21 } }
+		bj_finish_split_hand2 = yes
+	}
+	else = {
+		set_variable = { bj_result = 7 }
+	}
+}
+
+bj_finish_split_hand2 = {
+	if = {
+		limit = {
+			check_variable = { bj_p_score > 21 }
+			check_variable = { bj_p2_score > 21 }
+		}
+		# Both hands busted -> reveal hole card and settle right away
+		set_variable = { bj_d_card_2 = bj_d_hole_card }
+		set_variable = { bj_dealer_revealed = 1 }
+		bj_settle_round = yes
+	}
+	else = {
+		bj_start_dealer_turn = yes
+	}
+}
+
+#################################################################
+# PLAYER ACTIONS: HIT, STAND, DOUBLE DOWN
+#################################################################
+
+bj_player_hit = {
+	if = {
+		limit = { check_variable = { bj_phase = 1 } }
+		if = {
+			limit = { check_variable = { bj_split_active = 0 } }
+			# Single-hand Hit (up to 7 cards)
+			if = {
+				limit = { check_variable = { bj_p_count < 7 } }
+				set_variable = { bj_can_split = 0 }
+				bj_give_player_card = yes
+				if = {
+					limit = { check_variable = { bj_p_score > 21 } }
+					set_variable = { bj_d_card_2 = bj_d_hole_card }
+					set_variable = { bj_dealer_revealed = 1 }
+					set_variable = { bj_last_payout = bj_bet }
+					set_variable = { bj_bet = 0 }
+					add_to_variable = { bj_losses = 1 }
+					set_variable = { bj_streak = 0 }
+					set_variable = { bj_result = 4 }
+					set_variable = { bj_phase = 2 }
+				}
+				else_if = {
+					limit = {
+						OR = {
+							check_variable = { bj_p_score = 21 }
+							check_variable = { bj_p_count = 7 }
+						}
+					}
+					bj_start_dealer_turn = yes
+				}
+			}
+		}
+		else_if = {
+			limit = { check_variable = { bj_active_hand = 1 } }
+			# Split Hand 1 Hit (up to 5 cards)
+			if = {
+				limit = { check_variable = { bj_p_count < 5 } }
+				bj_give_player_card = yes
+				if = {
+					limit = {
+						OR = {
+							check_variable = { bj_p_score > 20 }
+							check_variable = { bj_p_count = 5 }
+						}
+					}
+					bj_advance_split_hand = yes
+				}
+			}
+		}
+		else = {
+			# Split Hand 2 Hit (up to 5 cards)
+			if = {
+				limit = { check_variable = { bj_p2_count < 5 } }
+				bj_give_player_hand2_card = yes
+				if = {
+					limit = {
+						OR = {
+							check_variable = { bj_p2_score > 20 }
+							check_variable = { bj_p2_count = 5 }
+						}
+					}
+					bj_finish_split_hand2 = yes
+				}
+			}
+		}
+	}
+}
+
+bj_player_stand = {
+	if = {
+		limit = { check_variable = { bj_phase = 1 } }
+		if = {
+			limit = { check_variable = { bj_split_active = 0 } }
+			bj_start_dealer_turn = yes
+		}
+		else_if = {
+			limit = { check_variable = { bj_active_hand = 1 } }
+			bj_advance_split_hand = yes
+		}
+		else = {
+			bj_finish_split_hand2 = yes
+		}
+	}
+}
+
+bj_player_double = {
+	if = {
+		limit = { check_variable = { bj_phase = 1 } }
+		if = {
+			limit = {
+				check_variable = { bj_split_active = 0 }
+				check_variable = { bj_p_count = 2 }
+				NOT = { check_variable = { bj_credits < bj_bet } }
+			}
+			set_variable = { bj_can_split = 0 }
+			subtract_from_variable = { bj_credits = bj_bet }
+			multiply_variable = { bj_bet = 2 }
+			bj_give_player_card = yes
+
+			if = {
+				limit = { check_variable = { bj_p_score > 21 } }
+				set_variable = { bj_d_card_2 = bj_d_hole_card }
+				set_variable = { bj_dealer_revealed = 1 }
+				set_variable = { bj_last_payout = bj_bet }
+				set_variable = { bj_bet = 0 }
+				add_to_variable = { bj_losses = 1 }
+				set_variable = { bj_streak = 0 }
+				set_variable = { bj_result = 4 }
+				set_variable = { bj_phase = 2 }
+			}
+			else = {
+				bj_start_dealer_turn = yes
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { bj_split_active = 1 }
+				check_variable = { bj_active_hand = 1 }
+				check_variable = { bj_p_count = 2 }
+				NOT = { check_variable = { bj_credits < bj_bet } }
+			}
+			subtract_from_variable = { bj_credits = bj_bet }
+			multiply_variable = { bj_bet = 2 }
+			bj_give_player_card = yes
+			bj_advance_split_hand = yes
+		}
+		else_if = {
+			limit = {
+				check_variable = { bj_split_active = 1 }
+				check_variable = { bj_active_hand = 2 }
+				check_variable = { bj_p2_count = 2 }
+				NOT = { check_variable = { bj_credits < bj_bet_2 } }
+			}
+			subtract_from_variable = { bj_credits = bj_bet_2 }
+			multiply_variable = { bj_bet_2 = 2 }
+			bj_give_player_hand2_card = yes
+			bj_finish_split_hand2 = yes
+		}
+	}
+}
+
+#################################################################
+# SUSPENSEFUL STEP-BY-STEP DELAYED DEALER TURN (PHASE 3)
+#################################################################
+
+bj_schedule_dealer_step = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = bj_event_in_flight }
+		}
+		set_country_flag = bj_event_in_flight
+		country_event = {
+			id = blackjack_events.1
+			hours = 10
+		}
+	}
+}
+
+bj_start_dealer_turn = {
+	set_variable = { bj_phase = 3 }
+	set_variable = { bj_dealer_revealed = 0 }
+	set_variable = { bj_result = 8 }
+	bj_schedule_dealer_step = yes
+}
+
+bj_dealer_step_advance = {
+	if = {
+		limit = { check_variable = { bj_phase = 3 } }
+		if = {
+			limit = { check_variable = { bj_dealer_revealed = 0 } }
+			# Step 1: Flip the Dealer's face-down hole card!
+			set_variable = { bj_d_card_2 = bj_d_hole_card }
+			set_variable = { bj_dealer_revealed = 1 }
+
+			if = {
+				limit = {
+					check_variable = { bj_d_score < 17 }
+					check_variable = { bj_d_count < 7 }
+				}
+				set_variable = { bj_result = 9 }
+				bj_schedule_dealer_step = yes
+			}
+			else = {
+				bj_settle_round = yes
+			}
+		}
+		else = {
+			# Step 2+: Dealer draws 1 card per beat until 17+ or bust
+			if = {
+				limit = {
+					check_variable = { bj_d_score < 17 }
+					check_variable = { bj_d_count < 7 }
+				}
+				bj_give_dealer_card = yes
+				if = {
+					limit = {
+						check_variable = { bj_d_score < 17 }
+						check_variable = { bj_d_count < 7 }
+					}
+					set_variable = { bj_result = 9 }
+					bj_schedule_dealer_step = yes
+				}
+				else = {
+					bj_settle_round = yes
+				}
+			}
+			else = {
+				bj_settle_round = yes
+			}
+		}
+	}
+}
+
+#################################################################
+# ROUND SETTLEMENT (SINGLE HAND & SPLIT HANDS)
+#################################################################
+
+bj_settle_round = {
+	if = {
+		limit = { check_variable = { bj_split_active = 0 } }
+		# Single-hand settlement
+		if = {
+			limit = {
+				OR = {
+					check_variable = { bj_d_score > 21 }
+					check_variable = { bj_p_score > bj_d_score }
+				}
+			}
+			set_variable = { bj_last_payout = bj_bet }
+			add_to_variable = { bj_credits = bj_bet }
+			add_to_variable = { bj_credits = bj_bet }
+			set_variable = { bj_bet = 0 }
+			add_to_variable = { bj_wins = 1 }
+			add_to_variable = { bj_streak = 1 }
+			bj_update_best_credits = yes
+			set_variable = { bj_result = 2 }
+		}
+		else_if = {
+			limit = { check_variable = { bj_p_score = bj_d_score } }
+			add_to_variable = { bj_credits = bj_bet }
+			set_variable = { bj_last_payout = 0 }
+			set_variable = { bj_bet = 0 }
+			set_variable = { bj_result = 3 }
+		}
+		else = {
+			set_variable = { bj_last_payout = bj_bet }
+			set_variable = { bj_bet = 0 }
+			add_to_variable = { bj_losses = 1 }
+			set_variable = { bj_streak = 0 }
+			set_variable = { bj_result = 5 }
+		}
+	}
+	else = {
+		# Split settlement: evaluate Hand 1 and Hand 2 independently
+		set_temp_variable = { bj_total_wager = bj_bet }
+		add_to_temp_variable = { bj_total_wager = bj_bet_2 }
+		set_temp_variable = { bj_total_return = 0 }
+
+		# Hand 1
+		if = {
+			limit = {
+				check_variable = { bj_p_score < 22 }
+				OR = {
+					check_variable = { bj_d_score > 21 }
+					check_variable = { bj_p_score > bj_d_score }
+				}
+			}
+			add_to_temp_variable = { bj_total_return = bj_bet }
+			add_to_temp_variable = { bj_total_return = bj_bet }
+			add_to_variable = { bj_wins = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { bj_p_score < 22 }
+				check_variable = { bj_p_score = bj_d_score }
+			}
+			add_to_temp_variable = { bj_total_return = bj_bet }
+		}
+		else = {
+			add_to_variable = { bj_losses = 1 }
+		}
+
+		# Hand 2
+		if = {
+			limit = {
+				check_variable = { bj_p2_score < 22 }
+				OR = {
+					check_variable = { bj_d_score > 21 }
+					check_variable = { bj_p2_score > bj_d_score }
+				}
+			}
+			add_to_temp_variable = { bj_total_return = bj_bet_2 }
+			add_to_temp_variable = { bj_total_return = bj_bet_2 }
+			add_to_variable = { bj_wins = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { bj_p2_score < 22 }
+				check_variable = { bj_p2_score = bj_d_score }
+			}
+			add_to_temp_variable = { bj_total_return = bj_bet_2 }
+		}
+		else = {
+			add_to_variable = { bj_losses = 1 }
+		}
+
+		add_to_variable = { bj_credits = bj_total_return }
+		bj_update_best_credits = yes
+
+		set_temp_variable = { bj_net = bj_total_return }
+		subtract_from_temp_variable = { bj_net = bj_total_wager }
+
+		if = {
+			limit = { check_variable = { bj_net > 0 } }
+			set_variable = { bj_last_payout = bj_net }
+			add_to_variable = { bj_streak = 1 }
+			set_variable = { bj_result = 10 }
+		}
+		else_if = {
+			limit = { check_variable = { bj_net = 0 } }
+			set_variable = { bj_last_payout = 0 }
+			set_variable = { bj_result = 11 }
+		}
+		else = {
+			set_temp_variable = { bj_abs_loss = 0 }
+			subtract_from_temp_variable = { bj_abs_loss = bj_net }
+			set_variable = { bj_last_payout = bj_abs_loss }
+			set_variable = { bj_streak = 0 }
+			set_variable = { bj_result = 12 }
+		}
+
+		set_variable = { bj_bet = 0 }
+		set_variable = { bj_bet_2 = 0 }
+	}
+
+	set_variable = { bj_phase = 2 }
+}
+
+bj_refill_credits = {
+	if = {
+		limit = {
+			OR = {
+				check_variable = { bj_phase = 0 }
+				check_variable = { bj_phase = 2 }
+			}
+			check_variable = { bj_credits < 10 }
+			check_variable = { bj_bet = 0 }
+		}
+		add_to_variable = { bj_credits = 1000 }
+		bj_clear_table_cards = yes
+		set_variable = { bj_phase = 0 }
+		set_variable = { bj_result = 0 }
+	}
+}

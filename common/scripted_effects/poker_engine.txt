@@ -1,0 +1,1132 @@
+#################################################################
+# ROYAL TEXAS HOLD'EM (MULTIPLAYER + BOTS) — CORE ENGINE
+# Supports 2-6 seats (any mix of Human MP players & AI Bots).
+# 100% deterministic MP-safe global state & RNG.
+# Uses ONLY HOI4-safe comparisons (<, >, =, NOT).
+#################################################################
+
+pk_init_table_if_needed = {
+	if = {
+		limit = { NOT = { has_global_flag = pk_table_initialized } }
+		set_global_flag = pk_table_initialized
+		set_variable = { global.pk_phase = 0 }
+		set_variable = { global.pk_pot = 0 }
+		set_variable = { global.pk_current_bet = 0 }
+		set_variable = { global.pk_dealer_seat = 1 }
+		set_variable = { global.pk_turn_seat = 0 }
+		set_variable = { global.pk_turn_is_bot = 0 }
+		set_variable = { global.pk_runout_active = 0 }
+		set_variable = { global.pk_fold_win = 0 }
+		set_variable = { global.pk_winner_seat = 0 }
+		set_variable = { global.pk_winner_tier = 0 }
+		set_variable = { global.pk_winner_tb = 0 }
+		set_variable = { global.pk_winner_count = 0 }
+		set_variable = { global.pk_last_pot_won = 0 }
+		set_variable = { global.pk_ready_count = 0 }
+		set_variable = { global.pk_bot_count = 0 }
+		set_variable = { global.pk_afk_days = 0 }
+		set_variable = { global.pk_afk_days_left = 10 }
+
+		set_variable = { global.pk_comm_1 = 53 }
+		set_variable = { global.pk_comm_2 = 53 }
+		set_variable = { global.pk_comm_3 = 53 }
+		set_variable = { global.pk_comm_4 = 53 }
+		set_variable = { global.pk_comm_5 = 53 }
+
+		random_list = {
+			1 = { set_variable = { global.pk_rng_seed = 211 } }
+			1 = { set_variable = { global.pk_rng_seed = 547 } }
+			1 = { set_variable = { global.pk_rng_seed = 883 } }
+			1 = { set_variable = { global.pk_rng_seed = 1237 } }
+			1 = { set_variable = { global.pk_rng_seed = 1609 } }
+			1 = { set_variable = { global.pk_rng_seed = 1933 } }
+		}
+
+		set_variable = { global.pk_s1_type = 0 } set_variable = { global.pk_s1_stack = 0 } set_variable = { global.pk_s1_in_hand = 0 } set_variable = { global.pk_s1_allin = 0 } set_variable = { global.pk_s1_acted = 0 } set_variable = { global.pk_s1_bet = 0 } set_variable = { global.pk_s1_action = 0 } set_variable = { global.pk_s1_c1 = 53 } set_variable = { global.pk_s1_c2 = 53 } set_variable = { global.pk_s1_tier = 0 } set_variable = { global.pk_s1_tb = 0 } set_variable = { global.pk_s1_won = 0 }
+		set_variable = { global.pk_s2_type = 0 } set_variable = { global.pk_s2_stack = 0 } set_variable = { global.pk_s2_in_hand = 0 } set_variable = { global.pk_s2_allin = 0 } set_variable = { global.pk_s2_acted = 0 } set_variable = { global.pk_s2_bet = 0 } set_variable = { global.pk_s2_action = 0 } set_variable = { global.pk_s2_c1 = 53 } set_variable = { global.pk_s2_c2 = 53 } set_variable = { global.pk_s2_tier = 0 } set_variable = { global.pk_s2_tb = 0 } set_variable = { global.pk_s2_won = 0 }
+		set_variable = { global.pk_s3_type = 0 } set_variable = { global.pk_s3_stack = 0 } set_variable = { global.pk_s3_in_hand = 0 } set_variable = { global.pk_s3_allin = 0 } set_variable = { global.pk_s3_acted = 0 } set_variable = { global.pk_s3_bet = 0 } set_variable = { global.pk_s3_action = 0 } set_variable = { global.pk_s3_c1 = 53 } set_variable = { global.pk_s3_c2 = 53 } set_variable = { global.pk_s3_tier = 0 } set_variable = { global.pk_s3_tb = 0 } set_variable = { global.pk_s3_won = 0 }
+		set_variable = { global.pk_s4_type = 0 } set_variable = { global.pk_s4_stack = 0 } set_variable = { global.pk_s4_in_hand = 0 } set_variable = { global.pk_s4_allin = 0 } set_variable = { global.pk_s4_acted = 0 } set_variable = { global.pk_s4_bet = 0 } set_variable = { global.pk_s4_action = 0 } set_variable = { global.pk_s4_c1 = 53 } set_variable = { global.pk_s4_c2 = 53 } set_variable = { global.pk_s4_tier = 0 } set_variable = { global.pk_s4_tb = 0 } set_variable = { global.pk_s4_won = 0 }
+		set_variable = { global.pk_s5_type = 0 } set_variable = { global.pk_s5_stack = 0 } set_variable = { global.pk_s5_in_hand = 0 } set_variable = { global.pk_s5_allin = 0 } set_variable = { global.pk_s5_acted = 0 } set_variable = { global.pk_s5_bet = 0 } set_variable = { global.pk_s5_action = 0 } set_variable = { global.pk_s5_c1 = 53 } set_variable = { global.pk_s5_c2 = 53 } set_variable = { global.pk_s5_tier = 0 } set_variable = { global.pk_s5_tb = 0 } set_variable = { global.pk_s5_won = 0 }
+		set_variable = { global.pk_s6_type = 0 } set_variable = { global.pk_s6_stack = 0 } set_variable = { global.pk_s6_in_hand = 0 } set_variable = { global.pk_s6_allin = 0 } set_variable = { global.pk_s6_acted = 0 } set_variable = { global.pk_s6_bet = 0 } set_variable = { global.pk_s6_action = 0 } set_variable = { global.pk_s6_c1 = 53 } set_variable = { global.pk_s6_c2 = 53 } set_variable = { global.pk_s6_tier = 0 } set_variable = { global.pk_s6_tb = 0 } set_variable = { global.pk_s6_won = 0 }
+	}
+}
+
+#################################################################
+# DETERMINISTIC GLOBAL RNG & 52-CARD DECK
+#################################################################
+
+pk_advance_rng = {
+	if = {
+		limit = { check_variable = { global.pk_rng_seed < 1 } }
+		set_variable = { global.pk_rng_seed = 739 }
+	}
+	random_list = {
+		1 = { add_to_variable = { global.pk_rng_seed = 5 } }
+		1 = { add_to_variable = { global.pk_rng_seed = 17 } }
+		1 = { add_to_variable = { global.pk_rng_seed = 31 } }
+		1 = { add_to_variable = { global.pk_rng_seed = 53 } }
+		1 = { add_to_variable = { global.pk_rng_seed = 79 } }
+		1 = { add_to_variable = { global.pk_rng_seed = 113 } }
+	}
+	while_loop_effect = {
+		limit = { NOT = { check_variable = { global.pk_rng_seed < 2048 } } }
+		subtract_from_variable = { global.pk_rng_seed = 2048 }
+	}
+	multiply_variable = { global.pk_rng_seed = 29 }
+	add_to_variable = { global.pk_rng_seed = 433 }
+	while_loop_effect = {
+		limit = { NOT = { check_variable = { global.pk_rng_seed < 2048 } } }
+		subtract_from_variable = { global.pk_rng_seed = 2048 }
+	}
+}
+
+pk_shuffle_deck = {
+	clear_array = global.pk_deck
+	set_temp_variable = { pk_ic = 1 }
+	while_loop_effect = {
+		limit = { check_variable = { pk_ic < 53 } }
+		add_to_array = { global.pk_deck = pk_ic }
+		add_to_temp_variable = { pk_ic = 1 }
+	}
+}
+
+# Draws one card from global.pk_deck into temp var pk_drawn (1..52)
+pk_draw_card = {
+	if = {
+		limit = { check_variable = { global.pk_deck^num < 1 } }
+		pk_shuffle_deck = yes
+	}
+	pk_advance_rng = yes
+	set_temp_variable = { pk_didx = global.pk_rng_seed }
+	divide_temp_variable = { pk_didx = 8 }
+	round_temp_variable = pk_didx
+	set_temp_variable = { pk_dlen = global.pk_deck^num }
+	while_loop_effect = {
+		limit = { NOT = { check_variable = { pk_didx < pk_dlen } } }
+		subtract_from_temp_variable = { pk_didx = pk_dlen }
+	}
+	set_temp_variable = { pk_drawn = 1 }
+	for_each_loop = {
+		array = global.pk_deck
+		if = {
+			limit = { check_variable = { i = pk_didx } }
+			set_temp_variable = { pk_drawn = v }
+			set_temp_variable = { break = 1 }
+		}
+	}
+	remove_from_array = {
+		array = global.pk_deck
+		value = pk_drawn
+	}
+}
+
+#################################################################
+# SEAT HELPER DISPATCHERS (SEAT 1..6)
+#################################################################
+
+pk_recount_seats = {
+	set_variable = { global.pk_ready_count = 0 }
+	set_variable = { global.pk_bot_count = 0 }
+
+	if = { limit = { check_variable = { global.pk_s1_type > 0 } OR = { check_variable = { global.pk_s1_stack > 0 } check_variable = { global.pk_s1_type = 2 } } } add_to_variable = { global.pk_ready_count = 1 } }
+	if = { limit = { check_variable = { global.pk_s2_type > 0 } OR = { check_variable = { global.pk_s2_stack > 0 } check_variable = { global.pk_s2_type = 2 } } } add_to_variable = { global.pk_ready_count = 1 } }
+	if = { limit = { check_variable = { global.pk_s3_type > 0 } OR = { check_variable = { global.pk_s3_stack > 0 } check_variable = { global.pk_s3_type = 2 } } } add_to_variable = { global.pk_ready_count = 1 } }
+	if = { limit = { check_variable = { global.pk_s4_type > 0 } OR = { check_variable = { global.pk_s4_stack > 0 } check_variable = { global.pk_s4_type = 2 } } } add_to_variable = { global.pk_ready_count = 1 } }
+	if = { limit = { check_variable = { global.pk_s5_type > 0 } OR = { check_variable = { global.pk_s5_stack > 0 } check_variable = { global.pk_s5_type = 2 } } } add_to_variable = { global.pk_ready_count = 1 } }
+	if = { limit = { check_variable = { global.pk_s6_type > 0 } OR = { check_variable = { global.pk_s6_stack > 0 } check_variable = { global.pk_s6_type = 2 } } } add_to_variable = { global.pk_ready_count = 1 } }
+
+	if = { limit = { check_variable = { global.pk_s1_type = 2 } } add_to_variable = { global.pk_bot_count = 1 } }
+	if = { limit = { check_variable = { global.pk_s2_type = 2 } } add_to_variable = { global.pk_bot_count = 1 } }
+	if = { limit = { check_variable = { global.pk_s3_type = 2 } } add_to_variable = { global.pk_bot_count = 1 } }
+	if = { limit = { check_variable = { global.pk_s4_type = 2 } } add_to_variable = { global.pk_bot_count = 1 } }
+	if = { limit = { check_variable = { global.pk_s5_type = 2 } } add_to_variable = { global.pk_bot_count = 1 } }
+	if = { limit = { check_variable = { global.pk_s6_type = 2 } } add_to_variable = { global.pk_bot_count = 1 } }
+}
+
+# Reads seat pk_t_seat (1..6) into temp vars t_type, t_stack, t_in_hand, t_allin, t_acted, t_bet, t_c1, t_c2
+pk_read_seat = {
+	if = {
+		limit = { check_variable = { pk_t_seat = 1 } }
+		set_temp_variable = { t_type = global.pk_s1_type } set_temp_variable = { t_stack = global.pk_s1_stack }
+		set_temp_variable = { t_in_hand = global.pk_s1_in_hand } set_temp_variable = { t_allin = global.pk_s1_allin }
+		set_temp_variable = { t_acted = global.pk_s1_acted } set_temp_variable = { t_bet = global.pk_s1_bet }
+		set_temp_variable = { t_c1 = global.pk_s1_c1 } set_temp_variable = { t_c2 = global.pk_s1_c2 }
+	}
+	else_if = {
+		limit = { check_variable = { pk_t_seat = 2 } }
+		set_temp_variable = { t_type = global.pk_s2_type } set_temp_variable = { t_stack = global.pk_s2_stack }
+		set_temp_variable = { t_in_hand = global.pk_s2_in_hand } set_temp_variable = { t_allin = global.pk_s2_allin }
+		set_temp_variable = { t_acted = global.pk_s2_acted } set_temp_variable = { t_bet = global.pk_s2_bet }
+		set_temp_variable = { t_c1 = global.pk_s2_c1 } set_temp_variable = { t_c2 = global.pk_s2_c2 }
+	}
+	else_if = {
+		limit = { check_variable = { pk_t_seat = 3 } }
+		set_temp_variable = { t_type = global.pk_s3_type } set_temp_variable = { t_stack = global.pk_s3_stack }
+		set_temp_variable = { t_in_hand = global.pk_s3_in_hand } set_temp_variable = { t_allin = global.pk_s3_allin }
+		set_temp_variable = { t_acted = global.pk_s3_acted } set_temp_variable = { t_bet = global.pk_s3_bet }
+		set_temp_variable = { t_c1 = global.pk_s3_c1 } set_temp_variable = { t_c2 = global.pk_s3_c2 }
+	}
+	else_if = {
+		limit = { check_variable = { pk_t_seat = 4 } }
+		set_temp_variable = { t_type = global.pk_s4_type } set_temp_variable = { t_stack = global.pk_s4_stack }
+		set_temp_variable = { t_in_hand = global.pk_s4_in_hand } set_temp_variable = { t_allin = global.pk_s4_allin }
+		set_temp_variable = { t_acted = global.pk_s4_acted } set_temp_variable = { t_bet = global.pk_s4_bet }
+		set_temp_variable = { t_c1 = global.pk_s4_c1 } set_temp_variable = { t_c2 = global.pk_s4_c2 }
+	}
+	else_if = {
+		limit = { check_variable = { pk_t_seat = 5 } }
+		set_temp_variable = { t_type = global.pk_s5_type } set_temp_variable = { t_stack = global.pk_s5_stack }
+		set_temp_variable = { t_in_hand = global.pk_s5_in_hand } set_temp_variable = { t_allin = global.pk_s5_allin }
+		set_temp_variable = { t_acted = global.pk_s5_acted } set_temp_variable = { t_bet = global.pk_s5_bet }
+		set_temp_variable = { t_c1 = global.pk_s5_c1 } set_temp_variable = { t_c2 = global.pk_s5_c2 }
+	}
+	else = {
+		set_temp_variable = { t_type = global.pk_s6_type } set_temp_variable = { t_stack = global.pk_s6_stack }
+		set_temp_variable = { t_in_hand = global.pk_s6_in_hand } set_temp_variable = { t_allin = global.pk_s6_allin }
+		set_temp_variable = { t_acted = global.pk_s6_acted } set_temp_variable = { t_bet = global.pk_s6_bet }
+		set_temp_variable = { t_c1 = global.pk_s6_c1 } set_temp_variable = { t_c2 = global.pk_s6_c2 }
+	}
+}
+
+# Pays pk_t_amt (clamped to stack) from pk_t_seat into global.pk_pot; sets pk_t_new_bet, marks allin if stack=0, sets action=pk_t_act
+pk_seat_pay = {
+	pk_read_seat = yes
+	set_temp_variable = { pk_paid = pk_t_amt }
+	if = {
+		limit = { check_variable = { pk_paid > t_stack } }
+		set_temp_variable = { pk_paid = t_stack }
+	}
+	if = {
+		limit = { check_variable = { pk_paid < 0 } }
+		set_temp_variable = { pk_paid = 0 }
+	}
+	set_temp_variable = { pk_new_stack = t_stack }
+	subtract_from_temp_variable = { pk_new_stack = pk_paid }
+	set_temp_variable = { pk_t_new_bet = t_bet }
+	add_to_temp_variable = { pk_t_new_bet = pk_paid }
+	add_to_variable = { global.pk_pot = pk_paid }
+
+	set_temp_variable = { pk_final_act = pk_t_act }
+	set_temp_variable = { pk_is_ai = t_allin }
+	if = {
+		limit = { check_variable = { pk_new_stack = 0 } }
+		set_temp_variable = { pk_is_ai = 1 }
+		set_temp_variable = { pk_final_act = 6 } # ALL-IN
+	}
+
+	if = {
+		limit = { check_variable = { pk_t_seat = 1 } }
+		set_variable = { global.pk_s1_stack = pk_new_stack }
+		set_variable = { global.pk_s1_bet = pk_t_new_bet }
+		set_variable = { global.pk_s1_allin = pk_is_ai }
+		set_variable = { global.pk_s1_action = pk_final_act }
+	}
+	else_if = {
+		limit = { check_variable = { pk_t_seat = 2 } }
+		set_variable = { global.pk_s2_stack = pk_new_stack }
+		set_variable = { global.pk_s2_bet = pk_t_new_bet }
+		set_variable = { global.pk_s2_allin = pk_is_ai }
+		set_variable = { global.pk_s2_action = pk_final_act }
+	}
+	else_if = {
+		limit = { check_variable = { pk_t_seat = 3 } }
+		set_variable = { global.pk_s3_stack = pk_new_stack }
+		set_variable = { global.pk_s3_bet = pk_t_new_bet }
+		set_variable = { global.pk_s3_allin = pk_is_ai }
+		set_variable = { global.pk_s3_action = pk_final_act }
+	}
+	else_if = {
+		limit = { check_variable = { pk_t_seat = 4 } }
+		set_variable = { global.pk_s4_stack = pk_new_stack }
+		set_variable = { global.pk_s4_bet = pk_t_new_bet }
+		set_variable = { global.pk_s4_allin = pk_is_ai }
+		set_variable = { global.pk_s4_action = pk_final_act }
+	}
+	else_if = {
+		limit = { check_variable = { pk_t_seat = 5 } }
+		set_variable = { global.pk_s5_stack = pk_new_stack }
+		set_variable = { global.pk_s5_bet = pk_t_new_bet }
+		set_variable = { global.pk_s5_allin = pk_is_ai }
+		set_variable = { global.pk_s5_action = pk_final_act }
+	}
+	else = {
+		set_variable = { global.pk_s6_stack = pk_new_stack }
+		set_variable = { global.pk_s6_bet = pk_t_new_bet }
+		set_variable = { global.pk_s6_allin = pk_is_ai }
+		set_variable = { global.pk_s6_action = pk_final_act }
+	}
+}
+
+pk_mark_seat_acted = {
+	if = { limit = { check_variable = { pk_t_seat = 1 } } set_variable = { global.pk_s1_acted = 1 } }
+	else_if = { limit = { check_variable = { pk_t_seat = 2 } } set_variable = { global.pk_s2_acted = 1 } }
+	else_if = { limit = { check_variable = { pk_t_seat = 3 } } set_variable = { global.pk_s3_acted = 1 } }
+	else_if = { limit = { check_variable = { pk_t_seat = 4 } } set_variable = { global.pk_s4_acted = 1 } }
+	else_if = { limit = { check_variable = { pk_t_seat = 5 } } set_variable = { global.pk_s5_acted = 1 } }
+	else = { set_variable = { global.pk_s6_acted = 1 } }
+}
+
+pk_clear_all_acted = {
+	set_variable = { global.pk_s1_acted = 0 }
+	set_variable = { global.pk_s2_acted = 0 }
+	set_variable = { global.pk_s3_acted = 0 }
+	set_variable = { global.pk_s4_acted = 0 }
+	set_variable = { global.pk_s5_acted = 0 }
+	set_variable = { global.pk_s6_acted = 0 }
+}
+
+pk_mark_seat_folded = {
+	if = { limit = { check_variable = { pk_t_seat = 1 } } set_variable = { global.pk_s1_in_hand = 0 } set_variable = { global.pk_s1_acted = 1 } set_variable = { global.pk_s1_action = 7 } }
+	else_if = { limit = { check_variable = { pk_t_seat = 2 } } set_variable = { global.pk_s2_in_hand = 0 } set_variable = { global.pk_s2_acted = 1 } set_variable = { global.pk_s2_action = 7 } }
+	else_if = { limit = { check_variable = { pk_t_seat = 3 } } set_variable = { global.pk_s3_in_hand = 0 } set_variable = { global.pk_s3_acted = 1 } set_variable = { global.pk_s3_action = 7 } }
+	else_if = { limit = { check_variable = { pk_t_seat = 4 } } set_variable = { global.pk_s4_in_hand = 0 } set_variable = { global.pk_s4_acted = 1 } set_variable = { global.pk_s4_action = 7 } }
+	else_if = { limit = { check_variable = { pk_t_seat = 5 } } set_variable = { global.pk_s5_in_hand = 0 } set_variable = { global.pk_s5_acted = 1 } set_variable = { global.pk_s5_action = 7 } }
+	else = { set_variable = { global.pk_s6_in_hand = 0 } set_variable = { global.pk_s6_acted = 1 } set_variable = { global.pk_s6_action = 7 } }
+}
+
+# Finds next seat clockwise strictly after pk_from_seat with in_hand=1 (and optionally allin=0 if pk_need_act=1)
+# Output: temp var pk_found_seat (0 if none)
+pk_find_next_in_hand = {
+	set_temp_variable = { pk_found_seat = 0 }
+	set_temp_variable = { pk_scan = pk_from_seat }
+	set_temp_variable = { pk_tries = 0 }
+	while_loop_effect = {
+		limit = {
+			check_variable = { pk_tries < 6 }
+			check_variable = { pk_found_seat = 0 }
+		}
+		add_to_temp_variable = { pk_scan = 1 }
+		if = {
+			limit = { check_variable = { pk_scan > 6 } }
+			set_temp_variable = { pk_scan = 1 }
+		}
+		set_temp_variable = { pk_t_seat = pk_scan }
+		pk_read_seat = yes
+		if = {
+			limit = {
+				check_variable = { t_in_hand = 1 }
+				OR = {
+					check_variable = { pk_need_act = 0 }
+					check_variable = { t_allin = 0 }
+				}
+			}
+			set_temp_variable = { pk_found_seat = pk_scan }
+		}
+		add_to_temp_variable = { pk_tries = 1 }
+	}
+}
+
+# Finds next seat clockwise that still needs to act on the current betting street
+# Output: temp var pk_found_seat (0 if betting round complete)
+pk_find_next_to_act = {
+	set_temp_variable = { pk_found_seat = 0 }
+	set_temp_variable = { pk_scan = pk_from_seat }
+	set_temp_variable = { pk_tries = 0 }
+	while_loop_effect = {
+		limit = {
+			check_variable = { pk_tries < 6 }
+			check_variable = { pk_found_seat = 0 }
+		}
+		add_to_temp_variable = { pk_scan = 1 }
+		if = {
+			limit = { check_variable = { pk_scan > 6 } }
+			set_temp_variable = { pk_scan = 1 }
+		}
+		set_temp_variable = { pk_t_seat = pk_scan }
+		pk_read_seat = yes
+		if = {
+			limit = {
+				check_variable = { t_in_hand = 1 }
+				check_variable = { t_allin = 0 }
+				OR = {
+					check_variable = { t_acted = 0 }
+					check_variable = { t_bet < global.pk_current_bet }
+				}
+			}
+			set_temp_variable = { pk_found_seat = pk_scan }
+		}
+		add_to_temp_variable = { pk_tries = 1 }
+	}
+}
+
+#################################################################
+# LOBBY: SIT DOWN, STAND UP, ADD/REMOVE BOTS, REBUY
+#################################################################
+
+# Human ROOT sits in seat pk_t_seat (1..6)
+pk_sit_down = {
+	pk_init_table_if_needed = yes
+	pk_read_seat = yes
+	if = {
+		limit = {
+			check_variable = { ROOT.pk_my_seat < 1 }
+			check_variable = { t_type = 0 }
+		}
+		set_temp_variable = { pk_start_chips = 2000 }
+		if = {
+			limit = { check_variable = { ROOT.pk_saved_chips > 0 } }
+			set_temp_variable = { pk_start_chips = ROOT.pk_saved_chips }
+			set_variable = { ROOT.pk_saved_chips = 0 }
+		}
+		set_variable = { ROOT.pk_my_seat = pk_t_seat }
+
+		if = {
+			limit = { check_variable = { pk_t_seat = 1 } }
+			set_variable = { global.pk_s1_type = 1 } set_variable = { global.pk_s1_stack = pk_start_chips }
+			set_variable = { global.pk_s1_in_hand = 0 } set_variable = { global.pk_s1_action = 0 }
+			save_global_event_target_as = pk_seat_1_country
+		}
+		else_if = {
+			limit = { check_variable = { pk_t_seat = 2 } }
+			set_variable = { global.pk_s2_type = 1 } set_variable = { global.pk_s2_stack = pk_start_chips }
+			set_variable = { global.pk_s2_in_hand = 0 } set_variable = { global.pk_s2_action = 0 }
+			save_global_event_target_as = pk_seat_2_country
+		}
+		else_if = {
+			limit = { check_variable = { pk_t_seat = 3 } }
+			set_variable = { global.pk_s3_type = 1 } set_variable = { global.pk_s3_stack = pk_start_chips }
+			set_variable = { global.pk_s3_in_hand = 0 } set_variable = { global.pk_s3_action = 0 }
+			save_global_event_target_as = pk_seat_3_country
+		}
+		else_if = {
+			limit = { check_variable = { pk_t_seat = 4 } }
+			set_variable = { global.pk_s4_type = 1 } set_variable = { global.pk_s4_stack = pk_start_chips }
+			set_variable = { global.pk_s4_in_hand = 0 } set_variable = { global.pk_s4_action = 0 }
+			save_global_event_target_as = pk_seat_4_country
+		}
+		else_if = {
+			limit = { check_variable = { pk_t_seat = 5 } }
+			set_variable = { global.pk_s5_type = 1 } set_variable = { global.pk_s5_stack = pk_start_chips }
+			set_variable = { global.pk_s5_in_hand = 0 } set_variable = { global.pk_s5_action = 0 }
+			save_global_event_target_as = pk_seat_5_country
+		}
+		else = {
+			set_variable = { global.pk_s6_type = 1 } set_variable = { global.pk_s6_stack = pk_start_chips }
+			set_variable = { global.pk_s6_in_hand = 0 } set_variable = { global.pk_s6_action = 0 }
+			save_global_event_target_as = pk_seat_6_country
+		}
+		pk_recount_seats = yes
+	}
+}
+
+pk_stand_up = {
+	if = {
+		limit = { check_variable = { pk_my_seat > 0 } }
+		set_temp_variable = { pk_leave_s = pk_my_seat }
+		set_temp_variable = { pk_t_seat = pk_leave_s }
+		pk_read_seat = yes
+
+		# If standing up during an active hand while in hand, fold cleanly first
+		if = {
+			limit = {
+				check_variable = { global.pk_phase > 0 }
+				check_variable = { global.pk_phase < 5 }
+				check_variable = { t_in_hand = 1 }
+			}
+			pk_mark_seat_folded = yes
+			if = {
+				limit = { check_variable = { global.pk_turn_seat = pk_leave_s } }
+				pk_advance_turn_or_street = yes
+			}
+		}
+
+		set_temp_variable = { pk_t_seat = pk_leave_s }
+		pk_read_seat = yes
+		set_variable = { pk_saved_chips = t_stack }
+		set_variable = { pk_my_seat = 0 }
+
+		if = {
+			limit = { check_variable = { pk_leave_s = 1 } }
+			set_variable = { global.pk_s1_type = 0 } set_variable = { global.pk_s1_stack = 0 } set_variable = { global.pk_s1_in_hand = 0 } set_variable = { global.pk_s1_bet = 0 } set_variable = { global.pk_s1_action = 0 } set_variable = { global.pk_s1_c1 = 53 } set_variable = { global.pk_s1_c2 = 53 } set_variable = { global.pk_s1_won = 0 }
+			clear_global_event_target = pk_seat_1_country
+		}
+		else_if = {
+			limit = { check_variable = { pk_leave_s = 2 } }
+			set_variable = { global.pk_s2_type = 0 } set_variable = { global.pk_s2_stack = 0 } set_variable = { global.pk_s2_in_hand = 0 } set_variable = { global.pk_s2_bet = 0 } set_variable = { global.pk_s2_action = 0 } set_variable = { global.pk_s2_c1 = 53 } set_variable = { global.pk_s2_c2 = 53 } set_variable = { global.pk_s2_won = 0 }
+			clear_global_event_target = pk_seat_2_country
+		}
+		else_if = {
+			limit = { check_variable = { pk_leave_s = 3 } }
+			set_variable = { global.pk_s3_type = 0 } set_variable = { global.pk_s3_stack = 0 } set_variable = { global.pk_s3_in_hand = 0 } set_variable = { global.pk_s3_bet = 0 } set_variable = { global.pk_s3_action = 0 } set_variable = { global.pk_s3_c1 = 53 } set_variable = { global.pk_s3_c2 = 53 } set_variable = { global.pk_s3_won = 0 }
+			clear_global_event_target = pk_seat_3_country
+		}
+		else_if = {
+			limit = { check_variable = { pk_leave_s = 4 } }
+			set_variable = { global.pk_s4_type = 0 } set_variable = { global.pk_s4_stack = 0 } set_variable = { global.pk_s4_in_hand = 0 } set_variable = { global.pk_s4_bet = 0 } set_variable = { global.pk_s4_action = 0 } set_variable = { global.pk_s4_c1 = 53 } set_variable = { global.pk_s4_c2 = 53 } set_variable = { global.pk_s4_won = 0 }
+			clear_global_event_target = pk_seat_4_country
+		}
+		else_if = {
+			limit = { check_variable = { pk_leave_s = 5 } }
+			set_variable = { global.pk_s5_type = 0 } set_variable = { global.pk_s5_stack = 0 } set_variable = { global.pk_s5_in_hand = 0 } set_variable = { global.pk_s5_bet = 0 } set_variable = { global.pk_s5_action = 0 } set_variable = { global.pk_s5_c1 = 53 } set_variable = { global.pk_s5_c2 = 53 } set_variable = { global.pk_s5_won = 0 }
+			clear_global_event_target = pk_seat_5_country
+		}
+		else = {
+			set_variable = { global.pk_s6_type = 0 } set_variable = { global.pk_s6_stack = 0 } set_variable = { global.pk_s6_in_hand = 0 } set_variable = { global.pk_s6_bet = 0 } set_variable = { global.pk_s6_action = 0 } set_variable = { global.pk_s6_c1 = 53 } set_variable = { global.pk_s6_c2 = 53 } set_variable = { global.pk_s6_won = 0 }
+			clear_global_event_target = pk_seat_6_country
+		}
+		pk_recount_seats = yes
+	}
+}
+
+# Adds a Bot to the next open seat (prefers Seats 4, 2, 6, 3, 5, 1 for natural table symmetry!)
+pk_add_bot = {
+	pk_init_table_if_needed = yes
+	if = {
+		limit = {
+			OR = { check_variable = { global.pk_phase = 0 } check_variable = { global.pk_phase = 5 } }
+		}
+		if = { limit = { check_variable = { global.pk_s4_type = 0 } } set_variable = { global.pk_s4_type = 2 } set_variable = { global.pk_s4_stack = 2000 } set_variable = { global.pk_s4_action = 0 } set_variable = { global.pk_s4_in_hand = 0 } }
+		else_if = { limit = { check_variable = { global.pk_s2_type = 0 } } set_variable = { global.pk_s2_type = 2 } set_variable = { global.pk_s2_stack = 2000 } set_variable = { global.pk_s2_action = 0 } set_variable = { global.pk_s2_in_hand = 0 } }
+		else_if = { limit = { check_variable = { global.pk_s6_type = 0 } } set_variable = { global.pk_s6_type = 2 } set_variable = { global.pk_s6_stack = 2000 } set_variable = { global.pk_s6_action = 0 } set_variable = { global.pk_s6_in_hand = 0 } }
+		else_if = { limit = { check_variable = { global.pk_s3_type = 0 } } set_variable = { global.pk_s3_type = 2 } set_variable = { global.pk_s3_stack = 2000 } set_variable = { global.pk_s3_action = 0 } set_variable = { global.pk_s3_in_hand = 0 } }
+		else_if = { limit = { check_variable = { global.pk_s5_type = 0 } } set_variable = { global.pk_s5_type = 2 } set_variable = { global.pk_s5_stack = 2000 } set_variable = { global.pk_s5_action = 0 } set_variable = { global.pk_s5_in_hand = 0 } }
+		else_if = { limit = { check_variable = { global.pk_s1_type = 0 } } set_variable = { global.pk_s1_type = 2 } set_variable = { global.pk_s1_stack = 2000 } set_variable = { global.pk_s1_action = 0 } set_variable = { global.pk_s1_in_hand = 0 } }
+		pk_recount_seats = yes
+	}
+}
+
+pk_remove_bots = {
+	if = {
+		limit = {
+			OR = { check_variable = { global.pk_phase = 0 } check_variable = { global.pk_phase = 5 } }
+		}
+		if = { limit = { check_variable = { global.pk_s1_type = 2 } } set_variable = { global.pk_s1_type = 0 } set_variable = { global.pk_s1_stack = 0 } set_variable = { global.pk_s1_in_hand = 0 } set_variable = { global.pk_s1_action = 0 } set_variable = { global.pk_s1_c1 = 53 } set_variable = { global.pk_s1_c2 = 53 } set_variable = { global.pk_s1_won = 0 } }
+		if = { limit = { check_variable = { global.pk_s2_type = 2 } } set_variable = { global.pk_s2_type = 0 } set_variable = { global.pk_s2_stack = 0 } set_variable = { global.pk_s2_in_hand = 0 } set_variable = { global.pk_s2_action = 0 } set_variable = { global.pk_s2_c1 = 53 } set_variable = { global.pk_s2_c2 = 53 } set_variable = { global.pk_s2_won = 0 } }
+		if = { limit = { check_variable = { global.pk_s3_type = 2 } } set_variable = { global.pk_s3_type = 0 } set_variable = { global.pk_s3_stack = 0 } set_variable = { global.pk_s3_in_hand = 0 } set_variable = { global.pk_s3_action = 0 } set_variable = { global.pk_s3_c1 = 53 } set_variable = { global.pk_s3_c2 = 53 } set_variable = { global.pk_s3_won = 0 } }
+		if = { limit = { check_variable = { global.pk_s4_type = 2 } } set_variable = { global.pk_s4_type = 0 } set_variable = { global.pk_s4_stack = 0 } set_variable = { global.pk_s4_in_hand = 0 } set_variable = { global.pk_s4_action = 0 } set_variable = { global.pk_s4_c1 = 53 } set_variable = { global.pk_s4_c2 = 53 } set_variable = { global.pk_s4_won = 0 } }
+		if = { limit = { check_variable = { global.pk_s5_type = 2 } } set_variable = { global.pk_s5_type = 0 } set_variable = { global.pk_s5_stack = 0 } set_variable = { global.pk_s5_in_hand = 0 } set_variable = { global.pk_s5_action = 0 } set_variable = { global.pk_s5_c1 = 53 } set_variable = { global.pk_s5_c2 = 53 } set_variable = { global.pk_s5_won = 0 } }
+		if = { limit = { check_variable = { global.pk_s6_type = 2 } } set_variable = { global.pk_s6_type = 0 } set_variable = { global.pk_s6_stack = 0 } set_variable = { global.pk_s6_in_hand = 0 } set_variable = { global.pk_s6_action = 0 } set_variable = { global.pk_s6_c1 = 53 } set_variable = { global.pk_s6_c2 = 53 } set_variable = { global.pk_s6_won = 0 } }
+		pk_recount_seats = yes
+	}
+}
+
+pk_rebuy_my_seat = {
+	if = {
+		limit = {
+			OR = { check_variable = { global.pk_phase = 0 } check_variable = { global.pk_phase = 5 } }
+			check_variable = { ROOT.pk_my_seat > 0 }
+		}
+		if = { limit = { check_variable = { ROOT.pk_my_seat = 1 } check_variable = { global.pk_s1_stack < 40 } } set_variable = { global.pk_s1_stack = 2000 } }
+		else_if = { limit = { check_variable = { ROOT.pk_my_seat = 2 } check_variable = { global.pk_s2_stack < 40 } } set_variable = { global.pk_s2_stack = 2000 } }
+		else_if = { limit = { check_variable = { ROOT.pk_my_seat = 3 } check_variable = { global.pk_s3_stack < 40 } } set_variable = { global.pk_s3_stack = 2000 } }
+		else_if = { limit = { check_variable = { ROOT.pk_my_seat = 4 } check_variable = { global.pk_s4_stack < 40 } } set_variable = { global.pk_s4_stack = 2000 } }
+		else_if = { limit = { check_variable = { ROOT.pk_my_seat = 5 } check_variable = { global.pk_s5_stack < 40 } } set_variable = { global.pk_s5_stack = 2000 } }
+		else_if = { limit = { check_variable = { ROOT.pk_my_seat = 6 } check_variable = { global.pk_s6_stack < 40 } } set_variable = { global.pk_s6_stack = 2000 } }
+		pk_recount_seats = yes
+	}
+}
+
+#################################################################
+# START A NEW HAND (BLINDS, DEALING, TURN SETUP)
+#################################################################
+
+pk_schedule_auto_step = {
+	if = {
+		limit = { NOT = { has_global_flag = pk_event_in_flight } }
+		set_global_flag = pk_event_in_flight
+		country_event = {
+			id = poker_events.1
+			hours = 6
+		}
+	}
+}
+
+pk_after_turn_assigned = {
+	set_variable = { global.pk_afk_days = 0 }
+	set_variable = { global.pk_afk_days_left = 10 }
+	set_temp_variable = { pk_t_seat = global.pk_turn_seat }
+	pk_read_seat = yes
+	if = {
+		limit = { check_variable = { t_type = 2 } }
+		set_variable = { global.pk_turn_is_bot = 1 }
+		pk_schedule_auto_step = yes
+	}
+	else = {
+		set_variable = { global.pk_turn_is_bot = 0 }
+	}
+}
+
+# Called once per in-game day on the country currently holding global.pk_turn_seat.
+# Automatically folds & kicks AFK/disconnected human players after 10 in-game days.
+pk_afk_daily_tick = {
+	if = {
+		limit = {
+			check_variable = { global.pk_phase > 0 }
+			check_variable = { global.pk_phase < 5 }
+			check_variable = { global.pk_runout_active = 0 }
+			check_variable = { global.pk_turn_is_bot = 0 }
+			check_variable = { pk_my_seat > 0 }
+			check_variable = { pk_my_seat = global.pk_turn_seat }
+		}
+		add_to_variable = { global.pk_afk_days = 1 }
+		set_variable = { global.pk_afk_days_left = 10 }
+		subtract_from_variable = { global.pk_afk_days_left = global.pk_afk_days }
+		if = {
+			limit = { check_variable = { global.pk_afk_days > 9 } }
+			set_variable = { global.pk_afk_days = 0 }
+			set_variable = { global.pk_afk_days_left = 10 }
+			pk_stand_up = yes
+		}
+	}
+}
+
+pk_start_hand = {
+	pk_init_table_if_needed = yes
+	# Auto-rebuy broke bots before counting ready players
+	if = { limit = { check_variable = { global.pk_s1_type = 2 } check_variable = { global.pk_s1_stack < 40 } } set_variable = { global.pk_s1_stack = 2000 } }
+	if = { limit = { check_variable = { global.pk_s2_type = 2 } check_variable = { global.pk_s2_stack < 40 } } set_variable = { global.pk_s2_stack = 2000 } }
+	if = { limit = { check_variable = { global.pk_s3_type = 2 } check_variable = { global.pk_s3_stack < 40 } } set_variable = { global.pk_s3_stack = 2000 } }
+	if = { limit = { check_variable = { global.pk_s4_type = 2 } check_variable = { global.pk_s4_stack < 40 } } set_variable = { global.pk_s4_stack = 2000 } }
+	if = { limit = { check_variable = { global.pk_s5_type = 2 } check_variable = { global.pk_s5_stack < 40 } } set_variable = { global.pk_s5_stack = 2000 } }
+	if = { limit = { check_variable = { global.pk_s6_type = 2 } check_variable = { global.pk_s6_stack < 40 } } set_variable = { global.pk_s6_stack = 2000 } }
+	pk_recount_seats = yes
+
+	if = {
+		limit = {
+			OR = { check_variable = { global.pk_phase = 0 } check_variable = { global.pk_phase = 5 } }
+			check_variable = { global.pk_ready_count > 1 }
+		}
+		pk_shuffle_deck = yes
+		set_variable = { global.pk_pot = 0 }
+		set_variable = { global.pk_current_bet = 0 }
+		set_variable = { global.pk_fold_win = 0 }
+		set_variable = { global.pk_runout_active = 0 }
+		set_variable = { global.pk_winner_seat = 0 }
+		set_variable = { global.pk_winner_count = 0 }
+		set_variable = { global.pk_last_pot_won = 0 }
+		set_variable = { global.pk_turn_seat = 0 }
+		set_variable = { global.pk_turn_is_bot = 0 }
+
+		# Pre-draw the 5 community cards (shown progressively by pk_phase)
+		pk_draw_card = yes set_variable = { global.pk_comm_1 = pk_drawn }
+		pk_draw_card = yes set_variable = { global.pk_comm_2 = pk_drawn }
+		pk_draw_card = yes set_variable = { global.pk_comm_3 = pk_drawn }
+		pk_draw_card = yes set_variable = { global.pk_comm_4 = pk_drawn }
+		pk_draw_card = yes set_variable = { global.pk_comm_5 = pk_drawn }
+
+		# Reset & deal hole cards to every occupied seat with chips
+		set_temp_variable = { pk_dealt_cnt = 0 }
+
+		set_variable = { global.pk_s1_in_hand = 0 } set_variable = { global.pk_s1_allin = 0 } set_variable = { global.pk_s1_acted = 0 } set_variable = { global.pk_s1_bet = 0 } set_variable = { global.pk_s1_action = 0 } set_variable = { global.pk_s1_won = 0 } set_variable = { global.pk_s1_c1 = 53 } set_variable = { global.pk_s1_c2 = 53 }
+		if = { limit = { check_variable = { global.pk_s1_type > 0 } check_variable = { global.pk_s1_stack > 0 } } set_variable = { global.pk_s1_in_hand = 1 } pk_draw_card = yes set_variable = { global.pk_s1_c1 = pk_drawn } pk_draw_card = yes set_variable = { global.pk_s1_c2 = pk_drawn } add_to_temp_variable = { pk_dealt_cnt = 1 } }
+
+		set_variable = { global.pk_s2_in_hand = 0 } set_variable = { global.pk_s2_allin = 0 } set_variable = { global.pk_s2_acted = 0 } set_variable = { global.pk_s2_bet = 0 } set_variable = { global.pk_s2_action = 0 } set_variable = { global.pk_s2_won = 0 } set_variable = { global.pk_s2_c1 = 53 } set_variable = { global.pk_s2_c2 = 53 }
+		if = { limit = { check_variable = { global.pk_s2_type > 0 } check_variable = { global.pk_s2_stack > 0 } } set_variable = { global.pk_s2_in_hand = 1 } pk_draw_card = yes set_variable = { global.pk_s2_c1 = pk_drawn } pk_draw_card = yes set_variable = { global.pk_s2_c2 = pk_drawn } add_to_temp_variable = { pk_dealt_cnt = 1 } }
+
+		set_variable = { global.pk_s3_in_hand = 0 } set_variable = { global.pk_s3_allin = 0 } set_variable = { global.pk_s3_acted = 0 } set_variable = { global.pk_s3_bet = 0 } set_variable = { global.pk_s3_action = 0 } set_variable = { global.pk_s3_won = 0 } set_variable = { global.pk_s3_c1 = 53 } set_variable = { global.pk_s3_c2 = 53 }
+		if = { limit = { check_variable = { global.pk_s3_type > 0 } check_variable = { global.pk_s3_stack > 0 } } set_variable = { global.pk_s3_in_hand = 1 } pk_draw_card = yes set_variable = { global.pk_s3_c1 = pk_drawn } pk_draw_card = yes set_variable = { global.pk_s3_c2 = pk_drawn } add_to_temp_variable = { pk_dealt_cnt = 1 } }
+
+		set_variable = { global.pk_s4_in_hand = 0 } set_variable = { global.pk_s4_allin = 0 } set_variable = { global.pk_s4_acted = 0 } set_variable = { global.pk_s4_bet = 0 } set_variable = { global.pk_s4_action = 0 } set_variable = { global.pk_s4_won = 0 } set_variable = { global.pk_s4_c1 = 53 } set_variable = { global.pk_s4_c2 = 53 }
+		if = { limit = { check_variable = { global.pk_s4_type > 0 } check_variable = { global.pk_s4_stack > 0 } } set_variable = { global.pk_s4_in_hand = 1 } pk_draw_card = yes set_variable = { global.pk_s4_c1 = pk_drawn } pk_draw_card = yes set_variable = { global.pk_s4_c2 = pk_drawn } add_to_temp_variable = { pk_dealt_cnt = 1 } }
+
+		set_variable = { global.pk_s5_in_hand = 0 } set_variable = { global.pk_s5_allin = 0 } set_variable = { global.pk_s5_acted = 0 } set_variable = { global.pk_s5_bet = 0 } set_variable = { global.pk_s5_action = 0 } set_variable = { global.pk_s5_won = 0 } set_variable = { global.pk_s5_c1 = 53 } set_variable = { global.pk_s5_c2 = 53 }
+		if = { limit = { check_variable = { global.pk_s5_type > 0 } check_variable = { global.pk_s5_stack > 0 } } set_variable = { global.pk_s5_in_hand = 1 } pk_draw_card = yes set_variable = { global.pk_s5_c1 = pk_drawn } pk_draw_card = yes set_variable = { global.pk_s5_c2 = pk_drawn } add_to_temp_variable = { pk_dealt_cnt = 1 } }
+
+		set_variable = { global.pk_s6_in_hand = 0 } set_variable = { global.pk_s6_allin = 0 } set_variable = { global.pk_s6_acted = 0 } set_variable = { global.pk_s6_bet = 0 } set_variable = { global.pk_s6_action = 0 } set_variable = { global.pk_s6_won = 0 } set_variable = { global.pk_s6_c1 = 53 } set_variable = { global.pk_s6_c2 = 53 }
+		if = { limit = { check_variable = { global.pk_s6_type > 0 } check_variable = { global.pk_s6_stack > 0 } } set_variable = { global.pk_s6_in_hand = 1 } pk_draw_card = yes set_variable = { global.pk_s6_c1 = pk_drawn } pk_draw_card = yes set_variable = { global.pk_s6_c2 = pk_drawn } add_to_temp_variable = { pk_dealt_cnt = 1 } }
+
+		# Rotate Dealer Button clockwise
+		set_temp_variable = { pk_from_seat = global.pk_dealer_seat }
+		set_temp_variable = { pk_need_act = 0 }
+		pk_find_next_in_hand = yes
+		set_variable = { global.pk_dealer_seat = pk_found_seat }
+
+		# Post Small Blind (20) & Big Blind (40)
+		if = {
+			limit = { check_variable = { pk_dealt_cnt = 2 } }
+			# Heads-Up: Dealer posts SB, opponent posts BB
+			set_temp_variable = { pk_sb_seat = global.pk_dealer_seat }
+			set_temp_variable = { pk_from_seat = pk_sb_seat }
+			set_temp_variable = { pk_need_act = 0 }
+			pk_find_next_in_hand = yes
+			set_temp_variable = { pk_bb_seat = pk_found_seat }
+		}
+		else = {
+			set_temp_variable = { pk_from_seat = global.pk_dealer_seat }
+			set_temp_variable = { pk_need_act = 0 }
+			pk_find_next_in_hand = yes
+			set_temp_variable = { pk_sb_seat = pk_found_seat }
+
+			set_temp_variable = { pk_from_seat = pk_sb_seat }
+			set_temp_variable = { pk_need_act = 0 }
+			pk_find_next_in_hand = yes
+			set_temp_variable = { pk_bb_seat = pk_found_seat }
+		}
+
+		set_temp_variable = { pk_t_seat = pk_sb_seat }
+		set_temp_variable = { pk_t_amt = 20 }
+		set_temp_variable = { pk_t_act = 1 } # SB
+		pk_seat_pay = yes
+		set_variable = { global.pk_current_bet = pk_t_new_bet }
+
+		set_temp_variable = { pk_t_seat = pk_bb_seat }
+		set_temp_variable = { pk_t_amt = 40 }
+		set_temp_variable = { pk_t_act = 2 } # BB
+		pk_seat_pay = yes
+		if = {
+			limit = { check_variable = { pk_t_new_bet > global.pk_current_bet } }
+			set_variable = { global.pk_current_bet = pk_t_new_bet }
+		}
+
+		set_variable = { global.pk_phase = 1 } # Preflop!
+
+		# First to act preflop is seat clockwise after BB
+		set_temp_variable = { pk_from_seat = pk_bb_seat }
+		pk_find_next_to_act = yes
+		if = {
+			limit = { check_variable = { pk_found_seat > 0 } }
+			set_variable = { global.pk_turn_seat = pk_found_seat }
+			pk_after_turn_assigned = yes
+		}
+		else = {
+			pk_advance_street = yes
+		}
+	}
+}
+
+#################################################################
+# BETTING ACTIONS (EXECUTED FOR global.pk_turn_seat)
+#################################################################
+
+pk_exec_fold = {
+	if = {
+		limit = {
+			check_variable = { global.pk_phase > 0 }
+			check_variable = { global.pk_phase < 5 }
+			check_variable = { global.pk_turn_seat > 0 }
+		}
+		set_temp_variable = { pk_t_seat = global.pk_turn_seat }
+		pk_mark_seat_folded = yes
+		pk_advance_turn_or_street = yes
+	}
+}
+
+pk_exec_check_call = {
+	if = {
+		limit = {
+			check_variable = { global.pk_phase > 0 }
+			check_variable = { global.pk_phase < 5 }
+			check_variable = { global.pk_turn_seat > 0 }
+		}
+		set_temp_variable = { pk_t_seat = global.pk_turn_seat }
+		pk_read_seat = yes
+		set_temp_variable = { pk_need = global.pk_current_bet }
+		subtract_from_temp_variable = { pk_need = t_bet }
+
+		if = {
+			limit = { check_variable = { pk_need > 0 } }
+			set_temp_variable = { pk_t_amt = pk_need }
+			set_temp_variable = { pk_t_act = 4 } # CALL
+			pk_seat_pay = yes
+		}
+		else = {
+			# CHECK
+			if = { limit = { check_variable = { pk_t_seat = 1 } } set_variable = { global.pk_s1_action = 3 } }
+			else_if = { limit = { check_variable = { pk_t_seat = 2 } } set_variable = { global.pk_s2_action = 3 } }
+			else_if = { limit = { check_variable = { pk_t_seat = 3 } } set_variable = { global.pk_s3_action = 3 } }
+			else_if = { limit = { check_variable = { pk_t_seat = 4 } } set_variable = { global.pk_s4_action = 3 } }
+			else_if = { limit = { check_variable = { pk_t_seat = 5 } } set_variable = { global.pk_s5_action = 3 } }
+			else = { set_variable = { global.pk_s6_action = 3 } }
+		}
+
+		pk_mark_seat_acted = yes
+		pk_advance_turn_or_street = yes
+	}
+}
+
+# Raises by temp var pk_raise_inc above global.pk_current_bet
+pk_exec_raise = {
+	if = {
+		limit = {
+			check_variable = { global.pk_phase > 0 }
+			check_variable = { global.pk_phase < 5 }
+			check_variable = { global.pk_turn_seat > 0 }
+		}
+		set_temp_variable = { pk_t_seat = global.pk_turn_seat }
+		pk_read_seat = yes
+		set_temp_variable = { pk_target = global.pk_current_bet }
+		add_to_temp_variable = { pk_target = pk_raise_inc }
+		set_temp_variable = { pk_t_amt = pk_target }
+		subtract_from_temp_variable = { pk_t_amt = t_bet }
+		set_temp_variable = { pk_t_act = 5 } # RAISE
+		pk_seat_pay = yes
+
+		if = {
+			limit = { check_variable = { pk_t_new_bet > global.pk_current_bet } }
+			set_variable = { global.pk_current_bet = pk_t_new_bet }
+			pk_clear_all_acted = yes
+		}
+		pk_mark_seat_acted = yes
+		pk_advance_turn_or_street = yes
+	}
+}
+
+pk_exec_allin = {
+	if = {
+		limit = {
+			check_variable = { global.pk_phase > 0 }
+			check_variable = { global.pk_phase < 5 }
+			check_variable = { global.pk_turn_seat > 0 }
+		}
+		set_temp_variable = { pk_t_seat = global.pk_turn_seat }
+		pk_read_seat = yes
+		set_temp_variable = { pk_t_amt = t_stack }
+		set_temp_variable = { pk_t_act = 6 } # ALL-IN
+		pk_seat_pay = yes
+
+		if = {
+			limit = { check_variable = { pk_t_new_bet > global.pk_current_bet } }
+			set_variable = { global.pk_current_bet = pk_t_new_bet }
+			pk_clear_all_acted = yes
+		}
+		pk_mark_seat_acted = yes
+		pk_advance_turn_or_street = yes
+	}
+}
+
+#################################################################
+# TURN & STREET PROGRESSION
+#################################################################
+
+pk_advance_turn_or_street = {
+	# Count surviving seats & non-allin seats
+	set_temp_variable = { pk_alive = 0 }
+	set_temp_variable = { pk_sole = 0 }
+	if = { limit = { check_variable = { global.pk_s1_in_hand = 1 } } add_to_temp_variable = { pk_alive = 1 } set_temp_variable = { pk_sole = 1 } }
+	if = { limit = { check_variable = { global.pk_s2_in_hand = 1 } } add_to_temp_variable = { pk_alive = 1 } set_temp_variable = { pk_sole = 2 } }
+	if = { limit = { check_variable = { global.pk_s3_in_hand = 1 } } add_to_temp_variable = { pk_alive = 1 } set_temp_variable = { pk_sole = 3 } }
+	if = { limit = { check_variable = { global.pk_s4_in_hand = 1 } } add_to_temp_variable = { pk_alive = 1 } set_temp_variable = { pk_sole = 4 } }
+	if = { limit = { check_variable = { global.pk_s5_in_hand = 1 } } add_to_temp_variable = { pk_alive = 1 } set_temp_variable = { pk_sole = 5 } }
+	if = { limit = { check_variable = { global.pk_s6_in_hand = 1 } } add_to_temp_variable = { pk_alive = 1 } set_temp_variable = { pk_sole = 6 } }
+
+	if = {
+		limit = { check_variable = { pk_alive = 1 } }
+		# Everyone else folded -> sole survivor wins pot immediately!
+		set_variable = { global.pk_last_pot_won = global.pk_pot }
+		set_variable = { global.pk_winner_seat = pk_sole }
+		set_variable = { global.pk_winner_count = 1 }
+		set_variable = { global.pk_fold_win = 1 }
+
+		if = { limit = { check_variable = { pk_sole = 1 } } add_to_variable = { global.pk_s1_stack = global.pk_pot } set_variable = { global.pk_s1_won = 1 } set_variable = { global.pk_s1_action = 8 } }
+		else_if = { limit = { check_variable = { pk_sole = 2 } } add_to_variable = { global.pk_s2_stack = global.pk_pot } set_variable = { global.pk_s2_won = 1 } set_variable = { global.pk_s2_action = 8 } }
+		else_if = { limit = { check_variable = { pk_sole = 3 } } add_to_variable = { global.pk_s3_stack = global.pk_pot } set_variable = { global.pk_s3_won = 1 } set_variable = { global.pk_s3_action = 8 } }
+		else_if = { limit = { check_variable = { pk_sole = 4 } } add_to_variable = { global.pk_s4_stack = global.pk_pot } set_variable = { global.pk_s4_won = 1 } set_variable = { global.pk_s4_action = 8 } }
+		else_if = { limit = { check_variable = { pk_sole = 5 } } add_to_variable = { global.pk_s5_stack = global.pk_pot } set_variable = { global.pk_s5_won = 1 } set_variable = { global.pk_s5_action = 8 } }
+		else = { add_to_variable = { global.pk_s6_stack = global.pk_pot } set_variable = { global.pk_s6_won = 1 } set_variable = { global.pk_s6_action = 8 } }
+
+		set_variable = { global.pk_pot = 0 }
+		set_variable = { global.pk_current_bet = 0 }
+		set_variable = { global.pk_turn_seat = 0 }
+		set_variable = { global.pk_turn_is_bot = 0 }
+		set_variable = { global.pk_runout_active = 0 }
+		set_variable = { global.pk_phase = 5 }
+		pk_recount_seats = yes
+	}
+	else = {
+		set_temp_variable = { pk_from_seat = global.pk_turn_seat }
+		pk_find_next_to_act = yes
+		if = {
+			limit = { check_variable = { pk_found_seat > 0 } }
+			set_variable = { global.pk_turn_seat = pk_found_seat }
+			pk_after_turn_assigned = yes
+		}
+		else = {
+			pk_advance_street = yes
+		}
+	}
+}
+
+pk_advance_street = {
+	# Clear street bets & acted flags
+	set_variable = { global.pk_current_bet = 0 }
+	set_variable = { global.pk_s1_bet = 0 } set_variable = { global.pk_s1_acted = 0 }
+	set_variable = { global.pk_s2_bet = 0 } set_variable = { global.pk_s2_acted = 0 }
+	set_variable = { global.pk_s3_bet = 0 } set_variable = { global.pk_s3_acted = 0 }
+	set_variable = { global.pk_s4_bet = 0 } set_variable = { global.pk_s4_acted = 0 }
+	set_variable = { global.pk_s5_bet = 0 } set_variable = { global.pk_s5_acted = 0 }
+	set_variable = { global.pk_s6_bet = 0 } set_variable = { global.pk_s6_acted = 0 }
+
+	# Clear non-fold / non-allin action badges for fresh street
+	if = { limit = { check_variable = { global.pk_s1_action < 6 } } set_variable = { global.pk_s1_action = 0 } }
+	if = { limit = { check_variable = { global.pk_s2_action < 6 } } set_variable = { global.pk_s2_action = 0 } }
+	if = { limit = { check_variable = { global.pk_s3_action < 6 } } set_variable = { global.pk_s3_action = 0 } }
+	if = { limit = { check_variable = { global.pk_s4_action < 6 } } set_variable = { global.pk_s4_action = 0 } }
+	if = { limit = { check_variable = { global.pk_s5_action < 6 } } set_variable = { global.pk_s5_action = 0 } }
+	if = { limit = { check_variable = { global.pk_s6_action < 6 } } set_variable = { global.pk_s6_action = 0 } }
+
+	if = {
+		limit = { check_variable = { global.pk_phase < 4 } }
+		add_to_variable = { global.pk_phase = 1 } # Flop (2) -> Turn (3) -> River (4)
+
+		# Count players still able to bet (not all-in)
+		set_temp_variable = { pk_can_bet = 0 }
+		if = { limit = { check_variable = { global.pk_s1_in_hand = 1 } check_variable = { global.pk_s1_allin = 0 } } add_to_temp_variable = { pk_can_bet = 1 } }
+		if = { limit = { check_variable = { global.pk_s2_in_hand = 1 } check_variable = { global.pk_s2_allin = 0 } } add_to_temp_variable = { pk_can_bet = 1 } }
+		if = { limit = { check_variable = { global.pk_s3_in_hand = 1 } check_variable = { global.pk_s3_allin = 0 } } add_to_temp_variable = { pk_can_bet = 1 } }
+		if = { limit = { check_variable = { global.pk_s4_in_hand = 1 } check_variable = { global.pk_s4_allin = 0 } } add_to_temp_variable = { pk_can_bet = 1 } }
+		if = { limit = { check_variable = { global.pk_s5_in_hand = 1 } check_variable = { global.pk_s5_allin = 0 } } add_to_temp_variable = { pk_can_bet = 1 } }
+		if = { limit = { check_variable = { global.pk_s6_in_hand = 1 } check_variable = { global.pk_s6_allin = 0 } } add_to_temp_variable = { pk_can_bet = 1 } }
+
+		if = {
+			limit = { check_variable = { pk_can_bet < 2 } }
+			# Suspenseful All-In Runout!
+			set_variable = { global.pk_runout_active = 1 }
+			set_variable = { global.pk_turn_seat = 0 }
+			set_variable = { global.pk_turn_is_bot = 0 }
+			pk_schedule_auto_step = yes
+		}
+		else = {
+			set_variable = { global.pk_runout_active = 0 }
+			set_temp_variable = { pk_from_seat = global.pk_dealer_seat }
+			set_temp_variable = { pk_need_act = 1 }
+			pk_find_next_in_hand = yes
+			set_variable = { global.pk_turn_seat = pk_found_seat }
+			pk_after_turn_assigned = yes
+		}
+	}
+	else = {
+		pk_do_showdown = yes
+	}
+}
+
+#################################################################
+# SHOWDOWN & SPLIT-POT SETTLEMENT
+#################################################################
+
+pk_do_showdown = {
+	set_temp_variable = { pk_best_tier = -1 }
+	set_temp_variable = { pk_best_tb = -1 }
+
+	# Evaluate all surviving seats
+	if = {
+		limit = { check_variable = { global.pk_s1_in_hand = 1 } }
+		set_temp_variable = { pk_ec1 = global.pk_s1_c1 } set_temp_variable = { pk_ec2 = global.pk_s1_c2 }
+		set_temp_variable = { pk_ec3 = global.pk_comm_1 } set_temp_variable = { pk_ec4 = global.pk_comm_2 }
+		set_temp_variable = { pk_ec5 = global.pk_comm_3 } set_temp_variable = { pk_ec6 = global.pk_comm_4 } set_temp_variable = { pk_ec7 = global.pk_comm_5 }
+		pk_eval_7cards = yes
+		set_variable = { global.pk_s1_tier = pk_eval_tier } set_variable = { global.pk_s1_tb = pk_eval_tb }
+		if = { limit = { OR = { check_variable = { pk_eval_tier > pk_best_tier } AND = { check_variable = { pk_eval_tier = pk_best_tier } check_variable = { pk_eval_tb > pk_best_tb } } } } set_temp_variable = { pk_best_tier = pk_eval_tier } set_temp_variable = { pk_best_tb = pk_eval_tb } }
+	}
+	if = {
+		limit = { check_variable = { global.pk_s2_in_hand = 1 } }
+		set_temp_variable = { pk_ec1 = global.pk_s2_c1 } set_temp_variable = { pk_ec2 = global.pk_s2_c2 }
+		set_temp_variable = { pk_ec3 = global.pk_comm_1 } set_temp_variable = { pk_ec4 = global.pk_comm_2 }
+		set_temp_variable = { pk_ec5 = global.pk_comm_3 } set_temp_variable = { pk_ec6 = global.pk_comm_4 } set_temp_variable = { pk_ec7 = global.pk_comm_5 }
+		pk_eval_7cards = yes
+		set_variable = { global.pk_s2_tier = pk_eval_tier } set_variable = { global.pk_s2_tb = pk_eval_tb }
+		if = { limit = { OR = { check_variable = { pk_eval_tier > pk_best_tier } AND = { check_variable = { pk_eval_tier = pk_best_tier } check_variable = { pk_eval_tb > pk_best_tb } } } } set_temp_variable = { pk_best_tier = pk_eval_tier } set_temp_variable = { pk_best_tb = pk_eval_tb } }
+	}
+	if = {
+		limit = { check_variable = { global.pk_s3_in_hand = 1 } }
+		set_temp_variable = { pk_ec1 = global.pk_s3_c1 } set_temp_variable = { pk_ec2 = global.pk_s3_c2 }
+		set_temp_variable = { pk_ec3 = global.pk_comm_1 } set_temp_variable = { pk_ec4 = global.pk_comm_2 }
+		set_temp_variable = { pk_ec5 = global.pk_comm_3 } set_temp_variable = { pk_ec6 = global.pk_comm_4 } set_temp_variable = { pk_ec7 = global.pk_comm_5 }
+		pk_eval_7cards = yes
+		set_variable = { global.pk_s3_tier = pk_eval_tier } set_variable = { global.pk_s3_tb = pk_eval_tb }
+		if = { limit = { OR = { check_variable = { pk_eval_tier > pk_best_tier } AND = { check_variable = { pk_eval_tier = pk_best_tier } check_variable = { pk_eval_tb > pk_best_tb } } } } set_temp_variable = { pk_best_tier = pk_eval_tier } set_temp_variable = { pk_best_tb = pk_eval_tb } }
+	}
+	if = {
+		limit = { check_variable = { global.pk_s4_in_hand = 1 } }
+		set_temp_variable = { pk_ec1 = global.pk_s4_c1 } set_temp_variable = { pk_ec2 = global.pk_s4_c2 }
+		set_temp_variable = { pk_ec3 = global.pk_comm_1 } set_temp_variable = { pk_ec4 = global.pk_comm_2 }
+		set_temp_variable = { pk_ec5 = global.pk_comm_3 } set_temp_variable = { pk_ec6 = global.pk_comm_4 } set_temp_variable = { pk_ec7 = global.pk_comm_5 }
+		pk_eval_7cards = yes
+		set_variable = { global.pk_s4_tier = pk_eval_tier } set_variable = { global.pk_s4_tb = pk_eval_tb }
+		if = { limit = { OR = { check_variable = { pk_eval_tier > pk_best_tier } AND = { check_variable = { pk_eval_tier = pk_best_tier } check_variable = { pk_eval_tb > pk_best_tb } } } } set_temp_variable = { pk_best_tier = pk_eval_tier } set_temp_variable = { pk_best_tb = pk_eval_tb } }
+	}
+	if = {
+		limit = { check_variable = { global.pk_s5_in_hand = 1 } }
+		set_temp_variable = { pk_ec1 = global.pk_s5_c1 } set_temp_variable = { pk_ec2 = global.pk_s5_c2 }
+		set_temp_variable = { pk_ec3 = global.pk_comm_1 } set_temp_variable = { pk_ec4 = global.pk_comm_2 }
+		set_temp_variable = { pk_ec5 = global.pk_comm_3 } set_temp_variable = { pk_ec6 = global.pk_comm_4 } set_temp_variable = { pk_ec7 = global.pk_comm_5 }
+		pk_eval_7cards = yes
+		set_variable = { global.pk_s5_tier = pk_eval_tier } set_variable = { global.pk_s5_tb = pk_eval_tb }
+		if = { limit = { OR = { check_variable = { pk_eval_tier > pk_best_tier } AND = { check_variable = { pk_eval_tier = pk_best_tier } check_variable = { pk_eval_tb > pk_best_tb } } } } set_temp_variable = { pk_best_tier = pk_eval_tier } set_temp_variable = { pk_best_tb = pk_eval_tb } }
+	}
+	if = {
+		limit = { check_variable = { global.pk_s6_in_hand = 1 } }
+		set_temp_variable = { pk_ec1 = global.pk_s6_c1 } set_temp_variable = { pk_ec2 = global.pk_s6_c2 }
+		set_temp_variable = { pk_ec3 = global.pk_comm_1 } set_temp_variable = { pk_ec4 = global.pk_comm_2 }
+		set_temp_variable = { pk_ec5 = global.pk_comm_3 } set_temp_variable = { pk_ec6 = global.pk_comm_4 } set_temp_variable = { pk_ec7 = global.pk_comm_5 }
+		pk_eval_7cards = yes
+		set_variable = { global.pk_s6_tier = pk_eval_tier } set_variable = { global.pk_s6_tb = pk_eval_tb }
+		if = { limit = { OR = { check_variable = { pk_eval_tier > pk_best_tier } AND = { check_variable = { pk_eval_tier = pk_best_tier } check_variable = { pk_eval_tb > pk_best_tb } } } } set_temp_variable = { pk_best_tier = pk_eval_tier } set_temp_variable = { pk_best_tb = pk_eval_tb } }
+	}
+
+	# Count winners (exact tie = Split Pot!)
+	set_variable = { global.pk_winner_count = 0 }
+	set_variable = { global.pk_winner_seat = 0 }
+	set_variable = { global.pk_winner_tier = pk_best_tier }
+	set_variable = { global.pk_winner_tb = pk_best_tb }
+
+	if = { limit = { check_variable = { global.pk_s1_in_hand = 1 } check_variable = { global.pk_s1_tier = pk_best_tier } check_variable = { global.pk_s1_tb = pk_best_tb } } set_variable = { global.pk_s1_won = 1 } set_variable = { global.pk_s1_action = 8 } add_to_variable = { global.pk_winner_count = 1 } if = { limit = { check_variable = { global.pk_winner_seat = 0 } } set_variable = { global.pk_winner_seat = 1 } } }
+	if = { limit = { check_variable = { global.pk_s2_in_hand = 1 } check_variable = { global.pk_s2_tier = pk_best_tier } check_variable = { global.pk_s2_tb = pk_best_tb } } set_variable = { global.pk_s2_won = 1 } set_variable = { global.pk_s2_action = 8 } add_to_variable = { global.pk_winner_count = 1 } if = { limit = { check_variable = { global.pk_winner_seat = 0 } } set_variable = { global.pk_winner_seat = 2 } } }
+	if = { limit = { check_variable = { global.pk_s3_in_hand = 1 } check_variable = { global.pk_s3_tier = pk_best_tier } check_variable = { global.pk_s3_tb = pk_best_tb } } set_variable = { global.pk_s3_won = 1 } set_variable = { global.pk_s3_action = 8 } add_to_variable = { global.pk_winner_count = 1 } if = { limit = { check_variable = { global.pk_winner_seat = 0 } } set_variable = { global.pk_winner_seat = 3 } } }
+	if = { limit = { check_variable = { global.pk_s4_in_hand = 1 } check_variable = { global.pk_s4_tier = pk_best_tier } check_variable = { global.pk_s4_tb = pk_best_tb } } set_variable = { global.pk_s4_won = 1 } set_variable = { global.pk_s4_action = 8 } add_to_variable = { global.pk_winner_count = 1 } if = { limit = { check_variable = { global.pk_winner_seat = 0 } } set_variable = { global.pk_winner_seat = 4 } } }
+	if = { limit = { check_variable = { global.pk_s5_in_hand = 1 } check_variable = { global.pk_s5_tier = pk_best_tier } check_variable = { global.pk_s5_tb = pk_best_tb } } set_variable = { global.pk_s5_won = 1 } set_variable = { global.pk_s5_action = 8 } add_to_variable = { global.pk_winner_count = 1 } if = { limit = { check_variable = { global.pk_winner_seat = 0 } } set_variable = { global.pk_winner_seat = 5 } } }
+	if = { limit = { check_variable = { global.pk_s6_in_hand = 1 } check_variable = { global.pk_s6_tier = pk_best_tier } check_variable = { global.pk_s6_tb = pk_best_tb } } set_variable = { global.pk_s6_won = 1 } set_variable = { global.pk_s6_action = 8 } add_to_variable = { global.pk_winner_count = 1 } if = { limit = { check_variable = { global.pk_winner_seat = 0 } } set_variable = { global.pk_winner_seat = 6 } } }
+
+	# Split pot cleanly (integer shares)
+	set_variable = { global.pk_last_pot_won = global.pk_pot }
+	set_temp_variable = { pk_share = global.pk_pot }
+	if = {
+		limit = { check_variable = { global.pk_winner_count > 1 } }
+		divide_temp_variable = { pk_share = global.pk_winner_count }
+		round_temp_variable = pk_share
+	}
+
+	if = { limit = { check_variable = { global.pk_s1_won = 1 } } add_to_variable = { global.pk_s1_stack = pk_share } }
+	if = { limit = { check_variable = { global.pk_s2_won = 1 } } add_to_variable = { global.pk_s2_stack = pk_share } }
+	if = { limit = { check_variable = { global.pk_s3_won = 1 } } add_to_variable = { global.pk_s3_stack = pk_share } }
+	if = { limit = { check_variable = { global.pk_s4_won = 1 } } add_to_variable = { global.pk_s4_stack = pk_share } }
+	if = { limit = { check_variable = { global.pk_s5_won = 1 } } add_to_variable = { global.pk_s5_stack = pk_share } }
+	if = { limit = { check_variable = { global.pk_s6_won = 1 } } add_to_variable = { global.pk_s6_stack = pk_share } }
+
+	set_variable = { global.pk_pot = 0 }
+	set_variable = { global.pk_turn_seat = 0 }
+	set_variable = { global.pk_turn_is_bot = 0 }
+	set_variable = { global.pk_runout_active = 0 }
+	set_variable = { global.pk_phase = 5 }
+	pk_recount_seats = yes
+}
+
+#################################################################
+# AUTO STEP ADVANCE (BOT THINKING + ALL-IN STREET RUNOUT)
+#################################################################
+
+pk_auto_step_advance = {
+	if = {
+		limit = {
+			check_variable = { global.pk_phase > 0 }
+			check_variable = { global.pk_phase < 5 }
+		}
+		if = {
+			limit = { check_variable = { global.pk_runout_active = 1 } }
+			pk_advance_street = yes
+		}
+		else_if = {
+			limit = { check_variable = { global.pk_turn_is_bot = 1 } }
+			pk_bot_take_turn = yes
+		}
+	}
+}
+
+pk_bot_take_turn = {
+	if = {
+		limit = {
+			check_variable = { global.pk_phase > 0 }
+			check_variable = { global.pk_phase < 5 }
+			check_variable = { global.pk_turn_is_bot = 1 }
+			check_variable = { global.pk_turn_seat > 0 }
+		}
+		set_temp_variable = { pk_t_seat = global.pk_turn_seat }
+		pk_read_seat = yes
+
+		set_temp_variable = { pk_to_call = global.pk_current_bet }
+		subtract_from_temp_variable = { pk_to_call = t_bet }
+		if = { limit = { check_variable = { pk_to_call < 0 } } set_temp_variable = { pk_to_call = 0 } }
+
+		# Random roll 0..99
+		pk_advance_rng = yes
+		set_temp_variable = { pk_roll = global.pk_rng_seed }
+		divide_temp_variable = { pk_roll = 16 }
+		round_temp_variable = pk_roll
+		while_loop_effect = {
+			limit = { NOT = { check_variable = { pk_roll < 100 } } }
+			subtract_from_temp_variable = { pk_roll = 100 }
+		}
+
+		# Evaluate bot hand strength (0..100)
+		set_temp_variable = { pk_str = 30 }
+		if = {
+			limit = { check_variable = { global.pk_phase = 1 } }
+			# Preflop evaluation
+			set_temp_variable = { pk_ec = t_c1 } pk_eval_decode_card = yes
+			set_temp_variable = { pk_r1 = pk_dr } set_temp_variable = { pk_su1 = pk_ds }
+			set_temp_variable = { pk_ec = t_c2 } pk_eval_decode_card = yes
+			set_temp_variable = { pk_r2 = pk_dr } set_temp_variable = { pk_su2 = pk_ds }
+
+			if = {
+				limit = { check_variable = { pk_r1 = pk_r2 } }
+				set_temp_variable = { pk_str = 58 }
+				set_temp_variable = { pk_pb = pk_r1 }
+				multiply_temp_variable = { pk_pb = 3 }
+				add_to_temp_variable = { pk_str = pk_pb }
+			}
+			else = {
+				set_temp_variable = { pk_str = pk_r1 }
+				add_to_temp_variable = { pk_str = pk_r2 }
+				multiply_temp_variable = { pk_str = 2 }
+				if = { limit = { check_variable = { pk_su1 = pk_su2 } } add_to_temp_variable = { pk_str = 10 } }
+				if = { limit = { OR = { check_variable = { pk_r1 = 14 } check_variable = { pk_r2 = 14 } } } add_to_temp_variable = { pk_str = 12 } }
+			}
+		}
+		else = {
+			# Postflop: evaluate visible board cards + hole cards
+			set_temp_variable = { pk_ec1 = t_c1 }
+			set_temp_variable = { pk_ec2 = t_c2 }
+			set_temp_variable = { pk_ec3 = global.pk_comm_1 }
+			set_temp_variable = { pk_ec4 = global.pk_comm_2 }
+			set_temp_variable = { pk_ec5 = global.pk_comm_3 }
+			set_temp_variable = { pk_ec6 = 0 }
+			set_temp_variable = { pk_ec7 = 0 }
+			if = { limit = { check_variable = { global.pk_phase > 2 } } set_temp_variable = { pk_ec6 = global.pk_comm_4 } }
+			if = { limit = { check_variable = { global.pk_phase > 3 } } set_temp_variable = { pk_ec7 = global.pk_comm_5 } }
+			pk_eval_7cards = yes
+
+			if = { limit = { check_variable = { pk_eval_tier > 2 } } set_temp_variable = { pk_str = 94 } }
+			else_if = { limit = { check_variable = { pk_eval_tier = 2 } } set_temp_variable = { pk_str = 80 } }
+			else_if = { limit = { check_variable = { pk_eval_tier = 1 } } set_temp_variable = { pk_str = 58 } }
+			else = { set_temp_variable = { pk_str = 24 } }
+		}
+
+		# Choose Bot action
+		if = {
+			limit = { check_variable = { pk_to_call = 0 } }
+			if = {
+				limit = { check_variable = { pk_str > 84 } check_variable = { pk_roll < 65 } check_variable = { t_stack > 100 } }
+				set_temp_variable = { pk_raise_inc = 100 }
+				pk_exec_raise = yes
+			}
+			else_if = {
+				limit = { check_variable = { pk_str > 66 } check_variable = { pk_roll < 55 } check_variable = { t_stack > 40 } }
+				set_temp_variable = { pk_raise_inc = 40 }
+				pk_exec_raise = yes
+			}
+			else_if = {
+				limit = { check_variable = { pk_roll < 12 } check_variable = { t_stack > 40 } }
+				# Occasional bluff
+				set_temp_variable = { pk_raise_inc = 40 }
+				pk_exec_raise = yes
+			}
+			else = {
+				pk_exec_check_call = yes
+			}
+		}
+		else = {
+			if = {
+				limit = {
+					check_variable = { pk_str > 82 }
+					check_variable = { pk_roll < 42 }
+					check_variable = { global.pk_current_bet < 320 }
+					check_variable = { t_stack > pk_to_call }
+				}
+				set_temp_variable = { pk_raise_inc = 80 }
+				pk_exec_raise = yes
+			}
+			else_if = {
+				limit = {
+					OR = {
+						check_variable = { pk_str > 52 }
+						AND = { check_variable = { pk_to_call < 45 } check_variable = { pk_str > 30 } }
+						AND = { check_variable = { pk_to_call < 105 } check_variable = { pk_roll < 24 } }
+					}
+				}
+				pk_exec_check_call = yes
+			}
+			else = {
+				pk_exec_fold = yes
+			}
+		}
+	}
+}

@@ -1,0 +1,209 @@
+defined_text = {
+	name = BJ_GetDealerScore
+	text = {
+		trigger = {
+			check_variable = { bj_d_count = 0 }
+		}
+		localization_key = BJ_SCORE_DASH
+	}
+	text = {
+		trigger = {
+			check_variable = { bj_dealer_revealed = 0 }
+		}
+		localization_key = BJ_DEALER_UP_SCORE
+	}
+	text = {
+		trigger = {
+			check_variable = { bj_d_score > 21 }
+		}
+		localization_key = BJ_DEALER_BUST_SCORE
+	}
+	text = {
+		localization_key = BJ_DEALER_FULL_SCORE
+	}
+}
+
+defined_text = {
+	name = BJ_GetPlayerScore
+	text = {
+		trigger = {
+			check_variable = { bj_p_count = 0 }
+		}
+		localization_key = BJ_SCORE_DASH
+	}
+	text = {
+		trigger = {
+			check_variable = { bj_p_score > 21 }
+		}
+		localization_key = BJ_PLAYER_BUST_SCORE
+	}
+	text = {
+		trigger = {
+			check_variable = { bj_p_score = 21 }
+		}
+		localization_key = BJ_PLAYER_21_SCORE
+	}
+	text = {
+		localization_key = BJ_PLAYER_SCORE
+	}
+}
+
+defined_text = {
+	name = BJ_GetSplitScore1
+	text = {
+		trigger = {
+			check_variable = { bj_p_score > 21 }
+		}
+		localization_key = BJ_SPLIT_H1_BUST
+	}
+	text = {
+		trigger = {
+			check_variable = { bj_phase = 1 }
+			check_variable = { bj_active_hand = 1 }
+		}
+		localization_key = BJ_SPLIT_H1_ACTIVE
+	}
+	text = {
+		trigger = {
+			check_variable = { bj_p_score = 21 }
+		}
+		localization_key = BJ_SPLIT_H1_21
+	}
+	text = {
+		localization_key = BJ_SPLIT_H1_NORMAL
+	}
+}
+
+defined_text = {
+	name = BJ_GetSplitScore2
+	text = {
+		trigger = {
+			check_variable = { bj_p2_score > 21 }
+		}
+		localization_key = BJ_SPLIT_H2_BUST
+	}
+	text = {
+		trigger = {
+			check_variable = { bj_phase = 1 }
+			check_variable = { bj_active_hand = 2 }
+		}
+		localization_key = BJ_SPLIT_H2_ACTIVE
+	}
+	text = {
+		trigger = {
+			check_variable = { bj_p2_score = 21 }
+		}
+		localization_key = BJ_SPLIT_H2_21
+	}
+	text = {
+		localization_key = BJ_SPLIT_H2_NORMAL
+	}
+}
+
+defined_text = {
+	name = BJ_GetStatusBanner
+	text = {
+		trigger = { check_variable = { bj_result = 1 } }
+		localization_key = BJ_BANNER_BLACKJACK
+	}
+	text = {
+		trigger = { check_variable = { bj_result = 2 } }
+		localization_key = BJ_BANNER_WIN
+	}
+	text = {
+		trigger = { check_variable = { bj_result = 3 } }
+		localization_key = BJ_BANNER_PUSH
+	}
+	text = {
+		trigger = { check_variable = { bj_result = 4 } }
+		localization_key = BJ_BANNER_BUST
+	}
+	text = {
+		trigger = { check_variable = { bj_result = 5 } }
+		localization_key = BJ_BANNER_DEALER_WIN
+	}
+	text = {
+		trigger = { check_variable = { bj_result = 6 } }
+		localization_key = BJ_BANNER_OUT_OF_CREDITS
+	}
+	text = {
+		trigger = { check_variable = { bj_result = 8 } }
+		localization_key = BJ_BANNER_DEALER_REVEAL
+	}
+	text = {
+		trigger = { check_variable = { bj_result = 9 } }
+		localization_key = BJ_BANNER_DEALER_DRAWING
+	}
+	text = {
+		trigger = { check_variable = { bj_result = 10 } }
+		localization_key = BJ_BANNER_SPLIT_WIN
+	}
+	text = {
+		trigger = { check_variable = { bj_result = 11 } }
+		localization_key = BJ_BANNER_SPLIT_EVEN
+	}
+	text = {
+		trigger = { check_variable = { bj_result = 12 } }
+		localization_key = BJ_BANNER_SPLIT_LOSS
+	}
+	text = {
+		trigger = {
+			check_variable = { bj_result = 7 }
+			check_variable = { bj_split_active = 1 }
+			check_variable = { bj_active_hand = 1 }
+		}
+		localization_key = BJ_BANNER_SPLIT_TURN_1
+	}
+	text = {
+		trigger = {
+			check_variable = { bj_result = 7 }
+			check_variable = { bj_split_active = 1 }
+			check_variable = { bj_active_hand = 2 }
+		}
+		localization_key = BJ_BANNER_SPLIT_TURN_2
+	}
+	text = {
+		trigger = { check_variable = { bj_result = 7 } }
+		localization_key = BJ_BANNER_YOUR_TURN
+	}
+	text = {
+		trigger = {
+			check_variable = { bj_credits < 10 }
+			check_variable = { bj_bet = 0 }
+		}
+		localization_key = BJ_BANNER_OUT_OF_CREDITS
+	}
+	text = {
+		trigger = { check_variable = { bj_bet > 0 } }
+		localization_key = BJ_BANNER_READY_DEAL
+	}
+	text = {
+		localization_key = BJ_BANNER_PLACE_BET
+	}
+}
+
+defined_text = {
+	name = BJ_GetBetDisplay
+	text = {
+		trigger = { check_variable = { bj_phase = 2 } }
+		localization_key = BJ_LAST_BET_LABEL
+	}
+	text = {
+		trigger = { check_variable = { bj_split_active = 1 } }
+		localization_key = BJ_SPLIT_BET_LABEL
+	}
+	text = {
+		localization_key = BJ_CURRENT_BET_LABEL
+	}
+}
+
+defined_text = {
+	name = BJ_GetDealerNextBtn
+	text = {
+		trigger = { check_variable = { bj_dealer_revealed = 0 } }
+		localization_key = BJ_BTN_DEALER_FLIP
+	}
+	text = {
+		localization_key = BJ_BTN_DEALER_DRAW
+	}
+}
