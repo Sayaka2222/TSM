@@ -1,0 +1,137 @@
+# ==========================================================================================
+# TSM SMALL GAME (MAJOR ONLY & NO ASIA) ANNEXATION SPECIAL FORCES CAP SCALING
+# - HUN annexing ROM: 2.0x effective SF cap (small_game_sf_multiplier = 1.0)
+# - RAJ annexing AST: 2.0x effective SF cap (small_game_sf_multiplier = 1.0)
+# - JAP annexing MAN or SIA: 2.0x effective SF cap (small_game_sf_multiplier = 1.0)
+# - JAP annexing both MAN and SIA: 2.5x effective SF cap (small_game_sf_multiplier = 1.5)
+# ==========================================================================================
+
+tsm_update_small_game_sf_cap = {
+	if = {
+		limit = {
+			check_variable = { small_game_sf_multiplier > 0 }
+		}
+		if = {
+			limit = {
+				NOT = { has_dynamic_modifier = { modifier = small_game_annexed_sf_cap } }
+			}
+			set_variable = { small_game_sf_min_bonus = 0 }
+			set_variable = { small_game_sf_cap_bonus = 0 }
+			set_variable = { small_game_sf_flat_bonus = 0 }
+			add_dynamic_modifier = { modifier = small_game_annexed_sf_cap }
+			force_update_dynamic_modifier = yes
+		}
+
+		# Base minimum SF cap = 112 (SPECIAL_FORCES_CAP_MIN) + all other special_forces_min modifiers
+		set_temp_variable = { sf_base_min = modifier@special_forces_min }
+		subtract_from_temp_variable = { sf_base_min = small_game_sf_min_bonus }
+		add_to_temp_variable = { sf_base_min = 112 }
+		if = {
+			limit = { check_variable = { sf_base_min < 112 } }
+			set_temp_variable = { sf_base_min = 112 }
+		}
+		set_variable = { small_game_sf_min_bonus = sf_base_min }
+		multiply_variable = { small_game_sf_min_bonus = small_game_sf_multiplier }
+
+		# Base battalion ratio SF cap = 0.05 (SPECIAL_FORCES_CAP_BASE) + all other special_forces_cap modifiers
+		set_temp_variable = { sf_base_cap = modifier@special_forces_cap }
+		subtract_from_temp_variable = { sf_base_cap = small_game_sf_cap_bonus }
+		add_to_temp_variable = { sf_base_cap = 0.05 }
+		if = {
+			limit = { check_variable = { sf_base_cap < 0.05 } }
+			set_temp_variable = { sf_base_cap = 0.05 }
+		}
+		set_variable = { small_game_sf_cap_bonus = sf_base_cap }
+		multiply_variable = { small_game_sf_cap_bonus = small_game_sf_multiplier }
+
+		# Base flat SF cap = all other special_forces_cap_flat modifiers (e.g. JAP_expand_the_snlf)
+		set_temp_variable = { sf_base_flat = modifier@special_forces_cap_flat }
+		subtract_from_temp_variable = { sf_base_flat = small_game_sf_flat_bonus }
+		if = {
+			limit = { check_variable = { sf_base_flat < 0 } }
+			set_temp_variable = { sf_base_flat = 0 }
+		}
+		set_variable = { small_game_sf_flat_bonus = sf_base_flat }
+		multiply_variable = { small_game_sf_flat_bonus = small_game_sf_multiplier }
+
+		force_update_dynamic_modifier = yes
+	}
+}
+
+# Scope = annexing country; requires temp variable `annexed_tag` set to annexed country's `.id`
+tsm_handle_small_game_sf_on_annex = {
+	if = {
+		limit = {
+			has_global_flag = small_game_scenario
+		}
+		if = {
+			limit = {
+				original_tag = HUN
+				var:annexed_tag = { original_tag = ROM }
+			}
+			set_country_flag = small_game_annexed_rom
+			set_variable = { small_game_sf_multiplier = 1.0 }
+			if = {
+				limit = { NOT = { has_global_flag = small_game_startup_in_progress } }
+				tsm_update_small_game_sf_cap = yes
+			}
+		}
+		else_if = {
+			limit = {
+				original_tag = ROM
+				var:annexed_tag = { original_tag = HUN }
+			}
+			set_country_flag = small_game_annexed_hun
+			set_variable = { small_game_sf_multiplier = 1.0 }
+			if = {
+				limit = { NOT = { has_global_flag = small_game_startup_in_progress } }
+				tsm_update_small_game_sf_cap = yes
+			}
+		}
+		else_if = {
+			limit = {
+				original_tag = RAJ
+				var:annexed_tag = { original_tag = AST }
+			}
+			set_country_flag = small_game_annexed_ast
+			set_variable = { small_game_sf_multiplier = 1.0 }
+			if = {
+				limit = { NOT = { has_global_flag = small_game_startup_in_progress } }
+				tsm_update_small_game_sf_cap = yes
+			}
+		}
+		else_if = {
+			limit = {
+				original_tag = JAP
+				var:annexed_tag = {
+					OR = {
+						original_tag = MAN
+						original_tag = SIA
+					}
+				}
+			}
+			if = {
+				limit = { var:annexed_tag = { original_tag = MAN } }
+				set_country_flag = small_game_annexed_man
+			}
+			if = {
+				limit = { var:annexed_tag = { original_tag = SIA } }
+				set_country_flag = small_game_annexed_sia
+			}
+			if = {
+				limit = {
+					has_country_flag = small_game_annexed_man
+					has_country_flag = small_game_annexed_sia
+				}
+				set_variable = { small_game_sf_multiplier = 1.5 }
+			}
+			else = {
+				set_variable = { small_game_sf_multiplier = 1.0 }
+			}
+			if = {
+				limit = { NOT = { has_global_flag = small_game_startup_in_progress } }
+				tsm_update_small_game_sf_cap = yes
+			}
+		}
+	}
+}

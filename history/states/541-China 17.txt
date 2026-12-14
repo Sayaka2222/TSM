@@ -29,7 +29,16 @@ state={
  				set_province_controller = 10462
  			}
  		}
- 	}
+		1936.1.2 = {
+			owner = TUR
+			controller = TUR
+			buildings = {
+				infrastructure = 0
+				arms_factory = 0
+				industrial_complex = 0
+			}
+		}
+	}
  	provinces={
  		982 1549 3745 3862 4330 4342 6487 6632 7028 7039 7051 7063 7072 7339 7433 9120 9143 9620 9630 11271 11321
  	}

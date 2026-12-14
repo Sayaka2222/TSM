@@ -3,14 +3,98 @@ on_actions = {
 		effect = {
 			set_temp_variable = { annexed_tag = FROM.id }
 			tsm_transfer_scw_volunteers_on_annex = yes
+			tsm_handle_small_game_sf_on_annex = yes
 		}
 	}
 	on_startup = {
 		effect = {
 			if = {
 				limit = {
+					has_global_flag = no_asia_scenario
+				}
+				# Defensive cleanup in case JAP was registered in fuel_system_manager
+				JAP = {
+					clr_country_flag = fuel_system_enabled
+					remove_from_array = {
+						array = GLOBAL.fuel_system_manager
+						value = JAP.id
+					}
+				}
+				# Prevent rebellions, strip resources/slots, and set population to 1 on all non-core states annexed to TUR
+				TUR = {
+					every_owned_state = {
+						limit = {
+							NOT = { is_core_of = TUR }
+						}
+						add_compliance = 100
+						set_state_category = wasteland
+						add_state_modifier = {
+							modifier = {
+								local_resources = -2.0
+							}
+						}
+						while_loop_effect = {
+							limit = { check_variable = { state_population_k > 1000 } }
+							add_manpower = -1000000
+						}
+						while_loop_effect = {
+							limit = { check_variable = { state_population_k > 100 } }
+							add_manpower = -100000
+						}
+						while_loop_effect = {
+							limit = { check_variable = { state_population_k > 10 } }
+							add_manpower = -10000
+						}
+						while_loop_effect = {
+							limit = { check_variable = { state_population_k > 1 } }
+							add_manpower = -1000
+						}
+						while_loop_effect = {
+							limit = { check_variable = { state_population > 100 } }
+							add_manpower = -100
+						}
+						while_loop_effect = {
+							limit = { check_variable = { state_population > 10 } }
+							add_manpower = -10
+						}
+						while_loop_effect = {
+							limit = { check_variable = { state_population > 1 } }
+							add_manpower = -1
+						}
+					}
+				}
+				# SAF is already annexed & cored by CAN on the 1936.1.2 map; transfer SAF's SCW volunteers to CAN
+				# (will automatically chain-transfer to ENG below if CAN is AI)
+				if = {
+					limit = {
+						country_exists = CAN
+					}
+					if = {
+						limit = {
+							country_exists = SAF
+						}
+						CAN = {
+							annex_country = { target = SAF transfer_troops = yes }
+							every_state = {
+								limit = {
+									is_core_of = SAF
+									is_owned_and_controlled_by = CAN
+								}
+								add_core_of = CAN
+							}
+						}
+					}
+					CAN = {
+						set_temp_variable = { annexed_tag = SAF.id }
+						tsm_transfer_scw_volunteers_on_annex = yes
+					}
+				}
+			}
+			if = {
+				limit = {
 					has_global_flag = small_game_scenario
 				}
+				set_global_flag = small_game_startup_in_progress
 				if = {
 					limit = {
 						SPR = {
@@ -26,6 +110,70 @@ on_actions = {
 				}
 				if = {
 					limit = {
+						country_exists = HUN
+						HUN = {
+							is_ai = yes
+						}
+					}
+					if = {
+						limit = {
+							country_exists = ROM
+							ROM = {
+								is_ai = no
+							}
+						}
+						ROM = {
+							annex_country = { target = HUN transfer_troops = yes }
+							every_state = {
+								limit = {
+									is_core_of = HUN
+									is_owned_and_controlled_by = ROM
+								}
+								add_core_of = ROM
+							}
+							set_temp_variable = { annexed_tag = HUN.id }
+							tsm_transfer_scw_volunteers_on_annex = yes
+							tsm_handle_small_game_sf_on_annex = yes
+						}
+					}
+					else = {
+						GER = {
+							annex_country = { target = HUN transfer_troops = yes }
+							every_state = {
+								limit = {
+									is_core_of = HUN
+									is_owned_and_controlled_by = GER
+								}
+								add_core_of = GER
+							}
+							set_temp_variable = { annexed_tag = HUN.id }
+							tsm_transfer_scw_volunteers_on_annex = yes
+						}
+						if = {
+							limit = {
+								country_exists = ROM
+								ROM = {
+									is_ai = yes
+								}
+							}
+							GER = {
+								annex_country = { target = ROM transfer_troops = yes }
+								every_state = {
+									limit = {
+										is_core_of = ROM
+										is_owned_and_controlled_by = GER
+									}
+									add_core_of = GER
+								}
+								set_temp_variable = { annexed_tag = ROM.id }
+								tsm_transfer_scw_volunteers_on_annex = yes
+							}
+						}
+					}
+				}
+				else_if = {
+					limit = {
+						country_exists = ROM
 						ROM = {
 							is_ai = yes
 						}
@@ -41,10 +189,13 @@ on_actions = {
 						}
 						set_temp_variable = { annexed_tag = ROM.id }
 						tsm_transfer_scw_volunteers_on_annex = yes
+						tsm_handle_small_game_sf_on_annex = yes
 					}
 				}
 				if = {
 					limit = {
+						NOT = { has_global_flag = no_asia_scenario }
+						country_exists = JAP
 						OR = {
 							SIA = { is_ai = yes }
 							MAN = { is_ai = yes }
@@ -56,6 +207,9 @@ on_actions = {
 				}
 				if = {
 					limit = {
+						NOT = { has_global_flag = no_asia_scenario }
+						country_exists = JAP
+						country_exists = SIA
 						SIA = {
 							is_ai = yes
 						}
@@ -71,10 +225,14 @@ on_actions = {
 						}
 						set_temp_variable = { annexed_tag = SIA.id }
 						tsm_transfer_scw_volunteers_on_annex = yes
+						tsm_handle_small_game_sf_on_annex = yes
 					}
 				}
 				if = {
 					limit = {
+						NOT = { has_global_flag = no_asia_scenario }
+						country_exists = JAP
+						country_exists = MAN
 						MAN = {
 							is_ai = yes
 						}
@@ -90,10 +248,12 @@ on_actions = {
 						}
 						set_temp_variable = { annexed_tag = MAN.id }
 						tsm_transfer_scw_volunteers_on_annex = yes
+						tsm_handle_small_game_sf_on_annex = yes
 					}
 				}
 				if = {
 					limit = {
+						country_exists = CAN
 						CAN = {
 							is_ai = yes
 						}
@@ -114,6 +274,7 @@ on_actions = {
 					}
 					if = {
 						limit = {
+							country_exists = SAF
 							SAF = {
 								is_ai = yes
 							}
@@ -134,6 +295,7 @@ on_actions = {
 				}
 				else_if = {
 					limit = {
+						country_exists = SAF
 						SAF = {
 							is_ai = yes
 						}
@@ -153,6 +315,9 @@ on_actions = {
 				}
 				if = {
 					limit = {
+						NOT = { has_global_flag = no_asia_scenario }
+						country_exists = RAJ
+						country_exists = AST
 						AST = {
 							is_ai = yes
 						}
@@ -170,10 +335,14 @@ on_actions = {
 						set_cosmetic_tag = RAJ_LW_2
 						set_temp_variable = { annexed_tag = AST.id }
 						tsm_transfer_scw_volunteers_on_annex = yes
+						tsm_handle_small_game_sf_on_annex = yes
 					}
 				}
 				if = {
 					limit = {
+						NOT = { has_global_flag = no_asia_scenario }
+						country_exists = USA
+						country_exists = MEX
 						MEX = {
 							is_ai = yes
 						}
@@ -193,6 +362,7 @@ on_actions = {
 				}
 				if = {
 					limit = {
+						country_exists = BUL
 						BUL = {
 							is_ai = yes
 						}
@@ -221,6 +391,13 @@ on_actions = {
 							value = THIS
 						}
 					}
+				}
+				clr_global_flag = small_game_startup_in_progress
+				every_country = {
+					limit = {
+						check_variable = { small_game_sf_multiplier > 0 }
+					}
+					tsm_update_small_game_sf_cap = yes
 				}
 			}
 		}

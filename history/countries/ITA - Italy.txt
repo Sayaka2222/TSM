@@ -147,7 +147,7 @@ if = {
 # DIPLOMACY / WAR 36
 if = {
 	limit = {
-		has_start_date < 1936.01.02
+		has_start_date < 1936.01.03
 	}
 	give_guarantee = ALB
 }

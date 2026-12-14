@@ -11,7 +11,14 @@ state={
  		1938.10.25 = {
  			controller = JAP
  		}
- 	}
+		1936.1.2 = {
+			owner = TUR
+			controller = TUR
+			buildings = {
+				infrastructure = 0
+			}
+		}
+	}
  	provinces={
  		947 975 1022 1066 1106 3739 3743 3767 3818 3858 3880 6493 6608 6646 6665 9138 9140 9274 10862 10942 10954 11800
  	}

@@ -23,7 +23,15 @@ state={
  				arms_factory = 1
  			}
  		}
- 	}
+		1936.1.2 = {
+			owner = TUR
+			controller = TUR
+			buildings = {
+				infrastructure = 0
+				industrial_complex = 0
+			}
+		}
+	}
  	provinces={
  		1029 1091 3815 3890 3935 6502 6561 6687 9123 9191 9200 9221 9243 9258 10806 10883 10923 10948
  	}

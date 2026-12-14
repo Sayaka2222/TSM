@@ -375,4 +375,7 @@ recruit_character = SOV_tsar_vsevolod_ivanovich
 recruit_character = SOV_provisional_government
 
 create_faction_from_template = faction_template_comintern
-add_to_faction = MON
+if = {
+	limit = { has_start_date < 1936.01.02 }
+	add_to_faction = MON
+}

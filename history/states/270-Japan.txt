@@ -31,7 +31,23 @@ state={
  				industrial_complex = 6
  			}
  		}
- 	}
+		1936.1.2 = {
+			owner = TUR
+			controller = TUR
+			buildings = {
+				infrastructure = 0
+				air_base = 0
+				industrial_complex = 0
+				arms_factory = 0
+				dockyard = 0
+				9181 = {
+					naval_base = 0
+					naval_headquarters = 0
+					naval_facility = 0
+				}
+			}
+		}
+	}
  	provinces={
  		939 1043 1059 1127 3738 3836 3916 3920 6484 9181 10798
  	}

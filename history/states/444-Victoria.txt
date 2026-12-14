@@ -29,7 +29,24 @@ state={
  			11651 5
  		}
  		add_core_of = AST
- 	}
+		1936.1.2 = {
+			owner = TUR
+			controller = TUR
+			buildings = {
+				infrastructure = 0
+				arms_factory = 0
+				industrial_complex = 0
+				air_base = 0
+				7213 = {
+					naval_base = 0
+					coastal_bunker = 0
+				}
+				11651 = {
+					naval_base = 0
+				}
+			}
+		}
+	}
  	provinces={
  		1679 1692 1990 2012 4466 4477 7175 7213 7221 9697 9715 9752 9763 11406 11651 11653 11655 11659
  	}

@@ -18,7 +18,12 @@ state={
  			11418 10
  		}
  		add_core_of = SAF
- 	}
+		1936.1.2 = {
+			owner = CAN
+			controller = CAN
+			add_core_of = CAN
+		}
+	}
  	provinces={
  		1453 4251 4503 4780 9577 9601 9816 11280 11382 11418 11497
  	}

@@ -10,7 +10,10 @@ state={
  		victory_points = {
  			4428 15
  		}
-
+		1936.1.2 = {
+			owner = TUR
+			controller = TUR
+		}
 	}
 
 	provinces={

@@ -9,7 +9,14 @@ state={
  			infrastructure = 3
  		}
  		add_core_of = USA
- 	}
+		1936.1.2 = {
+			owner = TUR
+			controller = TUR
+			buildings = {
+				infrastructure = 0
+			}
+		}
+	}
  	provinces={
  		1725 4322 4422 4479 4501 7119 7224 7289 9766 9828 11392 11454 11467
  	}

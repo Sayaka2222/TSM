@@ -9,3 +9,13 @@ small_game_annexed_volunteers = {
 	icon = GFX_idea_generic_volunteer_expedition_bonus
 	send_volunteer_size = annexed_volunteer_size
 }
+
+small_game_annexed_sf_cap = {
+	enable = {
+		check_variable = { small_game_sf_multiplier > 0 }
+	}
+	icon = GFX_idea_generic_infantry_bonus
+	special_forces_min = small_game_sf_min_bonus
+	special_forces_cap = small_game_sf_cap_bonus
+	special_forces_cap_flat = small_game_sf_flat_bonus
+}

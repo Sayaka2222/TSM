@@ -2069,8 +2069,22 @@ focus = {
 						}
 					}
 				}
-				HUN = {
-					transfer_state = 45
+				if = {
+					limit = { country_exists = HUN }
+					HUN = {
+						transfer_state = 45
+					}
+				}
+				else_if = {
+					limit = { country_exists = ROM }
+					ROM = {
+						transfer_state = 45
+					}
+				}
+				else = {
+					GER = {
+						transfer_state = 45
+					}
 				}
 				102 = {
 					add_extra_state_shared_building_slots = 2
@@ -2138,7 +2152,9 @@ focus = {
 				}
 			}
 			if = {
-				limit = { 
+				limit = {
+					country_exists = HUN
+					country_exists = ROM
 					ROM = {
 						NOT = {
 							has_completed_focus = ROM_prevent_partition
@@ -2679,17 +2695,33 @@ focus = {
 		}
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		completion_reward = {
-			HUN = {
-				country_event = { id = germany.51 }
-				add_opinion_modifier = { target = GER modifier = GER_first_vienna_award_GER }
-				transfer_state = 583
-				transfer_state = 73 
-			}
-			every_other_country = {
-				limit = {
-					is_faction_leader = yes
+			if = {
+				limit = { country_exists = HUN }
+				HUN = {
+					country_event = { id = germany.51 }
+					add_opinion_modifier = { target = GER modifier = GER_first_vienna_award_GER }
+					transfer_state = 583
+					transfer_state = 73
 				}
-				reverse_add_opinion_modifier = { target = HUN modifier = GER_first_vienna_award_other }
+				every_other_country = {
+					limit = {
+						is_faction_leader = yes
+					}
+					reverse_add_opinion_modifier = { target = HUN modifier = GER_first_vienna_award_other }
+				}
+			}
+			else_if = {
+				limit = { country_exists = ROM }
+				ROM = {
+					transfer_state = 583
+					transfer_state = 73
+				}
+			}
+			else = {
+				GER = {
+					transfer_state = 583
+					transfer_state = 73
+				}
 			}
 			ENG = {
 				country_event = germany.40

@@ -10,7 +10,14 @@ state={
  		buildings = {
  			infrastructure = 1
  		}
- 	}
+		1936.1.2 = {
+			owner = TUR
+			controller = TUR
+			buildings = {
+				infrastructure = 0
+			}
+		}
+	}
  	provinces={
  		1492 1545 1710 1721 1770 3954 4276 7027 7082 9533 9542 11220 11306 11387
  	}

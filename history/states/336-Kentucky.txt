@@ -17,7 +17,16 @@ state={
 		 add_dynamic_modifier = {
 			modifier = jim_crow
 		}
- 	}
+		1936.1.2 = {
+			owner = TUR
+			controller = TUR
+			buildings = {
+				infrastructure = 0
+				industrial_complex = 0
+				air_base = 0
+			}
+		}
+	}
  	provinces={
  		1390 1522 4131 4180 4636 6198 6450 7000 8944 9720 9841 11399 11457 11511
  	}

@@ -25,7 +25,17 @@ state= {
  				CHI = { transfer_state = PREV }
  			}
  		}
- 	}
+		1936.1.2 = {
+			owner = TUR
+			controller = TUR
+			buildings = {
+				infrastructure = 0
+				industrial_complex = 0
+				arms_factory = 0
+				air_base = 0
+			}
+		}
+	}
  	provinces={
  		969 1413 1535 1561 3764 3813 3821 3866 3884 4339 4363 6562 6595 6633 6675 7084 9220 9300 9567 9591 9617 11270 11296
  	}

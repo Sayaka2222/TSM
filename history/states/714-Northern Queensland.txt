@@ -9,7 +9,15 @@ state={
  			air_base = 1
  		}
  		add_core_of = AST
- 	}
+		1936.1.2 = {
+			owner = TUR
+			controller = TUR
+			buildings = {
+				infrastructure = 0
+				air_base = 0
+			}
+		}
+	}
  	provinces={
  		1445 1457 1576 2020 2029 4230 4244 4356 6962 6980 6992 7528 9512 9522 9535 9546 11224 11236 11668 
  	}

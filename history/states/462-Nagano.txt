@@ -20,7 +20,18 @@ state={
  		victory_points = {
  			9214 15
  		}
- 	}
+		1936.1.2 = {
+			owner = TUR
+			controller = TUR
+			buildings = {
+				arms_factory = 0
+				industrial_complex = 0
+				infrastructure = 0
+				dockyard = 0
+				fuel_silo = 0
+			}
+		}
+	}
  	provinces={
  		944 6569 6682 9198 9214
  	}

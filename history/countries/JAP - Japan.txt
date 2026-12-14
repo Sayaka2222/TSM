@@ -66,7 +66,10 @@ capital = 270
  oob = "JAP_1936"
  set_stability = 0.1 #baseline, THE EMPEROR PROTECTS
  set_war_support = 0.25
- set_country_flag=fuel_system_enabled
+ if = {
+ 	limit = { has_start_date < 1936.01.02 }
+ 	set_country_flag=fuel_system_enabled
+ }
  set_research_slots = 5
  set_fuel_ratio = 1.0
  add_ideas = {
@@ -95,9 +98,12 @@ set_variable = { global.PACIFICCAPITAL_GEACPS_LOCATIONS = 0 }
 set_variable = { global.ISLHOP_GEACPS_LOCATIONS = 4 }
 set_variable = { global.MALAY_BARRIER_GEACPS_LOCATIONS = 0 }
 
-create_faction_from_template = faction_template_geacps_faction
-add_to_faction = MAN
-add_to_faction = SIA
+if = {
+	limit = { has_start_date < 1936.01.02 }
+	create_faction_from_template = faction_template_geacps_faction
+	add_to_faction = MAN
+	add_to_faction = SIA
+}
 if = {
 	limit = { has_dlc = "Together for Victory" }
 	add_to_tech_sharing_group = japanese_research
@@ -330,23 +336,26 @@ if = {
  }
 
  if = {
- 	limit = {
- 		has_dlc = "Together for Victory"
- 	}
- 	set_autonomy = {
- 		target = MAN
- 		autonomous_state = autonomy_wtt_imperial_protectorate
- 	}
- 	else = {
- 	set_autonomy = {
+ 	limit = { has_start_date < 1936.01.02 }
+ 	if = {
+ 		limit = {
+ 			has_dlc = "Together for Victory"
+ 		}
+ 		set_autonomy = {
  			target = MAN
- 			autonomous_state = autonomy_puppet
+ 			autonomous_state = autonomy_wtt_imperial_protectorate
+ 		}
+ 		else = {
+ 			set_autonomy = {
+ 				target = MAN
+ 				autonomous_state = autonomy_puppet
+ 			}
  		}
  	}
- }
- set_autonomy = {
+ 	set_autonomy = {
  		target = SIA
  		autonomous_state = autonomy_puppet
+ 	}
  }
  set_politics = {
  	ruling_party = fascism

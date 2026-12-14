@@ -28,6 +28,11 @@ spriteTypes = {
 		name = "GFX_select_date_major"
 		texturefile = "gfx/interface/select_date_major.dds"
 	}
+
+	spriteType = {
+		name = "GFX_select_date_no_asia"
+		texturefile = "gfx/interface/select_date_no_asia.dds"
+	}
 	
 	SpriteType = {
 		name = "GFX_improved_flexible_line_medium"

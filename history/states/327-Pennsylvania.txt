@@ -30,7 +30,20 @@ state={
  				dockyard = 8
  			}
  		}
- 	}
+		1936.1.2 = {
+			owner = TUR
+			controller = TUR
+			buildings = {
+				infrastructure = 0
+				industrial_complex = 0
+				dockyard = 0
+				air_base = 0
+				6343 = {
+					naval_base = 0
+				}
+			}
+		}
+	}
  	provinces={
  		665 785 810 824 840 849 852 3459 3469 3569 3590 3612 3615 3638 3652 6207 6343 6366 6368 6378 6390 8879 9000 9014 9026 9040 10571 10676 10685 10699 10703 10710 10711 10725 11268
  	}

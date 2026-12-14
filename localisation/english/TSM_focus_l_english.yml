@@ -749,6 +749,7 @@
  spain.1001.b:0 "2 Mountaineer Divisions"
  spain.1001.b_tt:0 "Grants §G+2§! Volunteer Division Limit for the Spanish Civil War.\n"
  small_game_annexed_volunteers:0 "Annexed Minor Volunteers"
+ small_game_annexed_sf_cap:0 "Annexed Minor Special Forces"
  CRO_political_effort:0 "Political Consolidation"
  CRO_a_king_for_our_people_focus:0 "A King for Our People"
  CRO_nationalism_focus:0 "Croatian National Revival"

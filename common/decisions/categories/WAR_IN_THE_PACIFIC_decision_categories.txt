@@ -8,6 +8,7 @@ WAR_IN_PACIFIC = {
 	}
 
 	visible = {
+		NOT = { has_global_flag = no_asia_scenario }
 	}
 
 	on_map_area = {

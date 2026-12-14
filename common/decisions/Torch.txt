@@ -145,8 +145,16 @@ operations = {
  				transfer_state = 260
  				transfer_state = 426
  				}
- 				else={
+ 				else_if = {
+ 					limit = { country_exists = USA }
  					USA={
+ 						transfer_state = 425
+ 						transfer_state = 426
+ 						transfer_state = 260
+ 					}
+ 				}
+ 				else = {
+ 					ENG = {
  						transfer_state = 425
  						transfer_state = 426
  						transfer_state = 260

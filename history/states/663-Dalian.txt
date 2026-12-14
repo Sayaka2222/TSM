@@ -21,7 +21,19 @@ state={
  				coastal_bunker = 1
  			}
  		}
- 	}
+		1936.1.2 = {
+			owner = TUR
+			controller = TUR
+			buildings = {
+				infrastructure = 0
+				air_base = 0
+				1095 = {
+					naval_base = 0
+					coastal_bunker = 0
+				}
+			}
+		}
+	}
  	manpower=1000005
  	buildings_max_level_factor=1.000
  }
