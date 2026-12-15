@@ -14,7 +14,16 @@ state={
  			infrastructure = 4
  			industrial_complex = 3
  		}
- 	}
+		1936.1.1.13 = {
+			owner = TUR
+			controller = TUR
+			add_core_of = TUR
+			buildings = {
+				infrastructure = 0
+				industrial_complex = 0
+			}
+		}
+	}
  	provinces={
  		1357 4008 4020 4044 4073 4124 4668 6709 6715 6854 6857 6873 7390 7453 9367 9384 9435 9888 10990 11030 11090 11174 11531
  	}

@@ -14,7 +14,16 @@ state={
  			infrastructure = 3
  			air_base = 4
  		}
- 	}
+		1936.1.1.13 = {
+			owner = TUR
+			controller = TUR
+			add_core_of = TUR
+			buildings = {
+				infrastructure = 0
+				air_base = 0
+			}
+		}
+	}
  	provinces={
  		1053 4638 4726 7255 7304 7361 7413 7451 9898
  	}

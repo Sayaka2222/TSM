@@ -238,10 +238,13 @@ if = {
 			has_dlc = "Man the Guns"
 		}
 	}
-	set_autonomy = {
-		target = RAJ
-		autonomous_state = autonomy_colony
-		freedom_level = -0.9
+	if = {
+		limit = { has_start_date < 1936.1.1.13 }
+		set_autonomy = {
+			target = RAJ
+			autonomous_state = autonomy_colony
+			freedom_level = -0.9
+		}
 	}
 	set_autonomy = {
 		target = CAN
@@ -255,13 +258,16 @@ if = {
 			autonomous_state = autonomy_dominion
 			freedom_level = 0.4
 		}
-		set_autonomy = {
-			target = AST
-			autonomous_state = autonomy_dominion
-			freedom_level = 0.2
-		}
 	}
-	else = {
+	set_autonomy = {
+		target = AST
+		autonomous_state = autonomy_dominion
+		freedom_level = 0.2
+	}
+}
+else = {
+	if = {
+		limit = { has_start_date < 1936.1.1.13 }
 		puppet = RAJ
 	}
 }
@@ -298,14 +304,14 @@ IF= {
 add_to_faction = ENG
 add_to_faction = FRA
 add_to_faction = CAN
+add_to_faction = AST
 if = {
 	limit = { has_start_date < 1936.1.1.13 }
-	add_to_faction = AST
 	add_to_faction = SAF
 	add_to_faction = USA
+	give_military_access = RAJ
+	add_to_faction = RAJ		# Must be after puppet
 }
-give_military_access = RAJ
-add_to_faction = RAJ		# Must be after puppet	
 #give_guarantee = CZE
 # Order matters - here Chamberlain becomes starting leader
 

@@ -12,17 +12,6 @@ state={
  				naval_base = 1
  			}
  		}
-		1936.1.1.13 = {
-			owner = TUR
-			controller = TUR
-			add_core_of = TUR
-			buildings = {
-				infrastructure = 0
-				6755 = {
-					naval_base = 0
-				}
-			}
-		}
 	}
  	provinces={
  		6755 11757

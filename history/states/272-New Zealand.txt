@@ -25,22 +25,6 @@ state={
  		}
 		add_core_of = AST
  		add_core_of = NZL
-		1936.1.1.13 = {
-			owner = TUR
-			controller = TUR
-			add_core_of = TUR
-			buildings = {
-				infrastructure = 0
-				industrial_complex = 0
-				air_base = 0
-				4265 = {
-					naval_base = 0
-				}
-				1724 = {
-					naval_base = 0
-				}
-			}
-		}
 	}
 	resources = {
 		steel = 200

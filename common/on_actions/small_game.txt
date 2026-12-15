@@ -358,6 +358,27 @@ on_actions = {
 						tsm_handle_small_game_sf_on_annex = yes
 					}
 				}
+				else_if = {
+					limit = {
+						has_global_flag = no_asia_scenario
+						country_exists = AST
+						AST = {
+							is_ai = yes
+						}
+					}
+					ENG = {
+						annex_country = { target = AST transfer_troops = yes }
+						every_state = {
+							limit = {
+								is_core_of = AST
+								is_owned_and_controlled_by = ENG
+							}
+							add_core_of = ENG
+						}
+						set_temp_variable = { annexed_tag = AST.id }
+						tsm_transfer_scw_volunteers_on_annex = yes
+					}
+				}
 				if = {
 					limit = {
 						NOT = { has_global_flag = no_asia_scenario }

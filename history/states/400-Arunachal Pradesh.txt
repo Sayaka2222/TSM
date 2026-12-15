@@ -11,7 +11,15 @@ state={
  		buildings = {
  			infrastructure = 1
  		}
- 	}
+		1936.1.1.13 = {
+			owner = TUR
+			controller = TUR
+			add_core_of = TUR
+			buildings = {
+				infrastructure = 0
+			}
+		}
+	}
  	provinces={
  		1062 1886 9895 11197 11527
  	}

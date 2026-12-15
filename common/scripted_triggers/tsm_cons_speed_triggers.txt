@@ -1,0 +1,15 @@
+# Visibility triggers matching hide_if_missing_tech / dlc_allowed on TSM buildings in common/buildings/00_buildings.txt
+
+tsm_has_stronghold_network = {
+	has_dlc = "Gotterdammerung"
+	has_tech = stronghold_network_tech
+}
+
+tsm_has_mega_gun = {
+	has_dlc = "Gotterdammerung"
+	has_tech = land_multi_charge_large_caliber_gun_tech
+}
+
+tsm_has_naval_headquarters = {
+	has_dlc = "No Compromise, No Surrender"
+}

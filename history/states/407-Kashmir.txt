@@ -9,7 +9,15 @@ state={
  			infrastructure = 2
  		}
  		add_core_of=SWE
- 	}
+		1936.1.1.13 = {
+			owner = TUR
+			controller = TUR
+			add_core_of = TUR
+			buildings = {
+				infrastructure = 0
+			}
+		}
+	}
  	provinces={
  		4676 6738 6781 7385 9956 11543 11636
  	}

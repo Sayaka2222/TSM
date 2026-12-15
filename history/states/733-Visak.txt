@@ -24,7 +24,18 @@ state={
 		victory_points = {
 			9184 3 
 		}
-
+		1936.1.1.13 = {
+			owner = TUR
+			controller = TUR
+			add_core_of = TUR
+			buildings = {
+				infrastructure = 0
+				industrial_complex = 0
+				9184 = {
+					naval_base = 0
+				}
+			}
+		}
 	}
 	manpower=8712060
 	buildings_max_level_factor=1.000

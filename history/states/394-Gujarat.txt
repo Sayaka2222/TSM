@@ -19,7 +19,19 @@ state={
  				naval_base = 2
  			}
  		}
- 	}
+		1936.1.1.13 = {
+			owner = TUR
+			controller = TUR
+			add_core_of = TUR
+			buildings = {
+				infrastructure = 0
+				industrial_complex = 0
+				9159 = {
+					naval_base = 0
+				}
+			}
+		}
+	}
  	provinces={
  		1007 1049 1089 1135 3800 3826 3864 3919 6488 6615 6630 6672 9159 9297 10841 10924 10979
  	}

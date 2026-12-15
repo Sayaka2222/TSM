@@ -1,0 +1,95 @@
+# Dynamic construction speed labels for TSM Shared Buildings slots 2..6 & optional NCNS Naval HQ
+# Matches exact item order in TSM common/buildings/00_buildings.txt:
+#   State (always 5, 2 rows): infrastructure, air_base, anti_air_building, synthetic_refinery, radar_station
+#   Shared (6..8 items, always 2 rows):
+#     arms_factory(0), industrial_complex(1), [O1 stronghold_network], dockyard, fuel_silo,
+#     [O2 mega_gun_emplacement], rocket_site, convert_ic
+#   Province (5..6 items, always 2 rows):
+#     supply_node, rail_way, naval_base, bunker, coastal_bunker, [NCNS naval_headquarters]
+#   Facilities (4 items, 1 row):
+#     naval_facility, nuclear_facility, air_facility, land_facility
+
+defined_text = {
+	name = GetTsmSharedSlot2Speed
+	text = {
+		trigger = { tsm_has_stronghold_network = yes }
+		localization_key = tsm_cons_speed_stronghold_network
+	}
+	text = {
+		localization_key = tsm_cons_speed_dockyard
+	}
+}
+
+defined_text = {
+	name = GetTsmSharedSlot3Speed
+	text = {
+		trigger = { tsm_has_stronghold_network = yes }
+		localization_key = tsm_cons_speed_dockyard
+	}
+	text = {
+		localization_key = tsm_cons_speed_fuel_silo
+	}
+}
+
+defined_text = {
+	name = GetTsmSharedSlot4Speed
+	text = {
+		trigger = { tsm_has_stronghold_network = yes }
+		localization_key = tsm_cons_speed_fuel_silo
+	}
+	text = {
+		trigger = { tsm_has_mega_gun = yes }
+		localization_key = tsm_cons_speed_mega_gun_emplacement
+	}
+	text = {
+		localization_key = tsm_cons_speed_rocket_site
+	}
+}
+
+defined_text = {
+	name = GetTsmSharedSlot5Speed
+	text = {
+		trigger = {
+			tsm_has_stronghold_network = yes
+			tsm_has_mega_gun = yes
+		}
+		localization_key = tsm_cons_speed_mega_gun_emplacement
+	}
+	text = {
+		trigger = {
+			OR = {
+				tsm_has_stronghold_network = yes
+				tsm_has_mega_gun = yes
+			}
+		}
+		localization_key = tsm_cons_speed_rocket_site
+	}
+	text = {
+		localization_key = tsm_cons_speed_empty
+	}
+}
+
+defined_text = {
+	name = GetTsmSharedSlot6Speed
+	text = {
+		trigger = {
+			tsm_has_stronghold_network = yes
+			tsm_has_mega_gun = yes
+		}
+		localization_key = tsm_cons_speed_rocket_site
+	}
+	text = {
+		localization_key = tsm_cons_speed_empty
+	}
+}
+
+defined_text = {
+	name = GetTsmNavalHqSpeed
+	text = {
+		trigger = { tsm_has_naval_headquarters = yes }
+		localization_key = tsm_cons_speed_naval_headquarters
+	}
+	text = {
+		localization_key = tsm_cons_speed_empty
+	}
+}

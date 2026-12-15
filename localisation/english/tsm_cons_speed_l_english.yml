@@ -1,0 +1,8 @@
+﻿l_english:
+ tsm_cons_speed_empty:0 ""
+ tsm_cons_speed_stronghold_network:0 "[?modifier@production_speed_stronghold_network_factor|%0=+]"
+ tsm_cons_speed_dockyard:0 "[?modifier@production_speed_dockyard_factor|%0=+]"
+ tsm_cons_speed_fuel_silo:0 "[?modifier@production_speed_fuel_silo_factor|%0=+]"
+ tsm_cons_speed_mega_gun_emplacement:0 "[?modifier@production_speed_mega_gun_emplacement_factor|%0=+]"
+ tsm_cons_speed_rocket_site:0 "[?modifier@production_speed_rocket_site_factor|%0=+]"
+ tsm_cons_speed_naval_headquarters:0 "[?modifier@production_speed_naval_headquarters_factor|%0=+]"

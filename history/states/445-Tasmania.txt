@@ -17,17 +17,6 @@ state=
  			}
  		}
  		add_core_of = AST
-		1936.1.1.13 = {
-			owner = TUR
-			controller = TUR
-			add_core_of = TUR
-			buildings = {
-				infrastructure = 0
-				2031 = {
-					naval_base = 0
-				}
-			}
-		}
 	}
  	provinces={
  		2027 2031 4768 4772 9789 11463

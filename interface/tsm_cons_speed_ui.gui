@@ -1,0 +1,264 @@
+guiTypes = {
+
+	# Always-on construction speed overlay for TSM Construction view
+	# Grid geometry (countryconstructionsview.gui):
+	#   possible_constructions: x = 433, y = 40
+	#   grid: x = 28, y = 52, slotsize = { width = 46 height = 62 }, max_slots_horizontal = 4
+	#   Column X positions (centered over 45px icons): 461, 507, 553, 599
+	#   State (2 rows): Y = 143, 205
+	#   Shared (2 rows): Y = 315, 377
+	#   Province (2 rows): Y = 489, 551
+	#   Facilities (1 row): Y = 663
+	containerWindowType = {
+		name = "tsm_cons_speed_container"
+		position = { x = 0 y = 0 }
+		size = { width = 1 height = 1 }
+		clipping = no
+
+		# === STATE BUILDINGS (5 items, 2 rows: Y = 143, 205) ===
+		instantTextBoxType = {
+			name = "tsm_infrastructure_speed"
+			position = { x = 461 y = 143 }
+			font = "cg_16b"
+			text = "[?modifier@production_speed_infrastructure_factor|%0=+]"
+			maxWidth = 46
+			maxHeight = 20
+			format = center
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "tsm_air_base_speed"
+			position = { x = 507 y = 143 }
+			font = "cg_16b"
+			text = "[?modifier@production_speed_air_base_factor|%0=+]"
+			maxWidth = 46
+			maxHeight = 20
+			format = center
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "tsm_anti_air_building_speed"
+			position = { x = 553 y = 143 }
+			font = "cg_16b"
+			text = "[?modifier@production_speed_anti_air_building_factor|%0=+]"
+			maxWidth = 46
+			maxHeight = 20
+			format = center
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "tsm_synthetic_refinery_speed"
+			position = { x = 599 y = 143 }
+			font = "cg_16b"
+			text = "[?modifier@production_speed_synthetic_refinery_factor|%0=+]"
+			maxWidth = 46
+			maxHeight = 20
+			format = center
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "tsm_radar_station_speed"
+			position = { x = 461 y = 205 }
+			font = "cg_16b"
+			text = "[?modifier@production_speed_radar_station_factor|%0=+]"
+			maxWidth = 46
+			maxHeight = 20
+			format = center
+			alwaystransparent = yes
+		}
+
+		# === SHARED BUILDINGS (6..8 items, 2 rows: Y = 315, 377) ===
+		instantTextBoxType = {
+			name = "tsm_shared_slot_0_speed"
+			position = { x = 461 y = 315 }
+			font = "cg_16b"
+			text = "[?modifier@production_speed_arms_factory_factor|%0=+]"
+			maxWidth = 46
+			maxHeight = 20
+			format = center
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "tsm_shared_slot_1_speed"
+			position = { x = 507 y = 315 }
+			font = "cg_16b"
+			text = "[?modifier@production_speed_industrial_complex_factor|%0=+]"
+			maxWidth = 46
+			maxHeight = 20
+			format = center
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "tsm_shared_slot_2_speed"
+			position = { x = 553 y = 315 }
+			font = "cg_16b"
+			text = "[GetTsmSharedSlot2Speed]"
+			maxWidth = 46
+			maxHeight = 20
+			format = center
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "tsm_shared_slot_3_speed"
+			position = { x = 599 y = 315 }
+			font = "cg_16b"
+			text = "[GetTsmSharedSlot3Speed]"
+			maxWidth = 46
+			maxHeight = 20
+			format = center
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "tsm_shared_slot_4_speed"
+			position = { x = 461 y = 377 }
+			font = "cg_16b"
+			text = "[GetTsmSharedSlot4Speed]"
+			maxWidth = 46
+			maxHeight = 20
+			format = center
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "tsm_shared_slot_5_speed"
+			position = { x = 507 y = 377 }
+			font = "cg_16b"
+			text = "[GetTsmSharedSlot5Speed]"
+			maxWidth = 46
+			maxHeight = 20
+			format = center
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "tsm_shared_slot_6_speed"
+			position = { x = 553 y = 377 }
+			font = "cg_16b"
+			text = "[GetTsmSharedSlot6Speed]"
+			maxWidth = 46
+			maxHeight = 20
+			format = center
+			alwaystransparent = yes
+		}
+
+		# === PROVINCE BUILDINGS (5..6 items, 2 rows: Y = 489, 551) ===
+		instantTextBoxType = {
+			name = "tsm_supply_node_speed"
+			position = { x = 461 y = 489 }
+			font = "cg_16b"
+			text = "[?modifier@production_speed_supply_node_factor|%0=+]"
+			maxWidth = 46
+			maxHeight = 20
+			format = center
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "tsm_rail_way_speed"
+			position = { x = 507 y = 489 }
+			font = "cg_16b"
+			text = "[?modifier@production_speed_rail_way_factor|%0=+]"
+			maxWidth = 46
+			maxHeight = 20
+			format = center
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "tsm_naval_base_speed"
+			position = { x = 553 y = 489 }
+			font = "cg_16b"
+			text = "[?modifier@production_speed_naval_base_factor|%0=+]"
+			maxWidth = 46
+			maxHeight = 20
+			format = center
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "tsm_bunker_speed"
+			position = { x = 599 y = 489 }
+			font = "cg_16b"
+			text = "[?modifier@production_speed_bunker_factor|%0=+]"
+			maxWidth = 46
+			maxHeight = 20
+			format = center
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "tsm_coastal_bunker_speed"
+			position = { x = 461 y = 551 }
+			font = "cg_16b"
+			text = "[?modifier@production_speed_coastal_bunker_factor|%0=+]"
+			maxWidth = 46
+			maxHeight = 20
+			format = center
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "tsm_naval_headquarters_speed"
+			position = { x = 507 y = 551 }
+			font = "cg_16b"
+			text = "[GetTsmNavalHqSpeed]"
+			maxWidth = 46
+			maxHeight = 20
+			format = center
+			alwaystransparent = yes
+		}
+
+		# === FACILITY BUILDINGS (4 items, 1 row: Y = 663) ===
+		instantTextBoxType = {
+			name = "tsm_naval_facility_speed"
+			position = { x = 461 y = 663 }
+			font = "cg_16b"
+			text = "[?modifier@production_speed_facility_factor|%0=+]"
+			maxWidth = 46
+			maxHeight = 20
+			format = center
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "tsm_nuclear_facility_speed"
+			position = { x = 507 y = 663 }
+			font = "cg_16b"
+			text = "[?modifier@production_speed_facility_factor|%0=+]"
+			maxWidth = 46
+			maxHeight = 20
+			format = center
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "tsm_air_facility_speed"
+			position = { x = 553 y = 663 }
+			font = "cg_16b"
+			text = "[?modifier@production_speed_facility_factor|%0=+]"
+			maxWidth = 46
+			maxHeight = 20
+			format = center
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "tsm_land_facility_speed"
+			position = { x = 599 y = 663 }
+			font = "cg_16b"
+			text = "[?modifier@production_speed_facility_factor|%0=+]"
+			maxWidth = 46
+			maxHeight = 20
+			format = center
+			alwaystransparent = yes
+		}
+	}
+}

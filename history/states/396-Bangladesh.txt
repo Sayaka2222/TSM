@@ -19,7 +19,21 @@ state={
 			}
  		}
  		add_core_of = RAJ
- 	}
+		1936.1.1.13 = {
+			owner = TUR
+			controller = TUR
+			add_core_of = TUR
+			buildings = {
+				infrastructure = 0
+				industrial_complex = 0
+				arms_factory = 0
+				anti_air_building = 0
+				10818 = {
+					naval_base = 0
+				}
+			}
+		}
+	}
  	provinces={
  		2662 3894 4327 6545 6591 6644 7095 9121 9174 9176 9217 9557 9578 9602 10801 10818 10857 10899 11283 11859
  	}

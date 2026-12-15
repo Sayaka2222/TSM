@@ -25,7 +25,20 @@ state={
 			}
 
 		}
-
+		1936.1.1.13 = {
+			owner = TUR
+			controller = TUR
+			add_core_of = TUR
+			buildings = {
+				infrastructure = 0
+				industrial_complex = 0
+				dockyard = 0
+				air_base = 0
+				3976 = {
+					naval_base = 0
+				}
+			}
+		}
 	}
 
 	provinces={
