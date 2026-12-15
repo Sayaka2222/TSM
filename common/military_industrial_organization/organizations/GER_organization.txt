@@ -586,7 +586,7 @@ GER_man_organization = {
 			soft_attack = 0.08
 			hard_attack = 0.10
 			breakthrough = 0.05
-			build_cost_ic = 0.10
+			build_cost_ic = 0.075
 		}
 	}
 

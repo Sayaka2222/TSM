@@ -548,17 +548,13 @@ equipment_modules = {
  		add_stats = {
  			build_cost_ic = 1.5
  			breakthrough = 12
- 			reliability = -0.05
  			maximum_speed = -0.2
  		}
 		multiply_stats = {
-			soft_attack = 0.05
-			hard_attack = 0.05
+			soft_attack = 0.10
+			hard_attack = 0.10
 		}
  		xp_cost = 0
- 		multiply_stats = {
- 			
- 		}
  	}
  	tank_light_fixed_superstructure_turret = {
  		abbreviation = "lfs"
@@ -745,12 +741,11 @@ equipment_modules = {
  		add_stats = {
  			build_cost_ic = 2.5
  			maximum_speed = -0.25
-            reliability = -0.05
  			breakthrough = 18
  		}
 		multiply_stats = {
-			soft_attack = 0.05
-			hard_attack = 0.05
+			soft_attack = 0.10
+			hard_attack = 0.10
 		}
  		xp_cost = 0
  allowed_module_categories = {
@@ -852,12 +847,11 @@ equipment_modules = {
  		add_stats = {
  			build_cost_ic = 4.5
  			maximum_speed = -0.25
- 			reliability = -0.05
  			breakthrough = 28
  		}
 		multiply_stats = {
-			soft_attack = 0.05
-			hard_attack = 0.05
+			soft_attack = 0.10
+			hard_attack = 0.10
 		}
  allowed_module_categories = {
  			main_armament_slot = {
