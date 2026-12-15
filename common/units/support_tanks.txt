@@ -303,6 +303,7 @@ sub_units = {
 			category_front_line
 			category_support_battalions
 			category_regimental_support_battalions
+			category_doctrine_inf_support
 			category_tanks
 			category_all_armor
 			category_army
@@ -325,15 +326,15 @@ sub_units = {
 		fuel_capacity = 10
 		can_be_parachuted = yes
 
-		# Support nerfs to combat abilities (full potential unlocked by Grand Battleplan Support milestone)
+		# Support nerfs to combat abilities
 		armor_value = -0.99
 
-		ap_attack = -0.90
-		air_attack = -0.90
-		soft_attack = -0.95
-		hard_attack = -0.95
-		defense = -0.95
-		breakthrough = -0.95
+		ap_attack = -0.4
+		air_attack = -0.5
+		soft_attack = -0.5
+		hard_attack = -0.5
+		defense = -0.7
+		breakthrough = -0.7
 
 		need = {
 			heavy_tank_chassis = 20

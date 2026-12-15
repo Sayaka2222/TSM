@@ -123,6 +123,7 @@
  light_assault_gun_support_inf:0 "Light Assault Gun (Support)"
  medium_assault_gun_support_inf:0 "Medium Assault Gun (Support)"
  heavy_assault_gun_support_inf:0 "Heavy Assault Gun (Support)"
+ category_doctrine_inf_support:0 "Doctrine Regimental Support Companies"
  heavy_assault_gun_support_inf_desc:0 "A regimental heavy assault gun support company."
  mech_assault_gun_support_inf:0 "Mechanized Assault Gun (Support)"
  motorized_rocket_artillery_inf:0 "Support Motorized Rocket Artillery"

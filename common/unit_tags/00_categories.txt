@@ -57,4 +57,5 @@ sub_unit_categories = {
 	category_marines_and_amphibious
 	category_infantry_support_guns
 	category_heavy_mortars
+	category_doctrine_inf_support
 }

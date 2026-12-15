@@ -40,6 +40,15 @@ new_mobile_warfare = {
 				default_morale = 0.05
                 max_organisation = 5
 				}
+    category_doctrine_inf_support = {
+        soft_attack = -0.90
+        hard_attack = -0.90
+        breakthrough = -0.90
+        defense = -0.90
+        ap_attack = -0.90
+        armor_value = -0.90
+        air_attack = -0.90
+    }
 
     effect = {
         custom_effect_tooltip = MW_SUPPORT_MILESTONE_TT
@@ -140,32 +149,40 @@ new_mobile_warfare = {
         {
             #support
             light_assault_gun_support_inf = {
-                defense = 0.25
-                soft_attack = 0.40
-                hard_attack = 0.40
-                breakthrough = 0.55
-                armor_value = 0.30
+                soft_attack = 0.90
+                hard_attack = 0.90
+                breakthrough = 0.90
+                defense = 0.90
+                ap_attack = 0.90
+                armor_value = 0.90
+                air_attack = 0.90
             }
             medium_assault_gun_support_inf = {
-                defense = 0.25
-                soft_attack = 0.40
-                hard_attack = 0.40
-                breakthrough = 0.55
-                armor_value = 0.30
+                soft_attack = 0.90
+                hard_attack = 0.90
+                breakthrough = 0.90
+                defense = 0.90
+                ap_attack = 0.90
+                armor_value = 0.90
+                air_attack = 0.90
             }
             heavy_assault_gun_support_inf = {
-                defense = 0.25
-                soft_attack = 0.40
-                hard_attack = 0.40
-                breakthrough = 0.55
-                armor_value = 0.30
+                soft_attack = 0.90
+                hard_attack = 0.90
+                breakthrough = 0.90
+                defense = 0.90
+                ap_attack = 0.90
+                armor_value = 0.90
+                air_attack = 0.90
             }
             mech_assault_gun_support_inf = {
-                defense = 0.25
-                soft_attack = 0.40
-                hard_attack = 0.40
-                breakthrough = 0.55
-                armor_value = 0.30
+                soft_attack = 0.90
+                hard_attack = 0.90
+                breakthrough = 0.90
+                defense = 0.90
+                ap_attack = 0.90
+                armor_value = 0.90
+                air_attack = 0.90
             }
             effect = {
                 if = {
@@ -247,6 +264,15 @@ superior_firepower = {
         hard_attack = 0.025
         air_attack = 0.05
         max_organisation = 5
+    }
+    category_doctrine_inf_support = {
+        soft_attack = -0.90
+        hard_attack = -0.90
+        breakthrough = -0.90
+        defense = -0.90
+        ap_attack = -0.90
+        armor_value = -0.90
+        air_attack = -0.90
     }
 
     effect = {
@@ -347,36 +373,40 @@ superior_firepower = {
         {
             #support
             light_sp_artillery_inf = {
-                ap_attack = 0.50
-                defense = 0.05
-                soft_attack = 0.35
-                hard_attack = 0.35
-                breakthrough = 0.35
-                armor_value = 0.25
+                soft_attack = 0.90
+                hard_attack = 0.90
+                breakthrough = 0.90
+                defense = 0.90
+                ap_attack = 0.90
+                armor_value = 0.90
+                air_attack = 0.90
             }
             medium_sp_artillery_inf = {
-                ap_attack = 0.50
-                defense = 0.05
-                soft_attack = 0.35
-                hard_attack = 0.35
-                breakthrough = 0.35
-                armor_value = 0.25
+                soft_attack = 0.90
+                hard_attack = 0.90
+                breakthrough = 0.90
+                defense = 0.90
+                ap_attack = 0.90
+                armor_value = 0.90
+                air_attack = 0.90
             }
             heavy_sp_artillery_inf = {
-                ap_attack = 0.50
-                defense = 0.05
-                soft_attack = 0.35
-                hard_attack = 0.35
-                breakthrough = 0.35
-                armor_value = 0.25
+                soft_attack = 0.90
+                hard_attack = 0.90
+                breakthrough = 0.90
+                defense = 0.90
+                ap_attack = 0.90
+                armor_value = 0.90
+                air_attack = 0.90
             }
             mech_sp_artillery_support_inf = {
-                ap_attack = 0.50
-                defense = 0.05
-                soft_attack = 0.35
-                hard_attack = 0.35
-                breakthrough = 0.35
-                armor_value = 0.25
+                soft_attack = 0.90
+                hard_attack = 0.90
+                breakthrough = 0.90
+                defense = 0.90
+                ap_attack = 0.90
+                armor_value = 0.90
+                air_attack = 0.90
             }
             effect = {
                 if = {
@@ -457,6 +487,15 @@ grand_battleplan = {
     category_army = { 
                 max_organisation = 10
 				}
+    category_doctrine_inf_support = {
+        soft_attack = -0.90
+        hard_attack = -0.90
+        breakthrough = -0.90
+        defense = -0.90
+        ap_attack = -0.90
+        armor_value = -0.90
+        air_attack = -0.90
+    }
     effect = {
         custom_effect_tooltip = GBP_SUPPORT_MILESTONE_TT
         hidden_effect = {
@@ -564,12 +603,13 @@ grand_battleplan = {
         {
             #support
             heavy_tank_detachment_inf = {
-                ap_attack = 0.50
-                air_attack = 0.40
-                soft_attack = 0.45
-                hard_attack = 0.45
-                defense = 0.25
-                breakthrough = 0.25
+                soft_attack = 0.90
+                hard_attack = 0.90
+                breakthrough = 0.90
+                defense = 0.90
+                ap_attack = 0.90
+                armor_value = 0.90
+                air_attack = 0.90
                 battalion_mult = {
                     category = category_tanks
                     breakthrough = 0.05
@@ -680,6 +720,15 @@ mass_assault = {
 				anti_air_equipment = -4
 			}
 		}
+    category_doctrine_inf_support = {
+        soft_attack = -0.90
+        hard_attack = -0.90
+        breakthrough = -0.90
+        defense = -0.90
+        ap_attack = -0.90
+        armor_value = -0.90
+        air_attack = -0.90
+    }
     effect = {
             custom_effect_tooltip = "Artillery Batallion needs 4 less and each Anti-Tank and Anti-Air Batallion 4 less Equipment"
             custom_effect_tooltip = "Each Infantry Batallion requires 15 less Infantry Equipment and each special Forces Battalion requires 5 less support equipment"
@@ -783,9 +832,13 @@ mass_assault = {
         {
             #support
             motorized_rocket_artillery_inf = {
-                soft_attack = 4.40
-                hard_attack = 3.90
-                breakthrough = 2.40
+                soft_attack = 0.90
+                hard_attack = 0.90
+                breakthrough = 0.90
+                defense = 0.90
+                ap_attack = 0.90
+                armor_value = 0.90
+                air_attack = 0.90
             }
             effect = {
                 if = {
