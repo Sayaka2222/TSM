@@ -7,61 +7,7 @@ bookmarks = {
 		default_country = "GER"
 		default = yes
 
-		"FRA"={
-			history = "FRA_GATHERING_STORM_DESC"
-			ideology = democratic
-			ideas = {
-				FRA_victors_of_wwi
-				FRA_disjointed_government
-				FRA_protected_by_the_maginot_line
-			}
-			focuses = {
-				#FRA_initiate_government_reform
-				#FRA_support_status_quo
-				#FRA_evacuation_to_morocco
-			}
-		}
-		"USA"={
-			history = "USA_GATHERING_STORM_DESC"
-			ideology = democratic
-			ideas = {
-				home_of_the_free
-				great_depression
-				undisturbed_isolation
-			}
-			focuses = {
-				USA_war_plan_black
-				USA_the_giant_wakes
-			}
-		}
-		"ENG"={
-			history = "ENG_GATHERING_STORM_DESC"
-			ideology = democratic
-			available = { has_dlc = "Man the Guns" }
-			ideas = {
-				stiff_upper_lip
-				ENG_the_war_to_end_all_wars
-				george_v
-			}
-			focuses = {
-				tizard_mission_focus
-				ENG_imperial_conference
-				general_rearmament_focus
-			}
-		}
-		"ENG"={
-			history = "ENG_GATHERING_STORM_DESC"
-			ideology = democratic
-			available = { NOT = { has_dlc = "Man the Guns" } }
-			ideas = {
-				stiff_upper_lip
-				ENG_the_war_to_end_all_wars
-				george_v
-			}
-			focuses = {
-
-			}
-		}
+		# Axis Majors
 		"GER"={
 			history = "GER_GATHERING_STORM_DESC"
 			ideology = fascism
@@ -103,6 +49,8 @@ bookmarks = {
 				ITA_pact_of_steel
 			}
 		}
+
+		# GEACPS Major
 		"JAP"={
 			history = "JAP_GATHERING_STORM_DESC"
 			ideology = fascism
@@ -115,6 +63,8 @@ bookmarks = {
 				JAP_strike_on_the_southern_resource_area
 			}
 		}
+
+		# Comintern Major
 		"SOV"={
 			history = "SOV_GATHERING_STORM_DESC"
 			ideology = communism
@@ -126,7 +76,63 @@ bookmarks = {
 				SOV_great_purge
 				SOV_collectivist_propaganda
 				SOV_positive_heroism
+			}
+		}
 
+		# Allied Majors
+		"ENG"={
+			history = "ENG_GATHERING_STORM_DESC"
+			ideology = democratic
+			available = { has_dlc = "Man the Guns" }
+			ideas = {
+				stiff_upper_lip
+				ENG_the_war_to_end_all_wars
+				george_v
+			}
+			focuses = {
+				tizard_mission_focus
+				ENG_imperial_conference
+				general_rearmament_focus
+			}
+		}
+		"ENG"={
+			history = "ENG_GATHERING_STORM_DESC"
+			ideology = democratic
+			available = { NOT = { has_dlc = "Man the Guns" } }
+			ideas = {
+				stiff_upper_lip
+				ENG_the_war_to_end_all_wars
+				george_v
+			}
+			focuses = {
+
+			}
+		}
+		"USA"={
+			history = "USA_GATHERING_STORM_DESC"
+			ideology = democratic
+			ideas = {
+				home_of_the_free
+				great_depression
+				undisturbed_isolation
+			}
+			focuses = {
+				USA_war_plan_black
+				USA_the_giant_wakes
+			}
+		}
+		"FRA"={
+			history = "FRA_GATHERING_STORM_DESC"
+			ideology = democratic
+			ideas = {
+				FRA_victors_of_wwi
+				FRA_disjointed_government
+				FRA_protected_by_the_maginot_line
+			}
+			focuses = {
+				#FRA_initiate_government_reform
+				#FRA_support_status_quo
+				#FRA_evacuation_to_morocco
 			}
 		}
 
@@ -134,9 +140,63 @@ bookmarks = {
 			history = "OTHER_GATHERING_STORM_DESC"
 		}
 
+		# Axis Minors
+		"HUN"={
+			minor = yes
+			history = "HUN_GATHERING_STORM_DESC"
+			ideology = neutrality
+			ideas = {
+				#HUN_treaty_of_triannon #task_modding
+			}
+			focuses = {
+				#HUN_strengthen_fascists
+				#HUN_demand_southern_slovakia
+				#wuw_HUN_renounce_the_treaty_of_trianon
+			}
+		}
+		"ROM"={
+			minor = yes
+			history = "ROM_GATHERING_STORM_DESC"
+			ideology = neutrality
+			ideas = {
+				ROM_king_carol_ii_hedonist
+				neutrality_idea
+			}
+			focuses = {
+			}
+		}
 
-		# minors from DLC ####
+		# GEACPS Minors
+		"MAN"={
+			minor = yes
+			history = "MAN_GATHERING_STORM_DESC"
+			ideology = fascism
+			ideas = {
+				MAN_banditry
+				MAN_kwantung_veto
+				MAN_low_legitimacy_5
+			}
+			focuses = {
+				MAN_the_two_emperors
+				MAN_alliance_with_kwantung
+			}
+		}
+		"SIA"={
+			minor = yes
+			history = "SIA_GATHERING_STORM_DESC"
+			ideology = neutrality
+			ideas = {
+				SIA_thai_empire
+				SIA_golden_era
+			}
+			focuses = {
+				SIA_a_new_era
+				SIA_great_thai_empire
+				SIA_thai_golden_era
+			}
+		}
 
+		# Allied Minors
 		"CAN"={
 			minor = yes
 			history = "CAN_GATHERING_STORM_DESC"
@@ -149,36 +209,6 @@ bookmarks = {
 				CAN_if_day
 				CAN_national_steel_car
 				CAN_canada_wheat_board
-
-
-			}
-		}
-		"AST"={
-			minor = yes
-			history = "AST_GATHERING_STORM_DESC"
-			ideology = democratic
-			ideas = {
-				AST_great_depression_1
-			}
-			focuses = {
-				AST_cac_boomerang
-				AST_squash_the_squanderbugs
-				AST_rats_of_tobruk
-
-
-			}
-		}
-		"MEX"={
-			minor = yes
-			history = "MEXICO_GATHERING_STORM_DESC"
-			ideology = democratic
-			ideas = {
-				YUG_idea_foreign_capital
-			}
-			focuses = {
-				MEX_focus_nationalize_the_oil_fields
-				MEX_american_west_indies_protectorate
-				MEX_the_fourth_ally
 			}
 		}
 		"SAF"={
@@ -203,64 +233,32 @@ bookmarks = {
 			focuses = {
 			}
 		}
-
-		"HUN"={
+		"AST"={
 			minor = yes
-			history = "HUN_GATHERING_STORM_DESC"
-			ideology = neutrality
+			history = "AST_GATHERING_STORM_DESC"
+			ideology = democratic
 			ideas = {
-				#HUN_treaty_of_triannon #task_modding
+				AST_great_depression_1
 			}
 			focuses = {
-				#HUN_strengthen_fascists
-				#HUN_demand_southern_slovakia
-				#wuw_HUN_renounce_the_treaty_of_trianon 
+				AST_cac_boomerang
+				AST_squash_the_squanderbugs
+				AST_rats_of_tobruk
 			}
 		}
-
-		"ROM"={
+		"MEX"={
 			minor = yes
-			history = "ROM_GATHERING_STORM_DESC"
-			ideology = neutrality
+			history = "MEXICO_GATHERING_STORM_DESC"
+			ideology = democratic
 			ideas = {
-				ROM_king_carol_ii_hedonist
-				neutrality_idea
+				YUG_idea_foreign_capital
 			}
 			focuses = {
+				MEX_focus_nationalize_the_oil_fields
+				MEX_american_west_indies_protectorate
+				MEX_the_fourth_ally
 			}
 		}
-
-		"SIA"={
-			minor = yes
-			history = "SIA_GATHERING_STORM_DESC"
-			ideology = neutrality
-			ideas = {
-				SIA_thai_empire
-				SIA_golden_era
-			}
-			focuses = {
-				SIA_a_new_era
-				SIA_great_thai_empire
-				SIA_thai_golden_era
-
-			}
-		}
-		"MAN"={
-			minor = yes
-			history = "MAN_GATHERING_STORM_DESC"
-			ideology = fascism
-			ideas = {
-				MAN_banditry
-				MAN_kwantung_veto
-				MAN_low_legitimacy_5
-			}
-			focuses = {				
-				MAN_the_two_emperors
-				MAN_alliance_with_kwantung
-			}
-		}
-
-
 
 		effect = {
 			randomize_weather = 22345 # <- Obligatory in every bookmark !

@@ -69,59 +69,6 @@ UK_foreign_politics = {
 		}
 	}
 
-	ENG_annex_free_france = {
-		icon = generic_operation
-		allowed = {
-			tag = ENG
-		}
-		visible = {
-			has_global_flag = fall_of_france
-			country_exists = FRA
-			FRA = { has_country_flag = free_france }
-		}
-		available = {
-			has_global_flag = fall_of_france
-			country_exists = FRA
-			FRA = { has_country_flag = free_france }
-			FRA = {
-				NOT = { has_completed_focus = FRA_appeal_to_the_french_nation }
-			}
-		}
-		cost = 0
-		fire_only_once = yes
-		complete_effect = {
-			FRA = {
-				pow_before_annex = yes
-				transfer_navy = { target = ENG }
-				every_owned_state = {
-					set_state_flag = ENG_annexed_free_france_state
-				}
-			}
-			ENG = {
-				annex_country = {
-					target = FRA
-					transfer_troops = yes
-				}
-				every_owned_state = {
-					limit = {
-						has_state_flag = ENG_annexed_free_france_state
-						is_controlled_by = ENG
-					}
-					add_compliance = 100
-				}
-				set_cosmetic_tag = ENG_british_commonwealth
-				set_country_flag = ENG_annexed_free_france
-				activate_mission = ENG_free_france_stage_1
-			}
-			every_state = {
-				limit = {
-					has_state_flag = ENG_annexed_free_france_state
-				}
-				clr_state_flag = ENG_annexed_free_france_state
-			}
-		}
-	}
-
 	ENG_free_france_stage_1 = {
 		icon = generic_operation
 		allowed = {

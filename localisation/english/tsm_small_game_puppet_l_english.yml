@@ -1,0 +1,11 @@
+﻿l_english:
+ autonomy_small_game_puppet:0 "Economic Protectorate"
+ small_game_eco_puppet_idea:0 "Economic Protectorate"
+ small_game_eco_puppet_idea_desc:0 "This protectorate transfers its entire industrial output and resources directly to its overlord and maintains no independent military, research, or political apparatus."
+ france.188.t:0 "The Future of Free France"
+ france.188.d:0 "With metropolitan France fallen, we must decide how Free France will continue the struggle against the Axis: remain an independent fighting force in exile, or place all Free French resources, forces, and territory under British High Command and join the United Kingdom as a co-op."
+ france.188.a:0 "Continue the Fight as Free France"
+ france.188.b:0 "Integrate with British High Command (UK Co-op)"
+ france.188.b_tt:0 "§YFree France§! becomes a numb §YEconomic Protectorate§! of the §YUnited Kingdom§!, transferring all forces, equipment, and resource rights to §YENG§! and unlocking the §YFree French Infantry Division§! colonial template. You may now co-op onto the §YUnited Kingdom§!."
+ TSM_LOBBY_MAJORS_ROW:0 "§YMAJORS§!"
+ TSM_LOBBY_MINORS_ROW:0 "§YMINORS§!"

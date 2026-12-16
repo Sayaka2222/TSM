@@ -39,6 +39,32 @@ ideas={
 				training_time_factor = 1000
 			}
 		}
+		small_game_eco_puppet_idea = {
+			allowed = {
+				always = no
+			}
+			removal_cost = -1
+			picture = neutrality_idea
+			modifier = {
+				political_power_gain = -10
+				research_speed_factor = -10
+				training_time_factor = 1000
+				industrial_capacity_factory = -10
+				industrial_capacity_dockyard = -10
+				production_speed_buildings_factor = -10
+				ai_get_ally_desire_factor = -1000
+				ai_join_ally_desire_factor = -1000
+				ai_call_ally_desire_factor = -1000
+				enemy_justify_war_goal_time = 100.0
+			}
+			rule = {
+				can_not_declare_war = yes
+				can_join_factions = no
+				can_send_volunteers = no
+				can_create_factions = no
+				can_guarantee_other_ideologies = no
+			}
+		}
 	}
 
 }

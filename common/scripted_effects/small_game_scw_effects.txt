@@ -359,7 +359,15 @@ tsm_spawn_scw_legion_volunteers = {
 			}
 		}
 		else_if = {
-			limit = { original_tag = AST }
+			limit = {
+				OR = {
+					original_tag = AST
+					AND = {
+						original_tag = RAJ
+						has_cosmetic_tag = RAJ_LW_2
+					}
+				}
+			}
 			division_template = {
 				name = "Spanish Legion"
 				regiments = {
@@ -549,7 +557,15 @@ tsm_spawn_scw_legion_volunteers = {
 			}
 		}
 		else_if = {
-			limit = { original_tag = HUN }
+			limit = {
+				OR = {
+					original_tag = HUN
+					AND = {
+						original_tag = ROM
+						has_cosmetic_tag = DANUBIAN_CONFEDERATION
+					}
+				}
+			}
 			division_template = {
 				name = "Spanish Legion"
 				regiments = {

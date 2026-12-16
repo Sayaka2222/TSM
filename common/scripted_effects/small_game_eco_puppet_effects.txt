@@ -1,0 +1,47 @@
+# ==========================================================================================
+# TSM SMALL GAME ECONOMIC PROTECTORATE (NUMB ECO PUPPET)
+# Scope = puppet country
+# Disables focuses, research, production, and AI activity, strips starting techs, and clears
+# leftover units/PP after forces & equipment have been transferred to the overlord.
+# ==========================================================================================
+
+tsm_numb_small_game_eco_puppet = {
+	set_country_flag = small_game_economy_puppet
+	load_focus_tree = {
+		tree = ai
+		keep_completed = no
+	}
+	set_research_slots = 0
+	add_ideas = small_game_eco_puppet_idea
+	add_political_power = -500
+	delete_unit = { disband = no }
+	set_convoys = 0
+	set_technology = {
+		infantry_weapons = 0
+		infantry_weapons1 = 0
+		tech_support = 0
+		tech_engineers = 0
+		tech_recon = 0
+		tech_mountaineers = 0
+		motorised_infantry = 0
+		gw_artillery = 0
+		interwar_antiair = 0
+		interwar_antitank = 0
+		gwtank = 0
+		gwtank_chassis = 0
+		basic_light_tank = 0
+		basic_light_tank_chassis = 0
+		early_fighter = 0
+		early_bomber = 0
+		CAS1 = 0
+		iw_small_airframe = 0
+		iw_medium_airframe = 0
+		basic_train = 0
+		fuel_silos = 0
+		electronic_mechanical_engineering = 0
+		radio = 0
+		basic_machine_tools = 0
+		construction1 = 0
+		popup = no
+	}
+}

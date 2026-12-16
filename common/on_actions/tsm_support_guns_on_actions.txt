@@ -2,6 +2,9 @@ on_actions = {
 	on_startup = {
 		effect = {
 			every_country = {
+				limit = {
+					NOT = { has_country_flag = small_game_economy_puppet }
+				}
 				if = {
 					limit = {
 						NOT = { has_tech = support_weapons }
@@ -431,7 +434,13 @@ on_actions = {
 				}
 				else_if = {
 					limit = {
-						original_tag = AST
+						OR = {
+							original_tag = AST
+							AND = {
+								original_tag = RAJ
+								has_cosmetic_tag = RAJ_LW_2
+							}
+						}
 					}
 					if = {
 						limit = { NOT = { has_tech = start_ast_commandos_tech } }
@@ -681,7 +690,13 @@ on_actions = {
 				}
 				else_if = {
 					limit = {
-						original_tag = HUN
+						OR = {
+							original_tag = HUN
+							AND = {
+								original_tag = ROM
+								has_cosmetic_tag = DANUBIAN_CONFEDERATION
+							}
+						}
 					}
 					if = {
 						limit = { NOT = { has_tech = start_hun_honved_tech } }

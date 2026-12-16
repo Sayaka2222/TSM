@@ -173,6 +173,15 @@ entity = { clone = "ENG_sas_infantry_entity" name = "AST_ast_commandos_entity" p
 entity = { clone = "ENG_sas_infantry_entity" name = "AST_ast_commandos_2_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
 entity = { clone = "ENG_sas_infantry_entity" name = "AST_ast_commandos_3_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
 entity = { clone = "ENG_sas_infantry_entity" name = "AST_ranger_battalion_3_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "RAJ_LW_2_ast_commandos_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "RAJ_LW_2_ast_commandos_2_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "RAJ_LW_2_ast_commandos_3_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "RAJ_LW_2_ranger_battalion_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "RAJ_LW_2_ranger_battalion_2_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "RAJ_LW_2_ranger_battalion_3_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "RAJ_ast_commandos_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "RAJ_ast_commandos_2_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "RAJ_ast_commandos_3_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
 entity = { clone = "ENG_sas_infantry_entity" name = "ast_commandos_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
 entity = { clone = "ENG_sas_infantry_entity" name = "ast_commandos_2_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
 entity = { clone = "ENG_sas_infantry_entity" name = "ast_commandos_3_entity" pdxmesh = "tsm_ast_commandos_mg_mesh" }
@@ -248,6 +257,20 @@ entity = { clone = "GER_infantry_2_entity" name = "HUN_hun_honved_2_entity" pdxm
 entity = { clone = "GER_infantry_2_entity" name = "HUN_ranger_battalion_2_entity" pdxmesh = "tsm_hun_honved_mg_mesh" }
 entity = { clone = "GER_infantry_2_entity" name = "HUN_hun_honved_3_entity" pdxmesh = "tsm_hun_honved_mg_mesh" }
 entity = { clone = "GER_infantry_2_entity" name = "HUN_ranger_battalion_3_entity" pdxmesh = "tsm_hun_honved_mg_mesh" }
+entity = { clone = "GER_infantry_entity" name = "DANUBIAN_CONFEDERATION_hun_honved_entity" pdxmesh = "tsm_hun_honved_rifle_mesh" }
+entity = { clone = "GER_infantry_entity" name = "DANUBIAN_CONFEDERATION_ranger_battalion_entity" pdxmesh = "tsm_hun_honved_rifle_mesh" }
+entity = { clone = "GER_infantry_2_entity" name = "DANUBIAN_CONFEDERATION_hun_honved_2_entity" pdxmesh = "tsm_hun_honved_mg_mesh" }
+entity = { clone = "GER_infantry_2_entity" name = "DANUBIAN_CONFEDERATION_ranger_battalion_2_entity" pdxmesh = "tsm_hun_honved_mg_mesh" }
+entity = { clone = "GER_infantry_2_entity" name = "DANUBIAN_CONFEDERATION_hun_honved_3_entity" pdxmesh = "tsm_hun_honved_mg_mesh" }
+entity = { clone = "GER_infantry_2_entity" name = "DANUBIAN_CONFEDERATION_ranger_battalion_3_entity" pdxmesh = "tsm_hun_honved_mg_mesh" }
+entity = { clone = "GER_infantry_entity" name = "ROM_hun_honved_entity" pdxmesh = "tsm_hun_honved_rifle_mesh" }
+entity = { clone = "GER_infantry_2_entity" name = "ROM_hun_honved_2_entity" pdxmesh = "tsm_hun_honved_mg_mesh" }
+entity = { clone = "GER_infantry_2_entity" name = "ROM_hun_honved_3_entity" pdxmesh = "tsm_hun_honved_mg_mesh" }
+
+# --- Danubian Confederation standard infantry (Romanian infantry 3D models) ---
+entity = { clone = "ROM_infantry_entity" name = "DANUBIAN_CONFEDERATION_infantry_entity" }
+entity = { clone = "ROM_infantry_2_entity" name = "DANUBIAN_CONFEDERATION_infantry_2_entity" }
+entity = { clone = "ROM_infantry_3_entity" name = "DANUBIAN_CONFEDERATION_infantry_3_entity" }
 entity = { clone = "GER_infantry_entity" name = "hun_honved_entity" pdxmesh = "tsm_hun_honved_rifle_mesh" }
 entity = { clone = "GER_infantry_2_entity" name = "hun_honved_2_entity" pdxmesh = "tsm_hun_honved_mg_mesh" }
 entity = { clone = "GER_infantry_2_entity" name = "hun_honved_3_entity" pdxmesh = "tsm_hun_honved_mg_mesh" }
@@ -352,6 +375,21 @@ entity = { clone = "ENG_sas_infantry_entity" name = "AST_ranger_battalion_2_enti
 entity = { clone = "ENG_sas_infantry_entity" name = "AST_ranger_battalion_3_entity_desert" pdxmesh = "tsm_ast_commandos_desert_mg_mesh" }
 entity = { clone = "ENG_sas_infantry_entity" name = "AST_ast_commandos_alt_0_entity" pdxmesh = "tsm_ast_commandos_desert_mg_mesh" }
 entity = { clone = "ENG_sas_infantry_entity" name = "AST_ranger_battalion_alt_0_entity" pdxmesh = "tsm_ast_commandos_desert_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "RAJ_LW_2_ast_commandos_entity_desert" pdxmesh = "tsm_ast_commandos_desert_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "RAJ_LW_2_ast_commandos_2_entity_desert" pdxmesh = "tsm_ast_commandos_desert_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "RAJ_LW_2_ast_commandos_3_entity_desert" pdxmesh = "tsm_ast_commandos_desert_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "RAJ_LW_2_ranger_battalion_entity_desert" pdxmesh = "tsm_ast_commandos_desert_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "RAJ_LW_2_ranger_battalion_2_entity_desert" pdxmesh = "tsm_ast_commandos_desert_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "RAJ_LW_2_ranger_battalion_3_entity_desert" pdxmesh = "tsm_ast_commandos_desert_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "RAJ_LW_2_ast_commandos_alt_0_entity" pdxmesh = "tsm_ast_commandos_desert_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "RAJ_LW_2_ranger_battalion_alt_0_entity" pdxmesh = "tsm_ast_commandos_desert_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "RAJ_ast_commandos_entity_desert" pdxmesh = "tsm_ast_commandos_desert_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "RAJ_ast_commandos_2_entity_desert" pdxmesh = "tsm_ast_commandos_desert_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "RAJ_ast_commandos_3_entity_desert" pdxmesh = "tsm_ast_commandos_desert_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "RAJ_ast_commandos_alt_0_entity" pdxmesh = "tsm_ast_commandos_desert_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "ast_commandos_entity_desert" pdxmesh = "tsm_ast_commandos_desert_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "ast_commandos_2_entity_desert" pdxmesh = "tsm_ast_commandos_desert_mg_mesh" }
+entity = { clone = "ENG_sas_infantry_entity" name = "ast_commandos_3_entity_desert" pdxmesh = "tsm_ast_commandos_desert_mg_mesh" }
 
 # German Waffen-SS Selectable Black Uniform (alt_0, non-default)
 entity = { clone = "GER_infantry_entity" name = "GER_waffen_ss_alt_0_entity" pdxmesh = "tsm_waffen_ss_black_rifle_mesh" }

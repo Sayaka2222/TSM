@@ -1,15 +1,11 @@
 technologies = {
 	@1918 = 0
 	@1936 = 2
-	@1938 = 4
-	@1939 = 6
-	@1940 = 8
-	@1941 = 10
-	@1942 = 12
-	@1943 = 14
-	@1944 = 16
-	@1945 = 18
-	@1946 = 20
+	@1938 = 6
+	@1940 = 10
+	@1942 = 14
+	@1944 = 18
+	@1946 = 22
 	tech_support = {
 		enable_equipments = {
 			support_equipment_1
@@ -158,14 +154,14 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		research_cost = 1
-		start_year = 1939
+		start_year = 1938
 		categories = {
-			year_1939
+			year_1938
 		}
 		special_project_specialization = { specialization_land }
 		folder = {
 			name = support_folder
-			position = { x = 0 y = @1939 }
+			position = { x = 0 y = @1938 }
 		}
 		categories = {
 			support_tech
@@ -222,14 +218,14 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		research_cost = 1
-		start_year = 1941
+		start_year = 1940
 		categories = {
-			year_1941
+			year_1940
 		}
 		special_project_specialization = { specialization_land }
 		folder = {
 			name = support_folder
-			position = { x = 0 y = @1942 }
+			position = { x = 0 y = @1940 }
 		}
 		categories = {
 			support_tech
@@ -280,15 +276,19 @@ technologies = {
 				attack = 0.05
 			}
 		}
+		path = {
+			leads_to_tech = tech_engineers5
+			research_cost_coeff = 1
+		}
 		research_cost = 1.5
-		start_year = 1943
+		start_year = 1942
 		categories = {
-			year_1943
+			year_1942
 		}
 		special_project_specialization = { specialization_land }
 		folder = {
 			name = support_folder
-			position = { x = 0 y = @1945 }
+			position = { x = 0 y = @1942 }
 		}
 		categories = {
 			support_tech
@@ -298,15 +298,141 @@ technologies = {
 			factor = 2
 			modifier = {
 				factor = 1.2
+				date > "1943.1.1"
+			}
+			modifier = {
+				factor = 2
+				date > "1944.1.1"
+			}
+			modifier = {
+				factor = 2
+				date > "1945.1.1"
+			}
+		}
+	}
+	tech_engineers5 = {
+		engineer = {
+			entrenchment = 2
+			fort = {
+				defence = 0.05
+				attack = 0.10
+			}
+		}
+		pioneer_support = {
+			entrenchment = 2
+			fort = {
+				defence = 0.05
+				attack = 0.10
+			}
+		}
+		assault_engineer = {
+			entrenchment = 2
+			fort = {
+				defence = 0.05
+				attack = 0.10
+			}
+		}
+		armored_engineer = {
+			entrenchment = 2
+			fort = {
+				defence = 0.05
+				attack = 0.10
+			}
+		}
+		path = {
+			leads_to_tech = tech_engineers6
+			research_cost_coeff = 1
+		}
+		research_cost = 1.5
+		start_year = 1944
+		categories = {
+			year_1944
+		}
+		special_project_specialization = { specialization_land }
+		folder = {
+			name = support_folder
+			position = { x = 0 y = @1944 }
+		}
+		categories = {
+			support_tech
+			engineers_tech
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 1.2
+				date > "1945.1.1"
+			}
+			modifier = {
+				factor = 2
 				date > "1946.1.1"
 			}
-			modifier = {
-				factor = 2
-				date > "1947.1.1"
+		}
+	}
+	tech_engineers6 = {
+		engineer = {
+			entrenchment = 2
+			urban = {
+				defence = 0.05
+				attack = 0.05
 			}
+			river = {
+				defence = 0.05
+				attack = 0.05
+			}
+		}
+		pioneer_support = {
+			entrenchment = 2
+			urban = {
+				defence = 0.05
+				attack = 0.05
+			}
+			river = {
+				defence = 0.05
+				attack = 0.05
+			}
+		}
+		assault_engineer = {
+			entrenchment = 2
+			urban = {
+				defence = 0.05
+				attack = 0.05
+			}
+			river = {
+				defence = 0.05
+				attack = 0.05
+			}
+		}
+		armored_engineer = {
+			entrenchment = 2
+			urban = {
+				defence = 0.05
+				attack = 0.05
+			}
+			river = {
+				defence = 0.05
+				attack = 0.05
+			}
+		}
+		research_cost = 1.5
+		start_year = 1946
+		categories = {
+			year_1946
+		}
+		special_project_specialization = { specialization_land }
+		folder = {
+			name = support_folder
+			position = { x = 0 y = @1946 }
+		}
+		categories = {
+			support_tech
+			engineers_tech
+		}
+		ai_will_do = {
+			factor = 2
 			modifier = {
-				factor = 2
-				date > "1948.1.1"
+				factor = 1.2
+				date > "1947.1.1"
 			}
 		}
 	}
@@ -368,14 +494,14 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		research_cost = 1
-		start_year = 1939
+		start_year = 1938
 		categories = {
-			year_1939
+			year_1938
 		}
 		special_project_specialization = { specialization_land }
 		folder = {
 			name = support_folder
-			position = { x = 2 y = @1939 }
+			position = { x = 2 y = @1938 }
 		}
 		enable_subunits ={
 			sniper_recon
@@ -388,15 +514,15 @@ technologies = {
 			factor = 1
 			modifier = {
 				factor = 1.2
+				date > "1939.1.1"
+			}
+			modifier = {
+				factor = 2
 				date > "1940.1.1"
 			}
 			modifier = {
 				factor = 2
 				date > "1941.1.1"
-			}
-			modifier = {
-				factor = 2
-				date > "1942.1.1"
 			}
 		}
 	}
@@ -409,17 +535,55 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		research_cost = 1
-		start_year = 1941
+		start_year = 1940
 		categories = {
-			year_1941
+			year_1940
+		}
+		special_project_specialization = { specialization_land }
+		folder = {
+			name = support_folder
+			position = { x = 2 y = @1940 }
+		}
+		enable_subunits ={
+			rangers_support
+		}
+		categories = {
+			support_tech
+			recon_tech
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 1.2
+				date > "1941.1.1"
+			}
+			modifier = {
+				factor = 2
+				date > "1942.1.1"
+			}
+			modifier = {
+				factor = 2
+				date > "1943.1.1"
+			}
+		}
+	}
+	tech_recon4 = {
+		category_recon = {
+			recon = 2
+		}
+		path = {
+			leads_to_tech = tech_recon5
+			research_cost_coeff = 1
+		}
+		research_cost = 1
+		start_year = 1942
+		categories = {
+			year_1942
 		}
 		special_project_specialization = { specialization_land }
 		folder = {
 			name = support_folder
 			position = { x = 2 y = @1942 }
-		}
-		enable_subunits ={
-			rangers_support
 		}
 		categories = {
 			support_tech
@@ -441,19 +605,23 @@ technologies = {
 			}
 		}
 	}
-	tech_recon4 = {
+	tech_recon5 = {
 		category_recon = {
 			recon = 2
 		}
+		path = {
+			leads_to_tech = tech_recon6
+			research_cost_coeff = 1
+		}
 		research_cost = 1
-		start_year = 1943
+		start_year = 1944
 		categories = {
-			year_1943
+			year_1944
 		}
 		special_project_specialization = { specialization_land }
 		folder = {
 			name = support_folder
-			position = { x = 2 y = @1945 }
+			position = { x = 2 y = @1944 }
 		}
 		categories = {
 			support_tech
@@ -463,15 +631,37 @@ technologies = {
 			factor = 1
 			modifier = {
 				factor = 1.2
+				date > "1945.1.1"
+			}
+			modifier = {
+				factor = 2
 				date > "1946.1.1"
 			}
+		}
+	}
+	tech_recon6 = {
+		category_recon = {
+			recon = 2
+		}
+		research_cost = 1
+		start_year = 1946
+		categories = {
+			year_1946
+		}
+		special_project_specialization = { specialization_land }
+		folder = {
+			name = support_folder
+			position = { x = 2 y = @1946 }
+		}
+		categories = {
+			support_tech
+			recon_tech
+		}
+		ai_will_do = {
+			factor = 1
 			modifier = {
-				factor = 2
+				factor = 1.2
 				date > "1947.1.1"
-			}
-			modifier = {
-				factor = 2
-				date > "1948.1.1"
 			}
 		}
 	}
@@ -553,14 +743,14 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		research_cost = 1
-		start_year = 1939
+		start_year = 1938
 		categories = {
-			year_1939
+			year_1938
 		}
 		special_project_specialization = { specialization_land }
 		folder = {
 			name = support_folder
-			position = { x = 4 y = @1939 }
+			position = { x = 4 y = @1938 }
 		}
 		categories = {
 			support_tech
@@ -592,14 +782,14 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		research_cost = 1
-		start_year = 1941
+		start_year = 1940
 		categories = {
-			year_1941
+			year_1940
 		}
 		special_project_specialization = { specialization_land }
 		folder = {
 			name = support_folder
-			position = { x = 4 y = @1942 }
+			position = { x = 4 y = @1940 }
 		}
 		categories = {
 			support_tech
@@ -626,15 +816,93 @@ technologies = {
 			max_organisation = 0.03
             }
 		}
+		path = {
+			leads_to_tech = tech_military_police5
+			research_cost_coeff = 1
+		}
 		research_cost = 1
-		start_year = 1943
+		start_year = 1942
 		categories = {
-			year_1943
+			year_1942
 		}
 		special_project_specialization = { specialization_land }
 		folder = {
 			name = support_folder
-			position = { x = 4 y = @1945 }
+			position = { x = 4 y = @1942 }
+		}
+		categories = {
+			support_tech
+			military_police_tech
+		}
+		ai_will_do = {
+			factor = 0.5
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+	}
+	tech_military_police5 = {
+		military_police = {
+			battalion_mult = {
+			category = category_light_infantry
+			max_organisation = 0.02
+            }
+		}
+		motorized_military_police = {
+			battalion_mult = {
+			category = category_light_infantry
+			max_organisation = 0.03
+            }
+		}
+		path = {
+			leads_to_tech = tech_military_police6
+			research_cost_coeff = 1
+		}
+		research_cost = 1
+		start_year = 1944
+		categories = {
+			year_1944
+		}
+		special_project_specialization = { specialization_land }
+		folder = {
+			name = support_folder
+			position = { x = 4 y = @1944 }
+		}
+		categories = {
+			support_tech
+			military_police_tech
+		}
+		ai_will_do = {
+			factor = 0.5
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+		}
+	}
+	tech_military_police6 = {
+		military_police = {
+			battalion_mult = {
+			category = category_light_infantry
+			max_organisation = 0.02
+            }
+		}
+		motorized_military_police = {
+			battalion_mult = {
+			category = category_light_infantry
+			max_organisation = 0.03
+            }
+		}
+		research_cost = 1
+		start_year = 1946
+		categories = {
+			year_1946
+		}
+		special_project_specialization = { specialization_land }
+		folder = {
+			name = support_folder
+			position = { x = 4 y = @1946 }
 		}
 		categories = {
 			support_tech
@@ -725,14 +993,14 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		research_cost = 1
-		start_year = 1939
+		start_year = 1938
 		categories = {
-			year_1939
+			year_1938
 		}
 		special_project_specialization = { specialization_land }
 		folder = {
 			name = support_folder
-			position = { x = 6 y = @1939 }
+			position = { x = 6 y = @1938 }
 		}
 		categories = {
 			support_tech
@@ -742,15 +1010,15 @@ technologies = {
 			factor = 1
 			modifier = {
 				factor = 1.2
+				date > "1939.1.1"
+			}
+			modifier = {
+				factor = 1.2
 				date > "1940.1.1"
 			}
 			modifier = {
 				factor = 1.2
 				date > "1941.1.1"
-			}
-			modifier = {
-				factor = 1.2
-				date > "1942.1.1"
 			}
 		}
 	}
@@ -784,14 +1052,14 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		research_cost = 1
-		start_year = 1941
+		start_year = 1940
 		categories = {
-			year_1941
+			year_1940
 		}
 		special_project_specialization = { specialization_land }
 		folder = {
 			name = support_folder
-			position = { x = 6 y = @1942 }
+			position = { x = 6 y = @1940 }
 		}
 		categories = {
 			support_tech
@@ -801,15 +1069,15 @@ technologies = {
 			factor = 1
 			modifier = {
 				factor = 1.2
+				date > "1941.1.1"
+			}
+			modifier = {
+				factor = 1.2
+				date > "1942.1.1"
+			}
+			modifier = {
+				factor = 1.2
 				date > "1943.1.1"
-			}
-			modifier = {
-				factor = 1.2
-				date > "1944.1.1"
-			}
-			modifier = {
-				factor = 1.2
-				date > "1945.1.1"
 			}
 		}
 	}
@@ -838,10 +1106,19 @@ technologies = {
 			add = yes
             }
 		}
+		path = {
+			leads_to_tech = tech_maintenance_company5
+			research_cost_coeff = 1
+		}
+		research_cost = 1
+		start_year = 1942
+		categories = {
+			year_1942
+		}
 		special_project_specialization = { specialization_land }
 		folder = {
 			name = support_folder
-			position = { x = 6 y = @1945 }
+			position = { x = 6 y = @1942 }
 		}
 		categories = {
 			support_tech
@@ -851,15 +1128,117 @@ technologies = {
 			factor = 1
 			modifier = {
 				factor = 1.2
+				date > "1943.1.1"
+			}
+			modifier = {
+				factor = 1.2
+				date > "1944.1.1"
+			}
+			modifier = {
+				factor = 1.2
+				date > "1945.1.1"
+			}
+		}
+	}
+	tech_maintenance_company5 = {
+		maintenance_company = {
+			battalion_mult = {
+			category = category_all_armor
+			default_morale = 0.01
+			add = yes
+            }
+		battalion_mult = {
+			category = category_all_armor
+			max_strength = 0.01
+			add = yes
+            }
+		}
+		armored_maintenance = {
+			battalion_mult = {
+			category = category_all_armor
+			default_morale = 0.015
+			add = yes
+            }
+		battalion_mult = {
+			category = category_all_armor
+			max_strength = 0.015
+			add = yes
+            }
+		}
+		path = {
+			leads_to_tech = tech_maintenance_company6
+			research_cost_coeff = 1
+		}
+		research_cost = 1
+		start_year = 1944
+		categories = {
+			year_1944
+		}
+		special_project_specialization = { specialization_land }
+		folder = {
+			name = support_folder
+			position = { x = 6 y = @1944 }
+		}
+		categories = {
+			support_tech
+			maintenance_company_tech
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 1.2
+				date > "1945.1.1"
+			}
+			modifier = {
+				factor = 1.2
 				date > "1946.1.1"
 			}
+		}
+	}
+	tech_maintenance_company6 = {
+		maintenance_company = {
+			battalion_mult = {
+			category = category_all_armor
+			default_morale = 0.01
+			add = yes
+            }
+		battalion_mult = {
+			category = category_all_armor
+			max_strength = 0.01
+			add = yes
+            }
+		}
+		armored_maintenance = {
+			battalion_mult = {
+			category = category_all_armor
+			default_morale = 0.015
+			add = yes
+            }
+		battalion_mult = {
+			category = category_all_armor
+			max_strength = 0.015
+			add = yes
+            }
+		}
+		research_cost = 1
+		start_year = 1946
+		categories = {
+			year_1946
+		}
+		special_project_specialization = { specialization_land }
+		folder = {
+			name = support_folder
+			position = { x = 6 y = @1946 }
+		}
+		categories = {
+			support_tech
+			maintenance_company_tech
+		}
+		ai_will_do = {
+			factor = 1
 			modifier = {
 				factor = 1.2
 				date > "1947.1.1"
-			}
-			modifier = {
-				factor = 1.2
-				date > "1948.1.1"
 			}
 		}
 	}
@@ -920,14 +1299,14 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		research_cost = 1
-		start_year = 1939
+		start_year = 1938
 		categories = {
-			year_1939
+			year_1938
 		}
 		special_project_specialization = { specialization_land }
 		folder = {
 			name = support_folder
-			position = { x = 8 y = @1939 }
+			position = { x = 8 y = @1938 }
 		}
 		categories = {
 			support_tech
@@ -938,15 +1317,15 @@ technologies = {
 			factor = 1
 			modifier = {
 				factor = 1.2
+				date > "1939.1.1"
+			}
+			modifier = {
+				factor = 1.2
 				date > "1940.1.1"
 			}
 			modifier = {
 				factor = 1.2
 				date > "1941.1.1"
-			}
-			modifier = {
-				factor = 1.2
-				date > "1942.1.1"
 			}
 		}
 	}
@@ -965,9 +1344,54 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		research_cost = 1
-		start_year = 1941
+		start_year = 1940
 		categories = {
-			year_1941
+			year_1940
+		}
+		special_project_specialization = { specialization_land }
+		folder = {
+			name = support_folder
+			position = { x = 8 y = @1940 }
+		}
+		categories = {
+			support_tech
+			hospital_tech
+			motorized_equipment
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 1.2
+				date > "1941.1.1"
+			}
+			modifier = {
+				factor = 1.2
+				date > "1942.1.1"
+			}
+			modifier = {
+				factor = 1.2
+				date > "1943.1.1"
+			}
+		}
+	}
+	tech_field_hospital4 = {
+		field_hospital = {
+			casualty_trickleback = 0.10
+			experience_loss_factor = -0.10
+            battalion_mult = {
+			category = category_all_infantry
+            max_strength = 0.03
+			add = yes
+            }
+        }
+		path = {
+			leads_to_tech = tech_field_hospital5
+			research_cost_coeff = 1
+		}
+		research_cost = 1
+		start_year = 1942
+		categories = {
+			year_1942
 		}
 		special_project_specialization = { specialization_land }
 		folder = {
@@ -995,7 +1419,7 @@ technologies = {
 			}
 		}
 	}
-	tech_field_hospital4 = {
+	tech_field_hospital5 = {
 		field_hospital = {
 			casualty_trickleback = 0.10
 			experience_loss_factor = -0.10
@@ -1005,15 +1429,19 @@ technologies = {
 			add = yes
             }
         }
+		path = {
+			leads_to_tech = tech_field_hospital6
+			research_cost_coeff = 1
+		}
 		research_cost = 1
-		start_year = 1943
+		start_year = 1944
 		categories = {
-			year_1943
+			year_1944
 		}
 		special_project_specialization = { specialization_land }
 		folder = {
 			name = support_folder
-			position = { x = 8 y = @1945 }
+			position = { x = 8 y = @1944 }
 		}
 		categories = {
 			support_tech
@@ -1024,15 +1452,44 @@ technologies = {
 			factor = 1
 			modifier = {
 				factor = 1.2
+				date > "1945.1.1"
+			}
+			modifier = {
+				factor = 1.2
 				date > "1946.1.1"
 			}
+		}
+	}
+	tech_field_hospital6 = {
+		field_hospital = {
+			casualty_trickleback = 0.10
+			experience_loss_factor = -0.10
+            battalion_mult = {
+			category = category_all_infantry
+            max_strength = 0.03
+			add = yes
+            }
+        }
+		research_cost = 1
+		start_year = 1946
+		categories = {
+			year_1946
+		}
+		special_project_specialization = { specialization_land }
+		folder = {
+			name = support_folder
+			position = { x = 8 y = @1946 }
+		}
+		categories = {
+			support_tech
+			hospital_tech
+			motorized_equipment
+		}
+		ai_will_do = {
+			factor = 1
 			modifier = {
 				factor = 1.2
 				date > "1947.1.1"
-			}
-			modifier = {
-				factor = 1.2
-				date > "1948.1.1"
 			}
 		}
 	}
@@ -1092,14 +1549,14 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		research_cost = 1
-		start_year = 1939
+		start_year = 1938
 		categories = {
-			year_1939
+			year_1938
 		}
 		special_project_specialization = { specialization_land }
 		folder = {
 			name = support_folder
-			position = { x = 10 y = @1939 }
+			position = { x = 10 y = @1938 }
 		}
 		categories = {
 			support_tech
@@ -1110,15 +1567,15 @@ technologies = {
 			factor = 1
 			modifier = {
 				factor = 1.2
+				date > "1939.1.1"
+			}
+			modifier = {
+				factor = 2
 				date > "1940.1.1"
 			}
 			modifier = {
 				factor = 2
 				date > "1941.1.1"
-			}
-			modifier = {
-				factor = 2
-				date > "1942.1.1"
 			}
 			modifier = {
 				factor = 2
@@ -1136,9 +1593,49 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		research_cost = 1
-		start_year = 1941
+		start_year = 1940
 		categories = {
-			year_1941
+			year_1940
+		}
+		special_project_specialization = { specialization_land }
+		folder = {
+			name = support_folder
+			position = { x = 10 y = @1940 }
+		}
+		categories = {
+			support_tech
+			logistics_tech
+			motorized_equipment
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 1.2
+				date > "1941.1.1"
+			}
+			modifier = {
+				factor = 2
+				date > "1942.1.1"
+			}
+			modifier = {
+				factor = 2
+				date > "1943.1.1"
+			}
+		}
+	}
+	tech_logistics_company4 = {
+		logistics_company = {
+			supply_consumption_factor = -0.1
+			fuel_consumption_factor = -0.05
+		}
+		path = {
+			leads_to_tech = tech_logistics_company5
+			research_cost_coeff = 1
+		}
+		research_cost = 1
+		start_year = 1942
+		categories = {
+			year_1942
 		}
 		special_project_specialization = { specialization_land }
 		folder = {
@@ -1166,20 +1663,24 @@ technologies = {
 			}
 		}
 	}
-	tech_logistics_company4 = {
+	tech_logistics_company5 = {
 		logistics_company = {
 			supply_consumption_factor = -0.1
 			fuel_consumption_factor = -0.05
 		}
+		path = {
+			leads_to_tech = tech_logistics_company6
+			research_cost_coeff = 1
+		}
 		research_cost = 1
-		start_year = 1943
+		start_year = 1944
 		categories = {
-			year_1943
+			year_1944
 		}
 		special_project_specialization = { specialization_land }
 		folder = {
 			name = support_folder
-			position = { x = 10 y = @1945 }
+			position = { x = 10 y = @1944 }
 		}
 		categories = {
 			support_tech
@@ -1190,15 +1691,39 @@ technologies = {
 			factor = 1
 			modifier = {
 				factor = 1.2
+				date > "1945.1.1"
+			}
+			modifier = {
+				factor = 2
 				date > "1946.1.1"
 			}
+		}
+	}
+	tech_logistics_company6 = {
+		logistics_company = {
+			supply_consumption_factor = -0.1
+			fuel_consumption_factor = -0.05
+		}
+		research_cost = 1
+		start_year = 1946
+		categories = {
+			year_1946
+		}
+		special_project_specialization = { specialization_land }
+		folder = {
+			name = support_folder
+			position = { x = 10 y = @1946 }
+		}
+		categories = {
+			support_tech
+			logistics_tech
+			motorized_equipment
+		}
+		ai_will_do = {
+			factor = 1
 			modifier = {
-				factor = 2
+				factor = 1.2
 				date > "1947.1.1"
-			}
-			modifier = {
-				factor = 2
-				date > "1948.1.1"
 			}
 		}
 	}
@@ -1254,14 +1779,14 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		research_cost = 1
-		start_year = 1939
+		start_year = 1938
 		categories = {
-			year_1939
+			year_1938
 		}
 		special_project_specialization = { specialization_land }
 		folder = {
 			name = support_folder
-			position = { x = 12 y = @1939 }
+			position = { x = 12 y = @1938 }
 		}
 		categories = {
 			support_tech
@@ -1272,15 +1797,15 @@ technologies = {
 			factor = 1
 			modifier = {
 				factor = 1.2
-				date > "1937.1.1"
-			}
-			modifier = {
-				factor = 1.2
-				date > "1938.1.1"
-			}
-			modifier = {
-				factor = 1.2
 				date > "1939.1.1"
+			}
+			modifier = {
+				factor = 1.2
+				date > "1940.1.1"
+			}
+			modifier = {
+				factor = 1.2
+				date > "1941.1.1"
 			}
 		}
 	}
@@ -1296,9 +1821,51 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		research_cost = 1
-		start_year = 1941
+		start_year = 1940
 		categories = {
-			year_1941
+			year_1940
+		}
+		special_project_specialization = { specialization_land }
+		folder = {
+			name = support_folder
+			position = { x = 12 y = @1940 }
+		}
+		categories = {
+			support_tech
+			signal_company_tech
+			electronics
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 1.2
+				date > "1941.1.1"
+			}
+			modifier = {
+				factor = 1.2
+				date > "1942.1.1"
+			}
+			modifier = {
+				factor = 1.2
+				date > "1943.1.1"
+			}
+		}
+	}
+	tech_signal_company4 = {
+		signal_company = {
+			initiative = 0.07
+		}
+		armored_signal = {
+			initiative = 0.1
+		}
+		path = {
+			leads_to_tech = tech_signal_company5
+			research_cost_coeff = 1
+		}
+		research_cost = 1
+		start_year = 1942
+		categories = {
+			year_1942
 		}
 		special_project_specialization = { specialization_land }
 		folder = {
@@ -1326,22 +1893,26 @@ technologies = {
 			}
 		}
 	}
-	tech_signal_company4 = {
+	tech_signal_company5 = {
 		signal_company = {
 			initiative = 0.07
 		}
 		armored_signal = {
 			initiative = 0.1
 		}
+		path = {
+			leads_to_tech = tech_signal_company6
+			research_cost_coeff = 1
+		}
 		research_cost = 1
-		start_year = 1943
+		start_year = 1944
 		categories = {
-			year_1943
+			year_1944
 		}
 		special_project_specialization = { specialization_land }
 		folder = {
 			name = support_folder
-			position = { x = 12 y = @1945 }
+			position = { x = 12 y = @1944 }
 		}
 		categories = {
 			support_tech
@@ -1352,15 +1923,41 @@ technologies = {
 			factor = 1
 			modifier = {
 				factor = 1.2
+				date > "1945.1.1"
+			}
+			modifier = {
+				factor = 1.2
 				date > "1946.1.1"
 			}
+		}
+	}
+	tech_signal_company6 = {
+		signal_company = {
+			initiative = 0.07
+		}
+		armored_signal = {
+			initiative = 0.1
+		}
+		research_cost = 1
+		start_year = 1946
+		categories = {
+			year_1946
+		}
+		special_project_specialization = { specialization_land }
+		folder = {
+			name = support_folder
+			position = { x = 12 y = @1946 }
+		}
+		categories = {
+			support_tech
+			signal_company_tech
+			electronics
+		}
+		ai_will_do = {
+			factor = 1
 			modifier = {
 				factor = 1.2
 				date > "1947.1.1"
-			}
-			modifier = {
-				factor = 1.2
-				date > "1948.1.1"
 			}
 		}
 	}
@@ -1506,7 +2103,7 @@ technologies = {
     		start_year = 1938
     		folder = {
     			name = support_folder
-    			position = { x = 1 y = @1938 }
+    			position = { x = 1 y = 4 }
     		}
     
     		categories = {
@@ -1560,7 +2157,7 @@ technologies = {
     		start_year = 1938
     		folder = {
     			name = support_folder
-    			position = { x = 7 y = @1938 }
+    			position = { x = 7 y = 4 }
     		}
     
     		categories = {
@@ -1614,7 +2211,7 @@ technologies = {
     		start_year = 1938
     		folder = {
     			name = support_folder
-    			position = { x = 13 y = @1938 }
+    			position = { x = 13 y = 4 }
     		}
     
     		categories = {
@@ -1675,7 +2272,7 @@ technologies = {
     		start_year = 1938
     		folder = {
     			name = support_folder
-    			position = { x = 5 y = @1938 }
+    			position = { x = 5 y = 4 }
     		}
     
     		categories = {

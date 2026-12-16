@@ -256,9 +256,10 @@ country_event = {
 		VEN={transfer_navy = {
 				target = FRA
 				}}
-		FRA = {set_equipment_fraction = 0}
-		FRA = { country_event = {id=france.187 days=7} }
-		GER = { country_event = {id=france.15 days=7} }
+		FRA = { set_equipment_fraction = 0 }
+		FRA = { country_event = { id = france.187 days = 7 } }
+		FRA = { country_event = { id = france.188 days = 1 } }
+		GER = { country_event = { id = france.15 days = 7 } }
 		clr_global_flag = ger_fra_hold_timer_active
 		ger_fall_of_france_payout = yes
 	}
@@ -273,6 +274,65 @@ country_event = {
 	hidden = yes
 	option = {
 		FRA = {set_equipment_fraction = 0}
+	}
+}
+country_event = {
+	id = france.188
+	title = france.188.t
+	desc = france.188.d
+	picture = GFX_report_event_degaulle_churchill
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = france.188.a
+		ai_chance = {
+			base = 0
+		}
+	}
+
+	option = {
+		name = france.188.b
+		ai_chance = {
+			base = 100
+		}
+		custom_effect_tooltip = france.188.b_tt
+		FRA = {
+			pow_before_annex = yes
+			transfer_units_fraction = {
+				target = ENG
+				size = 1.0
+				stockpile_ratio = 1.0
+				army_ratio = 1.0
+				navy_ratio = 1.0
+				air_ratio = 1.0
+			}
+			tsm_numb_small_game_eco_puppet = yes
+			every_owned_state = {
+				FRA = {
+					give_resource_rights = {
+						receiver = ENG
+						state = PREV
+					}
+				}
+			}
+		}
+		ENG = {
+			set_autonomy = {
+				target = FRA
+				autonomous_state = autonomy_small_game_puppet
+				freedom_level = 0.0
+				end_wars = no
+				end_civil_wars = no
+			}
+			load_oob = "tsm_colonial_FRA"
+			set_country_flag = ENG_annexed_free_france
+			activate_mission = ENG_free_france_stage_1
+			if = {
+				limit = { is_ai = yes }
+				change_tag_from = FRA
+			}
+		}
 	}
 }
 country_event = {

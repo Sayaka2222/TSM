@@ -447,5 +447,53 @@ political_actions = {
 			factor = 0
 		}
 	}
+	RAJ_LW_2_move_capital_to_sydney = {
+		icon = generic_decision
+		priority = 100
+		allowed = {
+			original_tag = RAJ
+		}
+		visible = {
+			has_cosmetic_tag = RAJ_LW_2
+			capital_scope = {
+				NOT = { state = 273 }
+			}
+		}
+		available = {
+			controls_state = 273
+		}
+		cost = 0
+		fire_only_once = no
+		complete_effect = {
+			set_capital = { state = 273 }
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	RAJ_LW_2_move_capital_to_delhi = {
+		icon = generic_decision
+		priority = 100
+		allowed = {
+			original_tag = RAJ
+		}
+		visible = {
+			has_cosmetic_tag = RAJ_LW_2
+			capital_scope = {
+				NOT = { state = 405 }
+			}
+		}
+		available = {
+			controls_state = 405
+		}
+		cost = 0
+		fire_only_once = no
+		complete_effect = {
+			set_capital = { state = 405 }
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
 }
 

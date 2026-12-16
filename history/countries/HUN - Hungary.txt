@@ -121,3 +121,7 @@ IF = {
 		HUN_levente_associations
 	}
 }
+set_cosmetic_tag = DANUBIAN_CONFEDERATION # Danubian Confederation (Major Only lobby at 1936.1.1.11)
+1936.1.1.12 = {
+	drop_cosmetic_tag = yes # Hungary (Gathering Storm at 1936.1.1.12)
+}

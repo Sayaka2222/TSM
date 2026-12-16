@@ -127,6 +127,30 @@ country_event = {
 		hidden_effect = {
 			remove_ideas = ENG_king_edward
 			add_ideas = ENG_george_vi
+			if = {
+				limit = {
+					RAJ = { has_cosmetic_tag = RAJ_LW_2 }
+				}
+				RAJ = {
+					create_country_leader = {
+						name = "George VI"
+						picture = "gfx/leaders/ENG/Portrait_Britain_George_VI.dds"
+						expire = "1965.1.1"
+						ideology = despotism
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_cosmetic_tag = ENG_british_empire
+				}
+				create_country_leader = {
+					name = "George VI"
+					picture = "gfx/leaders/ENG/Portrait_Britain_George_VI.dds"
+					expire = "1965.1.1"
+					ideology = conservatism
+				}
+			}
 		}
 	}
 	option = {

@@ -172,7 +172,17 @@ add_equipment_to_stockpile = {
 	amount = 50
 	producer = RAJ
 }
-set_cosmetic_tag = RAJ_UK # British Raj
+set_cosmetic_tag = RAJ_LW_2 # British Far East (Major Only lobby at 1936.1.1.11)
+create_country_leader = {
+	name = "Edward VIII"
+	picture = "gfx/leaders/ENG/Portrait_Britain_Edward_VIII.dds"
+	expire = "1965.1.1"
+	ideology = despotism
+}
+1936.1.1.12 = {
+	set_cosmetic_tag = RAJ_UK # British Raj (Gathering Storm at 1936.1.1.12)
+	promote_character = RAJ_lord_linlithgow
+}
 set_politics = {
 	ruling_party = neutrality
 	last_election = "1935.11.14"
