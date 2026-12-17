@@ -94,4 +94,89 @@ tsm_ai_france_neutered_ai = {
 		id = convoy
 		value = -1000
 	}
+	ai_strategy = {
+		type = front_control
+		tag = GER
+		ratio = 0.0
+		priority = 1000
+		ordertype = front
+		execution_type = careful
+		execute_order = no
+		manual_attack = no
+	}
+	ai_strategy = {
+		type = front_control
+		country_trigger = {
+			has_war_with = FROM
+		}
+		ratio = 0.0
+		priority = 1000
+		ordertype = front
+		execution_type = careful
+		execute_order = no
+		manual_attack = no
+	}
+	ai_strategy = {
+		type = front_control
+		country_trigger = {
+			has_war_with = FROM
+		}
+		priority = 1000
+		ordertype = invasion
+		execute_order = no
+	}
+	ai_strategy = {
+		type = front_unit_request
+		tag = GER
+		value = -1000
+	}
+	ai_strategy = {
+		type = front_unit_request
+		country_trigger = {
+			has_war_with = FROM
+		}
+		value = -1000
+	}
+	ai_strategy = {
+		type = invasion_unit_request
+		country_trigger = {
+			has_war_with = FROM
+		}
+		value = -1000
+	}
+	ai_strategy = {
+		type = force_concentration_front_factor
+		tag = GER
+		value = -1000
+	}
+	ai_strategy = {
+		type = force_concentration_factor
+		value = -1000
+	}
+	ai_strategy = {
+		type = conquer
+		id = GER
+		value = -1000
+	}
+	ai_strategy = {
+		type = invade
+		id = GER
+		value = -1000
+	}
+	ai_strategy = {
+		type = put_unit_buffers
+		ratio = 1.0
+		order_id = 1
+		states = {
+			28
+			17
+			18
+			29
+			699
+			16
+		}
+		area = europe
+		subtract_invasions_from_need = no
+		subtract_fronts_from_need = no
+	}
 }

@@ -16,6 +16,40 @@ on_actions = {
 		}
 	}
 
+	on_daily_FRA = {
+		effect = {
+			if = {
+				limit = {
+					has_global_flag = tsm_ai_france_deployed
+					NOT = { has_global_flag = tsm_ai_france_handed_over }
+					NOT = { has_global_flag = fall_of_france }
+				}
+				every_state = {
+					limit = {
+						is_owned_by = GER
+						OR = {
+							is_controlled_by = FRA
+							FRA = {
+								divisions_in_state = {
+									state = PREV
+									size > 0
+								}
+							}
+						}
+					}
+					if = {
+						limit = { is_controlled_by = FRA }
+						set_state_controller_to = owner
+					}
+					teleport_armies = {
+						limit = { tag = FRA }
+						to_state = 16
+					}
+				}
+			}
+		}
+	}
+
 	on_daily_SOV = {
 		effect = {
 			if = {
@@ -29,6 +63,22 @@ on_actions = {
 
 	on_state_control_changed = {
 		effect = {
+			if = {
+				limit = {
+					has_global_flag = tsm_ai_france_deployed
+					NOT = { has_global_flag = tsm_ai_france_handed_over }
+					NOT = { has_global_flag = fall_of_france }
+					ROOT = { tag = FRA }
+					FROM.FROM = { is_owned_by = GER }
+				}
+				FROM.FROM = {
+					set_state_controller_to = owner
+					teleport_armies = {
+						limit = { tag = FRA }
+						to_state = 16
+					}
+				}
+			}
 			if = {
 				limit = {
 					has_global_flag = tsm_ai_france_proxy_war_active
