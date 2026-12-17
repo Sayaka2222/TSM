@@ -10,6 +10,7 @@ SOV_industry_relocation = {
 	}
 	visible = {
 		has_war = yes
+		NOT = { has_global_flag = tsm_ai_france_proxy_war_active }
 	}
 }
 SOV_great_patriotic_war = {

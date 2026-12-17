@@ -1,0 +1,413 @@
+equipments = {
+	# 1. AMC 35 (Medium Tank)
+	fra_proxy_medium_tank_equipment = {
+		year = 1936
+		is_archetype = yes
+		picture = archetype_medium_tank_equipment
+		is_buildable = no
+		type = armor
+		group_by = archetype
+		interface_category = interface_category_armor
+
+		maximum_speed = 6.6
+		reliability = 0.644
+		defense = 4.2
+		breakthrough = 39.0
+		hardness = 0.685
+		armor_value = 65.0
+		soft_attack = 43.7
+		hard_attack = 25.3
+		ap_attack = 100.0
+		air_attack = 0.0
+		fuel_capacity = 50.0
+		fuel_consumption = 2.12
+		build_cost_ic = 17.85
+		lend_lease_cost = 9999
+	}
+
+	fra_proxy_medium_tank_equipment_1 = {
+		year = 1936
+		archetype = fra_proxy_medium_tank_equipment
+		active = yes
+		is_buildable = no
+		priority = 10
+		lend_lease_cost = 9999
+	}
+
+	# 2. M. AA I (Medium SP Anti-Air; battalion applies armor_value = -0.3 -> 45.5)
+	fra_proxy_medium_spaa_equipment = {
+		year = 1936
+		is_archetype = yes
+		picture = archetype_medium_tank_equipment
+		is_buildable = no
+		type = {
+			armor
+			anti_air
+		}
+		group_by = archetype
+		interface_category = interface_category_armor
+
+		maximum_speed = 7.02
+		reliability = 0.598
+		defense = 4.2
+		breakthrough = 15.0
+		hardness = 0.722
+		armor_value = 65.0
+		soft_attack = 21.0
+		hard_attack = 17.8
+		ap_attack = 74.0
+		air_attack = 62.0
+		fuel_capacity = 50.0
+		fuel_consumption = 2.12
+		build_cost_ic = 16.27
+		lend_lease_cost = 9999
+	}
+
+	fra_proxy_medium_spaa_equipment_1 = {
+		year = 1936
+		archetype = fra_proxy_medium_spaa_equipment
+		active = yes
+		is_buildable = no
+		priority = 10
+		lend_lease_cost = 9999
+	}
+
+	# 3. Citroen P107 (Mechanized)
+	fra_proxy_mechanized_equipment = {
+		year = 1936
+		is_archetype = yes
+		picture = archetype_motorized_equipment
+		is_buildable = no
+		type = mechanized
+		group_by = archetype
+		interface_category = interface_category_land
+
+		maximum_speed = 6.6
+		reliability = 0.736
+		defense = 17.0
+		breakthrough = 5.7
+		hardness = 0.55
+		armor_value = 12.0
+		soft_attack = 4.0
+		hard_attack = 1.0
+		ap_attack = 11.0
+		air_attack = 0.0
+		fuel_capacity = 50.0
+		fuel_consumption = 4.52
+		build_cost_ic = 8.17
+		lend_lease_cost = 9999
+	}
+
+	fra_proxy_mechanized_equipment_1 = {
+		year = 1936
+		archetype = fra_proxy_mechanized_equipment
+		active = yes
+		is_buildable = no
+		priority = 10
+		lend_lease_cost = 9999
+	}
+
+	# 4. FCM 36 serie A (Light Tank for Light Tank Recon)
+	fra_proxy_light_tank_equipment = {
+		year = 1936
+		is_archetype = yes
+		picture = archetype_light_tank_equipment
+		is_buildable = no
+		type = armor
+		group_by = archetype
+		interface_category = interface_category_armor
+
+		maximum_speed = 6.16
+		reliability = 0.85
+		defense = 4.2
+		breakthrough = 34.3
+		hardness = 0.623
+		armor_value = 29.2
+		soft_attack = 35.7
+		hard_attack = 13.6
+		ap_attack = 35.0
+		air_attack = 0.0
+		fuel_capacity = 50.0
+		fuel_consumption = 1.50
+		build_cost_ic = 12.81
+		lend_lease_cost = 9999
+	}
+
+	fra_proxy_light_tank_equipment_1 = {
+		year = 1936
+		archetype = fra_proxy_light_tank_equipment
+		active = yes
+		is_buildable = no
+		priority = 10
+		lend_lease_cost = 9999
+	}
+
+	# 5. Medium Flame Tank I (battalion applies -0.7/-0.6/-0.99 nerfs)
+	fra_proxy_medium_flame_tank_equipment = {
+		year = 1936
+		is_archetype = yes
+		picture = archetype_medium_tank_equipment
+		is_buildable = no
+		type = {
+			armor
+			flame
+		}
+		group_by = archetype
+		interface_category = interface_category_armor
+
+		maximum_speed = 5.54
+		reliability = 0.75
+		defense = 3.0
+		breakthrough = 36.4
+		hardness = 0.0
+		armor_value = 65.0
+		soft_attack = 38.85
+		hard_attack = 22.05
+		ap_attack = 100.0
+		air_attack = 0.0
+		fuel_capacity = 560.0
+		fuel_consumption = 2.00
+		build_cost_ic = 16.69
+		lend_lease_cost = 9999
+	}
+
+	fra_proxy_medium_flame_tank_equipment_1 = {
+		year = 1936
+		archetype = fra_proxy_medium_flame_tank_equipment
+		active = yes
+		is_buildable = no
+		priority = 10
+		lend_lease_cost = 9999
+	}
+
+	# 6. Armored Support Vehicle 1 (Armored Engineers)
+	fra_proxy_armored_support_vehicle = {
+		year = 1936
+		is_archetype = yes
+		picture = archetype_specialist_armored_vehicles
+		is_buildable = no
+		type = armor
+		group_by = archetype
+		interface_category = interface_category_armor
+
+		maximum_speed = 8.8
+		reliability = 0.8
+		defense = 10
+		breakthrough = 3
+		hardness = 0.683
+		armor_value = 12
+		soft_attack = 6
+		hard_attack = 2
+		ap_attack = 5
+		air_attack = 0
+		fuel_consumption = 1.8
+		build_cost_ic = 10
+		lend_lease_cost = 9999
+	}
+
+	fra_proxy_armored_support_vehicle_1 = {
+		year = 1936
+		archetype = fra_proxy_armored_support_vehicle
+		active = yes
+		is_buildable = no
+		priority = 10
+		lend_lease_cost = 9999
+	}
+
+	# 7. Infantry Equipment 1 (Gun 1)
+	fra_proxy_infantry_equipment = {
+		year = 1936
+		is_archetype = yes
+		picture = archetype_infantry_equipment
+		is_buildable = no
+		type = infantry
+		group_by = archetype
+		interface_category = interface_category_land
+
+		reliability = 0.85
+		maximum_speed = 4
+		defense = 14
+		breakthrough = 2
+		hardness = 0
+		armor_value = 0
+		soft_attack = 3
+		hard_attack = 1
+		ap_attack = 4
+		air_attack = 0
+		build_cost_ic = 0.55
+		lend_lease_cost = 9999
+	}
+
+	fra_proxy_infantry_equipment_1 = {
+		year = 1936
+		archetype = fra_proxy_infantry_equipment
+		active = yes
+		is_buildable = no
+		priority = 10
+		lend_lease_cost = 9999
+	}
+
+	# 8. Artillery 2
+	fra_proxy_artillery_equipment = {
+		year = 1936
+		is_archetype = yes
+		picture = archetype_artillery_equipment
+		is_buildable = no
+		type = {
+			artillery
+			infantry
+		}
+		group_by = archetype
+		interface_category = interface_category_land
+
+		reliability = 0.8
+		maximum_speed = 4
+		defense = 16
+		breakthrough = 5
+		hardness = 0
+		armor_value = 0
+		soft_attack = 32
+		hard_attack = 6.5
+		ap_attack = 13
+		air_attack = 0
+		build_cost_ic = 3.35
+		lend_lease_cost = 9999
+	}
+
+	fra_proxy_artillery_equipment_1 = {
+		year = 1936
+		archetype = fra_proxy_artillery_equipment
+		active = yes
+		is_buildable = no
+		priority = 10
+		lend_lease_cost = 9999
+	}
+
+	# 9. Anti-Tank 2
+	fra_proxy_anti_tank_equipment = {
+		year = 1936
+		is_archetype = yes
+		picture = archetype_anti_tank_equipment
+		is_buildable = no
+		type = {
+			anti_tank
+			infantry
+		}
+		group_by = archetype
+		interface_category = interface_category_land
+
+		reliability = 0.8
+		maximum_speed = 4
+		defense = 14
+		breakthrough = 2
+		hardness = 0
+		armor_value = 0
+		soft_attack = 12
+		hard_attack = 32
+		ap_attack = 105
+		air_attack = 0
+		build_cost_ic = 4.5
+		lend_lease_cost = 9999
+	}
+
+	fra_proxy_anti_tank_equipment_1 = {
+		year = 1936
+		archetype = fra_proxy_anti_tank_equipment
+		active = yes
+		is_buildable = no
+		priority = 10
+		lend_lease_cost = 9999
+	}
+
+	# 10. Anti-Air 2
+	fra_proxy_anti_air_equipment = {
+		year = 1936
+		is_archetype = yes
+		picture = archetype_anti_air_equipment
+		is_buildable = no
+		type = {
+			anti_air
+			infantry
+		}
+		group_by = archetype
+		interface_category = interface_category_land
+
+		reliability = 0.8
+		maximum_speed = 4
+		defense = 14
+		breakthrough = 1
+		hardness = 0
+		armor_value = 0
+		soft_attack = 7
+		hard_attack = 13
+		ap_attack = 60
+		air_attack = 36
+		build_cost_ic = 5.25
+		lend_lease_cost = 9999
+	}
+
+	fra_proxy_anti_air_equipment_1 = {
+		year = 1936
+		archetype = fra_proxy_anti_air_equipment
+		active = yes
+		is_buildable = no
+		priority = 10
+		lend_lease_cost = 9999
+	}
+
+	# 11. Support Equipment
+	fra_proxy_support_equipment = {
+		year = 1936
+		is_archetype = yes
+		picture = archetype_support_equipment
+		is_buildable = no
+		type = {
+			infantry
+			motorized
+		}
+		group_by = archetype
+		interface_category = interface_category_land
+
+		reliability = 0.8
+		build_cost_ic = 4
+		lend_lease_cost = 9999
+	}
+
+	fra_proxy_support_equipment_1 = {
+		year = 1936
+		archetype = fra_proxy_support_equipment
+		active = yes
+		is_buildable = no
+		priority = 10
+		lend_lease_cost = 9999
+	}
+
+	# 12. Motorized Equipment (no supply_truck = yes so SOV cannot use for supply hubs)
+	fra_proxy_motorized_equipment = {
+		year = 1936
+		is_archetype = yes
+		picture = archetype_motorized_equipment
+		is_buildable = no
+		type = motorized
+		group_by = archetype
+		interface_category = interface_category_land
+
+		maximum_speed = 8
+		reliability = 0.8
+		hardness = 0.3
+		defense = 8
+		fuel_capacity = 25
+		fuel_consumption = 1.2
+		build_cost_ic = 2.5
+		lend_lease_cost = 9999
+	}
+
+	fra_proxy_motorized_equipment_1 = {
+		year = 1936
+		archetype = fra_proxy_motorized_equipment
+		active = yes
+		is_buildable = no
+		priority = 10
+		lend_lease_cost = 9999
+	}
+}

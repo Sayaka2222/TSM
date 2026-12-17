@@ -1866,7 +1866,15 @@ focus_tree = {
 		}
 		completion_reward = {
 			every_country= {
-			limit={is_in_faction_with = ENG}
+			limit={
+				is_in_faction_with = ENG
+				NOT = {
+					AND = {
+						tag = SOV
+						has_global_flag = tsm_ai_france_sov_in_allies
+					}
+				}
+			}
 			set_technology = {
 				ENG_market_garden = 1
 			}
@@ -2264,7 +2272,15 @@ focus_tree = {
 		}
 		completion_reward = {
 			custom_effect_tooltip = "This focus will give everyone in the CW a bonus for medium 3"
-			every_country={limit={is_in_faction_with=ENG}
+			every_country={limit={
+				is_in_faction_with=ENG
+				NOT = {
+					AND = {
+						tag = SOV
+						has_global_flag = tsm_ai_france_sov_in_allies
+					}
+				}
+			}
 			army_experience=100
 			add_tech_bonus = {
 				bonus = 1
@@ -2303,6 +2319,12 @@ focus_tree = {
 			every_country = {
 				limit = {
 					is_in_faction_with = ENG
+					NOT = {
+						AND = {
+							tag = SOV
+							has_global_flag = tsm_ai_france_sov_in_allies
+						}
+					}
 				}
 				add_war_support = 0.1
 			}

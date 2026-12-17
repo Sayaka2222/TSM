@@ -56,6 +56,13 @@ scripted_gui = {
 					limit = {
 						any_country = {
 							OR={AND={NOT={tag=ROOT}
+									NOT = {
+										AND = {
+											ROOT = { tag = ENG }
+											tag = SOV
+											has_global_flag = tsm_ai_france_sov_in_allies
+										}
+									}
 									is_in_faction_with = ROOT
 									NOT = { is_in_array = { ROOT.faction_members_array = THIS.id } }
 								}
@@ -68,6 +75,13 @@ scripted_gui = {
 					every_country = {
 						limit = {
 							NOT={tag=ROOT}
+							NOT = {
+								AND = {
+									ROOT = { tag = ENG }
+									tag = SOV
+									has_global_flag = tsm_ai_france_sov_in_allies
+								}
+							}
 							OR={is_in_faction_with = ROOT
 								AND={ROOT={tag=GER}tag=SPR}}
 							NOT = { is_in_array = { ROOT.faction_members_array = THIS.id } }

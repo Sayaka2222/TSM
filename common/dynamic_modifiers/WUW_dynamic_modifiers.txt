@@ -598,7 +598,10 @@ GER_industrial_relocation_resources = {
 
 	remove_trigger = {
 		OR = {
-			has_war_with = SOV
+			AND = {
+				has_war_with = SOV
+				NOT = { has_global_flag = tsm_ai_france_proxy_war_active }
+			}
 			SOV = {
 				OR = {
 					exists = no

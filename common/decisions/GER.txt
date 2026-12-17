@@ -503,6 +503,7 @@ operations = {
 				POL={declare_war_on_enemy_faction =yes}
 				FRA = { add_to_war = { targeted_alliance = ENG enemy = GER } }
 				ITA = { add_to_war = { targeted_alliance = GER enemy = ENG } }
+				tsm_ai_france_deploy_forces = yes
 				ENG = {
 					transfer_state = 263
 					transfer_state = 475
@@ -637,6 +638,20 @@ operations = {
 				FRA = { add_to_war = { targeted_alliance = ENG enemy = GER } }
 				HOL = { add_to_war = { targeted_alliance = ENG enemy = GER } }
 				BEL = { add_to_war = { targeted_alliance = ENG enemy = GER } }
+				if = {
+					limit = {
+						has_global_flag = tsm_ai_france_proxy_war_active
+					}
+					BEL = { give_military_access = SOV }
+					HOL = { give_military_access = SOV }
+					LUX = { give_military_access = SOV }
+					SOV = {
+						if = {
+							limit = { NOT = { has_active_mission = tsm_ai_france_monthly_attrition_mission } }
+							activate_mission = tsm_ai_france_monthly_attrition_mission
+						}
+					}
+				}
 				every_state = {
 			limit = {
 				is_core_of = FRA
@@ -711,6 +726,13 @@ operations = {
 			}
 			set_variable={Global.super_event=1}
 			show_super_event=yes
+			if = {
+				limit = {
+					has_global_flag = tsm_ai_france_proxy_war_active
+				}
+				set_temp_variable = { tsm_ending_for_barb = 1 }
+				tsm_ai_france_cleanup_proxy_war = yes
+			}
 			SOV={declare_war_on_enemy_faction =yes}
 			GER = {
 				add_timed_idea = { idea = GER_barbarossa days = 120 }
@@ -768,12 +790,14 @@ operations = {
 		}
 		available = {
 			GER ={has_war_with = SOV}
+			NOT = { has_global_flag = tsm_ai_france_proxy_war_active }
 			tag=GER
 		}
 		cost = 50
 		fire_only_once = yes
 		visible = {
 			GER ={has_war_with = SOV}
+			NOT = { has_global_flag = tsm_ai_france_proxy_war_active }
 		}
 		complete_effect = {
 			add_timed_idea = { idea = GER_jaegernotprogramm days = 100 }
@@ -786,12 +810,14 @@ operations = {
 		}
 		available = {
 			GER ={has_war_with = SOV}
+			NOT = { has_global_flag = tsm_ai_france_proxy_war_active }
 			tag=GER
 		}
 		cost = 50
 		fire_only_once = no
 		visible = {
 			GER ={has_war_with = SOV}
+			NOT = { has_global_flag = tsm_ai_france_proxy_war_active }
 		}
 		complete_effect = {
 			add_timed_idea = { idea = GER_fuelsavingmeasures days = 60 }

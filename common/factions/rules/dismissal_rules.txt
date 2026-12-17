@@ -18,6 +18,12 @@ dismissal_rule_world_tension = {
 	}
 	dismiss_member_trigger = {
 		has_added_tension_amount > 0.1
+		NOT = {
+			AND = {
+				tag = SOV
+				has_global_flag = tsm_ai_france_sov_in_allies
+			}
+		}
 	}
 }
 
@@ -33,6 +39,12 @@ dismissal_rule_offensive_war = {
 	}
 	dismiss_member_trigger = {
 		has_offensive_war_without_friend = FROM
+		NOT = {
+			AND = {
+				tag = SOV
+				has_global_flag = tsm_ai_france_sov_in_allies
+			}
+		}
 	}
 	ai_will_do = {
 		base = 0
@@ -57,6 +69,12 @@ dismissal_rule_ideology_not_democratic = {
 	dismiss_member_trigger = {
 		NOT = {
 			has_government = democratic 
+		}
+		NOT = {
+			AND = {
+				tag = SOV
+				has_global_flag = tsm_ai_france_sov_in_allies
+			}
 		}
 	}
 }

@@ -1,0 +1,2 @@
+# Overrides dlc/dlc046_graveyard_of_empires/sound/goe_vo.asset so RAJ_infantry_* is not registered twice.
+# Actual RAJ UK voice bindings are loaded after vo.asset in sound/zz_tsm_raj_vo.asset.

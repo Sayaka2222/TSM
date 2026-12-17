@@ -1,0 +1,77 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = FRA
+					country_exists = SOV
+					FRA = {
+						is_ai = yes
+					}
+				}
+				SOV = {
+					country_event = { id = tsm_ai_france.1 }
+				}
+			}
+		}
+	}
+
+	on_daily_SOV = {
+		effect = {
+			if = {
+				limit = {
+					has_global_flag = tsm_ai_france_proxy_war_active
+				}
+				tsm_ai_france_enforce_dmz_daily = yes
+			}
+		}
+	}
+
+	on_state_control_changed = {
+		effect = {
+			if = {
+				limit = {
+					has_global_flag = tsm_ai_france_proxy_war_active
+				}
+				if = {
+					limit = {
+						OR = {
+							FROM.FROM = {
+								has_state_flag = tsm_ai_france_dmz_state
+							}
+							AND = {
+								FROM.FROM = {
+									is_owned_by = SOV
+								}
+								ROOT = {
+									tag = GER
+								}
+							}
+						}
+					}
+					FROM.FROM = {
+						set_state_controller_to = owner
+					}
+				}
+				if = {
+					limit = {
+						ROOT = {
+							tag = SOV
+						}
+						FROM.FROM = {
+							OR = {
+								is_owned_by = FRA
+								is_owned_by = BEL
+								is_owned_by = HOL
+								is_owned_by = LUX
+							}
+						}
+					}
+					FROM.FROM = {
+						set_state_controller_to = owner
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,7 @@
+sub_unit_categories = {
+	category_fra_proxy_infantry
+	category_fra_proxy_artillery
+	category_fra_proxy_armor
+	category_fra_proxy_mechanized
+	category_fra_proxy_support
+}

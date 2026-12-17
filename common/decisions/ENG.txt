@@ -216,6 +216,18 @@ UK_foreign_politics = {
 					instant_build = yes
 				}
 			}
+			if = {
+				limit = {
+					687 = {
+						NOT = { is_owned_and_controlled_by = ENG }
+						controller = { is_subject_of = ENG }
+					}
+				}
+				add_offsite_building = {
+					type = dockyard
+					level = 2
+				}
+			}
 			activate_mission = ENG_free_france_stage_3
 		}
 	}
@@ -252,6 +264,18 @@ UK_foreign_politics = {
 					type = industrial_complex
 					level = 4
 					instant_build = yes
+				}
+			}
+			if = {
+				limit = {
+					687 = {
+						NOT = { is_owned_and_controlled_by = ENG }
+						controller = { is_subject_of = ENG }
+					}
+				}
+				add_offsite_building = {
+					type = industrial_complex
+					level = 4
 				}
 			}
 			add_resource = {

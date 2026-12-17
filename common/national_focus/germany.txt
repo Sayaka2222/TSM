@@ -699,7 +699,10 @@ focus_tree = {
 			hidden_effect = {
 				if = {
 					limit = {
-						NOT = { has_war_with = SOV }
+						OR = {
+							NOT = { has_war_with = SOV }
+							has_global_flag = tsm_ai_france_proxy_war_active
+						}
 					}
 					SOV = {
 						country_event = { id = germany.78 days = 1 }
@@ -1295,6 +1298,7 @@ focus = {
 		cost = 5
 		available = {
 			has_war_with = SOV
+			NOT = { has_global_flag = tsm_ai_france_proxy_war_active }
 			
 			OR = {
 			date > 1942.1.1
@@ -2501,6 +2505,7 @@ focus = {
 		available = {
 			NOT = {has_idea = GER_barbarossa}
 			has_war_with = SOV
+			NOT = { has_global_flag = tsm_ai_france_proxy_war_active }
 		}
 		relative_position_id = GER_moscow
 		x = -1
@@ -2527,6 +2532,7 @@ focus = {
 		available = {
 			NOT = {has_idea = GER_barbarossa}
 			has_war_with = SOV
+			NOT = { has_global_flag = tsm_ai_france_proxy_war_active }
 		}
 		relative_position_id = GER_moscow
 		x = 1
@@ -2644,6 +2650,7 @@ focus = {
 		available = {
 			NOT = {has_idea = GER_blau }
 			has_war_with = SOV
+			NOT = { has_global_flag = tsm_ai_france_proxy_war_active }
 		}
 		relative_position_id = GER_blau
 		x = 0
@@ -4066,6 +4073,7 @@ focus = {
 	prerequisite = { focus = GER_rocketry_focus }
 	available = {
 				has_war_with = SOV
+				NOT = { has_global_flag = tsm_ai_france_proxy_war_active }
 				date > 1941.9.1
 			}
 			x = 0

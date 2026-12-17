@@ -244,7 +244,7 @@ SOV_great_patriotic_war = {
 		allowed = {
 			original_tag = SOV
 		}
-		visible={has_war_with=GER}
+		visible={has_war_with=GER NOT = { has_global_flag = tsm_ai_france_proxy_war_active }}
 		available={
 			242={is_capital=no}}
 		complete_effect={
@@ -256,7 +256,7 @@ SOV_great_patriotic_war = {
 		allowed = {
 			original_tag = SOV
 		}
-		visible={has_war_with=GER}
+		visible={has_war_with=GER NOT = { has_global_flag = tsm_ai_france_proxy_war_active }}
 		available={
 			210={is_capital=no}}
 		complete_effect={
@@ -268,7 +268,7 @@ SOV_great_patriotic_war = {
 		allowed = {
 			original_tag = SOV
 		}
-		visible={has_war_with=GER}
+		visible={has_war_with=GER NOT = { has_global_flag = tsm_ai_france_proxy_war_active }}
 		available={
 			188={is_capital=no}}
 		complete_effect={
@@ -280,7 +280,7 @@ SOV_great_patriotic_war = {
 		allowed = {
 			original_tag = SOV
 		}
-		visible={has_war_with=GER}
+		visible={has_war_with=GER NOT = { has_global_flag = tsm_ai_france_proxy_war_active }}
 		available={
 			212={is_capital=no}}
 		complete_effect={

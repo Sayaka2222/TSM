@@ -1,0 +1,47 @@
+tsm_ai_france_category = {
+	tsm_ai_france_monthly_attrition_mission = {
+		icon = generic_operation
+		priority = 100
+		allowed = {
+			original_tag = SOV
+		}
+		activation = {
+			has_global_flag = tsm_ai_france_proxy_war_active
+			has_global_flag = ger_fra_hold_timer_active
+			NOT = { has_global_flag = fall_of_france }
+			check_variable = { tsm_ai_france_attrition_wave < 7 }
+		}
+		available = {
+			hidden_trigger = { always = no }
+		}
+		cancel_trigger = {
+			OR = {
+				NOT = { has_global_flag = tsm_ai_france_proxy_war_active }
+				has_global_flag = fall_of_france
+				check_variable = { tsm_ai_france_attrition_wave > 6 }
+			}
+		}
+		days_mission_timeout = 30
+		fire_only_once = no
+		selectable_mission = no
+		is_good = no
+		timeout_effect = {
+			if = {
+				limit = {
+					has_global_flag = tsm_ai_france_proxy_war_active
+					NOT = { has_global_flag = fall_of_france }
+				}
+				if = {
+					limit = { check_variable = { tsm_ai_france_attrition_wave < 6 } }
+					custom_effect_tooltip = tsm_ai_france_attrition_wave_tt
+				}
+				else = {
+					custom_effect_tooltip = tsm_ai_france_attrition_wave_final_tt
+				}
+				hidden_effect = {
+					tsm_ai_france_run_attrition_wave = yes
+				}
+			}
+		}
+	}
+}

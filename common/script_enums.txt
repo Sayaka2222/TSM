@@ -77,6 +77,7 @@ script_enum_equipment_stat = {
 	railway_gun_hours_between_redistribution
 	max_organisation			#Cannot be used with MIOS
 	max_strength				##Cannot be used with MIOS
+	max_strength_factor			#Sub-unit bonuses only. Cannot be used with MIOS, equipment definitions, modules, equipment_bonus, battalion_mult or railway guns
 	maximum_speed	
 	armor_value
 	ap_attack
@@ -706,4 +707,28 @@ script_enum_equipment_bonus_type = {
 	heavy_tank_rocket_chassis_1
 	heavy_tank_rocket_chassis_2
 	heavy_tank_rocket_chassis_3
+	fra_proxy_medium_tank_equipment
+	fra_proxy_medium_tank_equipment_1
+	fra_proxy_medium_spaa_equipment
+	fra_proxy_medium_spaa_equipment_1
+	fra_proxy_mechanized_equipment
+	fra_proxy_mechanized_equipment_1
+	fra_proxy_light_tank_equipment
+	fra_proxy_light_tank_equipment_1
+	fra_proxy_medium_flame_tank_equipment
+	fra_proxy_medium_flame_tank_equipment_1
+	fra_proxy_armored_support_vehicle
+	fra_proxy_armored_support_vehicle_1
+	fra_proxy_infantry_equipment
+	fra_proxy_infantry_equipment_1
+	fra_proxy_artillery_equipment
+	fra_proxy_artillery_equipment_1
+	fra_proxy_anti_tank_equipment
+	fra_proxy_anti_tank_equipment_1
+	fra_proxy_anti_air_equipment
+	fra_proxy_anti_air_equipment_1
+	fra_proxy_support_equipment
+	fra_proxy_support_equipment_1
+	fra_proxy_motorized_equipment
+	fra_proxy_motorized_equipment_1
 }

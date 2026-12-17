@@ -6,6 +6,7 @@ on_actions = {
 					has_country_flag = SOV_viktor_reznov_spawned
 					NOT = { has_country_flag = SOV_reznov_germany_invaded }
 					has_war_with = GER
+					NOT = { has_global_flag = tsm_ai_france_proxy_war_active }
 					any_state = {
 						is_core_of = GER
 						OR = {
@@ -27,6 +28,7 @@ on_actions = {
 					has_country_flag = SOV_viktor_reznov_spawned
 					NOT = { has_country_flag = SOV_reznov_brandenburg_invaded }
 					has_war_with = GER
+					NOT = { has_global_flag = tsm_ai_france_proxy_war_active }
 					OR = {
 						64 = { is_controlled_by = SOV }
 						divisions_in_state = {
@@ -43,6 +45,7 @@ on_actions = {
 					has_country_flag = SOV_viktor_reznov_spawned
 					NOT = { has_country_flag = SOV_reznov_berlin_taken }
 					has_war_with = GER
+					NOT = { has_global_flag = tsm_ai_france_proxy_war_active }
 					OR = {
 						controls_province = 341
 						controls_province = 3276

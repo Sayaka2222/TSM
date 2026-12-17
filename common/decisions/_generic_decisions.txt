@@ -348,6 +348,12 @@ war_measures = {
 		}
 		available = {
 			has_war = yes
+			NOT = {
+				AND = {
+					tag = SOV
+					has_global_flag = tsm_ai_france_proxy_war_active
+				}
+			}
 		}
 		visible = {
 		}

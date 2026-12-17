@@ -195,7 +195,10 @@ on_actions = {
 				if = {
 					limit = {
 						OR = {
-							GER = { has_war_with = SOV }
+							AND = {
+								GER = { has_war_with = SOV }
+								NOT = { has_global_flag = tsm_ai_france_proxy_war_active }
+							}
 							SOV = {has_capitulated = yes}
 						}
 					}
@@ -275,7 +278,10 @@ on_actions = {
 				if = {
 					limit = {
 						OR = {
-							GER = { has_war_with = SOV }
+							AND = {
+								GER = { has_war_with = SOV }
+								NOT = { has_global_flag = tsm_ai_france_proxy_war_active }
+							}
 							SOV = {has_capitulated = yes}
 						}
 					}

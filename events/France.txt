@@ -95,6 +95,7 @@ country_event = {
 		retire_character = FRA_vincent_auriol 
 		set_global_flag = achievement_france_surrender
 		set_global_flag = fall_of_france
+		tsm_ai_france_cleanup_proxy_war = yes
 
 		FRA = {
 			set_variable = { fra_core_penalty = 0 }
@@ -258,7 +259,15 @@ country_event = {
 				}}
 		FRA = { set_equipment_fraction = 0 }
 		FRA = { country_event = { id = france.187 days = 7 } }
-		FRA = { country_event = { id = france.188 days = 1 } }
+		if = {
+			limit = {
+				has_global_flag = tsm_ai_france_active
+			}
+			FRA = { country_event = { id = tsm_ai_france.8 days = 1 } }
+		}
+		else = {
+			FRA = { country_event = { id = france.188 days = 1 } }
+		}
 		GER = { country_event = { id = france.15 days = 7 } }
 		clr_global_flag = ger_fra_hold_timer_active
 		ger_fall_of_france_payout = yes

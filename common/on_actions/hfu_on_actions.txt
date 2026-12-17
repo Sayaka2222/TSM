@@ -1001,6 +1001,12 @@ on_actions = {
 				every_country = {
 					limit = {
 						NOT={tag=ENG}
+						NOT = {
+							AND = {
+								tag = SOV
+								has_global_flag = tsm_ai_france_sov_in_allies
+							}
+						}
 						OR={is_in_faction_with = ENG
 							AND={ENG={tag=GER}tag=SPR}}
 						NOT = { is_in_array = { ENG.faction_members_array = THIS.id } }

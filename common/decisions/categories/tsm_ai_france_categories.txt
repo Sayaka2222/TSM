@@ -1,0 +1,10 @@
+tsm_ai_france_category = {
+	icon = generic_operation
+	priority = 100
+	allowed = {
+		original_tag = SOV
+	}
+	visible = {
+		has_global_flag = tsm_ai_france_proxy_war_active
+	}
+}

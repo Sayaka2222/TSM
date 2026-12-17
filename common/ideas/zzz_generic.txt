@@ -100,6 +100,12 @@ ideas = {
 			}
 			cancel = {
 				has_war = yes
+				NOT = {
+					AND = {
+						tag = SOV
+						has_global_flag = tsm_ai_france_proxy_war_active
+					}
+				}
 			}
 			removal_cost = -1
 			picture = generic_infantry_bonus

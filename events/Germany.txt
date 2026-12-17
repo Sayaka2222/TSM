@@ -548,6 +548,7 @@ country_event = {
 		}
 		hidden_effect = {
 			country_event = { hours = 6 id = news.32 }
+			tsm_ai_france_deploy_forces = yes
 		}
 	}
 }
@@ -586,9 +587,40 @@ country_event = {
 				}
 		}
 		196 = {
-			remove_building = {
-  			type = arms_factory
-   			level = 5
+			if = {
+				limit = { arms_factory > 4 }
+				remove_building = {
+					type = arms_factory
+					level = 5
+				}
+			}
+			else_if = {
+				limit = { arms_factory > 3 }
+				remove_building = {
+					type = arms_factory
+					level = 4
+				}
+			}
+			else_if = {
+				limit = { arms_factory > 2 }
+				remove_building = {
+					type = arms_factory
+					level = 3
+				}
+			}
+			else_if = {
+				limit = { arms_factory > 1 }
+				remove_building = {
+					type = arms_factory
+					level = 2
+				}
+			}
+			else_if = {
+				limit = { arms_factory > 0 }
+				remove_building = {
+					type = arms_factory
+					level = 1
+				}
 			}
 		}
 		}
@@ -632,7 +664,8 @@ country_event = {
 				add_ideas = war_in_our_neigbour
 				remove_decision = war_bonds
 				remove_ideas = SOV_poland_campaign
- 			}			
+ 			}
+			tsm_ai_france_handover_to_sov = yes
 		}
 	}
 }

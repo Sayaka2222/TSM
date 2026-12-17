@@ -13,6 +13,7 @@ SOV_industry_relocation = {
 		activation = {
 			has_completed_focus=SOV_move_industry_to_urals
 			has_war_with = GER
+			NOT = { has_global_flag = tsm_ai_france_proxy_war_active }
 			#always=no
 		}
 		timeout_effect = {

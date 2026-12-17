@@ -15,7 +15,15 @@ tsm_numb_small_game_eco_puppet = {
 	add_ideas = small_game_eco_puppet_idea
 	add_political_power = -500
 	delete_unit = { disband = no }
-	set_convoys = 0
+	if = {
+		limit = { check_variable = { num_equipment@convoy > 0 } }
+		set_temp_variable = { tsm_convoys_to_remove = num_equipment@convoy }
+		multiply_temp_variable = { tsm_convoys_to_remove = -1 }
+		add_equipment_to_stockpile = {
+			type = convoy_1
+			amount = tsm_convoys_to_remove
+		}
+	}
 	set_technology = {
 		infantry_weapons = 0
 		infantry_weapons1 = 0

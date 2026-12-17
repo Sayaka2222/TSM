@@ -7,6 +7,12 @@ country_event = {
 	hidden = yes
 	trigger = {
 		has_war = yes
+		NOT = {
+			AND = {
+				tag = SOV
+				has_global_flag = tsm_ai_france_proxy_war_active
+			}
+		}
 		has_civil_war = no
 		OR = {
 			has_stability < 0.5

@@ -265,7 +265,15 @@ if = {
 		freedom_level = 0.2
 	}
 }
-else = {
+if = {
+	limit = {
+		NOT = {
+			OR = {
+				has_dlc = "Together for Victory"
+				has_dlc = "Man the Guns"
+			}
+		}
+	}
 	if = {
 		limit = { has_start_date < 1936.1.1.13 }
 		puppet = RAJ

@@ -1,0 +1,223 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_unit_fra_proxy_infantry_icon_medium"
+		textureFile = "gfx/interface/counters/divisions_large/unit_infantry_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_fra_proxy_infantry_icon_medium_white"
+		textureFile = "gfx/interface/counters/divisions_small/onmap_unit_infantry_icon.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_unit_fra_proxy_artillery_brigade_icon_medium"
+		textureFile = "gfx/interface/counters/divisions_large/unit_art_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_fra_proxy_artillery_brigade_icon_medium_white"
+		textureFile = "gfx/interface/counters/divisions_small/onmap_unit_art_icon.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_unit_fra_proxy_anti_tank_brigade_icon_medium"
+		textureFile = "gfx/interface/counters/divisions_large/unit_at_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_fra_proxy_anti_tank_brigade_icon_medium_white"
+		textureFile = "gfx/interface/counters/divisions_small/onmap_unit_at_icon.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_unit_fra_proxy_anti_air_icon_medium"
+		textureFile = "gfx/interface/counters/divisions_large/support_unit_anti_air_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_fra_proxy_anti_air_icon_medium_white"
+		textureFile = "gfx/interface/counters/divisions_small/onmap_unit_anti_air_icon.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_unit_fra_proxy_engineer_icon_medium"
+		textureFile = "gfx/interface/counters/divisions_large/unit_engineer_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_fra_proxy_engineer_icon_medium_white"
+		textureFile = "gfx/interface/counters/divisions_small/onmap_unit_engineer_icon.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_unit_fra_proxy_logistics_company_icon_medium"
+		textureFile = "gfx/interface/counters/divisions_large/support_unit_logistics_company_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_fra_proxy_logistics_company_icon_medium_white"
+		textureFile = "gfx/interface/counters/divisions_large/support_unit_logistics_company_icon.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_unit_fra_proxy_medium_armor_icon_medium"
+		textureFile = "gfx/interface/counters/divisions_large/unit_medium_tank_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_fra_proxy_medium_armor_icon_medium_white"
+		textureFile = "gfx/interface/counters/divisions_small/onmap_unit_medium_tank_icon.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_unit_fra_proxy_medium_sp_anti_air_icon_medium"
+		textureFile = "gfx/interface/counters/divisions_large/unit_medium_tank_antiair_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_fra_proxy_medium_sp_anti_air_icon_medium_white"
+		textureFile = "gfx/interface/counters/divisions_small/onmap_unit_medium_tank_icon.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_unit_fra_proxy_mechanized_icon_medium"
+		textureFile = "gfx/interface/counters/divisions_large/unit_mechanized_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_fra_proxy_mechanized_icon_medium_white"
+		textureFile = "gfx/interface/counters/divisions_small/onmap_unit_mechanized_icon.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_unit_fra_proxy_maintenance_company_icon_medium"
+		textureFile = "gfx/interface/counters/divisions_large/support_unit_maintenance_company_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_fra_proxy_maintenance_company_icon_medium_white"
+		textureFile = "gfx/interface/counters/divisions_large/support_unit_maintenance_company_icon.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_unit_fra_proxy_armored_engineer_icon_medium"
+		textureFile = "gfx/interface/counters/divisions_large/unit_armored_engineer_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_fra_proxy_armored_engineer_icon_medium_white"
+		textureFile = "gfx/interface/counters/divisions_small/onmap_unit_armored_engineer_icon.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_unit_fra_proxy_light_tank_recon_icon_medium"
+		textureFile = "gfx/interface/counters/divisions_large/support_unit_armored_recon_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_fra_proxy_light_tank_recon_icon_medium_white"
+		textureFile = "gfx/interface/counters/divisions_large/support_unit_armored_recon_icon.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_unit_fra_proxy_medium_flame_tank_icon_medium"
+		textureFile = "gfx/interface/counters/divisions_large/unit_medium_flamethrower_tank_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_fra_proxy_medium_flame_tank_icon_medium_white"
+		textureFile = "gfx/interface/counters/divisions_small/onmap_unit_medium_flamethrower_tank_icon.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_unit_fra_proxy_infantry_icon_small"
+		texturefile = "gfx/texticons/unit_infantry_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_fra_proxy_artillery_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_artillery_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_fra_proxy_anti_tank_brigade_icon_small"
+		texturefile = "gfx/texticons/unit_anti_tank_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_fra_proxy_anti_air_icon_small"
+		texturefile = "gfx/texticons/support_AA_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_fra_proxy_engineer_icon_small"
+		texturefile = "gfx/texticons/support_engineer_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_fra_proxy_logistics_company_icon_small"
+		texturefile = "gfx/texticons/support_logistics_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_fra_proxy_medium_armor_icon_small"
+		texturefile = "gfx/texticons/unit_medium_armor_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_fra_proxy_medium_sp_anti_air_icon_small"
+		texturefile = "gfx/texticons/unit_medium_armor_icon_AA_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_fra_proxy_mechanized_icon_small"
+		texturefile = "gfx/texticons/unit_mechanized_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_fra_proxy_maintenance_company_icon_small"
+		texturefile = "gfx/texticons/support_maintenance_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_fra_proxy_armored_engineer_icon_small"
+		texturefile = "gfx/texticons/support_engineer_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_fra_proxy_light_tank_recon_icon_small"
+		texturefile = "gfx/texticons/support_armored_recon.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_fra_proxy_medium_flame_tank_icon_small"
+		texturefile = "gfx/texticons/unit_medium_flame_tank_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+}
