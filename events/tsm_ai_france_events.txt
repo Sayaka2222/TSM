@@ -149,3 +149,15 @@ country_event = {
 		name = tsm_ai_france.8.a
 	}
 }
+
+country_event = {
+	id = tsm_ai_france.9
+	title = tsm_ai_france.9.t
+	desc = tsm_ai_france.9.d
+	picture = GFX_report_event_fighters
+	is_triggered_only = yes
+
+	option = {
+		name = tsm_ai_france.9.a
+	}
+}

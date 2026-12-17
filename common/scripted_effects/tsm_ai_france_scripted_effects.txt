@@ -4,6 +4,39 @@
 
 tsm_ai_france_setup = {
 	set_global_flag = tsm_ai_france_active
+	if = {
+		limit = { country_exists = ENG }
+		ENG = {
+			if = {
+				limit = { has_dlc = "By Blood Alone" }
+				add_equipment_to_stockpile = {
+					type = small_plane_airframe_1
+					variant_name = "M S.410"
+					amount = 500
+					producer = FRA
+				}
+				add_equipment_to_stockpile = {
+					type = cv_small_plane_cas_airframe_1
+					variant_name = "Br.693"
+					amount = 400
+					producer = FRA
+				}
+			}
+			else = {
+				add_equipment_to_stockpile = {
+					type = fighter_equipment_1
+					amount = 500
+					producer = FRA
+				}
+				add_equipment_to_stockpile = {
+					type = CAS_equipment_1
+					amount = 400
+					producer = FRA
+				}
+			}
+			country_event = { id = tsm_ai_france.9 }
+		}
+	}
 	FRA = {
 		set_country_flag = tsm_ai_france_neutered
 		load_focus_tree = {
@@ -146,7 +179,7 @@ tsm_ai_france_deploy_forces = {
 					for_loop_effect = {
 						end = 10
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = FRA
 						}
 					}
@@ -157,7 +190,7 @@ tsm_ai_france_deploy_forces = {
 					for_loop_effect = {
 						end = 10
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = FRA
 						}
 					}
@@ -169,7 +202,7 @@ tsm_ai_france_deploy_forces = {
 					for_loop_effect = {
 						end = 10
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = FRA
 						}
 					}
@@ -180,7 +213,7 @@ tsm_ai_france_deploy_forces = {
 					for_loop_effect = {
 						end = 10
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = FRA
 						}
 					}
@@ -192,7 +225,7 @@ tsm_ai_france_deploy_forces = {
 					for_loop_effect = {
 						end = 10
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = FRA
 						}
 					}
@@ -203,7 +236,7 @@ tsm_ai_france_deploy_forces = {
 					for_loop_effect = {
 						end = 10
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = FRA
 						}
 					}
@@ -215,7 +248,7 @@ tsm_ai_france_deploy_forces = {
 					for_loop_effect = {
 						end = 10
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = FRA
 						}
 					}
@@ -226,7 +259,7 @@ tsm_ai_france_deploy_forces = {
 					for_loop_effect = {
 						end = 10
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = FRA
 						}
 					}
@@ -238,7 +271,7 @@ tsm_ai_france_deploy_forces = {
 					for_loop_effect = {
 						end = 10
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = FRA
 						}
 					}
@@ -249,7 +282,7 @@ tsm_ai_france_deploy_forces = {
 					for_loop_effect = {
 						end = 10
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = FRA
 						}
 					}
@@ -261,7 +294,7 @@ tsm_ai_france_deploy_forces = {
 					for_loop_effect = {
 						end = 10
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = FRA
 						}
 					}
@@ -272,7 +305,7 @@ tsm_ai_france_deploy_forces = {
 					for_loop_effect = {
 						end = 10
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = FRA
 						}
 					}
@@ -286,7 +319,7 @@ tsm_ai_france_deploy_forces = {
 					for_loop_effect = {
 						end = 10
 						create_unit = {
-							division = "division_template = \"Armee Francaise Blindee\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Blindee\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = FRA
 						}
 					}
@@ -297,7 +330,7 @@ tsm_ai_france_deploy_forces = {
 					for_loop_effect = {
 						end = 10
 						create_unit = {
-							division = "division_template = \"Armee Francaise Blindee\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Blindee\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = FRA
 						}
 					}
@@ -587,6 +620,7 @@ tsm_ai_france_handover_to_sov = {
 				days = 10
 			}
 			add_ideas = tsm_ai_france_sov_war_balance_idea
+			add_ideas = tsm_ai_france_sov_air_lock_idea
 			tsm_ai_france_create_templates = yes
 			set_variable = { tsm_ai_france_attrition_wave = 1 }
 
@@ -595,42 +629,42 @@ tsm_ai_france_handover_to_sov = {
 				limit = { 28 = { is_fully_controlled_by = FRA } }
 				28 = {
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 2
 						id = 9101
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 2
 						id = 9102
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 2
 						id = 9103
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 2
 						id = 9104
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 1
 						id = 9105
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 1
 						id = 9106
@@ -642,42 +676,42 @@ tsm_ai_france_handover_to_sov = {
 				FRA = {
 					capital_scope = {
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 2
 							id = 9101
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 2
 							id = 9102
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 2
 							id = 9103
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 2
 							id = 9104
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 1
 							id = 9105
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 1
 							id = 9106
@@ -690,42 +724,42 @@ tsm_ai_france_handover_to_sov = {
 				limit = { 17 = { is_fully_controlled_by = FRA } }
 				17 = {
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 2
 						id = 9101
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 2
 						id = 9102
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 2
 						id = 9103
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 1
 						id = 9104
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 2
 						id = 9105
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 1
 						id = 9106
@@ -737,42 +771,42 @@ tsm_ai_france_handover_to_sov = {
 				FRA = {
 					capital_scope = {
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 2
 							id = 9101
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 2
 							id = 9102
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 2
 							id = 9103
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 1
 							id = 9104
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 2
 							id = 9105
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 1
 							id = 9106
@@ -785,42 +819,42 @@ tsm_ai_france_handover_to_sov = {
 				limit = { 18 = { is_fully_controlled_by = FRA } }
 				18 = {
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 2
 						id = 9101
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 2
 						id = 9102
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 1
 						id = 9103
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 2
 						id = 9104
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 2
 						id = 9105
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 1
 						id = 9106
@@ -832,42 +866,42 @@ tsm_ai_france_handover_to_sov = {
 				FRA = {
 					capital_scope = {
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 2
 							id = 9101
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 2
 							id = 9102
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 1
 							id = 9103
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 2
 							id = 9104
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 2
 							id = 9105
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 1
 							id = 9106
@@ -880,42 +914,42 @@ tsm_ai_france_handover_to_sov = {
 				limit = { 29 = { is_fully_controlled_by = FRA } }
 				29 = {
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 2
 						id = 9101
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 1
 						id = 9102
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 2
 						id = 9103
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 2
 						id = 9104
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 2
 						id = 9105
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 1
 						id = 9106
@@ -927,42 +961,42 @@ tsm_ai_france_handover_to_sov = {
 				FRA = {
 					capital_scope = {
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 2
 							id = 9101
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 1
 							id = 9102
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 2
 							id = 9103
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 2
 							id = 9104
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 2
 							id = 9105
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 1
 							id = 9106
@@ -975,42 +1009,42 @@ tsm_ai_france_handover_to_sov = {
 				limit = { 699 = { is_fully_controlled_by = FRA } }
 				699 = {
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 1
 						id = 9101
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 2
 						id = 9102
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 2
 						id = 9103
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 2
 						id = 9104
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 1
 						id = 9105
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 2
 						id = 9106
@@ -1022,42 +1056,42 @@ tsm_ai_france_handover_to_sov = {
 				FRA = {
 					capital_scope = {
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 1
 							id = 9101
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 2
 							id = 9102
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 2
 							id = 9103
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 2
 							id = 9104
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 1
 							id = 9105
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 2
 							id = 9106
@@ -1070,42 +1104,42 @@ tsm_ai_france_handover_to_sov = {
 				limit = { 16 = { is_fully_controlled_by = FRA } }
 				16 = {
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 1
 						id = 9101
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 1
 						id = 9102
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 1
 						id = 9103
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 1
 						id = 9104
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 2
 						id = 9105
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 4
 						id = 9106
@@ -1117,42 +1151,42 @@ tsm_ai_france_handover_to_sov = {
 				FRA = {
 					capital_scope = {
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 1
 							id = 9101
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 1
 							id = 9102
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 1
 							id = 9103
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 1
 							id = 9104
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 2
 							id = 9105
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Infanterie\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 4
 							id = 9106
@@ -1167,35 +1201,35 @@ tsm_ai_france_handover_to_sov = {
 				limit = { 16 = { is_fully_controlled_by = FRA } }
 				16 = {
 					create_unit = {
-						division = "division_template = \"Armee Francaise Blindee\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Blindee\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 2
 						id = 9201
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Blindee\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Blindee\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 2
 						id = 9202
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Blindee\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Blindee\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 2
 						id = 9203
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Blindee\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Blindee\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 2
 						id = 9204
 						allow_spawning_on_enemy_provs = no
 					}
 					create_unit = {
-						division = "division_template = \"Armee Francaise Blindee\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						division = "division_template = \"Armee Francaise Blindee\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 						owner = SOV
 						count = 2
 						id = 9205
@@ -1207,35 +1241,35 @@ tsm_ai_france_handover_to_sov = {
 				FRA = {
 					capital_scope = {
 						create_unit = {
-							division = "division_template = \"Armee Francaise Blindee\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Blindee\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 2
 							id = 9201
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Blindee\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Blindee\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 2
 							id = 9202
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Blindee\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Blindee\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 2
 							id = 9203
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Blindee\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Blindee\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 2
 							id = 9204
 							allow_spawning_on_enemy_provs = no
 						}
 						create_unit = {
-							division = "division_template = \"Armee Francaise Blindee\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							division = "division_template = \"Armee Francaise Blindee\" start_experience_factor = 0.31 start_equipment_factor = 1.0"
 							owner = SOV
 							count = 2
 							id = 9205
@@ -1256,6 +1290,14 @@ tsm_ai_france_handover_to_sov = {
 
 		# Establish DMZ after war entry so war start does not clear it
 		tsm_ai_france_setup_dmz = yes
+
+		if = {
+			limit = {
+				has_global_flag = tsm_ai_france_norway_spawn_pending
+			}
+			clr_global_flag = tsm_ai_france_norway_spawn_pending
+			tsm_ai_france_spawn_norway_rats = yes
+		}
 
 		if = {
 			limit = {
@@ -1286,6 +1328,8 @@ tsm_ai_france_cleanup_proxy_war = {
 			has_global_flag = tsm_ai_france_proxy_war_active
 		}
 		clr_global_flag = tsm_ai_france_proxy_war_active
+		clr_global_flag = tsm_ai_france_norway_spawn_pending
+		clr_global_flag = tsm_ai_france_norway_rats_spawned
 
 		SOV = {
 			delete_unit_template_and_units = {
@@ -1296,7 +1340,12 @@ tsm_ai_france_cleanup_proxy_war = {
 				division_template = "Armee Francaise Blindee"
 				disband = no
 			}
+			delete_unit_template_and_units = {
+				division_template = "Norwegian Rats"
+				disband = no
+			}
 			remove_ideas = tsm_ai_france_sov_war_balance_idea
+			remove_ideas = tsm_ai_france_sov_air_lock_idea
 			remove_ideas = tsm_ai_france_sov_grace_defense_idea
 			clear_variable = tsm_ai_france_attrition_wave
 			add_manpower = 100000
@@ -1496,6 +1545,8 @@ tsm_ai_france_cleanup_proxy_war = {
 					is_owned_by = HOL
 					is_owned_by = LUX
 					is_owned_by = GER
+					is_owned_by = NOR
+					is_owned_by = DEN
 				}
 				SOV = {
 					divisions_in_state = {
@@ -1568,6 +1619,88 @@ tsm_ai_france_run_attrition_wave = {
 		}
 	}
 	add_to_variable = { tsm_ai_france_attrition_wave = 1 }
+}
+
+tsm_ai_france_spawn_norway_rats = {
+	if = {
+		limit = {
+			has_global_flag = tsm_ai_france_active
+			has_global_flag = tsm_ai_france_proxy_war_active
+			NOT = { has_global_flag = fall_of_france }
+			NOT = { has_global_flag = tsm_ai_france_norway_rats_spawned }
+			country_exists = SOV
+		}
+		set_global_flag = tsm_ai_france_norway_rats_spawned
+		SOV = {
+			division_template = {
+				name = "Norwegian Rats"
+				division_names_group = FRA_MNT_01
+				is_locked = yes
+				regiments = {
+					fra_proxy_foreign_legion = { x = 0 y = 0 }
+					fra_proxy_foreign_legion = { x = 0 y = 1 }
+					fra_proxy_foreign_legion = { x = 0 y = 2 }
+					fra_proxy_foreign_legion = { x = 0 y = 3 }
+					fra_proxy_foreign_legion = { x = 0 y = 4 }
+					fra_proxy_foreign_legion = { x = 0 y = 5 }
+					fra_proxy_foreign_legion = { x = 1 y = 0 }
+					fra_proxy_foreign_legion = { x = 1 y = 1 }
+					fra_proxy_foreign_legion = { x = 1 y = 2 }
+					fra_proxy_foreign_legion = { x = 1 y = 3 }
+					fra_proxy_foreign_legion = { x = 1 y = 4 }
+					fra_proxy_foreign_legion = { x = 1 y = 5 }
+					fra_proxy_artillery_brigade = { x = 2 y = 0 }
+					fra_proxy_artillery_brigade = { x = 2 y = 1 }
+					fra_proxy_artillery_brigade = { x = 2 y = 2 }
+					fra_proxy_artillery_brigade = { x = 2 y = 3 }
+					fra_proxy_artillery_brigade = { x = 2 y = 4 }
+					fra_proxy_anti_tank_brigade = { x = 3 y = 0 }
+					fra_proxy_anti_tank_brigade = { x = 3 y = 1 }
+					fra_proxy_anti_air_brigade = { x = 3 y = 2 }
+				}
+				support = {
+					fra_proxy_light_tank_recon = { x = 0 y = 0 }
+					fra_proxy_engineer = { x = 0 y = 1 }
+					fra_proxy_logistics_company = { x = 0 y = 2 }
+					fra_proxy_signal_company = { x = 0 y = 3 }
+				}
+			}
+		}
+		if = {
+			limit = {
+				139 = {
+					controller = {
+						OR = {
+							tag = NOR
+							tag = SOV
+							is_in_faction_with = SOV
+						}
+					}
+				}
+			}
+			139 = {
+				create_unit = {
+					division = "name = \"Norwegian Rats\" division_template = \"Norwegian Rats\" start_experience_factor = 0.5 start_equipment_factor = 1.0"
+					owner = SOV
+					count = 6
+					prioritize_location = 2834
+					allow_spawning_on_enemy_provs = no
+				}
+			}
+		}
+		else = {
+			FRA = {
+				capital_scope = {
+					create_unit = {
+						division = "name = \"Norwegian Rats\" division_template = \"Norwegian Rats\" start_experience_factor = 0.5 start_equipment_factor = 1.0"
+						owner = SOV
+						count = 6
+						allow_spawning_on_enemy_provs = no
+					}
+				}
+			}
+		}
+	}
 }
 
 tsm_ai_france_grant_sov_proxy_stockpile = {

@@ -885,4 +885,149 @@ sub_units = {
 
 		same_support_type = light_flame_tank
 	}
+
+	fra_proxy_foreign_legion = {
+		abbreviation = "FRL"
+		sprite = infantry
+		map_icon_category = infantry
+		special_forces = no
+		rangers = yes
+		ai_priority = 2
+		priority = 601
+		active = no
+
+		type = {
+			infantry
+		}
+
+		group = infantry
+		categories = {
+			category_front_line
+			category_fra_proxy_infantry
+		}
+
+		combat_width = 2
+		max_strength = 22.5
+		max_organisation = 90
+		default_morale = 0.45
+		manpower = 1000
+		training_time = 150
+		suppression = 1
+		weight = 0.5
+		initiative = 0.01
+		supply_consumption = 0.08
+		supply_consumption_factor = -0.01
+		defense = 0.15
+		breakthrough = 0.2
+
+		need = {
+			fra_proxy_infantry_equipment = 100
+			fra_proxy_support_equipment = 10
+		}
+
+		desert = {
+			movement = 0.2
+		}
+	}
+
+	fra_proxy_anti_air_brigade = {
+		abbreviation = "AA"
+		sprite = infantry
+		map_icon_category = infantry
+		priority = 301
+		ai_priority = 10
+		active = no
+
+		type = {
+			infantry
+			anti_air
+		}
+
+		group = infantry
+		categories = {
+			category_front_line
+			category_fra_proxy_artillery
+		}
+
+		combat_width = 2
+		max_organisation = 15
+		default_morale = 0
+		max_strength = 2.6
+		manpower = 250
+		training_time = 120
+		weight = 0.5
+		initiative = 0.005
+		supply_consumption = 0.05
+		soft_attack = 0.20
+		defense = 0.15
+
+		need = {
+			fra_proxy_anti_air_equipment = 24
+		}
+
+		forest = {
+			attack = -0.1
+			movement = -0.1
+		}
+		jungle = {
+			attack = -0.1
+			movement = -0.1
+		}
+		marsh = {
+			attack = -0.1
+			movement = -0.1
+		}
+		river = {
+			attack = -0.1
+			movement = -0.1
+		}
+		amphibious = {
+			attack = -0.1
+		}
+	}
+
+	fra_proxy_signal_company = {
+		abbreviation = "SIG"
+		sprite = infantry
+		map_icon_category = infantry
+		priority = 0
+		ai_priority = 0
+		active = no
+		affects_speed = no
+
+		type = {
+			infantry
+			support
+		}
+
+		group = support
+		regimental = no
+
+		categories = {
+			category_fra_proxy_support
+		}
+
+		combat_width = 0
+		max_strength = 1
+		max_organisation = 20
+		default_morale = 0.35
+		manpower = 500
+		training_time = 120
+		fuel_consumption = 1
+		weight = 0.1
+		supply_consumption = 0.02
+		can_be_parachuted = yes
+		initiative = 0.10
+		own_equipment_fuel_consumption_mult = 0.0
+
+		essential = {
+			fra_proxy_support_equipment
+			fra_proxy_motorized_equipment
+		}
+
+		need = {
+			fra_proxy_support_equipment = 20
+			fra_proxy_motorized_equipment = 10
+		}
+	}
 }

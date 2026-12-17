@@ -81,6 +81,17 @@ ideas = {
 			}
 		}
 
+		tsm_ai_france_sov_air_lock_idea = {
+			allowed = {
+				always = no
+			}
+			removal_cost = -1
+			picture = generic_air_bonus
+			modifier = {
+				air_mission_efficiency = -1.0
+			}
+		}
+
 		tsm_ai_france_ger_core_defense_idea = {
 			allowed = {
 				always = no
